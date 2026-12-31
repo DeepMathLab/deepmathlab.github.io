@@ -13,6 +13,19 @@ W,H=1500,1050
 CX,CY=750,525
 TOPICS=json.loads((Path(__file__).parent/'research_map_topics.json').read_text())
 CAREERS=json.loads((Path(__file__).parent/'research_map_careers.json').read_text())
+QUESTIONS=json.loads((Path(__file__).parent/'research_map_questions.json').read_text())
+PUBLISHED={
+ 'p-math-ai':['10.1016/j.amc.2026.130465'], 'p-ai-math':['10.1016/j.icheatmasstransfer.2024.107999'],
+ 'p-simulation':['10.1016/j.cnsns.2024.108455','10.1108/HFF-04-2026-0484'],
+ 'f-numerics':['10.1016/j.cma.2012.09.009','10.1016/j.amc.2026.130465'],
+ 'f-ai':['10.1016/j.icheatmasstransfer.2024.107999'], 'f-nuclear':['10.1108/HFF-04-2026-0484','10.1063/5.0264031'],
+ 't-fractional':['10.1016/j.apnum.2021.01.013','10.1016/j.cnsns.2024.108455'], 't-iga':['10.1016/j.cma.2012.09.009','10.1002/nme.4580'],
+ 't-pde':['10.1016/j.matcom.2023.10.014','10.1016/j.cnsns.2024.108455'], 't-optimization':['10.1016/j.amc.2026.130465'],
+ 't-cfd':['10.1108/HFF-04-2026-0484','10.1063/5.0264031'], 't-nanofluid':['10.1108/HFF-04-2026-0484','10.1016/j.icheatmasstransfer.2024.107999'],
+ 'c-numerical-algorithms':['10.1016/j.apnum.2021.01.013','10.1016/j.amc.2026.130465'], 'c-iga':['10.1016/j.cma.2012.09.009','10.1002/nme.4580'],
+ 'c-scicomp':['10.1016/j.amc.2026.130465'], 'c-sciai':['10.1016/j.icheatmasstransfer.2024.107999'],
+ 'c-cfd':['10.1108/HFF-04-2026-0484','10.1016/j.icheatmasstransfer.2024.107999'], 'c-heatex':['10.1108/HFF-04-2026-0484']
+}
 CORE=("mission",CX,CY,("Mathematics","and AI","for energy"))
 PILLARS=[
     ("p-math-ai",750,388,("Mathematics","for AI"),"mathematics-for-ai"),
@@ -54,7 +67,8 @@ TOPIC_COLORS={"science":"#b7a5ff","engineering":"#60d9da","industry":"#f9c875","
 CATEGORIES={"science":"Scientific research","engineering":"Engineering application","industry":"Industrial sector","society":"Societal impact"}
 SECTOR_COLORS=["#9faeff","#7fbce9","#69d6bc","#c0e48a","#fdc688","#fca1a3","#aabdf8"]
 
-def render_map(axes,frontiers,frontier_id):
+def render_map(axes,frontiers,frontier_id,publications):
+    published_by_doi={p.get("doi","").lower():p for p in publications if p.get("doi")}
     byid={a["id"]:a for a in axes}
     nodes={"mission":dict(x=CX,y=CY,label=CORE[3],kind="core",title="Mathematics and AI for energy",href="#research-map",summary="Our lab develops trustworthy computational methods by connecting mathematical foundations, scientific AI and physics-based models with the challenges of energy systems.")}
     for id,x,y,label,key in PILLARS:
@@ -67,7 +81,7 @@ def render_map(axes,frontiers,frontier_id):
         for sub,(tid,title,ko,category,summary,summary_ko) in enumerate(TOPICS[id]):
             # Four equally spaced topics per sector make the outer ring legible.
             xx,yy=pos(angle+(sub-1.5)*360/28,530,352)
-            nodes[tid]=dict(x=xx,y=yy,label=(title,),kind="topic",title=title,href="#"+frontier_id(a["title"]),summary=summary,category=category,parent=id,sector=sector)
+            nodes[tid]=dict(x=xx,y=yy,label=(("Net-zero emissions" if tid=="t-decarbon" else title),),kind="topic",title=title,href="#"+frontier_id(a["title"]),summary=summary,category=category,parent=id,sector=sector)
         for sub,(cid,title,ko,summary,summary_ko,connections) in enumerate(CAREERS[id]):
             xx,yy=pos(angle+(sub-1)*360/21,680,469)
             nodes[cid]=dict(x=xx,y=yy,label=(title,),kind="career",title=title,href="#"+frontier_id(a["title"]),summary=summary,parent=id,sector=sector)
@@ -113,14 +127,30 @@ def render_map(axes,frontiers,frontier_id):
             related.sort(key=lambda j:0 if nodes[j].get("parent")==id else 1 if nodes[j]["kind"]=="pillar" else 2)
         elif n["kind"] in ("topic","career"):
             related.sort(key=lambda j:0 if j==n["parent"] else 1)
-        links=''.join(f'<a href="{e(nodes[j]["href"])}" class="map-related" data-map-select="{j}">{e(nodes[j]["title"])} <span aria-hidden="true">↗</span></a>' for j in related)
+        def link(j):
+            return f'<a href="{e(nodes[j]["href"])}" class="map-related" data-map-select="{j}">{e(nodes[j]["title"])} <span aria-hidden="true">↗</span></a>'
+        parent=n.get("parent")
+        area=f'<div class="map-area"><h4>Connected research area</h4>{link(parent)}</div>' if parent else ""
+        questions=QUESTIONS.get(id,[])
+        question_list='<div class="map-research-questions"><h4>Specific research topics</h4><ul>'+''.join(f'<li>{e(q[0])}</li>' for q in questions)+'</ul></div>' if questions else ""
+        groups=[
+            ("Related methods & research fields",[j for j in related if j!=parent and nodes[j]["kind"] in ("pillar","frontier")]),
+            ("Connected technical topics",[j for j in related if nodes[j]["kind"]=="topic"]),
+            ("Related specialized careers",[j for j in related if nodes[j]["kind"]=="career"]),
+        ]
+        links=''.join(f'<div class="map-related-list"><h4>{label}</h4>'+''.join(link(j) for j in group)+'</div>' for label,group in groups if group)
+        papers=[]
+        for doi in PUBLISHED.get(id,[]):
+            p=published_by_doi.get(doi.lower())
+            if p:papers.append(f'<a class="map-paper" href="https://doi.org/{e(doi)}" target="_blank" rel="noopener noreferrer"><span>{e(p["title"])}</span><small>{e(p.get("journal",""))} · {e(p["year"])}</small></a>')
+        paper_list='<div class="map-published"><h4>Related published foundations</h4>'+''.join(papers)+'</div>' if papers else ""
         tags=''.join('<li>'+e(tag)+'</li>' for tag in n.get("tags",[]))
         brief=f'<p class="map-panel-subtitle">{e(n["subtitle"])}</p>' if n.get("subtitle") else ""
         action="Explore related research" if n["kind"]=="career" else "Explore this research"
         more=f'<a class="button-primary map-detail-link" href="{e(n["href"])}">{action} <span aria-hidden="true">→</span></a>' if id!="mission" else '<a class="text-link" href="#research-methodology">See research foundations <span aria-hidden="true">→</span></a>'
         stats='<div class="map-stats"><div><strong>3</strong><span>Core pillars</span></div><div><strong>7</strong><span>Frontiers</span></div><div><strong>28</strong><span>Connected topics</span></div><div><strong>21</strong><span>Careers</span></div></div>' if id=="mission" else ""
         hint='<p class="map-hint">Select any node to reveal the related methods and research areas.</p>' if id=="mission" else ""
-        return f'<article class="map-panel" data-map-panel="{id}"'+(' hidden' if id!="mission" else '')+f'><p class="kicker">{role}</p><h3>{e(n["title"])}</h3>{brief}<p>{e(n["summary"])}</p>{stats}{hint}'+(f'<ul class="tags">{tags}</ul>' if tags else '')+(f'<div class="map-related-list"><h4>Connected research</h4>{links}</div>' if links else '')+more+'</article>'
+        return f'<article class="map-panel" data-map-panel="{id}"'+(' hidden' if id!="mission" else '')+f'><p class="kicker">{role}</p><h3>{e(n["title"])}</h3>{brief}<p>{e(n["summary"])}</p>{stats}{hint}'+(f'<ul class="tags">{tags}</ul>' if tags else '')+area+question_list+links+paper_list+more+'</article>'
     mobile='<div class="map-mobile-index"><p class="kicker">Methodological pillars</p><div>'+''.join(node(p[0],nodes[p[0]],True) for p in PILLARS)+'</div><p class="kicker">Research frontiers, topics & career pathways</p>'+''.join(f'<details class="map-mobile-sector"><summary>{e(nodes[f[0]]["title"])}</summary><div>'+node(f[0],nodes[f[0]],True)+''.join(node(t[0],nodes[t[0]],True) for t in TOPICS[f[0]])+''.join(node(c[0],nodes[c[0]],True) for c in CAREERS[f[0]])+'</div></details>' for f in FRONTIERS)+'</div>'
     panels=''.join(panel(id,n) for id,n in nodes.items())
     legend='<span><i class="legend-pillar"></i>Methodological pillars</span><span><i class="legend-frontier"></i>Research frontiers</span>'+''.join(f'<span><i style="background:{TOPIC_COLORS[k]}"></i>{e(label)}</span>' for k,label in CATEGORIES.items())+'<span><i class="legend-career"></i>Career pathways</span>'

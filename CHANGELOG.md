@@ -94,3 +94,8 @@ Earlier changes remain available in Git history, including the English-only site
 ## 2.6.0 — Specialized career pathways
 - Added a fourth ring with 21 concrete scientific, energy-engineering and industry career roles. Each role connects to the corresponding frontier and two relevant technical subjects, with bilingual descriptions.
 - The research map now supports career and interdisciplinary exploration with 60 interactive nodes.
+
+## 2.6.1 — Specific research connections
+- Linked each methodological pillar, research frontier, topic and specialized career to concrete example research problems.
+- Career/topic selection explicitly identifies its research field and separates technical topics, related methods, and career pathways; related verified published foundations are included where applicable.
+- A sticky desktop detail panel keeps the selected research information accessible while exploring the larger map.

@@ -212,3 +212,21 @@ html[lang="ko"] .frontier-subtitle{font-family:Manrope,"Apple SD Gothic Neo","No
 .map-zoom button+button{border-left:1px solid #567397}.map-zoom button:disabled{opacity:.4}
 .map-zoom button:not(:disabled):hover{background:#2d4c75}
 .map-scroll{max-height:1000px;overflow:auto;overscroll-behavior:contain}
+
+/* 2.6.1 · Make field, methods, research questions and career links explicit. */
+.map-area,.map-research-questions,.map-published{margin:17px 0 20px}
+.map-area h4,.map-research-questions h4,.map-published h4{font-size:.75rem;text-transform:uppercase;letter-spacing:.07em;color:#5a7392;margin:0 0 7px;font-weight:750}
+.map-area .map-related{background:#edf4ff;border:1px solid #b5cce9;color:#224a87;padding:9px}
+.map-research-questions{background:#f5f8fd;border:1px solid #e0e9f6;border-left:3px solid #5573c4;border-radius:8px;padding:11px 10px}
+.map-research-questions ul{list-style:none;padding:0;margin:0}
+.map-research-questions li{position:relative;padding:5px 0 5px 13px;font-size:.8rem;font-weight:570;line-height:1.42;color:#314966}
+.map-research-questions li+li{border-top:1px solid #dce6f4;margin-top:3px;padding-top:8px}
+.map-research-questions li::before{content:"";width:5px;height:5px;background:#6688cb;position:absolute;left:0;top:11px;border-radius:50%}
+.map-paper{display:block;padding:10px 8px;border:1px solid #e2e9f4;border-radius:7px;font-size:.77rem;line-height:1.35;margin-bottom:6px;color:#294b85;background:#fff}
+.map-paper small{display:block;color:#61738e;font-size:.67rem;margin-top:5px}
+.map-node.map-topic span,.map-node.map-career span{overflow-wrap:anywhere}
+@media(min-width:1331px){
+ .map-shell{overflow:clip;align-items:stretch}
+ .map-information{overflow:visible;max-height:none}
+ .map-panel:not([hidden]){position:sticky;top:100px;max-height:calc(100vh - 140px);overflow-y:auto;scrollbar-width:thin;padding-right:5px}
+}

@@ -8,7 +8,7 @@ from urllib.parse import quote
 ROOT=Path(__file__).resolve().parent
 D=json.loads((ROOT/'site.json').read_text(encoding='utf-8'))
 ORIGIN='https://deepmathlab.github.io/'
-VERSION='2.6.0'
+VERSION='2.6.1'
 sys.dont_write_bytecode=True
 from localize import bilingual_page
 from research_map import render_map
@@ -157,7 +157,7 @@ def render_content(page):
         return hero+themes+active+frontier_links+pub+learning+news+'<section class="section" id="people"><div class="wrap">'+leader(False)+'</div></section><section class="section invitation"><div class="wrap"><p class="kicker">WORK WITH US</p><h2>Bring an interesting mathematical question.</h2><p>We welcome enquiries about research, study and collaboration.</p>'+a("Join the lab","join.html","button-primary")+'</div></section>'
     if page=='research':
         out=intro('Research / Our approach','From mathematical structure to energy systems.','Our research spans numerical analysis, machine learning, and physically meaningful simulation and modeling.')+'<nav class="wrap section-jump" aria-label="Research sections">'+a('Transformation Map','#research-map')+a('Research foundations','#research-methodology')+a('Seven ongoing frontiers','#frontiers')+a('Published research','#published-work')+a('Numerical demonstrations','#numerical-demos')+'</nav>'
-        out+=render_map(D['research_axes'],SECTIONS['active_research'],frontier_id)
+        out+=render_map(D['research_axes'],SECTIONS['active_research'],frontier_id,PUBS)
         out+='<div class="wrap research-groups"><p class="kicker">EXPLORE IN DEPTH</p><h2>Research in detail</h2><details class="research-group" id="research-methodology"><summary><span>Methodological foundations</span><small>Three core pillars and mathematical structures</small></summary><div class="research-group-body">'
         for i in D['research_axes']:
             cpt=i.get('concept',{})
