@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 ROOT=Path(__file__).resolve().parent
-ORIGIN='https://deepmathlab.github.io/Homepage/'
+ORIGIN='https://deepmathlab.github.io/'
 PAGES={'index.html','home.html','research.html','publications.html','education.html','people.html','talks.html','news.html','outreach.html','join.html','contact.html','resources.html','404.html'}
 VOID={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
 MAP={}
@@ -71,7 +71,7 @@ class KoreanHTML(HTMLParser):
         protect=protect or tag in ('code','pre','script','style') or ('authors' in cl.split()) or (inpaper and tag in ('h3','strong'))
         raw=raw or tag in ('script','style')
         if tag=='html':d['lang']='ko'
-        if tag=='base' and d.get('href')=='/Homepage/':d['href']='/Homepage/ko/'
+        if tag=='base' and d.get('href')=='/':d['href']='/ko/'
         for key,val in list(d.items()):
             if val is None:continue
             if key in ('alt','placeholder','aria-label','title') and not protect:d[key]=tr(val)

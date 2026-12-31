@@ -7,8 +7,8 @@ from pathlib import Path
 from urllib.parse import quote
 ROOT=Path(__file__).resolve().parent
 D=json.loads((ROOT/'site.json').read_text(encoding='utf-8'))
-ORIGIN='https://deepmathlab.github.io/Homepage/'
-VERSION='2.2.0'
+ORIGIN='https://deepmathlab.github.io/'
+VERSION='2.2.1'
 sys.dont_write_bytecode=True
 from localize import bilingual_page
 C=D['copy']
@@ -194,15 +194,16 @@ def render(page,alias=None):
     nav=''.join(f'<a href="{route(k)}"'+(' aria-current="page"' if page==k or (page=='resources' and k=='education') else '')+f'>{e(v)}</a>' for k,v in NAV.items())
     footer=''.join(f'<a href="{route(k)}">{e(v)}</a>' for k,v in NAV.items())+'<a href="contact.html">Contact</a>'
     content=render_content(page)
-    base='<base href="/Homepage/">' if page=='not-found' else ''
+    base='<base href="/">' if page=='not-found' else ''
+    old_path_redirect='''<script>(function(){const u=new URL(location.href);if(u.pathname==='/Homepage'||u.pathname.startsWith('/Homepage/')){u.pathname=u.pathname.slice('/Homepage'.length)||'/';location.replace(u.href);}})();</script>''' if page=='not-found' else ''
     return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{base}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{base}{old_path_redirect}
 <title>{e(name)} | Deep-Math Lab · KENTECH</title><meta name="description" content="{e(D["site_description"])}"><meta name="theme-color" content="#111b35">
 <meta name="robots" content="{"noindex,follow" if page=="not-found" else "index,follow"}"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{e(name)} | Deep-Math Lab"><meta property="og:description" content="{e(D["site_description"])}"><meta property="og:url" content="{ORIGIN+(alias or (route(page) if page!="home" else ""))}"><meta property="og:image" content="{ORIGIN}share-card.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v={VERSION}"><script src="app.js?v={VERSION}" defer></script></head>
 <body id="top" class="page-{page}"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap nav-inner"><a class="wordmark" href="index.html" aria-label="Deep-Math Lab homepage"><span class="logo-mark" aria-hidden="true">DM<span>·</span></span><span><strong>DEEP-MATH<span class="brand-lab"> LAB</span></strong><small>KENTECH / COMPUTATIONAL MATHEMATICS</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Primary navigation">{nav}</nav></div></header>
 <main id="main">{content}</main>
-<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><p class="kicker">KENTECH · NAJU, REPUBLIC OF KOREA</p><h2>DEEP-MATH Lab</h2><p>{e(D["brand_full_name"])}</p></div><div>{a("Contact the lab","contact.html")}{a("Back to top","#top")}</div></div><nav aria-label="Footer navigation">{footer}</nav><div class="footer-bottom"><small>© 2026 Deep-Math Lab · Korea Institute of Energy Technology · <a href="https://github.com/DeepMathLab/Homepage/blob/main/ASSET_LICENSES.md">Asset licenses</a></small><small>Conceptual visualizations are illustrative unless identified as published research.</small></div></div></footer></body></html>'''
+<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><p class="kicker">KENTECH · NAJU, REPUBLIC OF KOREA</p><h2>DEEP-MATH Lab</h2><p>{e(D["brand_full_name"])}</p></div><div>{a("Contact the lab","contact.html")}{a("Back to top","#top")}</div></div><nav aria-label="Footer navigation">{footer}</nav><div class="footer-bottom"><small>© 2026 Deep-Math Lab · Korea Institute of Energy Technology · <a href="https://github.com/DeepMathLab/deepmathlab.github.io/blob/main/ASSET_LICENSES.md">Asset licenses</a></small><small>Conceptual visualizations are illustrative unless identified as published research.</small></div></div></footer></body></html>'''
 pages=['home','research','publications','education','people','talks','news','outreach','join','contact','resources','not-found']
 (ROOT/'ko').mkdir(exist_ok=True)
 for p in pages:
@@ -214,5 +215,8 @@ markup=render('home','home.html')
 (ROOT/'ko'/'home.html').write_text(bilingual_page(markup,'home.html','ko'),encoding='utf-8')
 (ROOT/'publications.bib').write_text('\n\n'.join(bibtex(i) for i in PUBS)+'\n',encoding='utf-8')
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+prefix+("" if p=="home" else route(p))}</loc></url>\n' for prefix in ('','ko/') for p in pages if p not in ('not-found','resources'))+'</urlset>\n',encoding='utf-8')
+# Preserve earlier project-site HTML URLs as same-origin aliases after migration.
+from legacy_redirects import build_legacy
+build_legacy(ROOT, ORIGIN)
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'sitemap.xml\n',encoding='utf-8')
 print(f'Built {2*(len(pages)+1)} English/Korean HTML pages, {len(PUBS)} publications; section counts: '+str({k:len(v) for k,v in SECTIONS.items()}))

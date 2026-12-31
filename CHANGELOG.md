@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.1 — 2026-12-31
+
+- Move the canonical website to the GitHub Pages account root; maintain redirect aliases for earlier project-site HTML URLs.
+
 ## 2.2.0 — 2026-12-31
 
 - Provide full English and Korean main-site versions through a common static generator, shared assets, language-aware navigation, original bibliography metadata and localized publication search controls.

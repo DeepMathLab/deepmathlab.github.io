@@ -1,8 +1,8 @@
 # Deep-Math Lab — KENTECH
 
-The English site is the default. The complete Korean version is at https://deepmathlab.github.io/Homepage/ko/. Every main site page has a language switch, with shared assets and unchanged original publication titles and citation metadata. Korean translations are maintained in `localization/ko-*.json`; `localize.py` localizes the generated HTML, links and metadata during the build. EF Math retains its own independent bilingual portal and shared assets; the 415 MB portal is not duplicated.
+The English site is the default. The complete Korean version is at https://deepmathlab.github.io/ko/. Every main site page has a language switch, with shared assets and unchanged original publication titles and citation metadata. Korean translations are maintained in `localization/ko-*.json`; `localize.py` localizes the generated HTML, links and metadata during the build. EF Math retains its own independent bilingual portal and shared assets; the 415 MB portal is not duplicated.
 
-Static GitHub Pages site for Deep-learning Engineering and Explanatory Principles in Mathematics, led by Hyunju Kim. Public project origin: https://deepmathlab.github.io/Homepage/.
+Static GitHub Pages site for Deep-learning Engineering and Explanatory Principles in Mathematics, led by Hyunju Kim. Public homepage origin: https://deepmathlab.github.io/.
 
 ## Build and preview
 
@@ -11,7 +11,7 @@ python3 build.py
 python3 -m http.server 4174 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:4174/. There is no package install or runtime backend. GitHub Pages serves the generated static HTML with .nojekyll. Existing home, research, people, publications, news, join, contact and 404 URLs are retained; education, talks, outreach and resources are new. The repository's Pages configuration is unchanged. Any edits to site copy/data should be followed by `python3 build.py`; generated HTML should not be hand edited.
+Open http://127.0.0.1:4174/. There is no package install or runtime backend. GitHub Pages serves the generated static HTML with .nojekyll. Existing home, research, people, publications, news, join, contact and 404 URLs are retained; education, talks, outreach and resources are new. The repository publishes at the account root. Earlier /Homepage HTML links redirect to their corresponding root pages. Any edits to site copy/data should be followed by `python3 build.py`; generated HTML should not be hand edited.
 
 ## Content and publication policy
 
