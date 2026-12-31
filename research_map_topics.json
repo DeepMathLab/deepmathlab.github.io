@@ -1,0 +1,44 @@
+{
+  "f-numerics": [
+    ["t-fractional","Fractional calculus","분수미적분","science","Memory-dependent differential equations connect nonlocal dynamics, numerical analysis and learning algorithms.","비국소 동역학과 수치해석, 학습 알고리즘을 연결하는 이력 의존 미분방정식입니다."],
+    ["t-iga","IGA & NURBS","등기하해석 · NURBS","science","Geometry-preserving discretization offers a mathematical framework for complex engineering domains.","복잡한 공학 계산 영역에서 기하 형상을 보존하는 이산화 방법의 수학적 기반입니다."],
+    ["t-pde","Nonlinear PDEs","비선형 편미분방정식","science","Partial differential equations describe coupled transport, evolving interfaces and nonlinear dynamics.","편미분방정식은 연성 수송, 계면 변화 및 비선형 동역학을 나타내는 핵심 수학 모델입니다."],
+    ["t-optimization","Numerical optimization","수치 최적화","science","Convergence, stability and computational cost are essential to dependable optimization algorithms.","수렴성, 안정성, 계산 비용은 신뢰할 수 있는 최적화 알고리즘의 핵심 요소입니다."]
+  ],
+  "f-ai": [
+    ["t-pinn","Physics-informed learning","물리정보기반 학습","science","Scientific machine learning uses physical laws and constraints to improve modeling and prediction.","물리 법칙과 제약 조건을 활용하여 과학 모델링과 예측을 개선하는 머신러닝 분야입니다."],
+    ["t-operator","Neural operators","신경 연산자","science","Operator learning studies mappings between functions and can support reusable predictive models across conditions.","함수 사이의 관계를 학습하여 다양한 조건에 적용할 수 있는 예측 모델의 기반을 탐구합니다."],
+    ["t-inverse","Inverse problems","역문제","science","Estimating unobserved states or unknown parameters from limited observations is central to scientific inference.","제한된 관측을 바탕으로 관측되지 않은 상태 및 미지의 매개변수를 추정하는 과학적 추론의 핵심 분야입니다."],
+    ["t-trust","Trustworthy AI","신뢰할 수 있는 AI","society","Physical consistency, uncertainty awareness and interpretable results support responsible use of AI in science and industry.","물리적 일관성, 불확실성 평가, 해석 가능한 결과는 과학과 산업에서 책임 있는 AI 활용을 뒷받침합니다."]
+  ],
+  "f-battery": [
+    ["t-lithium","Li-ion batteries","리튬이온 배터리","engineering","Electrochemical transport, charging and thermal behavior underpin battery modeling.","전기화학적 수송, 충전 및 열적 거동은 배터리 모델링의 핵심 요소입니다."],
+    ["t-ev","Electric mobility","전기 모빌리티","industry","Battery performance, power conversion and reliability are key to efficient electric mobility.","배터리 성능과 전력 변환, 신뢰성은 효율적인 전기 모빌리티의 핵심입니다."],
+    ["t-ess","Grid-scale ESS","전력망 에너지저장장치","industry","Energy storage systems help balance electricity demand and variable generation.","에너지저장장치는 전력 수요와 변동성이 큰 발전량의 균형을 유지하는 데 기여합니다."],
+    ["t-battery-safety","Battery safety","배터리 안전성","society","Thermal management, state estimation and degradation modeling inform safer battery operation and longer service life.","열관리, 상태 추정 및 열화 모델링은 안전한 배터리 운용과 수명 향상에 기여합니다."]
+  ],
+  "f-hydrogen": [
+    ["t-greenh2","Green hydrogen","그린수소","industry","Low-carbon hydrogen production connects clean electricity, conversion efficiency and energy storage.","저탄소 수소 생산은 청정 전력, 에너지 변환 효율 및 에너지 저장과 연결됩니다."],
+    ["t-ammonia","Ammonia carriers","암모니아 에너지 운반체","engineering","Ammonia as a hydrogen carrier raises engineering questions in reactive transport and energy conversion.","수소 운반체로서의 암모니아는 반응 수송과 에너지 변환에 관한 공학적 문제를 제기합니다."],
+    ["t-sofc","Solid oxide fuel cells","고체산화물 연료전지","engineering","Fuel cells couple electrochemical reactions, species transport, heat and electrical output.","연료전지는 전기화학 반응, 물질 수송, 열 및 전기 출력을 연결하는 다중물리 시스템입니다."],
+    ["t-decarbon","Decarbonization","탈탄소화","society","Reliable low-carbon conversion and electrification technologies support reduced emissions and the energy transition.","신뢰할 수 있는 저탄소 에너지 변환 및 전기화 기술은 온실가스 배출 저감과 에너지 전환을 뒷받침합니다."]
+  ],
+  "f-nuclear": [
+    ["t-smr","SMR thermal hydraulics","SMR 열수력","engineering","Heat and fluid transport in civilian nuclear energy systems are relevant to reliable thermal analysis and safety-informed engineering.","민간 원자력 에너지 시스템의 열·유체 수송은 신뢰할 수 있는 열해석과 안전성에 기반한 공학 연구에 중요합니다."],
+    ["t-cfd","CFD & heat transfer","전산유체역학 · 열전달","science","Numerical fluid dynamics and heat transfer help analyze coupled transport in complex geometries.","전산유체역학과 열전달 수치해석은 복잡한 형상의 연성 수송 현상을 이해하는 데 기여합니다."],
+    ["t-nanofluid","Nanofluid transport","나노유체 수송","science","Multiscale thermophysical modeling studies heat and mass transfer in advanced fluid media.","다중스케일 열물성 모델링을 통해 고기능 유체 매질의 열 및 물질 수송을 탐구합니다."],
+    ["t-efficient","Energy efficiency","에너지 효율","society","Improved thermal management and conversion reduce losses and support efficient use of energy resources.","열관리 및 에너지 변환의 개선은 손실을 줄이고 에너지 자원의 효율적 활용에 기여합니다."]
+  ],
+  "f-semiconductor": [
+    ["t-wbg","GaN / SiC devices","GaN · SiC 소자","engineering","Wide-bandgap devices require models of carrier transport, charge dynamics and thermal behavior.","와이드밴드갭 반도체 소자는 전하 운반자 수송, 전하 동역학 및 열적 거동에 대한 모델링이 필요합니다."],
+    ["t-tcad","Device TCAD","반도체 소자 TCAD","engineering","Physics-based device simulation supports semiconductor design and analysis of coupled electronic phenomena.","물리 기반 소자 시뮬레이션은 반도체 설계와 연성 전자 현상의 분석을 지원합니다."],
+    ["t-power","Power electronics","전력전자 산업","industry","Power devices and converters connect efficient energy delivery, mobility and electrical infrastructure.","전력반도체 소자와 전력 변환기는 효율적인 에너지 공급, 모빌리티 및 전력 기반시설을 연결합니다."],
+    ["t-electrify","Industrial electrification","산업 전기화","industry","Efficient power conversion supports electrification in manufacturing, transportation and energy infrastructure.","효율적인 전력 변환은 제조업, 운송 및 에너지 기반시설의 전기화를 지원합니다."]
+  ],
+  "f-grid": [
+    ["t-smartgrid","Smart grids","스마트 전력망","industry","Predictive modeling and network dynamics inform operation of increasingly distributed electricity systems.","예측 모델링과 네트워크 동역학은 분산화되는 전력 시스템의 운용에 기여합니다."],
+    ["t-renewable","Renewable integration","재생에너지 연계","engineering","Variable renewable generation creates coupled challenges in balancing, storage and grid dynamics.","변동성이 큰 재생에너지 발전은 수급 균형, 에너지 저장 및 전력망 동역학의 연계 문제를 발생시킵니다."],
+    ["t-resilience","Grid resilience","전력망 회복탄력성","society","Stability and reliability under changing conditions are important for resilient electrical infrastructure.","변화하는 운용 조건에서도 안정성과 신뢰성을 유지하는 것은 회복탄력적인 전력 기반시설에 중요합니다."],
+    ["t-security","Energy security","에너지 안보","society","Diverse, reliable and efficient energy systems help sustain dependable access to energy.","다양하고 신뢰할 수 있으며 효율적인 에너지 시스템은 안정적인 에너지 공급에 기여합니다."]
+  ]
+}

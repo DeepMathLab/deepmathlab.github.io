@@ -85,3 +85,8 @@ Earlier changes remain available in Git history, including the English-only site
 - Official Σ/Λ circuit emblem from the lab's supplied monochrome logo, cropped for the existing wordmark and favicon.
 - Original interactive research transformation map: one research mission, three methodological pillars and seven frontiers; contextual descriptions, selectable relationships and accessible detail links in English and Korean.
 - Consolidated detailed methodology and ongoing frontier content into expandable sections, preserving all existing deep links and publication material.
+
+## 2.5.1 — Expanded research transformation map
+- Added 28 specific research, engineering, industry and societal topics as a third, color-coded layer around seven research frontiers.
+- Mapped relevant interdisciplinary connections across energy storage, hydrogen, thermal-fluid/nuclear energy, semiconductors, power networks, numerical analysis and scientific AI; each node has a bilingual contextual explanation.
+- Increased canvas density, improved outer-ring layout and mobile topic navigation.

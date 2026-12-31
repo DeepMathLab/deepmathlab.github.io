@@ -27,11 +27,19 @@ if(researchMap){
    if(!panels.some(p=>p.dataset.mapPanel===id))return;
    const related=new Set();
    for(const edge of edges){const hit=edge.dataset.from===id||edge.dataset.to===id;edge.classList.toggle("is-related",hit);if(hit)related.add(edge.dataset.from===id?edge.dataset.to:edge.dataset.from)}
+   const secondary=new Set();
+   if(id.startsWith("t-")){
+      for(const edge of edges){
+        const a=edge.dataset.from,b=edge.dataset.to;
+        if(a.startsWith("p-")&&related.has(b)){edge.classList.add("is-secondary");secondary.add(a)}
+        else edge.classList.remove("is-secondary");
+      }
+   }else for(const edge of edges)edge.classList.remove("is-secondary");
    canvas.classList.toggle("has-selection",id!=="mission");
    for(const item of researchMap.querySelectorAll("[data-map-select]")){
      const active=item.dataset.mapSelect===id;
      item.classList.toggle("is-active",active);
-     if(item.matches(".map-node,.map-mobile-node")){item.classList.toggle("is-related",related.has(item.dataset.mapSelect));if(active)item.setAttribute("aria-current","true");else item.removeAttribute("aria-current")}
+     if(item.matches(".map-node,.map-mobile-node")){item.classList.toggle("is-related",(related.has(item.dataset.mapSelect)||secondary.has(item.dataset.mapSelect)));if(active)item.setAttribute("aria-current","true");else item.removeAttribute("aria-current")}
    }
    for(const p of panels)p.hidden=p.dataset.mapPanel!==id;
  }
