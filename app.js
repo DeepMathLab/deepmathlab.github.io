@@ -17,3 +17,36 @@ if(search&&year&&topic){
  [search,year,topic].forEach(el=>el.addEventListener(el===search?"input":"change",apply));reset.addEventListener("click",()=>{search.value="";year.value=topic.value="all";apply();search.focus()});
 }
 document.querySelectorAll(".copy-citation").forEach(button=>button.addEventListener("click",async()=>{const block=button.closest("details"),status=block.querySelector(".copy-status"),code=block.querySelector("code");try{await navigator.clipboard.writeText(code.textContent);status.textContent=ko?" 복사했습니다.":" Copied."}catch{const range=document.createRange();range.selectNodeContents(code);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);status.textContent=ko?" 인용 정보를 선택하여 복사해 주세요.":" Select and copy the citation."}}));
+
+// Research transformation map: select any node to expose its public research
+// summary and illuminate its connections. Anchor fallbacks work without JS.
+const researchMap=document.querySelector("#research-map");
+if(researchMap){
+ const canvas=researchMap.querySelector(".map-canvas"),nodes=[...researchMap.querySelectorAll(".map-node")],edges=[...researchMap.querySelectorAll(".map-edge")],panels=[...researchMap.querySelectorAll(".map-panel")];
+ function selectMap(id){
+   if(!panels.some(p=>p.dataset.mapPanel===id))return;
+   const related=new Set();
+   for(const edge of edges){const hit=edge.dataset.from===id||edge.dataset.to===id;edge.classList.toggle("is-related",hit);if(hit)related.add(edge.dataset.from===id?edge.dataset.to:edge.dataset.from)}
+   canvas.classList.toggle("has-selection",id!=="mission");
+   for(const item of researchMap.querySelectorAll("[data-map-select]")){
+     const active=item.dataset.mapSelect===id;
+     item.classList.toggle("is-active",active);
+     if(item.matches(".map-node,.map-mobile-node")){item.classList.toggle("is-related",related.has(item.dataset.mapSelect));if(active)item.setAttribute("aria-current","true");else item.removeAttribute("aria-current")}
+   }
+   for(const p of panels)p.hidden=p.dataset.mapPanel!==id;
+ }
+ researchMap.addEventListener("click",event=>{const link=event.target.closest("[data-map-select]");if(!link||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();selectMap(link.dataset.mapSelect);if(matchMedia("(max-width:650px)").matches&&link.dataset.mapSelect!=="mission")researchMap.querySelector(".map-information").scrollIntoView({block:"nearest",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
+ selectMap("mission");
+}
+function expandResearchAnchor(){
+ if(!location.hash)return;
+ let target;try{target=document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch{return}
+ if(!target)return;
+ let parent=target.closest("details.research-group");
+ if(parent&&!parent.open){parent.open=true;requestAnimationFrame(()=>target.scrollIntoView({block:"start"}))}
+}
+if(document.querySelector(".research-groups")){
+ addEventListener("hashchange",expandResearchAnchor);
+ expandResearchAnchor();
+ document.addEventListener("click",event=>{const link=event.target.closest('a[href^="#"]');if(!link)return;let target;try{target=document.getElementById(decodeURIComponent(link.hash.slice(1)))}catch{return}const group=target?.closest("details.research-group");if(group)group.open=true});
+}

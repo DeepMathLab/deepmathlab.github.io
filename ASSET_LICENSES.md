@@ -90,3 +90,7 @@ The typography references the font families listed above, with system fallback f
 - `assets/engineering/`: original Blender CAD-style battery, fuel-cell, thermal-exchange and semiconductor-package illustrations. Generic device concepts only, not production designs or computational results. Includes exact textbook heat-equation visualization produced in MATLAB.
 - `assets/engineering-matlab/steady-plate.png`: independent finite-difference calculation using two synthetic heat sources in a classical dimensionless Poisson plate model. Relative linear residual is a solver residual, not a physical validation metric.
 - `assets/engineering-outreach/`: original 3D program illustrations, not event photographs, hardware specifications or production designs.
+
+### Official Deep-Math Lab symbol
+- `assets/brand/deep-math-symbol.png`: cropped emblem from the lab-provided `Logo_more.png`. The source was supplied by the lab owner for the website.
+- Research transformation map: original vector and HTML visualization of the lab's public themes, inspired by the general circular network format of the World Economic Forum Strategic Intelligence Transformation Maps; no WEF assets or data are used.

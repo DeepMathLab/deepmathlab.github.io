@@ -80,3 +80,8 @@ Earlier changes remain available in Git history, including the English-only site
 - Redesigned teaching and video lecture visuals; removed repeated visual thumbnails from home teasers and news/outreach crosslinks.
 - Preserved published numerical figures and actual faculty portrait in the appropriate page.
 - Added investigator affiliations and consolidated overlapping conference materials.
+
+## 2.5.0 — Research transformation map and official lab symbol
+- Official Σ/Λ circuit emblem from the lab's supplied monochrome logo, cropped for the existing wordmark and favicon.
+- Original interactive research transformation map: one research mission, three methodological pillars and seven frontiers; contextual descriptions, selectable relationships and accessible detail links in English and Korean.
+- Consolidated detailed methodology and ongoing frontier content into expandable sections, preserving all existing deep links and publication material.
