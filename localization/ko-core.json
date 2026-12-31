@@ -81,7 +81,6 @@
   "Discover research opportunities": "연구 참여 기회 살펴보기",
   "Donghyeok Kim": "김동혁",
   "Download BibTeX": "BibTeX 다운로드",
-  "EF Math portal": "EF Math 학습 포털",
   "ENQUIRY": "참여 문의",
   "Education": "교육",
   "Education / Learning resources": "교육 / 학습 자료",
@@ -159,8 +158,6 @@
   "MATLAB R2024b · Standard dimensionless Poisson heat-conduction test with two synthetic heat sources; 101 × 61 grid, relative linear-system residual 6.98e-14. Numerical temperature field, isotherms and heat-flux directions. Not a device measurement or a result of an unpublished study.": "MATLAB R2024b · 두 개의 가상 열원을 갖는 표준 무차원 포아송 열전도 예제. 101 × 61 격자, 선형시스템 상대 잔차 6.98 × 10⁻¹⁴. 수치 온도장, 등온선 및 열유속 방향을 나타냅니다. 실제 장치 측정값이나 미공개 연구 결과가 아닙니다.",
   "MATLAB finite-difference plate temperature surface, isotherms, and heat-flux directions": "MATLAB 유한차분법으로 계산한 평판의 온도 곡면, 등온선 및 열유속 방향",
   "MATLAB visualization of a classical analytical heat-equation solution on a dimensionless unit cube at two illustrative times. Textbook example only.": "무차원 단위 정육면체의 두 시간에서 고전 열방정식 해석해를 MATLAB으로 시각화한 교과서 예제입니다.",
-  "Math Boy lecture library": "Math Boy 영상 강의 라이브러리",
-  "Math Boy video library": "Math Boy 영상 강의",
   "Mathematical analysis of deep learning, including weight initialization, signal propagation, and knowledge distillation.": "가중치 초기화, 신호 전파 및 지식 증류 등 딥러닝의 수학적 원리를 분석합니다.",
   "Mathematical modeling": "수학적 모델링",
   "Mathematical models and numerical methods for physical systems, including fluid flow, heat transfer, phase-field models, and fractional dynamics.": "유체 유동, 열전달, 상장 모델 및 분수차수 동역학 등 물리 시스템의 수학적 모델과 수치해법을 연구합니다.",
@@ -298,5 +295,7 @@
   "Research focus": "연구 방향",
   "Mathematical foundations and a research hub for AI, hydrogen, batteries, power grids, and nuclear research at KENTECH, led by Hyunju Kim.": "김현주 교수가 이끄는 한국에너지공과대학교 Deep-Math Lab은 AI, 수소, 이차전지, 전력망 및 원자력 연구의 수학적 기반을 연구합니다.",
   "Research & professional profiles": "연구 및 전문 활동 프로필",
-  "Personal GitHub": "개인 GitHub"
+  "Personal GitHub": "개인 GitHub",
+  "Mathematics portal": "Mathematics 학습 포털",
+  "Deep-Math Lab lecture library": "Deep-Math Lab 강의 라이브러리"
 }
