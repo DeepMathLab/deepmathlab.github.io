@@ -5,9 +5,9 @@
       "description": "An independent bilingual learning portal: 20 courses, 167 topics and 334 short lesson videos. Mathematical concepts connect to concrete engineering examples, interactive simulations, downloadable notes and exercises.",
       "url": "education/ef-math/en.html",
       "eyebrow": "FEATURED LEARNING PLATFORM",
-      "image": "education/ef-math/shared/bay.jpg",
-      "alt": "Illustrated coastal energy landscape with a bridge, solar panels and wind turbines",
-      "caption": "English and Korean · Self-paced",
+      "image": "assets/editorial-v3/edu-portal.webp",
+      "alt": "Mathematical optics and precision geometry studio · Illustration",
+      "caption": "Mathematical optics and precision geometry studio · Illustration",
       "links": [
         {
           "label": "Explore in English",
@@ -28,9 +28,9 @@
       "description": "Develop calculus, vectors, matrices, differential equations and probability through applications to energy systems.",
       "url": "education/ef-math/Calculus/en.html",
       "eyebrow": "COURSE COLLECTION",
-      "image": "education/ef-math/Calculus/assets/cover.jpg",
-      "alt": "Illustrated calculus course artwork",
-      "caption": "Core mathematical tools for engineers",
+      "image": "assets/editorial-v3/edu-foundations.webp",
+      "alt": "Precision parabolic track and engineering measurement tools · Illustration",
+      "caption": "Precision parabolic track and engineering measurement tools · Illustration",
       "links": [
         {
           "label": "Calculus",
@@ -59,9 +59,9 @@
       "description": "Explore abstract structures and rigorous reasoning: real and complex analysis, algebra, topology and number theory.",
       "url": "education/ef-math/Real-Analysis/en.html",
       "eyebrow": "COURSE COLLECTION",
-      "image": "education/ef-math/Abstract-Algebra/assets/cover.jpg",
-      "alt": "Illustrated abstract algebra lesson artwork",
-      "caption": "Mathematical language and reasoning",
+      "image": "assets/editorial-v3/edu-analysis.webp",
+      "alt": "Interlocking metallic mathematical knot and symmetry sculpture · Illustration",
+      "caption": "Interlocking metallic mathematical knot and symmetry sculpture · Illustration",
       "links": [
         {
           "label": "Real analysis",
@@ -90,9 +90,9 @@
       "description": "Connect algorithms and mathematical models through discretization, linear systems, geometry, tensors and numerical differential equations.",
       "url": "education/ef-math/Numerical-Analysis/en.html",
       "eyebrow": "COURSE COLLECTION",
-      "image": "education/ef-math/Numerical-Analysis/assets/cover.jpg",
-      "alt": "Illustrated numerical-analysis course artwork",
-      "caption": "From models to algorithms",
+      "image": "assets/editorial-v3/edu-computation.webp",
+      "alt": "Precision-machined tessellated free-form shell and inspection probe · Illustration",
+      "caption": "Precision-machined tessellated free-form shell and inspection probe · Illustration",
       "links": [
         {
           "label": "Numerical analysis",
@@ -121,9 +121,9 @@
       "description": "Study how forces, motion and flow are represented by mathematical models and test them in simulation exercises.",
       "url": "education/ef-math/Computational-Fluid-Dynamics/en.html",
       "eyebrow": "COURSE COLLECTION",
-      "image": "education/ef-math/Computational-Fluid-Dynamics/assets/cover.jpg",
-      "alt": "Illustrated computational-fluid-dynamics course artwork",
-      "caption": "Physics, models and simulation",
+      "image": "assets/editorial-v3/edu-fluid.webp",
+      "alt": "Transparent water channel and optical flow visualization apparatus · Illustration",
+      "caption": "Transparent water channel and optical flow visualization apparatus · Illustration",
       "links": [
         {
           "label": "Dynamics and kinetics",
@@ -140,9 +140,9 @@
       "description": "Understand optimization, neural computation and probabilistic inference through examples and small, inspectable browser experiments.",
       "url": "education/ef-math/Mathematics-for-AI/en.html",
       "eyebrow": "COURSE COLLECTION",
-      "image": "education/ef-math/Mathematics-for-AI/assets/cover.jpg",
-      "alt": "Illustrated mathematics-for-AI course artwork",
-      "caption": "Theory and hands-on learning",
+      "image": "assets/editorial-v3/edu-ml.webp",
+      "alt": "Scientific optical fiber connections and microfabricated circuits · Illustration",
+      "caption": "Scientific optical fiber connections and microfabricated circuits · Illustration",
       "links": [
         {
           "label": "Mathematics for AI",
@@ -163,9 +163,9 @@
       "description": "Explore 258 starting examples and compare numerical models or training behavior in the browser through interactive classroom models.",
       "url": "education/ef-math/en.html#simulations",
       "eyebrow": "INTERACTIVE LABS",
-      "image": "education/ef-math/Neural-Networks/assets/cover.jpg",
-      "alt": "Illustrated neural networks course artwork",
-      "caption": "Experiment and compare",
+      "image": "assets/editorial-v3/edu-playground.webp",
+      "alt": "Scientific computing workstation and interactive visualization · Illustration",
+      "caption": "Scientific computing workstation and interactive visualization · Illustration",
       "links": [
         {
           "label": "Neural training lab",
@@ -190,9 +190,9 @@
       "description": "Story-based introductory videos that help learners become familiar with English terminology used in calculus.",
       "url": "https://www.youtube.com/playlist?list=PLDHndKotwaT8",
       "eyebrow": "VIDEO SERIES · 16 VIDEOS",
-      "image": "education/ef-math/Calculus/assets/cover.jpg",
-      "alt": "Calculus course illustration",
-      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "image": "assets/editorial-v3/video-calculus.webp",
+      "alt": "Precision brass spiral and mathematical curve gauge · Illustration",
+      "caption": "Hyunju Kim · YouTube · Illustration",
       "links": [
         {
           "label": "Watch playlist",
@@ -205,9 +205,9 @@
       "description": "Story-based short videos to build familiarity with English mathematical vocabulary used in engineering courses.",
       "url": "https://www.youtube.com/playlist?list=PLGaMqB9JV-1E",
       "eyebrow": "VIDEO SERIES · 16 VIDEOS",
-      "image": "education/ef-math/Engineering-Mathematics/assets/cover.jpg",
-      "alt": "Engineering mathematics course illustration",
-      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "image": "assets/editorial-v3/video-engmath.webp",
+      "alt": "Mechanical oscillator with spring and mass · Illustration",
+      "caption": "Hyunju Kim · YouTube · Illustration",
       "links": [
         {
           "label": "Watch playlist",
@@ -220,9 +220,9 @@
       "description": "Lectures connecting physical models and data-driven learning in energy engineering, including thermal balance and learning methods.",
       "url": "https://www.youtube.com/playlist?list=PLfISaCgKTXFg",
       "eyebrow": "VIDEO SERIES · 20 VIDEOS",
-      "image": "education/ef-math/Mathematics-for-AI/assets/cover.jpg",
-      "alt": "Mathematics for AI course illustration",
-      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "image": "assets/editorial-v3/video-piml.webp",
+      "alt": "Thermal engineering test bench with a computing board · Illustration",
+      "caption": "Hyunju Kim · YouTube · Illustration",
       "links": [
         {
           "label": "Watch playlist",
@@ -235,9 +235,9 @@
       "description": "Lecture on series-solution approaches in engineering mathematics.",
       "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAp3wZ9bOqZWkbvWH94uA48U",
       "eyebrow": "VIDEO SERIES · 1 VIDEO",
-      "image": "education/ef-math/Engineering-Mathematics/assets/cover.jpg",
-      "alt": "Engineering mathematics course illustration",
-      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "image": "assets/editorial-v3/video-series.webp",
+      "alt": "Nested metal rings arranged as a geometric series · Illustration",
+      "caption": "Hyunju Kim · YouTube · Illustration",
       "links": [
         {
           "label": "Watch playlist",
@@ -250,9 +250,9 @@
       "description": "An introductory lecture in statistical learning.",
       "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAo6LzfnJjHcxqC8bLVB0SeP",
       "eyebrow": "VIDEO SERIES · 1 VIDEO",
-      "image": "education/ef-math/Probability-and-Statistics/assets/cover.jpg",
-      "alt": "Probability and statistics course illustration",
-      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "image": "assets/editorial-v3/video-stats.webp",
+      "alt": "Transparent bead-and-peg probability demonstration board · Illustration",
+      "caption": "Hyunju Kim · YouTube · Illustration",
       "links": [
         {
           "label": "Watch playlist",
@@ -265,9 +265,9 @@
       "description": "Lectures on singular value decomposition, a foundational tool in numerical linear algebra and data analysis.",
       "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAowaBtBWsuXWqCO-Fmlqu45",
       "eyebrow": "VIDEO SERIES · 4 VIDEOS",
-      "image": "education/ef-math/Numerical-Linear-Algebra/assets/cover.jpg",
-      "alt": "Numerical linear algebra course illustration",
-      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "image": "assets/editorial-v3/video-svd.webp",
+      "alt": "Optical filters and ellipsoidal glass transformation models · Illustration",
+      "caption": "Hyunju Kim · YouTube · Illustration",
       "links": [
         {
           "label": "Watch playlist",
@@ -280,9 +280,9 @@
       "description": "Lectures on oscillatory behavior and resonance in systems described by ordinary differential equations.",
       "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggArJbWlnaNy6wj-amItmfJCm",
       "eyebrow": "VIDEO SERIES · 20 VIDEOS",
-      "image": "education/ef-math/ODE-Studio/docs/assets/coast.jpg",
-      "alt": "Illustration accompanying the ODE Studio course",
-      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "image": "assets/editorial-v3/video-ode.webp",
+      "alt": "Pendulum oscillator on an optical stand · Illustration",
+      "caption": "Hyunju Kim · YouTube · Illustration",
       "links": [
         {
           "label": "Watch playlist",
@@ -295,9 +295,9 @@
       "description": "Lectures on foundational linear algebra concepts.",
       "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAppdDoLAnkTvmEU-iiZb1qu",
       "eyebrow": "VIDEO SERIES · 19 VIDEOS",
-      "image": "education/ef-math/Linear-Algebra/assets/cover.jpg",
-      "alt": "Linear algebra course illustration",
-      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "image": "assets/editorial-v3/video-linear.webp",
+      "alt": "Orthogonal rails and translucent geometric planes · Illustration",
+      "caption": "Hyunju Kim · YouTube · Illustration",
       "links": [
         {
           "label": "Watch playlist",
@@ -310,9 +310,9 @@
       "description": "Lectures on vector calculus and the mathematics of fields.",
       "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggArqDby5k53VY6qOsXXeQltM",
       "eyebrow": "VIDEO SERIES · 14 VIDEOS",
-      "image": "education/ef-math/Vector-Calculus/assets/cover.jpg",
-      "alt": "Vector calculus course illustration",
-      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "image": "assets/editorial-v3/video-vector.webp",
+      "alt": "Metal directional needles across a curved surface · Illustration",
+      "caption": "Hyunju Kim · YouTube · Illustration",
       "links": [
         {
           "label": "Watch playlist",
@@ -327,9 +327,9 @@
       "description": "Hwanseo Lee earned a best-poster distinction at the 2026 KSIAM spring meeting for research on Caputo fractional gradient descent. The project developed into a peer-reviewed article in Applied Mathematics and Computation.",
       "url": "https://doi.org/10.1016/j.amc.2026.130465",
       "eyebrow": "STUDENT RESEARCH · 2026",
-      "image": "hwanseo-lee.webp",
-      "alt": "Hwanseo Lee",
-      "caption": "Public achievement",
+      "image": "assets/editorial-v3/edu-achievement.webp",
+      "alt": "Mathematical research papers and precision geometric model · Illustration",
+      "caption": "Mathematical research papers and precision geometric model · Illustration",
       "links": [
         {
           "label": "Conference award coverage",
@@ -346,9 +346,9 @@
       "description": "Students shape a research question, formulate a mathematical model, implement a numerical method and communicate their findings with faculty mentoring.",
       "url": "https://ugr.kentech.ac.kr/",
       "eyebrow": "UNDERGRADUATE RESEARCH",
-      "image": "education/ef-math/Numerical-Analysis/assets/cover.jpg",
-      "alt": "Illustrative applied mathematics artwork",
-      "caption": "Student-led inquiry · KENTECH",
+      "image": "assets/editorial-v3/edu-ir.webp",
+      "alt": "Precision parametric model on a scientific research bench · Illustration",
+      "caption": "Precision parametric model on a scientific research bench · Illustration",
       "links": [
         {
           "label": "KENTECH undergraduate research portal",
@@ -361,9 +361,9 @@
       "description": "Apply mathematical modeling and scientific computing to an engineering question through a project cycle of design, computation, evaluation and communication.",
       "url": "https://ugr.kentech.ac.kr/",
       "eyebrow": "PROJECT-BASED LEARNING",
-      "image": "education/ef-math/Computational-Geometry/assets/cover.jpg",
-      "alt": "Illustrative geometry and engineering artwork",
-      "caption": "Applied research training · KENTECH",
+      "image": "assets/editorial-v3/edu-capstone.webp",
+      "alt": "Precision-machined generic cold plate prototype · Illustration",
+      "caption": "Precision-machined generic cold plate prototype · Illustration",
       "links": [
         {
           "label": "KENTECH Capstone and IR portal",

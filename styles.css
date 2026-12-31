@@ -72,3 +72,6 @@ html[lang="ko"] .frontier-subtitle{font-family:Manrope,"Apple SD Gothic Neo","No
 .hero-art img{aspect-ratio:4/3;object-fit:cover}.member-group-title{margin:32px 0 16px;font-size:1.2rem;color:var(--ink,#14213e)}.frontier-media img[src*="assets/editorial/"]{aspect-ratio:3/2;object-fit:cover}
 
 .pi-affiliations{list-style:none;margin:10px 0 18px;padding:0;font-weight:650;color:#385586;font-size:.92rem;line-height:1.55}.pi-affiliations li+li{margin-top:4px}
+
+/* Unique editorial images, concise cross-page teasers */
+.leader-compact{grid-template-columns:minmax(0,1fr);max-width:960px;margin-inline:auto}.home-preview .card-body{padding:24px 25px}.home-preview .card{border-top:3px solid #6889d6}.card-visual img[src*="editorial-v3/"]{aspect-ratio:3/2;object-fit:cover}.feature-layout figure img[src*="editorial-v3/"]{aspect-ratio:3/2;object-fit:cover}

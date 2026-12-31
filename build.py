@@ -8,7 +8,7 @@ from urllib.parse import quote
 ROOT=Path(__file__).resolve().parent
 D=json.loads((ROOT/'site.json').read_text(encoding='utf-8'))
 ORIGIN='https://deepmathlab.github.io/'
-VERSION='2.3.1'
+VERSION='2.4.0'
 sys.dont_write_bytecode=True
 from localize import bilingual_page
 C=D['copy']
@@ -128,7 +128,11 @@ def numerical_showcase():
 def educational_demo():
     return '<section class="section tint"><div class="wrap">'+heading("Interactive learning / Textbook model","Explore a heat-diffusion demonstration","A classical analytical heat-diffusion teaching model.")+'<div class="feature-layout"><figure>'+image("assets/engineering/analytic-heat-field-3d.webp","Exact analytical heat-equation field rendered at two dimensionless times")+'<figcaption>MATLAB visualization of the analytical heat-equation solution on a dimensionless unit cube at two times.</figcaption></figure><div><h3>Change an initial profile, adjust diffusivity and observe the evolution.</h3><p>Use the interactive demonstration to connect mathematical structure to physical intuition.</p>'+a("Launch the heat-diffusion demonstration","assets/research-concepts/demo.html","button-primary")+'</div></div></div></section>'
 def research_cards():
-    return [dict(title=i['title'],description=i['home_description'],image=i.get('concept',{}).get('src'),alt=i.get('concept',{}).get('alt'),caption=i.get('concept',{}).get('caption','Conceptual illustration'),eyebrow='RESEARCH THEME / '+i['number'],url='research.html#'+i['id']) for i in D['research_axes']]
+    return [dict(title=i['title'],description=i['home_description'],image=i.get('home_visual',{}).get('src'),alt=i.get('home_visual',{}).get('alt'),caption=i.get('home_visual',{}).get('caption',''),eyebrow='RESEARCH THEME / '+i['number'],url='research.html#'+i['id']) for i in D['research_axes']]
+def text_cards(items):
+    return [{k:v for k,v in i.items() if k not in ('image','alt','caption','home_visual')} for i in items]
+def home_frontier(i):
+    return {**i,**i.get('home_visual',{}),'url':'research.html#'+frontier_id(i['title'])}
 def social_profiles():
     profiles=[
        ("LinkedIn","https://www.linkedin.com/in/hyunju-kim-99084533/"),
@@ -136,18 +140,20 @@ def social_profiles():
        ("Google Scholar","https://scholar.google.com/citations?hl=en&user=d2foKoMAAAAJ"),
        ("Personal GitHub","https://github.com/kentechboy")]
     return '<div class="profile-social"><p class="kicker">Research & professional profiles</p><div class="profile-social-links">'+''.join(a(label,url,'social-link') for label,url in profiles)+'</div></div>'
-def leader():
-    return f'<div class="leader" id="hyunju-kim"><div class="leader-photo"><img src="hyunju-kim-new.jpg" alt="Professor Hyunju Kim" loading="lazy"></div><div><p class="kicker">Principal investigator</p><h2>Hyunju Kim, Ph.D.</h2><p class="leader-role">{e(C["pi_role"])} · KENTECH</p><p>{plain(C["pi_department"])}</p><ul class="pi-affiliations">{"".join("<li>"+e(i)+"</li>" for i in C.get("pi_affiliations",[]))}</ul><p>{e(C["pi_description"])}</p><p>{e(C["pi_education"])}</p><div class="card-links">{a("Official faculty profile",D["profile_url"])}{a("Research profile",D["research_url"])}</div>{social_profiles()}</div></div>'
+def leader(show_photo=True):
+    portrait='<div class="leader-photo"><img src="hyunju-kim-new.jpg" alt="Professor Hyunju Kim" loading="lazy"></div>' if show_photo else ''
+    group='leader' if show_photo else 'leader leader-compact'
+    return f'<div class="{group}" id="hyunju-kim">{portrait}<div><p class="kicker">Principal investigator</p><h2>Hyunju Kim, Ph.D.</h2><p class="leader-role">{e(C["pi_role"])} · KENTECH</p><p>{plain(C["pi_department"])}</p><ul class="pi-affiliations">{"".join("<li>"+e(i)+"</li>" for i in C.get("pi_affiliations",[]))}</ul><p>{e(C["pi_description"])}</p><p>{e(C["pi_education"])}</p><div class="card-links">{a("Official faculty profile",D["profile_url"])}{a("Research profile",D["research_url"])}</div>{social_profiles()}</div></div>'
 def render_content(page):
     if page=='home':
         hero='''<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="kicker">KOREA INSTITUTE OF ENERGY TECHNOLOGY / DEEP-MATH LAB</p><h1>Mathematics<br>for a <span>computable</span><br>energy future.</h1><p class="hero-dek">From rigorous mathematical analysis to scientific AI and energy-system simulation, we explore how computation can make complex physics more understandable.</p><div class="hero-actions">'''+a("Explore our research","research.html","button-primary")+a("Discover our publications","publications.html","button-ghost")+'''</div></div><div class="hero-art"><div class="art-top"><span>SCULPTURAL MATHEMATICS</span></div><img src="assets/editorial/hero.webp" width="1448" height="1086" alt="Precision-machined mathematical surface with optical grid projections" fetchpriority="high" decoding="async"></div></div><div class="wrap hero-fields">'''+''.join(f'<span>{e(i)}</span>' for i in D['application_areas'])+'''<span>Power semiconductors</span></div></section>'''
         themes=section('01 / Research','Three converging research directions',research_cards(),'Mathematics grounds the algorithms; scientific AI expands the tools; physical systems provide the questions.',('All research','research.html'),ident='research')
         pub=f'<section class="section tint" id="publications"><div class="wrap">{heading("02 / Publications","Research in the literature","Peer-reviewed articles with links to the published record.",("Explore bibliography","publications.html"))}{paperlist(PUBS[:4])}</div></section>' if PUBS else ''
-        learning=section('03 / Education','Learning by doing',SECTIONS['teaching'][:3]+SECTIONS['student_projects'][:3],'Interactive mathematics and student research connect classroom theory with engineering problems.',('Explore education','education.html'))
-        news=section('04 / Lab in the news','Research and community',SECTIONS['news'][:3]+SECTIONS['outreach'][:2],'Discover public research milestones and outreach.',('All news','news.html'),'tint')
-        active=section('Research in progress','Explore emerging research themes',[i for i in SECTIONS['active_research'] if i['title'] in ('Electrochemical Energy Storage','Hydrogen Conversion & Fuel Cells','Power Semiconductor Device Physics')],'Discover computational research across energy systems, scientific AI and mathematics.',('All seven research frontiers','research.html#frontiers'))
+        learning=section('03 / Education','Learning by doing',text_cards(SECTIONS['teaching'][:3]+SECTIONS['student_projects'][:3]),'Interactive mathematics and student research connect classroom theory with engineering problems.',('Explore education','education.html'),cls='home-preview')
+        news=section('04 / Lab in the news','Research and community',text_cards(SECTIONS['news'][:3]+SECTIONS['outreach'][:2]),'Discover public research milestones and outreach.',('All news','news.html'),'tint home-preview')
+        active=section('Research in progress','Explore emerging research themes',[home_frontier(i) for i in SECTIONS['active_research'] if i['title'] in ('Electrochemical Energy Storage','Hydrogen Conversion & Fuel Cells','Power Semiconductor Device Physics')],'Discover computational research across energy systems, scientific AI and mathematics.',('All seven research frontiers','research.html#frontiers'))
         frontier_links='<nav class="wrap frontier-nav home-frontier-nav" aria-label="Research frontiers">'+''.join(a(i['title'],'research.html#'+frontier_id(i['title'])) for i in SECTIONS['active_research'])+'</nav>'
-        return hero+themes+active+frontier_links+published_feature()+hff_feature()+pub+learning+news+'<section class="section" id="people"><div class="wrap">'+leader()+'</div></section><section class="section invitation"><div class="wrap"><p class="kicker">WORK WITH US</p><h2>Bring an interesting mathematical question.</h2><p>We welcome enquiries about research, study and collaboration.</p>'+a("Join the lab","join.html","button-primary")+'</div></section>'
+        return hero+themes+active+frontier_links+pub+learning+news+'<section class="section" id="people"><div class="wrap">'+leader(False)+'</div></section><section class="section invitation"><div class="wrap"><p class="kicker">WORK WITH US</p><h2>Bring an interesting mathematical question.</h2><p>We welcome enquiries about research, study and collaboration.</p>'+a("Join the lab","join.html","button-primary")+'</div></section>'
     if page=='research':
         out=intro('Research / Our approach','From mathematical structure to energy systems.','Our research spans numerical analysis, machine learning, and physically meaningful simulation and modeling.')+'<nav class="wrap section-jump" aria-label="Research sections">'+a('Research foundations','#mathematics-for-ai')+a('Seven ongoing frontiers','#frontiers')+a('Published research','#published-work')+a('Numerical demonstrations','#numerical-demos')+'</nav>'
         for i in D['research_axes']:
@@ -167,7 +173,9 @@ def render_content(page):
         cats=sorted({i.get('category','other') for i in PUBS})
         catopts=''.join(f'<option value="{e(i)}">{e(i.replace("-"," ").title())}</option>' for i in cats)
         return intro('Publications / Research record','Published research','Browse the verified published bibliography by title, authors, venue and year. DOI links lead to the official record.')+f'<section class="section"><div class="wrap"><div class="catalog-head"><strong>{len(PUBS)} published works</strong>{a("Download BibTeX","publications.bib")}</div><div class="catalog-controls"><label>Search<input type="search" id="publication-search" placeholder="Title, author, journal, DOI"></label><label>Year<select id="publication-year"><option value="all">All years</option>{opts}</select></label><label>Theme<select id="publication-topic"><option value="all">All themes</option>{catopts}</select></label><button id="clear-search">Reset</button></div><p id="result-status" role="status"></p><div id="publication-list">{paperlist(PUBS,True)}</div></div></section>'
-    if page in ('education','resources'):
+    if page=='resources':
+        return '<script>location.replace(new URL("education.html"+location.search+location.hash,location.href));</script>'+intro('Education','Mathematics','')+'<div class="wrap">'+a('Explore education','education.html','button-primary')+'</div>'
+    if page=='education':
         course=[i for i in SECTIONS['teaching'] if not i.get('eyebrow','').startswith('VIDEO SERIES')]
         videos=[i for i in SECTIONS['teaching'] if i.get('eyebrow','').startswith('VIDEO SERIES')]
         featured=course[0] if course else None
@@ -180,9 +188,9 @@ def render_content(page):
     if page=='talks':
         return intro('Talks / Scientific communication','Conference presentations','Public talks connected to published research; each entry identifies the event and related work where available.')+section('Talk archive','Selected presentations',SECTIONS['talks'])+ '<section class="section"><div class="wrap">'+heading('Published record','Explore related publications','Our complete curated paper archive is available here.',('Publications','publications.html'))+'</div></section>'
     if page=='news':
-        return intro('News / Research milestones','Lab news and media','Public announcements, student research recognition and published research stories.')+section('Press & recognition','Latest verified coverage',SECTIONS['news'])+section('Community','Outreach and educational activity',SECTIONS['outreach'],link=('Outreach','outreach.html'),cls='tint')
+        return intro('News / Research milestones','Lab news and media','Public announcements, student research recognition and published research stories.')+section('Press & recognition','Latest verified coverage',SECTIONS['news'])+ '<section class="section tint"><div class="wrap">'+heading('Community','Outreach and educational activity','',('Outreach','outreach.html'))+'</div></section>'
     if page=='outreach':
-        return intro('Outreach / Campus and community','Mathematics beyond the lab','Connecting research, education and hands-on learning through public campus and community activities.')+section('RC–CCP and outreach','Education and service',SECTIONS['outreach'])+section('Media','Public research coverage',SECTIONS['news'],link=('News','news.html'),cls='tint')
+        return intro('Outreach / Campus and community','Mathematics beyond the lab','Connecting research, education and hands-on learning through public campus and community activities.')+section('RC–CCP and outreach','Education and service',SECTIONS['outreach'])+ '<section class="section tint"><div class="wrap">'+heading('Media','Public research coverage','',('News','news.html'))+'</div></section>'
     if page=='join':
         return intro('Join / Research enquiries','Research begins with a question.','Tell us what you would like to learn, investigate or build.')+section('Ways to connect','Find your research pathway',[dict(title=i['title'],description=i['description'],eyebrow='ENQUIRY',url='mailto:'+D['email']+'?subject='+quote('Deep-Math Lab inquiry: '+i['title'])) for i in D['join_paths']])+f'<section class="section tint"><div class="wrap split"><div><p class="kicker">BEFORE YOU WRITE</p><h2>Tell us a little about yourself.</h2><ul class="steps">{"".join(f"<li>{e(i)}</li>" for i in D["enquiry_fields"])}</ul></div><div><p>{e(C["join_status"])}</p>{a("Email the lab","mailto:"+D["email"],"button-primary")}</div></div></section>'
     if page=='contact':

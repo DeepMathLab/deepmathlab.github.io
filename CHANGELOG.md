@@ -74,3 +74,9 @@ Earlier changes remain available in Git history, including the English-only site
 - Replaced generic research and educational device illustrations with 14 photorealistic editorial assets; preserved numerical plots and analytical figures.
 - Updated member roster and split postdoctoral and student groups.
 - Renamed the Mathematics portal and Deep-Math Lab lecture library.
+
+## 2.4.0 — 2026-12-31
+- 41 newly created photorealistic editorial assets, unique on canonical pages.
+- Redesigned teaching and video lecture visuals; removed repeated visual thumbnails from home teasers and news/outreach crosslinks.
+- Preserved published numerical figures and actual faculty portrait in the appropriate page.
+- Added investigator affiliations and consolidated overlapping conference materials.

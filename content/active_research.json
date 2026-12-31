@@ -49,7 +49,12 @@
         "Electrochemical kinetics",
         "Heat generation",
         "Limited observations"
-      ]
+      ],
+      "home_visual": {
+        "image": "assets/editorial-v3/home-battery.webp",
+        "alt": "Layered pouch-cell battery and cooling manifold · Illustration",
+        "caption": "Layered pouch-cell battery and cooling manifold · Illustration"
+      }
     },
     {
       "title": "Hydrogen Conversion & Fuel Cells",
@@ -66,7 +71,12 @@
         "Heat and charge transfer",
         "Interfacial processes",
         "Multiphysics"
-      ]
+      ],
+      "home_visual": {
+        "image": "assets/editorial-v3/home-hydrogen.webp",
+        "alt": "Ceramic electrochemical cell and generic test apparatus · Illustration",
+        "caption": "Ceramic electrochemical cell and generic test apparatus · Illustration"
+      }
     },
     {
       "title": "Thermal–Fluid & Nuclear Energy Systems",
@@ -106,7 +116,12 @@
         "Carrier transport",
         "Thermal dynamics",
         "Multiscale device physics"
-      ]
+      ],
+      "home_visual": {
+        "image": "assets/editorial-v3/home-semiconductor.webp",
+        "alt": "Microfabricated wide-bandgap semiconductor wafer · Illustration",
+        "caption": "Microfabricated wide-bandgap semiconductor wafer · Illustration"
+      }
     },
     {
       "title": "Energy Networks & Dynamic Systems",

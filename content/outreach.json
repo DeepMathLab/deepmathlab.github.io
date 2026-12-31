@@ -5,9 +5,9 @@
       "description": "Hwanseo Lee, Junseo Lee and Hyunju Kim developed a memory-compression method for fractional gradient descent, reducing the growth of history computation from quadratic to N log N. The study includes signal-recovery and battery-health demonstrations.",
       "url": "https://www.etnews.com/20261224000125",
       "eyebrow": "DEC 28, 2026 · KENTECH press / Dec 24 media",
-      "image": "assets/engineering-published/caputo-memory-3d.webp",
-      "alt": "Analytical illustration of Caputo L1 weight",
-      "caption": "Caputo fractional memory · Analytical visualization",
+      "image": "assets/editorial-v3/news-amc.webp",
+      "alt": "Layered optical glass with nested precision patterns · Illustration",
+      "caption": "Layered optical glass with nested precision patterns · Illustration",
       "links": [
         {
           "label": "Published paper",
@@ -28,9 +28,9 @@
       "description": "Hwanseo Lee received an outstanding poster award at the May 15 KSIAM spring meeting at UNIST for research into efficient memory-aware Caputo fractional gradient descent.",
       "url": "https://www.etnews.com/20260519000044",
       "eyebrow": "MAY 19, 2026 · STUDENT HONORS",
-      "image": "assets/editorial/mathematics.webp",
-      "alt": "Precision-machined curvilinear surface with engraved mathematical coordinates",
-      "caption": "Mathematical geometry · Editorial illustration",
+      "image": "assets/editorial-v3/news-ksiam.webp",
+      "alt": "Mathematical model and conference-poster materials · Illustration",
+      "caption": "Mathematical model and conference-poster materials · Illustration",
       "links": [
         {
           "label": "KENTECH press listing",
@@ -47,9 +47,9 @@
       "description": "A collaboration with Kyungpook National University introduced a fixed-point-informed initialization method for deep tanh neural networks, addressing signal propagation in scientific machine learning.",
       "url": "https://kentech.ac.kr/detail.do?board_seq=6807&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
       "eyebrow": "FEB 6, 2025 · RESEARCH NEWS",
-      "image": "assets/editorial/ai.webp",
-      "alt": "High-performance scientific computing hardware and optical visualization bench",
-      "caption": "Scientific computing · Editorial illustration",
+      "image": "assets/editorial-v3/news-iclr.webp",
+      "alt": "Scientific-computing accelerator board with optical interconnects · Illustration",
+      "caption": "Scientific-computing accelerator board with optical interconnects · Illustration",
       "links": []
     },
     {
@@ -57,9 +57,9 @@
       "description": "A study with Incheon National University examined the time-fractional Allen–Cahn equation on connected surfaces with different mathematical characteristics, opening new modeling perspectives for materials science.",
       "url": "https://kentech.ac.kr/detail.do?board_seq=6750&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
       "eyebrow": "NOV 28, 2024 · RESEARCH NEWS",
-      "image": "assets/engineering-published/allen-cahn-polyhedral-interface-3d.webp",
-      "alt": "Diffuse-interface field on polyhedral faces",
-      "caption": "Diffuse-interface field · Analytical visualization",
+      "image": "assets/editorial-v3/news-phase.webp",
+      "alt": "Editorial microstructure illustration with interlocking material domains · Illustration",
+      "caption": "Editorial microstructure illustration with interlocking material domains · Illustration",
       "links": []
     },
     {
@@ -67,9 +67,9 @@
       "description": "Prof. Kim redesigned advanced mathematics for high-school learners, integrating mathematics, science, computing and data science into team-based inquiry projects.",
       "url": "https://kentech.ac.kr/detail.do?board_seq=6529&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
       "eyebrow": "JUL 2, 2024 · EDUCATION",
-      "image": "assets/engineering-outreach/numerical-surface.webp",
-      "alt": "Analytic mathematical surface",
-      "caption": "Mathematical surface · Analytical visualization",
+      "image": "assets/editorial-v3/news-neungju.webp",
+      "alt": "Hands-on mathematics and engineering study desk · Illustration",
+      "caption": "Hands-on mathematics and engineering study desk · Illustration",
       "links": []
     },
     {
@@ -77,9 +77,9 @@
       "description": "At Neungju High School’s November 17 humanities and science camp, Prof. Kim introduced project-based mathematics as part of KENTECH’s regional education partnership.",
       "url": "https://kentech.ac.kr/detail.do?board_seq=6107&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
       "eyebrow": "NOV 27, 2023 · OUTREACH",
-      "image": "assets/editorial/embedded.webp",
-      "alt": "Generic embedded development board with camera and measurement probes",
-      "caption": "Embedded electronics · Illustration",
+      "image": "assets/editorial-v3/news-education.webp",
+      "alt": "STEM learning tools and robotics workshop equipment · Illustration",
+      "caption": "STEM learning tools and robotics workshop equipment · Illustration",
       "links": []
     },
     {
@@ -87,9 +87,9 @@
       "description": "The undergraduate researcher was recognized for a short-term wind forecasting study based on reservoir computing at the Korean Society for New and Renewable Energy spring conference.",
       "url": "https://kentech.ac.kr/detail.do?board_seq=5761&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
       "eyebrow": "JUL 4, 2023 · STUDENT HONORS",
-      "image": "assets/engineering-outreach/numerical-surface.webp",
-      "alt": "Analytic mathematical surface",
-      "caption": "Mathematical surface · Analytical visualization",
+      "image": "assets/editorial-v3/news-ksnre.webp",
+      "alt": "Clean-energy demonstration object in an exhibition setting · Illustration",
+      "caption": "Clean-energy demonstration object in an exhibition setting · Illustration",
       "links": []
     },
     {
@@ -97,9 +97,9 @@
       "description": "The May 20 KSIAM spring conference recognized undergraduate research on wind-speed forecasting using reservoir computing with empirical mode decomposition.",
       "url": "https://kentech.ac.kr/detail.do?board_seq=5724&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
       "eyebrow": "JUN 12, 2023 · STUDENT HONORS",
-      "image": "assets/editorial/mathematics.webp",
-      "alt": "Precision-machined curvilinear surface with engraved mathematical coordinates",
-      "caption": "Geometric modeling · Illustration",
+      "image": "assets/editorial-v3/news-dohyeon.webp",
+      "alt": "Mathematical geometry sculpture and conference booklet · Illustration",
+      "caption": "Mathematical geometry sculpture and conference booklet · Illustration",
       "links": []
     }
   ],
@@ -108,9 +108,9 @@
       "title": "MATLAB & Simulink Bootcamp",
       "description": "Engineering computation, scripting, data analysis, modeling and simulation are brought together in a structured summer program.",
       "eyebrow": "SUMMER 2026 · RC-CCP",
-      "image": "assets/engineering-outreach/numerical-surface.webp",
-      "alt": "Analytic mathematical surface",
-      "caption": "Numerical modeling · Analytical visualization",
+      "image": "assets/editorial-v3/out-matlab.webp",
+      "alt": "Engineering workstation and mathematical visualization · Illustration",
+      "caption": "Engineering workstation and mathematical visualization · Illustration",
       "url": "",
       "links": [
         {
@@ -153,9 +153,9 @@
       "title": "AI Architectures in Action",
       "description": "Neural-network fundamentals, convolution, recurrent networks, transformers and edge-device implementation in a practical learning series.",
       "eyebrow": "WINTER 2025–26 · RC-CCP",
-      "image": "assets/editorial/embedded.webp",
-      "alt": "Generic embedded development board with camera and measurement probes",
-      "caption": "AI computing hardware · Illustration",
+      "image": "assets/editorial-v3/out-ai-architecture.webp",
+      "alt": "Modular educational computing system · Illustration",
+      "caption": "Modular educational computing system · Illustration",
       "url": "",
       "links": [
         {
@@ -168,9 +168,9 @@
       "title": "Makers Lab: Smart Device Design & Fabrication",
       "description": "CAD, 3D modeling, embedded systems, digital fabrication and electronics in an integrated maker experience.",
       "eyebrow": "FALL 2025 · RC-CCP",
-      "image": "assets/editorial/3d-printer.webp",
-      "alt": "Generic FDM 3D printer fabrication concept",
-      "caption": "Digital fabrication · Illustration",
+      "image": "assets/editorial-v3/out-makers.webp",
+      "alt": "Precision fabrication components and prototyping tools · Illustration",
+      "caption": "Precision fabrication components and prototyping tools · Illustration",
       "url": "",
       "links": [
         {
@@ -198,9 +198,9 @@
       "title": "Arduino for Beginners",
       "description": "Hands-on electronics and embedded programming, with sensors, motors and a solar-tracker design activity. Workshops documented in fall 2024 and summer 2025.",
       "eyebrow": "2024–25 · RC-CCP",
-      "image": "assets/editorial/embedded.webp",
-      "alt": "Generic embedded development board with camera and measurement probes",
-      "caption": "Microcontroller electronics · Illustration",
+      "image": "assets/editorial-v3/out-arduino.webp",
+      "alt": "Microcontroller board with laboratory sensor connections · Illustration",
+      "caption": "Microcontroller board with laboratory sensor connections · Illustration",
       "url": "",
       "links": [
         {
@@ -228,9 +228,9 @@
       "title": "Scientific Investigation Squad (SIS)",
       "description": "Interdisciplinary seminars and guided student research workshops connected mathematics, chemistry and data science; students explored research ideas, received mentoring and revised presentations.",
       "eyebrow": "FALL 2023 · RC-CCP",
-      "image": "assets/engineering-outreach/numerical-surface.webp",
-      "alt": "Analytic mathematical surface",
-      "caption": "Scientific modeling · Analytical visualization",
+      "image": "assets/editorial-v3/out-sis.webp",
+      "alt": "Scientific investigation tabletop with measurement samples · Illustration",
+      "caption": "Scientific investigation tabletop with measurement samples · Illustration",
       "url": "",
       "links": [
         {

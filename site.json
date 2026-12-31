@@ -625,12 +625,17 @@
       "scope": "Deep neural networks; gradient and signal propagation; model compression.",
       "detail": "We study the mathematical structure of neural networks and the choices that affect their training and efficiency. Topics include initialization, the propagation of information through deep networks, and the transfer of knowledge between models.",
       "concept": {
-        "src": "assets/engineering-published/caputo-memory-3d.webp",
-        "alt": "Analytical Caputo L1 history weights as a three-dimensional surface",
-        "caption": "Fractional memory and long-range temporal interactions · Analytical visualization"
+        "src": "assets/editorial-v3/research-memory.webp",
+        "alt": "Layered metallic and glass wavefront sculpture representing fractional memory · Illustration",
+        "caption": "Fractional memory and long-range temporal interactions · Illustration"
       },
       "question": "How do signals and gradients travel through a neural network?",
-      "home_description": "Study the mathematical structure of deep learning, from initialization to efficient models."
+      "home_description": "Study the mathematical structure of deep learning, from initialization to efficient models.",
+      "home_visual": {
+        "src": "assets/editorial-v3/home-math-ai.webp",
+        "alt": "Precisely layered metal helices and geometric strands · Illustration",
+        "caption": "Precisely layered metal helices and geometric strands · Illustration"
+      }
     },
     {
       "id": "ai-for-mathematics",
@@ -646,12 +651,17 @@
       "scope": "Differential equations; inverse problems; learning with physical constraints and observations.",
       "detail": "We combine learning methods with equations, boundary conditions, and numerical discretization. Topics include physics-informed neural networks, neural methods coupled with isogeometric collocation, and inference from observed data.",
       "concept": {
-        "src": "assets/editorial/ai.webp",
-        "alt": "High-performance scientific computing hardware and optical visualization bench",
-        "caption": "Scientific computing and optical systems · Illustration"
+        "src": "assets/editorial-v3/research-ai.webp",
+        "alt": "Scientific optical apparatus with photonic chip and precision lenses · Illustration",
+        "caption": "Scientific optical apparatus with photonic chip and precision lenses · Illustration"
       },
       "question": "How can learning methods respect equations and physical constraints?",
-      "home_description": "Combine neural approximation, differential equations and numerical analysis."
+      "home_description": "Combine neural approximation, differential equations and numerical analysis.",
+      "home_visual": {
+        "src": "assets/editorial-v3/home-ai-math.webp",
+        "alt": "High-performance microprocessor board and optical fibers · Illustration",
+        "caption": "High-performance microprocessor board and optical fibers · Illustration"
+      }
     },
     {
       "id": "simulation-modeling",
@@ -668,12 +678,17 @@
       "detail": "Our numerical work studies how to represent, analyze, and approximate mathematical models. Geometry, physical constraints, and the behavior of the solution guide the construction of computational methods.",
       "home_title": "Simulation & modeling",
       "concept": {
-        "src": "assets/editorial/mathematics.webp",
-        "alt": "Precision-machined curvilinear surface with engraved mathematical coordinates",
-        "caption": "Curvilinear geometry and coordinate mappings · Illustration"
+        "src": "assets/editorial-v3/research-simulation.webp",
+        "alt": "Intricate curvilinear metallic lattice and metrology stage · Illustration",
+        "caption": "Intricate curvilinear metallic lattice and metrology stage · Illustration"
       },
       "question": "How can we represent geometry, memory and physical dynamics?",
-      "home_description": "Develop mathematical models and numerical methods for physical systems."
+      "home_description": "Develop mathematical models and numerical methods for physical systems.",
+      "home_visual": {
+        "src": "assets/editorial-v3/home-model.webp",
+        "alt": "Machined microfluidic channels and glass flow cell · Illustration",
+        "caption": "Machined microfluidic channels and glass flow cell · Illustration"
+      }
     }
   ]
 }

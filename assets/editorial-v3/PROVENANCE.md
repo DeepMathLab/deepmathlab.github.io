@@ -1,0 +1,45 @@
+# Unique editorial illustrations
+
+41 photorealistic editorial illustrations created by ImageGen for the website on 2026-12-31. Their captions identify them as illustrations. Scientific plots, lecture files, publications, actual profile photography and archived presentations remain separate. All images are generic, independently generated public-facing visual metaphors; no unpublished methods or experimental data were supplied.
+
+- edu-portal.webp: Mathematical optics and precision geometry studio
+- edu-foundations.webp: Precision parabolic track and engineering measurement tools
+- edu-analysis.webp: Interlocking metallic mathematical knot and symmetry sculpture
+- edu-computation.webp: Precision-machined tessellated free-form shell and inspection probe
+- edu-fluid.webp: Transparent water channel and optical flow visualization apparatus
+- edu-ml.webp: Scientific optical fiber connections and microfabricated circuits
+- edu-playground.webp: Scientific computing workstation and interactive visualization
+- video-calculus.webp: Precision brass spiral and mathematical curve gauge
+- video-engmath.webp: Mechanical oscillator with spring and mass
+- video-piml.webp: Thermal engineering test bench with a computing board
+- video-series.webp: Nested metal rings arranged as a geometric series
+- video-stats.webp: Transparent bead-and-peg probability demonstration board
+- video-svd.webp: Optical filters and ellipsoidal glass transformation models
+- video-ode.webp: Pendulum oscillator on an optical stand
+- video-linear.webp: Orthogonal rails and translucent geometric planes
+- video-vector.webp: Metal directional needles across a curved surface
+- edu-ir.webp: Precision parametric model on a scientific research bench
+- edu-capstone.webp: Precision-machined generic cold plate prototype
+- edu-achievement.webp: Mathematical research papers and precision geometric model
+- research-memory.webp: Layered metallic and glass wavefront sculpture representing fractional memory
+- research-ai.webp: Scientific optical apparatus with photonic chip and precision lenses
+- research-simulation.webp: Intricate curvilinear metallic lattice and metrology stage
+- home-math-ai.webp: Precisely layered metal helices and geometric strands
+- home-ai-math.webp: High-performance microprocessor board and optical fibers
+- home-model.webp: Machined microfluidic channels and glass flow cell
+- home-battery.webp: Layered pouch-cell battery and cooling manifold
+- home-hydrogen.webp: Ceramic electrochemical cell and generic test apparatus
+- home-semiconductor.webp: Microfabricated wide-bandgap semiconductor wafer
+- news-amc.webp: Layered optical glass with nested precision patterns
+- news-ksiam.webp: Mathematical model and conference-poster materials
+- news-iclr.webp: Scientific-computing accelerator board with optical interconnects
+- news-phase.webp: Editorial microstructure illustration with interlocking material domains
+- news-neungju.webp: Hands-on mathematics and engineering study desk
+- news-education.webp: STEM learning tools and robotics workshop equipment
+- news-ksnre.webp: Clean-energy demonstration object in an exhibition setting
+- news-dohyeon.webp: Mathematical geometry sculpture and conference booklet
+- out-matlab.webp: Engineering workstation and mathematical visualization
+- out-ai-architecture.webp: Modular educational computing system
+- out-makers.webp: Precision fabrication components and prototyping tools
+- out-arduino.webp: Microcontroller board with laboratory sensor connections
+- out-sis.webp: Scientific investigation tabletop with measurement samples
