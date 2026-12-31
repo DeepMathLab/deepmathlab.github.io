@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.7.0 — 2026-12-31
+
+- Redesign the transformation map as a typographic network with unboxed labels, concentric circular markers, restrained charcoal and silver colors, and outward-oriented career labels.
+- Emphasize core research fields with bold, larger typography; retain all bilingual research/career connections and selection behavior.
+
 ## 2.2.1 — 2026-12-31
 
 - Move the canonical website to the GitHub Pages account root; maintain redirect aliases for earlier project-site HTML URLs.

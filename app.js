@@ -48,7 +48,7 @@ if(researchMap){
  researchMap.querySelectorAll("[data-map-zoom]").forEach(button=>button.addEventListener("click",()=>{
    graphZoom=button.dataset.mapZoom==="fit"?1:Math.min(1.8,Math.max(1,graphZoom+(button.dataset.mapZoom==="in"?.2:-.2)));
    canvas.style.width=(graphZoom*100)+"%";
-   canvas.style.minWidth=(graphZoom*1000)+"px";
+   canvas.style.minWidth=(graphZoom*1100)+"px";
    const scroll=researchMap.querySelector(".map-scroll");
    if(graphZoom===1){scroll.scrollLeft=0;scroll.scrollTop=0}
    researchMap.querySelector('[data-map-zoom="out"]').disabled=graphZoom<=1;

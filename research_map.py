@@ -4,13 +4,13 @@ Relationships express public research themes, methods, engineering applications,
 industrial contexts and societal benefits. They are thematic links, not data.
 """
 from html import escape
-from math import hypot, cos, sin, radians
+from math import hypot, cos, sin, radians, atan2, degrees
 from pathlib import Path
 import json
 
 def e(s): return escape(str(s),quote=True)
-W,H=1500,1050
-CX,CY=750,525
+W,H=1600,1180
+CX,CY=800,590
 TOPICS=json.loads((Path(__file__).parent/'research_map_topics.json').read_text())
 CAREERS=json.loads((Path(__file__).parent/'research_map_careers.json').read_text())
 QUESTIONS=json.loads((Path(__file__).parent/'research_map_questions.json').read_text())
@@ -28,9 +28,9 @@ PUBLISHED={
 }
 CORE=("mission",CX,CY,("Mathematics","and AI","for energy"))
 PILLARS=[
-    ("p-math-ai",750,388,("Mathematics","for AI"),"mathematics-for-ai"),
-    ("p-ai-math",897,592,("AI for","mathematics"),"ai-for-mathematics"),
-    ("p-simulation",603,592,("Simulation","& modeling"),"simulation-modeling"),
+    ("p-math-ai",800,438,("Mathematics","for AI"),"mathematics-for-ai"),
+    ("p-ai-math",965,676,("AI for","mathematics"),"ai-for-mathematics"),
+    ("p-simulation",635,676,("Simulation","& modeling"),"simulation-modeling"),
 ]
 def pos(angle,rx,ry):
     a=radians(angle)
@@ -61,11 +61,11 @@ CROSS=[
     ("f-grid","t-power"),("f-battery","t-electrify"),("f-hydrogen","t-renewable"),
     ("f-nuclear","t-security"),("f-battery","t-security"),("f-ai","t-resilience"),
 ]
-COLORS={"p-math-ai":"#83b4ff","p-ai-math":"#7fdfd0","p-simulation":"#d2b5ff"}
-CAREER_COLOR="#b6ea86"
-TOPIC_COLORS={"science":"#b7a5ff","engineering":"#60d9da","industry":"#f9c875","society":"#ff9d9b"}
+COLORS={"p-math-ai":"#8ca9c2","p-ai-math":"#87aeb0","p-simulation":"#96a7bd"}
+CAREER_COLOR="#9ba8b1"
+TOPIC_COLORS={"science":"#a6b8dc","engineering":"#83b6bb","industry":"#bacaaf","society":"#d4bba0"}
 CATEGORIES={"science":"Scientific research","engineering":"Engineering application","industry":"Industrial sector","society":"Societal impact"}
-SECTOR_COLORS=["#9faeff","#7fbce9","#69d6bc","#c0e48a","#fdc688","#fca1a3","#aabdf8"]
+SECTOR_COLORS=["#92aace","#8fb4c5","#91b6ad","#aab9a0","#c8b798","#bda8bb","#9cadd0"]
 
 def render_map(axes,frontiers,frontier_id,publications):
     published_by_doi={p.get("doi","").lower():p for p in publications if p.get("doi")}
@@ -76,14 +76,14 @@ def render_map(axes,frontiers,frontier_id,publications):
         nodes[id]=dict(x=x,y=y,label=label,kind="pillar",title=a["title"],href="#"+key,summary=a["description"],tags=a.get("tags",[])[:3])
     for sector,(id,label,num) in enumerate(FRONTIERS):
         a=frontiers[num]; angle=-90+sector*360/7
-        x,y=pos(angle,326,234)
+        x,y=pos(angle,332,250)
         nodes[id]=dict(x=x,y=y,label=label,kind="frontier",title=a["title"],href="#"+frontier_id(a["title"]),summary=a.get("significance") or a.get("description"),subtitle=a.get("subtitle"),tags=a.get("tags",[])[:3],sector=sector)
         for sub,(tid,title,ko,category,summary,summary_ko) in enumerate(TOPICS[id]):
             # Four equally spaced topics per sector make the outer ring legible.
-            xx,yy=pos(angle+(sub-1.5)*360/28,530,352)
+            xx,yy=pos(angle+(sub-1.5)*360/28,514,365)
             nodes[tid]=dict(x=xx,y=yy,label=({"t-decarbon":"Net-zero emissions","t-pinn":"PINNs / PIML"}.get(tid,title),),kind="topic",title=title,href="#"+frontier_id(a["title"]),summary=summary,category=category,parent=id,sector=sector)
         for sub,(cid,title,ko,summary,summary_ko,connections) in enumerate(CAREERS[id]):
-            xx,yy=pos(angle+(sub-1)*360/21,680,469)
+            xx,yy=pos(angle+(sub-1)*360/21,630,437)
             nodes[cid]=dict(x=xx,y=yy,label=(title,),kind="career",title=title,href="#"+frontier_id(a["title"]),summary=summary,parent=id,sector=sector)
     edges=[("mission",p[0]) for p in PILLARS]+LINKS+[(id,t[0]) for id,_,_ in FRONTIERS for t in TOPICS[id]]+CROSS+[(source,c[0]) for id,_,_ in FRONTIERS for c in CAREERS[id] for source in [id]+c[-1]]
     edges=list(dict.fromkeys(edges))
@@ -99,13 +99,13 @@ def render_map(axes,frontiers,frontier_id,publications):
             col=TOPIC_COLORS[b["category"]]
             shift=44 if cross else 17
         else:
-            level="inner";col=COLORS.get(i,COLORS.get(j,"#d4e9ff"));shift=0 if i=="mission" else 22
+            level="inner";col=COLORS.get(i,COLORS.get(j,"#97a9ba"));shift=0 if i=="mission" else 22
         cx=(x+u)/2-dy/length*shift;cy=(y+v)/2+dx/length*shift
         return f'<path class="map-edge edge-{level}" data-from="{i}" data-to="{j}" d="M{x:.1f},{y:.1f} Q{cx:.1f},{cy:.1f} {u:.1f},{v:.1f}" stroke="{col}" fill="none"/>'
     def arc(angle,rX,rY,col):
         x0,y0=pos(angle-24,rX,rY);x1,y1=pos(angle+24,rX,rY)
         return f'<path class="map-sector-arc" d="M{x0:.1f} {y0:.1f} A{rX} {rY} 0 0 1 {x1:.1f} {y1:.1f}" stroke="{col}" fill="none"/>'
-    svg=f'<svg class="map-connections" viewBox="0 0 {W} {H}" aria-hidden="true"><ellipse class="orbit-ring career-ring" cx="{CX}" cy="{CY}" rx="680" ry="469"/><ellipse class="orbit-ring" cx="{CX}" cy="{CY}" rx="530" ry="352"/><ellipse class="orbit-ring" cx="{CX}" cy="{CY}" rx="326" ry="234"/><ellipse class="orbit-ring inner" cx="{CX}" cy="{CY}" rx="165" ry="139"/>'+''.join(arc(-90+i*360/7,480,313,SECTOR_COLORS[i]) for i in range(7))+''.join(edge(i,j) for i,j in edges)+'</svg>'
+    svg=f'<svg class="map-connections" viewBox="0 0 {W} {H}" aria-hidden="true"><ellipse class="orbit-ring career-ring" cx="{CX}" cy="{CY}" rx="630" ry="437"/><ellipse class="orbit-ring" cx="{CX}" cy="{CY}" rx="514" ry="365"/><ellipse class="orbit-ring" cx="{CX}" cy="{CY}" rx="332" ry="250"/><ellipse class="orbit-ring inner" cx="{CX}" cy="{CY}" rx="172" ry="152"/>'+''.join(arc(-90+i*360/7,460,327,SECTOR_COLORS[i]) for i in range(7))+''.join(edge(i,j) for i,j in edges)+'</svg>'
     def node(id,n,mobile=False):
         classes=f'map-node map-{n["kind"]}'+(" is-active" if id=="mission" else "")
         if mobile: classes="map-mobile-node"+(" is-active" if id=="mission" else "")
@@ -115,6 +115,12 @@ def render_map(axes,frontiers,frontier_id,publications):
             style+=f'--topic-color:{TOPIC_COLORS[n["category"]]};'
         if n["kind"]=="career":
             classes+=" topic-career";style+=f'--topic-color:{CAREER_COLOR};'
+            if not mobile:
+                angle=degrees(atan2(n["y"]-CY,n["x"]-CX))
+                flip=abs(angle)>90
+                if flip:angle=angle-180 if angle>0 else angle+180
+                classes+=" label-left" if flip else " label-right"
+                style+=f'--label-angle:{angle:.2f}deg;'
         if n["kind"]=="frontier":style+=f'--sector-color:{SECTOR_COLORS[n["sector"]]};'
         label='<span>'+e(' '.join(n["label"]))+'</span>' if not mobile else e(n["title"])
         return f'<a class="{classes}" data-map-select="{id}" href="{e(n["href"])}" aria-label="{e(n["title"])}" style="{style}">{label}</a>'
