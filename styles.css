@@ -253,7 +253,7 @@ html[lang="ko"] .frontier-subtitle{font-family:Manrope,"Apple SD Gothic Neo","No
 .map-zoom button{background:transparent;color:#c9d3db}
 .map-zoom button+button{border-color:#65727e}
 .map-scroll{scrollbar-color:#566773 #212831;max-height:1150px}
-.map-canvas{aspect-ratio:1600/1180;min-width:1100px}
+.map-canvas{aspect-ratio:1600/1240;min-width:1100px}
 .map-connections{max-width:none}
 .orbit-ring{stroke:#a1acb7;stroke-width:.85;stroke-dasharray:none;opacity:.16}
 .orbit-ring.inner{stroke:#8fa8bb;stroke-width:1.1;opacity:.35}
@@ -283,7 +283,7 @@ html[lang="ko"] .frontier-subtitle{font-family:Manrope,"Apple SD Gothic Neo","No
 .map-canvas .map-node.map-frontier span{width:14.1cqw;min-width:140px}
 .map-canvas .map-node.map-frontier::before{width:clamp(12px,1.05cqw,17px);border-width:1.8px}
 .map-canvas .map-node.map-topic{font:600 clamp(10.5px,.91cqw,14.5px)/1.16 Inter,system-ui,sans-serif;color:#d2dce3;--marker:var(--topic-color)}
-.map-canvas .map-node.map-topic span{width:8.7cqw;min-width:96px;overflow-wrap:normal;top:calc(50% + 8px)}
+.map-canvas .map-node.map-topic span{width:7.1cqw;min-width:80px;overflow-wrap:normal;top:calc(50% + 8px)}
 .map-canvas .map-node.map-career{font:500 clamp(9px,.76cqw,12px)/1.13 Inter,system-ui,sans-serif;color:#b5c1ca;--marker:#9ba8b1}
 .map-canvas .map-node.map-career::before{width:clamp(7px,.53cqw,9px);border-width:1px}
 .map-canvas .map-node.map-career span{top:50%;width:9.1cqw;min-width:96px;text-wrap:balance;overflow-wrap:normal}

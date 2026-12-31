@@ -9,8 +9,8 @@ from pathlib import Path
 import json
 
 def e(s): return escape(str(s),quote=True)
-W,H=1600,1180
-CX,CY=800,590
+W,H=1600,1240
+CX,CY=800,620
 TOPICS=json.loads((Path(__file__).parent/'research_map_topics.json').read_text())
 CAREERS=json.loads((Path(__file__).parent/'research_map_careers.json').read_text())
 QUESTIONS=json.loads((Path(__file__).parent/'research_map_questions.json').read_text())
@@ -28,9 +28,9 @@ PUBLISHED={
 }
 CORE=("mission",CX,CY,("Mathematics","and AI","for energy"))
 PILLARS=[
-    ("p-math-ai",800,438,("Mathematics","for AI"),"mathematics-for-ai"),
-    ("p-ai-math",965,676,("AI for","mathematics"),"ai-for-mathematics"),
-    ("p-simulation",635,676,("Simulation","& modeling"),"simulation-modeling"),
+    ("p-math-ai",800,468,("Mathematics","for AI"),"mathematics-for-ai"),
+    ("p-ai-math",923,706,("AI for","mathematics"),"ai-for-mathematics"),
+    ("p-simulation",677,706,("Simulation","& modeling"),"simulation-modeling"),
 ]
 def pos(angle,rx,ry):
     a=radians(angle)
