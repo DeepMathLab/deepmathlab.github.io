@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Each turbine has an eighty percent chance of being available. Assume their states are independent.
+
+00:00:08.000 --> 00:00:16.000
+Let X count the available turbines. Start with the case where only A and B are available.
+
+00:00:16.000 --> 00:00:24.000
+Independence lets us multiply the three probabilities. This outcome has a chance of twelve point eight percent.
+
+00:00:24.000 --> 00:00:32.000
+The unavailable unit could also be A or B. There are three ways for exactly two to be available.
+
+00:00:32.000 --> 00:00:40.000
+The three outcomes cannot happen together, so add their chances. Three equal terms give thirty-eight point four percent.
+
+00:00:40.000 --> 00:00:48.000
+Now consider all three turbines being available. The product is fifty-one point two percent.
+
+00:00:48.000 --> 00:00:56.000
+At least two means either two or three. Adding their probabilities gives eighty-nine point six percent.

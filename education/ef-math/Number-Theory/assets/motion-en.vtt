@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Could adding another square solar collector actually make the outer perimeter shorter?
+
+00:00:08.000 --> 00:00:16.000
+Twelve collectors fit into three equal rows, so three divides twelve exactly.
+
+00:00:16.000 --> 00:00:24.000
+Thirteen is prime. One row of thirteen unit squares has a perimeter of twenty-eight meters.
+
+00:00:24.000 --> 00:00:32.000
+Fourteen collectors fit into two rows, placing seven square collectors in each row.
+
+00:00:32.000 --> 00:00:40.000
+The two side lengths add to nine meters. Double that to get eighteen meters.
+
+00:00:40.000 --> 00:00:48.000
+Build a square from sixteen collectors. How much shorter does the outer perimeter become?

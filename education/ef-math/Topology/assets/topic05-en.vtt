@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Collect only the points less than five centimeters from the center.
+
+00:00:08.000 --> 00:00:16.000
+Subtract the distance from the radius to find the remaining margin.
+
+00:00:16.000 --> 00:00:24.000
+At three centimeters, we still have two centimeters to spare.
+
+00:00:24.000 --> 00:00:32.000
+At four centimeters from the center, just one centimeter remains.
+
+00:00:32.000 --> 00:00:40.000
+At exactly five centimeters, the charging test excludes this boundary point.
+
+00:00:40.000 --> 00:00:48.000
+If the radius grows to six centimeters, where does this same point lie?

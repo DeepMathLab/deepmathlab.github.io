@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Start the channel iteration with zero velocity between the plates.
+
+00:00:08.000 --> 00:00:16.000
+Add the pressure contribution to the average of the previous neighbors.
+
+00:00:16.000 --> 00:00:24.000
+Four intervals give about one point two five liters per second after thirty two sweeps.
+
+00:00:24.000 --> 00:00:32.000
+More intervals mean neighbor information takes more sweeps to spread.
+
+00:00:32.000 --> 00:00:40.000
+With eight intervals just thirty two sweeps leave more total error.
+
+00:00:40.000 --> 00:00:48.000
+Which error stays fixed when we run many more sweeps?

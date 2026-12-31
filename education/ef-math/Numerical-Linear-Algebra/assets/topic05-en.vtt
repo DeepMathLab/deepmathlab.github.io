@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Estimate individual power outputs from two meters with similar responses.
+
+00:00:08.000 --> 00:00:16.000
+Subtract the equations and divide by the small difference in gains.
+
+00:00:16.000 --> 00:00:24.000
+A twenty watt bias becomes two hundred watts of estimation error.
+
+00:00:24.000 --> 00:00:32.000
+More similar equations amplify the very same measurement bias further.
+
+00:00:32.000 --> 00:00:40.000
+The total agrees but each estimate misses by two kilowatts.
+
+00:00:40.000 --> 00:00:48.000
+Does doubling the measurement bias also increase the condition number?

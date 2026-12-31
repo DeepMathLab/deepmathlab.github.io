@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+At one, two and three volts, the reference powers are two, four and seven kilowatts.
+
+00:00:08.000 --> 00:00:16.000
+The zero is calibrated, so the line goes through the origin. A slope of two fits the first two points.
+
+00:00:16.000 --> 00:00:24.000
+At three volts we predict one kilowatt too little. The reference minus the prediction is the residual.
+
+00:00:24.000 --> 00:00:32.000
+Make the line a little steeper. Square the residuals before adding so opposite signs cannot cancel.
+
+00:00:32.000 --> 00:00:40.000
+Now put slope on the horizontal axis. Least squares finds the lowest point of this squared error curve.
+
+00:00:40.000 --> 00:00:48.000
+At the lowest point the tangent is level. Set the derivative to zero to get thirty-one over fourteen.
+
+00:00:48.000 --> 00:00:56.000
+Three volts gives about six point six four kilowatts. Try two point two one on the slider.

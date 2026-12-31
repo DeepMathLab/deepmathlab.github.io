@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How well can a single number predict solar power on three different days?
+
+00:00:08.000 --> 00:00:16.000
+Subtract each measurement from the prediction. Square all three errors and take their mean.
+
+00:00:16.000 --> 00:00:24.000
+At four kilowatts, the average error is zero but the loss remains positive.
+
+00:00:24.000 --> 00:00:32.000
+A prediction of five gives the same loss as a prediction of three.
+
+00:00:32.000 --> 00:00:40.000
+Choosing six fits one day exactly but gives a large error on another.
+
+00:00:40.000 --> 00:00:48.000
+For these data, the average measurement gives the smallest mean squared error.

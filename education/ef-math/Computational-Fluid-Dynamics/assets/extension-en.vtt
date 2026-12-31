@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+As heat spreads to both sides, how large a time step can we take?
+
+00:00:08.000 --> 00:00:16.000
+Multiply the centre and neighbour temperatures by their weights and add the results.
+
+00:00:16.000 --> 00:00:24.000
+A two-second step gives forty-four degrees at the centre and twenty-eight next door.
+
+00:00:24.000 --> 00:00:32.000
+A step of five seconds sets the weight of the centre temperature to zero.
+
+00:00:32.000 --> 00:00:40.000
+At six seconds per step, the liquid appears colder than the initial minimum.
+
+00:00:40.000 --> 00:00:48.000
+The calculation caused this false cooling. Shorten the step and check the temperature range.

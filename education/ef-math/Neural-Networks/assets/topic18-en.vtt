@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In ConvNeXt, compare three channels at the same location.
+
+00:00:08.000 --> 00:00:16.000
+Subtract the mean from each value and divide by the spread.
+
+00:00:16.000 --> 00:00:24.000
+Our baseline is six, two and four. Six minus the mean of four gives two.
+
+00:00:24.000 --> 00:00:32.000
+Increase every value by one and the mean also increases by one.
+
+00:00:32.000 --> 00:00:40.000
+Raise all three baseline values by two kelvins. The first normalized value stays fixed.
+
+00:00:40.000 --> 00:00:48.000
+Return to the baseline. What if only the first channel rises by two kelvins?

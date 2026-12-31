@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+A hybrid model can read nearby features and distant ones together.
+
+00:00:08.000 --> 00:00:16.000
+Turn the two scores into weights and mix the temperature rises.
+
+00:00:16.000 --> 00:00:24.000
+Equal weights give the midpoint of five kelvins in our example.
+
+00:00:24.000 --> 00:00:32.000
+A little more weight on the distant region brings us above five kelvins.
+
+00:00:32.000 --> 00:00:40.000
+With two thirds on the distant region, six kelvins triggers a recheck.
+
+00:00:40.000 --> 00:00:48.000
+Does a larger mixture mean the nearby region actually got warmer?

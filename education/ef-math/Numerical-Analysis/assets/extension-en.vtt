@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+We want two watts in a one-ohm resistor. Plot power minus two watts against positive current.
+
+00:00:08.000 --> 00:00:16.000
+Start at two amperes. Four watts is two watts above our target.
+
+00:00:16.000 --> 00:00:24.000
+The slope here is four watts per ampere. Where does the tangent at this point cross the horizontal axis?
+
+00:00:24.000 --> 00:00:32.000
+Subtract the power difference divided by the slope. Our next estimate is one and a half amperes.
+
+00:00:32.000 --> 00:00:40.000
+Start at one ampere instead. Power is low, so we move right to the same estimate.
+
+00:00:40.000 --> 00:00:48.000
+Zoom in around the crossing. Go back up to the curve and draw a new tangent.
+
+00:00:48.000 --> 00:00:56.000
+Update once more and calculate the power. It is now very close to two watts.

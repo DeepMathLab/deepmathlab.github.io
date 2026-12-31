@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Lock the arm joints and rotate the base counterclockwise. Watch the tip.
+
+00:00:06.000 --> 00:00:12.000
+Each grid unit is one meter. Start two units to the right and one unit up.
+
+00:00:12.000 --> 00:00:18.000
+After a quarter turn, the two units pointing right now point up.
+
+00:00:18.000 --> 00:00:24.000
+The unit that pointed up now points left. The new horizontal coordinate is negative.
+
+00:00:24.000 --> 00:00:30.000
+Combining the links puts the tip one unit left and two units up.
+
+00:00:30.000 --> 00:00:36.000
+The first row negates the old vertical coordinate. The second takes the old horizontal one.
+
+00:00:36.000 --> 00:00:42.000
+Turn clockwise by ninety degrees. The tip returns to its starting point.
+
+00:00:42.000 --> 00:00:48.000
+Before and after the rotation, the tip stays the square root of five meters from the center.

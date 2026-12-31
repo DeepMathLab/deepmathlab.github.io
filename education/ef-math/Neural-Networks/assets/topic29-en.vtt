@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Can one number preserve two different temperature readings?
+
+00:00:08.000 --> 00:00:16.000
+Take the mean and copy it into both reconstructed cells.
+
+00:00:16.000 --> 00:00:24.000
+A gap of four kelvins gives a mean squared error of four square kelvins.
+
+00:00:24.000 --> 00:00:32.000
+A larger temperature gap increases the mean squared reconstruction error.
+
+00:00:32.000 --> 00:00:40.000
+Doubling the gap from four to eight kelvins quadruples the mean squared error.
+
+00:00:40.000 --> 00:00:48.000
+Can this error alone detect two cells heating up together?

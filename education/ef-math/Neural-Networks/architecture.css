@@ -1,0 +1,72 @@
+#architectureLab{
+ --ax-ink:#112948;--ax-blue:#1555c4;--ax-teal:#00786b;--ax-paper:#f2f5ff;
+ max-width:1160px;margin:36px auto;color:var(--ax-ink);container-type:inline-size;
+ font-variant-numeric:tabular-nums;overflow-wrap:anywhere
+}
+#architectureLab *{box-sizing:border-box}
+#architectureLab .ax-heading span{font-size:15px;font-weight:700;color:var(--ax-blue)}
+#architectureLab h2{margin:7px 0 10px;font-size:clamp(24px,3cqi,30px)}
+#architectureLab .ax-heading p{font-size:16px;color:#334a65;line-height:1.65}
+#architectureLab .ax-shell{background:#fff;border:1px solid #d3deef;border-radius:17px;margin:18px 0 8px;padding:clamp(10px,2.25cqi,24px);box-shadow:0 5px 18px #1a345b08}
+#architectureLab button,#architectureLab input{font:inherit;color:inherit;min-width:0;cursor:pointer;accent-color:var(--ax-blue)}
+#architectureLab button{border:1px solid #cbd9eb;border-radius:9px;padding:8px 14px;min-height:42px;background:white;line-height:1.4;font-weight:650}
+#architectureLab button:hover{border-color:var(--ax-blue);color:var(--ax-blue)}
+#architectureLab :focus-visible{outline:3px solid var(--ax-blue);outline-offset:2px}
+#architectureLab .ax-options,#architectureLab .ax-steps{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:15px}
+#architectureLab .ax-options button[aria-pressed=true]{color:#fff;background:var(--ax-ink);border-color:var(--ax-ink)}
+#architectureLab .ax-params{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7%;margin:19px 0 13px;font-weight:600}
+#architectureLab .ax-params strong{float:right;color:var(--ax-blue)}
+#architectureLab input[type=range]{width:100%;height:28px;display:block;padding:0;margin:0}
+#architectureLab .ax-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+#architectureLab .ax-pane{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:var(--ax-paper);padding:15px 10px;border-radius:12px;gap:12px;text-align:center}
+#architectureLab .ax-pane:nth-child(2){background:#f2f7fc}
+#architectureLab .ax-pane:last-child{background:#edf8f6}
+#architectureLab .ax-pane+.ax-pane:before{content:"→";position:absolute;right:calc(100% + 6px);top:calc(50% - 13px);width:22px;font-size:21px;line-height:26px;font-weight:700;color:var(--ax-teal)}
+#architectureLab h3{font-size:17px;letter-spacing:-.025em;margin:0}
+#architectureLab .ax-pane p{font-size:14px;color:#354e70;line-height:1.45}
+#architectureLab .ax-visual{display:grid;align-content:center;gap:10px;flex:1;width:100%;max-width:270px;min-width:0;font-size:14px}
+#architectureLab .ax-visual svg{width:100%;display:block}
+#architectureLab .ax-number{display:grid;justify-items:center;gap:6px;font-weight:600}
+#architectureLab .ax-number strong{display:grid;place-items:center;width:112px;height:112px;background:var(--ax-ink);box-shadow:0 0 0 7px #dce8f9;border-radius:50%;font-size:30px;color:white;margin:12px}
+#architectureLab .ax-grid{display:grid;grid-template-columns:repeat(var(--ax-cols),minmax(0,1fr));gap:3px;width:min(100%,calc(var(--ax-cols)*55px));margin:auto}
+#architectureLab .ax-value{min-width:0;background:white;min-height:35px;padding:4px 7px;border:1px solid transparent;border-radius:7px;line-height:1.24;font-weight:600}
+#architectureLab button.ax-value{border-color:#b6cce4}
+#architectureLab button.ax-value:hover{border-color:var(--ax-blue);box-shadow:inset 0 0 0 1px var(--ax-blue);color:#102b59}
+#architectureLab .ax-grid .ax-value{display:grid;place-items:center;padding:2px 0;min-height:clamp(32px,4.2cqi,44px);font-size:13px}
+#architectureLab .ax-bars,#architectureLab .ax-words{display:grid;gap:4px}
+#architectureLab .ax-bars .ax-value{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px}
+#architectureLab .ax-bars i{display:block;height:8px;border-radius:9px;background:#edf2f9}
+#architectureLab .ax-bars b{display:block;border-radius:inherit;height:100%}
+#architectureLab .ax-value.ax-on{border-color:var(--ax-teal);box-shadow:inset 0 0 0 1px var(--ax-teal);font-weight:750}
+#architectureLab .ax-steps{margin:18px 0 12px}
+#architectureLab .ax-steps button[data-play]{background:var(--ax-blue);color:white;border-color:var(--ax-blue);min-width:95px}
+#architectureLab .ax-steps button[data-play]:hover{background:#103f99}
+#architectureLab .ax-steps label{display:flex;align-items:center;gap:12px;margin-left:10px;flex:1 1 170px;min-width:0;font-weight:650}
+#architectureLab .ax-steps span{white-space:nowrap}
+#architectureLab .ax-detail{border-left:3px solid var(--ax-teal);padding:6px 15px;background:#f6fafb}
+#architectureLab .ax-detail strong{font-size:17px;color:#075c53;font-weight:700;line-height:1.5}
+#architectureLab .ax-detail p{margin:4px 0;color:#2a4760;font-size:15px}
+#architectureLab .ax-foot{font-size:14px;color:#526683}
+@container(max-width:735px){
+ #architectureLab .ax-flow{grid-template-columns:minmax(0,1fr);gap:26px}
+ #architectureLab .ax-pane{padding:12px 9px;gap:7px}
+ #architectureLab .ax-pane+.ax-pane:before{content:"↓";top:-26px;right:calc(50% - 11px)}
+ #architectureLab .ax-visual{max-width:350px}
+ #architectureLab .ax-bars{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #architectureLab .ax-bars .ax-value{gap:4px;padding-inline:5px;font-size:13px}
+ #architectureLab .ax-bars i{min-width:0}
+ #architectureLab .ax-grid .ax-value{min-height:36px}
+ #architectureLab .ax-steps label{margin-left:0}
+}
+@container(max-width:510px){
+ #architectureLab .ax-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #architectureLab .ax-options button{height:100%}
+ #architectureLab .ax-params{grid-template-columns:minmax(0,1fr);gap:6px;margin-top:12px;font-size:15px}
+ #architectureLab button{padding:7px;font-size:14px}
+ #architectureLab .ax-steps{gap:5px}
+ #architectureLab .ax-steps button{flex:1 1 0;padding:6px 3px;font-size:14px}
+ #architectureLab .ax-steps button[data-play]{min-width:0}
+ #architectureLab .ax-steps label{flex-basis:100%;padding:6px}
+ #architectureLab .ax-detail{padding:8px}
+ #architectureLab .ax-detail strong{font-size:15px}
+}

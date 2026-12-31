@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Start with a vector mixing two vibration modes in equal proportions.
+
+00:00:08.000 --> 00:00:16.000
+Restore the vector to unit length after each matrix multiplication.
+
+00:00:16.000 --> 00:00:24.000
+After one multiplication the second component is half the first.
+
+00:00:24.000 --> 00:00:32.000
+After the second multiplication that ratio falls to one quarter.
+
+00:00:32.000 --> 00:00:40.000
+After three steps the square root of our estimate is nearly two radians per second.
+
+00:00:40.000 --> 00:00:48.000
+Will one direction dominate when the two eigenvalues are equal?

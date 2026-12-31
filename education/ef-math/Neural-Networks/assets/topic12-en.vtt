@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In ResNet a shortcut can carry the input straight through.
+
+00:00:08.000 --> 00:00:16.000
+Add the correction from the other branch to the shortcut value.
+
+00:00:16.000 --> 00:00:24.000
+Without any correction the output stays at four kilowatts here.
+
+00:00:24.000 --> 00:00:32.000
+Adding a quarter of the input brings us to five kilowatts.
+
+00:00:32.000 --> 00:00:40.000
+Adding half the baseline gives exactly the observed six kilowatts.
+
+00:00:40.000 --> 00:00:48.000
+When both paths cancel, check what happens to the slope too.

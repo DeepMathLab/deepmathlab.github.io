@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In GoogLeNet, the Inception module examines one image through several parallel branches.
+
+00:00:08.000 --> 00:00:16.000
+One branch mixes channels at each point before looking at neighbors.
+
+00:00:16.000 --> 00:00:24.000
+Six intermediate channels here require two hundred and sixty four weights.
+
+00:00:24.000 --> 00:00:32.000
+Narrowing the middle to four still leaves ten channels after merging.
+
+00:00:32.000 --> 00:00:40.000
+At two bytes per weight, going from six channels to two saves three hundred and fifty two bytes.
+
+00:00:40.000 --> 00:00:48.000
+Why might keeping all eight channels actually cost extra weights?

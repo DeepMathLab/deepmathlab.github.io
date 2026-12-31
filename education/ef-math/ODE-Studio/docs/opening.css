@@ -1,0 +1,16 @@
+.opening{display:grid;grid-template-columns:1fr 1fr;gap:16px 36px;margin:20px 0 24px;padding:21px 26px;background:#f1f7fb;border-radius:14px;line-height:1.7;color:#142f50;align-items:start}
+.opening h3,.notesLine b{color:#075f66;font-size:16px;margin:0 0 7px;line-height:1.45}
+.opening p,.filmIntro,.notesLine p{color:#26425f;line-height:1.7;font-size:16px;margin:0}
+.opening details{border:0;grid-column:1/-1;background:white;border-radius:9px}
+.opening summary{padding:10px 15px;color:#154884;cursor:pointer;font-weight:650;font-size:16px}
+.opening ol,.notesLine ol{padding:0 18px 12px 40px;margin:0;line-height:1.7}
+.opening li,.notesLine li{margin:10px 0;padding-left:4px}
+.opening li::marker,.notesLine li::marker,.opening strong{font-weight:700;color:#075f66}
+.opening strong{margin-right:6px}
+.opening a{grid-column:1/-1;justify-self:start;font-size:15px;color:#164d87;font-weight:650;text-decoration:underline;text-underline-offset:4px}
+.film .filmIntro,.watch .filmIntro{padding:0 22px 16px}
+.notesLine{padding:14px 22px;color:#26425f;font-size:15px;line-height:1.65;background:#f5f9fc}
+.notesLine p{margin:5px 0 14px}
+.reading .opening{grid-template-columns:1fr;padding:16px}
+.watch .filmIntro{padding:6px 0 14px}
+@media(max-width:760px){.opening{grid-template-columns:1fr;padding:16px;gap:14px}.notesLine{padding:14px}}

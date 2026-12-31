@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Start with three sensors and choose a size for each batch.
+
+00:00:08.000 --> 00:00:16.000
+After doubling, we can include a factor of two or leave it out.
+
+00:00:16.000 --> 00:00:24.000
+Twelve sensors allow six different batch sizes with no sensors left over.
+
+00:00:24.000 --> 00:00:32.000
+For twenty four sensors, the exponent of two has four choices.
+
+00:00:32.000 --> 00:00:40.000
+With seventy two sensors, we have twelve possible batch sizes.
+
+00:00:40.000 --> 00:00:48.000
+Set both exponents to zero and count the divisors that remain.

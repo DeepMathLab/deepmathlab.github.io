@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+What probabilities should three equipment states receive when their scores match?
+
+00:00:08.000 --> 00:00:16.000
+Exponentiate each score for a positive weight, then divide by the total.
+
+00:00:16.000 --> 00:00:24.000
+A normal score of two gives a probability near seventy nine percent.
+
+00:00:24.000 --> 00:00:32.000
+Raise the temperature and watch the leading probability fall.
+
+00:00:32.000 --> 00:00:40.000
+At temperature two the normal probability falls below our seventy percent review threshold.
+
+00:00:40.000 --> 00:00:48.000
+Make the first score negative. Which two states now share the lead?

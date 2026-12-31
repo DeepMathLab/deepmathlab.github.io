@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Start with an output range and find the inputs that qualify.
+
+00:00:08.000 --> 00:00:16.000
+Work backward by subtracting one volt and dividing by the gain.
+
+00:00:16.000 --> 00:00:24.000
+With a seven volt ceiling, the current must stay below three amperes.
+
+00:00:24.000 --> 00:00:32.000
+Raising the ceiling to nine volts moves the endpoint to four amperes.
+
+00:00:32.000 --> 00:00:40.000
+Double the gain and two amperes now reaches the boundary.
+
+00:00:40.000 --> 00:00:48.000
+If we lower the gain, will that same current qualify again?

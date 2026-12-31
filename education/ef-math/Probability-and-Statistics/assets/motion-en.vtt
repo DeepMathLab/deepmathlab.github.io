@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+The bars show four power readings. What do you expect the mean to be?
+
+00:00:06.000 --> 00:00:12.000
+Move two units from the tallest bar to the shortest. This levels all four bars.
+
+00:00:12.000 --> 00:00:18.000
+The sum is sixteen kilowatts. Divide by four for a mean of four kilowatts.
+
+00:00:18.000 --> 00:00:24.000
+Subtract the mean from each original reading. The positive and negative differences cancel.
+
+00:00:24.000 --> 00:00:30.000
+The two bars that differ by two units each contribute a squared deviation of four.
+
+00:00:30.000 --> 00:00:36.000
+Treat all four readings as the population. Divide eight by four to get a variance of two.
+
+00:00:36.000 --> 00:00:42.000
+The standard deviation is the square root of variance. Its unit is kilowatts again.
+
+00:00:42.000 --> 00:00:48.000
+If all four readings were four, the mean would stay the same but the variance would be zero.

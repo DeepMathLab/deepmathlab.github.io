@@ -1,0 +1,40 @@
+.labRoutes{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.labRoutes a{background:white;padding:6px 12px;border:1px solid #c7d7ea;border-radius:9px;color:#164c95;font-size:14px;font-weight:650;display:inline-flex;align-items:center;gap:6px}
+.labRoutes a:first-child{background:#194ca1;color:white;border-color:#194ca1}
+.labRoutes a:hover{box-shadow:0 2px 12px #113c6a25;text-decoration:underline}
+@media(max-width:450px){#compare .cmpRead{grid-template-columns:100%}}
+#compare{margin:26px 0;color:#112948;scroll-margin-top:10px}
+#compare details{border:1px solid #d2e0f1;border-radius:14px;background:white;overflow:hidden}
+#compare summary{background:#edf4fe;color:#154883;font-size:17px;padding:16px 21px;cursor:pointer;font-weight:720}
+#compare summary small{margin-left:8px;font-size:13px;color:#445e81}
+#compare details[open] small{display:none}
+.cmp{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(20px,4vw,54px);padding:clamp(16px,2.5vw,34px);font-size:15px}
+.cmp p,.cmpScale,.cmpPlot>div{font-size:14px;line-height:1.55;color:#445e7d;margin:9px 0}
+.cmpPlot>strong{font-size:19px}
+.cmp canvas{display:block;width:100%;min-height:140px;border-radius:6px;cursor:crosshair}
+.cmp canvas:focus-visible{outline:3px solid #1668cf;outline-offset:3px}
+.cmp .cmpScale{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:center}
+.cmp .cmpScale i{height:9px;background:linear-gradient(to right,#e4f3fe,#0f658c);border-radius:6px;flex:1}
+.cmp label{display:flex;justify-content:space-between;align-items:center;gap:4px 12px;flex-wrap:wrap;margin-top:10px;font-weight:650}
+.cmp select{font:inherit;color:#1b426e;background:white;border:1px solid #c3d5ed;border-radius:7px;padding:7px 10px;max-width:100%;min-width:0;text-overflow:ellipsis}
+.cmp .cmpRead{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:14px;font-variant-numeric:tabular-nums}
+.cmp .cmpRead>div{border-radius:10px;background:#edf3fa;padding:12px 14px}
+.cmp .cmpRead>div:last-child{background:#fff2e9;color:#9e4209}
+.cmp .cmpRead b{font-size:18px}
+.cmp output{color:#994009;margin:0;font-weight:700}
+.cmp input[type=range]{width:100%;margin:0;height:26px;accent-color:#be511c}
+.cmp .cmpTools{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+#compare .cmpTools button{border:1px solid #ccdaeb;border-radius:8px;font-size:14px;background:white;font-weight:650;color:#134789;line-height:1.4;padding:8px 11px;display:block;width:auto}
+#compare .cmpTools button[hidden]{display:none}
+#compare .cmpTools button:hover{background:#f0f5fc;border-color:#6895ce}
+#compare .cmpTools .cmpPin{color:white;background:#174d9e}
+.cmp .cmpGoal{margin-top:16px;padding:14px 16px;background:#eaf7f4;border-radius:10px;color:#075c55}
+.cmp .cmpGoal label{margin:0 0 10px}
+.cmp .cmpGoal [role=status]{font-size:14px;min-height:1.6em;margin-top:4px}
+@media(max-width:840px){
+ .cmp{grid-template-columns:100%}
+ #compare summary{font-size:15px;padding:12px 16px}
+ .cmp select{font-size:14px}
+ .cmp .cmpRead b{font-size:16px}
+ .labRoutes a{font-size:13px;padding:6px 9px}
+}

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Let’s move one sampling point along a row in InternImage.
+
+00:00:08.000 --> 00:00:16.000
+As we move right we give the right reading more weight.
+
+00:00:16.000 --> 00:00:24.000
+Moving one quarter of a pixel gives a reading of four kelvins.
+
+00:00:24.000 --> 00:00:32.000
+Halfway across, the average reaches six kelvins. That already counts as warm.
+
+00:00:32.000 --> 00:00:40.000
+Three quarters across we read eight kelvins and mark the spot warm.
+
+00:00:40.000 --> 00:00:48.000
+Could interpolation find a point warmer than both of our endpoints?

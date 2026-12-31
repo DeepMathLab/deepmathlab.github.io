@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Imagine this four-hour solar power curve. How fast is the output rising at the first hour?
+
+00:00:08.000 --> 00:00:16.000
+The output is three kilowatts after one hour. After two hours it reaches four kilowatts.
+
+00:00:16.000 --> 00:00:24.000
+Divide the rise in power by the elapsed time. Here the average increase is one kilowatt per hour.
+
+00:00:24.000 --> 00:00:32.000
+Move the second point closer to the first. The slope approaches two as the time gap shrinks.
+
+00:00:32.000 --> 00:00:40.000
+The limiting slope is the derivative. Here the power is rising at two kilowatts per hour.
+
+00:00:40.000 --> 00:00:48.000
+At two hours the tangent is horizontal. Output peaks at four kilowatts.
+
+00:00:48.000 --> 00:00:56.000
+At three hours the slope is negative. Output is still positive, but it is falling.

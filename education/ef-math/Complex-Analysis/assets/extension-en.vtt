@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+A complex input can move in any direction. Does it have one derivative?
+
+00:00:08.000 --> 00:00:16.000
+Divide the change in output by the input step to form the difference quotient.
+
+00:00:16.000 --> 00:00:24.000
+For the square function, the distance from quotient to derivative equals the step size.
+
+00:00:24.000 --> 00:00:32.000
+Even if we change direction, smaller steps bring the orange point closer to the center.
+
+00:00:32.000 --> 00:00:40.000
+Halving the step halves the distance. The error in the linear estimate of the output drops to one quarter.
+
+00:00:40.000 --> 00:00:48.000
+Reverse the step without changing its length. The distance to the center stays fixed.

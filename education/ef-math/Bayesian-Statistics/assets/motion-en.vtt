@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How can six generator tests help us estimate the chance of a successful start?
+
+00:00:08.000 --> 00:00:16.000
+The gray curve shows how we weighted possible success probabilities before any tests.
+
+00:00:16.000 --> 00:00:24.000
+With four successes, the first parameter becomes six and the second becomes four.
+
+00:00:24.000 --> 00:00:32.000
+With five successes, divide seven by ten. The mean is seventy percent.
+
+00:00:32.000 --> 00:00:40.000
+Even six successes leave some chance that the next start will fail.
+
+00:00:40.000 --> 00:00:48.000
+If all tests fail, which side attracts most of the blue curve?

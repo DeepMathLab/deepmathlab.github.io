@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Two insulated tanks of equal heat capacity exchange heat. They start at eighty and twenty degrees Celsius.
+
+00:00:08.000 --> 00:00:16.000
+The initial gap is sixty degrees. Each temperature moves toward the other by twenty percent of that gap.
+
+00:00:16.000 --> 00:00:24.000
+One tank cools by twelve degrees while the other warms by twelve. The gap falls to thirty-six degrees.
+
+00:00:24.000 --> 00:00:32.000
+The mean stays at fifty degrees. Split the initial temperatures into this mean and their deviations from it.
+
+00:00:32.000 --> 00:00:40.000
+A matrix scales a nonzero eigenvector by a single number. Here the mean vector stays fixed.
+
+00:00:40.000 --> 00:00:48.000
+The deviations form another eigenvector. After one round its direction stays the same and its length drops to sixty percent.
+
+00:00:48.000 --> 00:00:56.000
+The gap shrinks to sixty percent of its previous value each round. Both temperatures approach fifty degrees.

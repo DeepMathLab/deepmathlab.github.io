@@ -1,0 +1,650 @@
+[
+ {
+  "path": [
+   [
+    8,
+    4
+   ],
+   [
+    10,
+    4
+   ],
+   [
+    12,
+    5
+   ],
+   [
+    13,
+    5
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    16,
+    5
+   ]
+  ],
+  "speech": [
+   [
+    "두 계기가 두 전력을 서로 다른 비율로 읽는다고 해요.",
+    "Imagine two meters that combine two powers with different weights."
+   ],
+   [
+    "둘째 식에서 첫 식의 두 배를 빼면 한 전력이 사라져요.",
+    "Subtract twice the first equation from the second to eliminate one power."
+   ],
+   [
+    "둘째 전력은 이 킬로와트이고 첫째는 삼 킬로와트예요.",
+    "The second source supplies two kilowatts and the first supplies three."
+   ],
+   [
+    "합은 그대로인데 둘째 계기의 눈금만 더 높아졌어요.",
+    "The total stays fixed while the second meter reading rises."
+   ],
+   [
+    "이제 둘째 회로가 사 킬로와트로 더 많이 발전해요.",
+    "The second circuit now produces more power at four kilowatts."
+   ],
+   [
+    "첫 전력이 음수면 발전만 한다는 가정과 맞을까요?",
+    "Can a negative first power agree with our generation assumption?"
+   ]
+  ],
+  "python": "q=x-2*y\nreturn q,y-q"
+ },
+ {
+  "path": [
+   [
+    1,
+    3
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "speech": [
+   [
+    "세 자리만 남기는 계산으로 두 전력을 따로 구해 봐요.",
+    "Estimate the two powers while keeping just three significant digits."
+   ],
+   [
+    "작은 피벗으로 나누면 아래 행에서 큰 수를 빼야 해요.",
+    "A small pivot forces a large subtraction in the lower row."
+   ],
+   [
+    "행을 바꾸면 첫 전력은 일 점 영일 킬로와트예요. 화면은 그 오차를 표시해요.",
+    "After the row swap, power is one point zero one kilowatts. The panel shows its error."
+   ],
+   [
+    "두 큰 수가 똑같이 반올림되자 작은 차이가 사라져요.",
+    "The small difference disappears when two large numbers round identically."
+   ],
+   [
+    "교환하지 않으면 약 일 킬로와트의 전력을 놓치게 돼요.",
+    "Without swapping rows we miss about one kilowatt of power."
+   ],
+   [
+    "유효숫자를 여섯 자리로 늘리면 어떤 오차가 줄어들까요?",
+    "Which error falls when we keep six significant digits instead?"
+   ]
+  ],
+  "python": "def rnd(t):\n    return float(format(t,'.'+str(int(y))+'g'))\nm=10**int(x)\ne=1/m\nq=rnd(rnd(2-m)/rnd(1-m))\np=rnd(rnd(1-q)/e)\ns=rnd(rnd(1-2*e)/rnd(1-e))\nbest=rnd(2-s)\nexact=1/(1-e)\nreturn abs(p-exact),abs(best-exact),p"
+ },
+ {
+  "path": [
+   [
+    0,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    6,
+    6
+   ]
+  ],
+  "speech": [
+   [
+    "두 부품이 열을 주고받는 방정식을 한 번만 분해해요.",
+    "Factor the equations for two thermally linked components just once."
+   ],
+   [
+    "아래 삼각 행렬부터 풀고, 위 삼각 행렬은 거꾸로 대입해요.",
+    "Solve the lower triangle first and work backward through the upper triangle."
+   ],
+   [
+    "첫 부품에 육 와트를 넣으면 온도가 사 켈빈 올라요.",
+    "Six watts at the first component raise its temperature by four kelvins."
+   ],
+   [
+    "둘째 부품도 열을 내기 시작하면 두 온도가 모두 올라요.",
+    "Both temperatures rise when the second component starts generating heat."
+   ],
+   [
+    "둘째 발열을 영에서 삼 와트로 올리면 첫째 온도는 일 켈빈 더 올라요.",
+    "Raising the second load from zero to three watts warms the first component by one kelvin."
+   ],
+   [
+    "같은 열을 내면 두 부품의 온도도 서로 같아질까요?",
+    "Will equal loads give equal temperatures for these two components?"
+   ]
+  ],
+  "python": "z=y+x/2\nt=z/1.5\nreturn (x+t)/2,t,z"
+ },
+ {
+  "path": [
+   [
+    0,
+    0.1
+   ],
+   [
+    0.01,
+    0.1
+   ],
+   [
+    0.02,
+    0.1
+   ],
+   [
+    0.02,
+    0.05
+   ],
+   [
+    0.02,
+    0.01
+   ],
+   [
+    0.01,
+    0.01
+   ]
+  ],
+  "speech": [
+   [
+    "알고 있는 기준 전력으로 계산한 답을 검산해 봐요.",
+    "Use a known reference power to check the computed answer."
+   ],
+   [
+    "구한 전력을 식에 넣어 남는 차이가 바로 잔차예요.",
+    "Substitute the estimated power and call the remaining mismatch the residual."
+   ],
+   [
+    "신호 차는 이십 와트인데 전력 오차는 이백 와트예요.",
+    "A twenty watt signal gap hides two hundred watts of power error."
+   ],
+   [
+    "감도를 반으로 낮추면 같은 신호 차에서도 전력 오차는 두 배가 돼요.",
+    "Divide the gain by two. The same signal mismatch now doubles the power error."
+   ],
+   [
+    "감도가 더 낮아지니 전력 오차가 이 킬로와트에 달해요.",
+    "At this lower gain the power error reaches two kilowatts."
+   ],
+   [
+    "잔차를 절반으로 줄여도 실제 오차는 얼마나 남을까요?",
+    "How much power error remains when we divide the residual by two?"
+   ]
+  ],
+  "python": "e=x/y\nreturn e,x,1+e"
+ },
+ {
+  "path": [
+   [
+    0.4,
+    0.01
+   ],
+   [
+    0.2,
+    0.01
+   ],
+   [
+    0.1,
+    0.02
+   ],
+   [
+    0.05,
+    0.02
+   ],
+   [
+    0.01,
+    0.02
+   ],
+   [
+    0.01,
+    0.04
+   ]
+  ],
+  "speech": [
+   [
+    "서로 비슷한 두 계기로 발전량을 따로 추정해 봐요.",
+    "Estimate individual power outputs from two meters with similar responses."
+   ],
+   [
+    "두 식을 빼면 작은 감도 차로 신호를 나누게 돼요.",
+    "Subtract the equations and divide by the small difference in gains."
+   ],
+   [
+    "이십 와트의 편차가 전력 추정에서 이백 와트로 커져요.",
+    "A twenty watt bias becomes two hundred watts of estimation error."
+   ],
+   [
+    "두 식이 더 비슷해지면 같은 편차가 더 크게 증폭돼요.",
+    "More similar equations amplify the very same measurement bias further."
+   ],
+   [
+    "이제 총합이 맞아도 각 전력은 이 킬로와트씩 틀려요.",
+    "The total agrees but each estimate misses by two kilowatts."
+   ],
+   [
+    "계기의 편차까지 두 배로 늘리면 조건수도 커질까요?",
+    "Does doubling the measurement bias also increase the condition number?"
+   ]
+  ],
+  "python": "e=y/x\nreturn e,(2+x)**2/x,2+e"
+ },
+ {
+  "path": [
+   [
+    2,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "speech": [
+   [
+    "두 센서에 똑같이 들어온 신호를 먼저 분리해 봐요.",
+    "First isolate the signal shared equally by the two sensors."
+   ],
+   [
+    "평균을 양쪽에서 빼면 서로 반대인 두 성분이 남아요.",
+    "Subtracting the mean leaves two entries with equal and opposite values."
+   ],
+   [
+    "육 볼트와 이 볼트에서 공통으로 들어온 값은 사 볼트예요.",
+    "Six volts and two volts share a level of four volts."
+   ],
+   [
+    "두 눈금이 가까워지면 남은 벡터의 길이도 줄어들어요.",
+    "As the readings approach each other the remaining vector gets shorter."
+   ],
+   [
+    "두 센서가 모두 사 볼트면 새로운 방향은 생기지 않아요.",
+    "With both sensors at four volts no new direction remains."
+   ],
+   [
+    "두 번째 눈금이 더 커지면 남은 방향은 어떻게 될까요?",
+    "Which way does the remainder point when the second reading becomes larger?"
+   ]
+  ],
+  "python": "a=(x+y)/2\nreturn math.hypot(x-a,y-a),a,math.sqrt(2)*a"
+ },
+ {
+  "path": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    8
+   ]
+  ],
+  "speech": [
+   [
+    "가운데 관측값을 바꾸며 직선을 맞춰요. 곡선은 잔차 제곱합입니다.",
+    "Vary the middle reading and fit a line. The curve shows the sum of squared residuals."
+   ],
+   [
+    "시간에서 평균을 빼면 상수로 된 열과 직각이 돼요.",
+    "Centering the time column makes it perpendicular to the constant column."
+   ],
+   [
+    "지금은 한 시간마다 이 킬로와트씩 늘어 직선에 꼭 맞아요.",
+    "Power rises two kilowatts each hour so the fit is exact."
+   ],
+   [
+    "가운데 측정만 올리면 기울기는 그대로인데 절편이 올라요.",
+    "Raising only the middle reading lifts the intercept without changing the slope."
+   ],
+   [
+    "가운데가 칠 킬로와트일 때 직선은 오 킬로와트를 예측해요.",
+    "With seven kilowatts measured halfway the line predicts five kilowatts there."
+   ],
+   [
+    "마지막 측정까지 올리면 기울기는 어떻게 달라질까요?",
+    "How does the slope change when the last reading rises too?"
+   ]
+  ],
+  "python": "s=(y-2)/2\na=(2+x+y)/3-s\nreturn (2-a)**2+(x-a-s)**2+(y-a-2*s)**2,s,a"
+ },
+ {
+  "path": [
+   [
+    0,
+    0.5
+   ],
+   [
+    1,
+    0.5
+   ],
+   [
+    2,
+    0.5
+   ],
+   [
+    3,
+    0.5
+   ],
+   [
+    4,
+    0.5
+   ],
+   [
+    4,
+    1.1
+   ]
+  ],
+  "speech": [
+   [
+    "두 점의 온도를 모두 영에서 시작해 차례로 구해 봐요.",
+    "Start both temperatures at zero and update them in turn."
+   ],
+   [
+    "방금 구한 첫 번째 값을 둘째 계산에 바로 써 봐요.",
+    "Use the new first value immediately in the second calculation."
+   ],
+   [
+    "두 번 계산하면 동시 갱신의 오차는 이십오 퍼센트예요.",
+    "After two sweeps the simultaneous update leaves twenty five percent error."
+   ],
+   [
+    "다시 한 번 계산하니 두 방식의 오차가 모두 줄어요.",
+    "One more sweep reduces the errors for both update methods."
+   ],
+   [
+    "네 번 뒤 둘째 온도의 오차는 순차 방식이 동시 방식의 십육분의 일이에요.",
+    "After four sweeps, sequential updating leaves one sixteenth the Jacobi error in the second temperature."
+   ],
+   [
+    "결합 계수가 일보다 크면 두 계산 모두 수렴할까요?",
+    "Will both methods converge when the coupling grows larger than one?"
+   ]
+  ],
+  "python": "u=v=p=q=0.0\nfor _ in range(int(x)):\n    u,v=1-y+y*v,1-y+y*u\n    p=1-y+y*q\n    q=1-y+y*p\nreturn 100*abs(1-v),100*abs(1-q)"
+ },
+ {
+  "path": [
+   [
+    3
+   ],
+   [
+    5
+   ],
+   [
+    10
+   ],
+   [
+    15
+   ],
+   [
+    20
+   ],
+   [
+    30
+   ]
+  ],
+  "speech": [
+   [
+    "막대를 따라 가까운 이웃하고만 열을 주고받게 해요.",
+    "Allow heat to pass only between immediate neighbors along a rod."
+   ],
+   [
+    "영이 아닌 값에 열 번호를 붙이고 행의 시작을 적어요.",
+    "Attach column indices to nonzero values and mark each row start."
+   ],
+   [
+    "점이 열 개면 실제로 곱할 값은 스물여덟 개예요.",
+    "With ten nodes we need only twenty eight values for multiplication."
+   ],
+   [
+    "안쪽에 점을 하나 더 두면 저장할 값은 세 개 늘어요.",
+    "Each additional interior node adds three more values to storage."
+   ],
+   [
+    "스무 점을 압축해 저장하면 칠백팔십 바이트가 필요해요.",
+    "Twenty nodes require seven hundred eighty bytes in compressed storage."
+   ],
+   [
+    "점 수가 더 늘면 두 방식의 차이는 얼마나 벌어질까요?",
+    "How much wider does the storage gap become with more nodes?"
+   ]
+  ],
+  "python": "count=3*x-2\nreturn 12*count+4*(x+1),8*x*x,count"
+ },
+ {
+  "path": [
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ],
+   [
+    5
+   ],
+   [
+    9
+   ],
+   [
+    15
+   ]
+  ],
+  "speech": [
+   [
+    "서로 다른 두 방열 경로의 온도 상승을 계산해 봐요.",
+    "Compute the temperature rises along two separate heat removal paths."
+   ],
+   [
+    "첫걸음을 내딛고 남은 잔차를 다음 방향에 활용해요.",
+    "Use the residual left after the first step to choose another direction."
+   ],
+   [
+    "열컨덕턴스 비가 삼이면 최급강하법 두 번 뒤에 처음 잔차의 사분의 일이 남아요.",
+    "At a ratio of three, two steepest descent steps leave a quarter of the initial residual."
+   ],
+   [
+    "공액 방향으로 움직이면 앞에서 맞춘 조건을 지켜요.",
+    "Moving along a conjugate direction preserves the condition already achieved."
+   ],
+   [
+    "비가 구일 때 두 번 뒤의 잔차는 최급강하법이 육십사 퍼센트, 공액기울기법은 영이에요.",
+    "At ratio nine, two steepest descent steps leave sixty four percent. Conjugate gradients leave zero."
+   ],
+   [
+    "두 경로의 차이가 더 커져도 두 걸음으로 충분할까요?",
+    "Will two steps still suffice as the paths become more different?"
+   ]
+  ],
+  "python": "a=2/(1+x)\nr=1-a\nif x==1:\n    return 0,0,a\nu=r+r*r\nv=-r+r*r\nstep=r*(u-v)/(u*u+x*v*v)\ncg=math.hypot(r-step*u,-r-step*x*v)/math.sqrt(2)\nreturn 100*r*r,100*cg,a"
+ },
+ {
+  "path": [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "두 진동 모드를 같은 비율로 섞은 벡터로 출발해요.",
+    "Start with a vector mixing two vibration modes in equal proportions."
+   ],
+   [
+    "행렬을 곱한 뒤에는 벡터 길이를 다시 일로 맞춰요.",
+    "Restore the vector to unit length after each matrix multiplication."
+   ],
+   [
+    "한 번 곱하니 둘째 성분이 첫 성분의 절반이 됐어요.",
+    "After one multiplication the second component is half the first."
+   ],
+   [
+    "두 번째 곱셈 뒤에는 그 비율이 사분의 일로 줄어요.",
+    "After the second multiplication that ratio falls to one quarter."
+   ],
+   [
+    "세 번 곱한 뒤 추정값의 제곱근은 초당 약 이 라디안이에요.",
+    "After three steps the square root of our estimate is nearly two radians per second."
+   ],
+   [
+    "두 고유값이 같아도 특정 방향이 더 두드러질까요?",
+    "Will one direction dominate when the two eigenvalues are equal?"
+   ]
+  ],
+  "python": "u=v=1/math.sqrt(2)\nfor _ in range(int(x)):\n    a=4*u\n    b=y*v\n    size=math.hypot(a,b)\n    u,v=a/size,b/size\nlam=4*u*u+y*v*v\nreturn lam,v/u,math.hypot((4-lam)*u,(y-lam)*v)"
+ },
+ {
+  "path": [
+   [
+    0,
+    4
+   ],
+   [
+    0.5,
+    4
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    8
+   ]
+  ],
+  "speech": [
+   [
+    "세 센서가 두 번씩 기록한 온도 편차를 표로 만들어요.",
+    "Arrange two temperature deviations from each of three sensors in a table."
+   ],
+   [
+    "두 시각에 공통인 무늬와 반대로 바뀐 무늬를 나눠요.",
+    "Separate the pattern shared across times from the pattern that reverses."
+   ],
+   [
+    "가운데 편차가 일 켈빈이면 약 구십칠 퍼센트를 남겨요.",
+    "At one kelvin, we retain about ninety seven percent of the sum of squares."
+   ],
+   [
+    "가운데 변화가 커지면 버리는 무늬의 크기도 커져요.",
+    "A larger middle swing increases the size of the discarded pattern."
+   ],
+   [
+    "사 켈빈으로 커지면 전체 제곱합의 삼분의 이만 남아요.",
+    "At four kelvins, we retain only two thirds of the sum of squares."
+   ],
+   [
+    "바깥 신호만 키우면 사라진 가운데 변화가 돌아올까요?",
+    "Can strengthening the outer signals recover the missing middle swing?"
+   ]
+  ],
+  "python": "s=2*y\nt=math.sqrt(2)*x\nreturn 100*s*s/(s*s+t*t),s,t"
+ }
+]

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Use a known reference power to check the computed answer.
+
+00:00:08.000 --> 00:00:16.000
+Substitute the estimated power and call the remaining mismatch the residual.
+
+00:00:16.000 --> 00:00:24.000
+A twenty watt signal gap hides two hundred watts of power error.
+
+00:00:24.000 --> 00:00:32.000
+Divide the gain by two. The same signal mismatch now doubles the power error.
+
+00:00:32.000 --> 00:00:40.000
+At this lower gain the power error reaches two kilowatts.
+
+00:00:40.000 --> 00:00:48.000
+How much power error remains when we divide the residual by two?

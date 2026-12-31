@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+U Net can assign a separate label to each image pixel.
+
+00:00:08.000 --> 00:00:16.000
+Enlarge the coarse map and append features from an earlier layer.
+
+00:00:16.000 --> 00:00:24.000
+Pixels two and four are dirty, but without corrections we mark pixels three and four.
+
+00:00:24.000 --> 00:00:32.000
+The third pixel still counts because it reaches our threshold of two.
+
+00:00:32.000 --> 00:00:40.000
+Lowering the third score one more point locates both dirty pixels correctly.
+
+00:00:40.000 --> 00:00:48.000
+Can the same middle score gap lead to different marked pixels?

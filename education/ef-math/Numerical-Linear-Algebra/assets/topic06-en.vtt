@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+First isolate the signal shared equally by the two sensors.
+
+00:00:08.000 --> 00:00:16.000
+Subtracting the mean leaves two entries with equal and opposite values.
+
+00:00:16.000 --> 00:00:24.000
+Six volts and two volts share a level of four volts.
+
+00:00:24.000 --> 00:00:32.000
+As the readings approach each other the remaining vector gets shorter.
+
+00:00:32.000 --> 00:00:40.000
+With both sensors at four volts no new direction remains.
+
+00:00:40.000 --> 00:00:48.000
+Which way does the remainder point when the second reading becomes larger?

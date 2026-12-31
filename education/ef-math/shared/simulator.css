@@ -1,0 +1,51 @@
+body{background:#f4f8fc}
+#bench{padding:22px 0 42px}
+#bench h1{font-size:clamp(30px,3.25vw,44px);margin:19px 0 8px}
+#bench h2{font-size:20px}
+#bench .lead{margin:0 0 22px}
+#bench button,#bench select{font:inherit;line-height:1.35;font-size:15px;cursor:pointer;font-weight:650;color:#143f78;padding:9px 13px;border:1px solid #cbd9e9;background:white;border-radius:9px;max-width:100%}
+#bench select{min-height:40px;text-overflow:ellipsis}
+#bench button:hover{background:#edf5ff}
+#bench button:disabled{opacity:.46}
+#bench button[aria-pressed=true],#bench #simPlay{background:#1555c4;border-color:#1555c4;color:#fff}
+.simTop,.simPresets,.simTransport{display:flex;flex-wrap:wrap;align-items:center;gap:9px;justify-content:space-between}
+.simPresets,.simTransport{justify-content:flex-start}
+#bench .simPresets button{padding:10px 15px;border-radius:24px}
+.simPresets b{opacity:.83;font-size:13px;margin-right:5px}
+.simMission{display:flex;align-items:center;gap:14px;padding:14px 18px;color:#164d63;background:#e3f4f2;margin-top:18px;border-radius:14px;font-size:15px}
+#bench #simStart{flex:none;color:#075650;border-color:#97c6c4}
+@media(max-width:640px){.simMission{flex-direction:column-reverse;align-items:start;font-size:14px;gap:10px}}
+.simLayout{display:grid;grid-template-columns:minmax(0,1.26fr) minmax(0,1fr);gap:18px;margin:20px 0 24px}
+.simLayout section{border:1px solid #d6e1ee;border-radius:18px;background:white;padding:clamp(16px,2.2vw,28px);box-shadow:0 4px 12px #153f7810;min-width:0}
+#simScene,#simPlot{display:block;width:100%;height:auto;background:#f4f8fc;border-radius:14px;margin:16px 0}
+#simScene{font-family:Arial,"Apple SD Gothic Neo",sans-serif}
+.simLayout output,.simLayout b{font-variant-numeric:tabular-nums;font-weight:700}
+#simIndex{font-size:17px;color:#1555c4}
+#bench .simTransport button,#bench #simSpeed{padding:8px 10px;font-size:14px}
+#simPlay svg{margin-right:6px}
+#bench input{accent-color:#1555c4;height:24px}
+#bench #simScrub{flex:1;min-width:70px;width:auto}
+#simCaption{margin:16px 0 12px;min-height:3.3em;font-weight:650;color:#153e72}
+.simFormula{padding:12px 14px;margin-bottom:10px;border-radius:10px;background:#e5f6f2;color:#096456;font-weight:680}
+.simLayout p,#simCompare{font-size:15px;line-height:1.6}
+.simPanel label{display:flex;align-items:center;justify-content:space-between;gap:9px;font-weight:670;margin-top:13px}
+.simPanel output{color:#1555c4}
+.simGuide{margin:22px 0 9px}
+.simReadings{display:flex;flex-direction:column;gap:6px}
+#bench .simReadings button{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;font-size:14px}
+.simReadings b{font-size:17px}
+#simPlot{background:#fbfdff}
+#simCompare{margin-top:10px;color:#445d79;white-space:pre-line}
+.simEnd a{font-size:16px}
+@media(max-width:900px){.simLayout{grid-template-columns:100%}#bench{max-width:690px}}
+@media(max-width:620px){
+ #simSubject{width:100%}
+ #bench .simPresets button{flex:1 1 44%;font-size:14px;padding:9px;border-radius:12px}
+ #bench #simScrub{flex-basis:100%;order:1}
+ #bench .simTransport{justify-content:space-between;gap:4px}
+ #bench .simTransport button,#bench #simSpeed{font-size:13px;padding:8px}
+ #bench h2{font-size:18px}
+ #simCaption,.simFormula,.simLayout p,.simPanel label,#simCompare{font-size:14px}
+ #simScene{width:calc(100% + 22px);margin-inline:-11px}
+ #bench .simTop{gap:5px}
+}

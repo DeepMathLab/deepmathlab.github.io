@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Inspect ten thousand generators. At a one percent fault rate, expect a hundred faulty units.
+
+00:00:08.000 --> 00:00:16.000
+Expect nine thousand nine hundred healthy units. How many alarms come from each group?
+
+00:00:16.000 --> 00:00:24.000
+The sensor detects nine faults in ten. That gives ninety true alarms on average.
+
+00:00:24.000 --> 00:00:32.000
+Five percent of healthy units trigger alarms. Expect four hundred and ninety-five false alarms.
+
+00:00:32.000 --> 00:00:40.000
+Focus on units that triggered an alarm. Together we expect five hundred and eighty-five alarms.
+
+00:00:40.000 --> 00:00:48.000
+Divide true alarms by all alarms. About fifteen point four percent of alarms indicate a fault.
+
+00:00:48.000 --> 00:00:56.000
+Reduce the false alarm rate to one percent. Now nearly half the alarms are genuine.

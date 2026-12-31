@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Where will the liquid move fastest when a pressure difference drives the flow?
+
+00:00:08.000 --> 00:00:16.000
+Keep speeds at both walls at zero. Update speeds at the three interior points.
+
+00:00:16.000 --> 00:00:24.000
+After two iterations, the predicted centre speed reaches five centimetres per second.
+
+00:00:24.000 --> 00:00:32.000
+As you repeat the calculation, the orange dots approach the blue curve.
+
+00:00:32.000 --> 00:00:40.000
+Multiply pressure drop by volume flow rate to find the power delivered to the liquid.
+
+00:00:40.000 --> 00:00:48.000
+Even when the dots match, what gaps remain between the straight segments and the curve?

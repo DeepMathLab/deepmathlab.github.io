@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Let’s overlay a box from YOLO on its matching reference box.
+
+00:00:08.000 --> 00:00:16.000
+Both boxes are six pixels wide and four high. Add their areas and subtract the overlap once.
+
+00:00:16.000 --> 00:00:24.000
+A shift of one pixel leaves twenty square pixels in common.
+
+00:00:24.000 --> 00:00:32.000
+At a two pixel shift, half the union overlaps, exactly meeting our threshold.
+
+00:00:32.000 --> 00:00:40.000
+A three pixel shift fails our test for locating the damage.
+
+00:00:40.000 --> 00:00:48.000
+How much area overlaps when the boxes only touch along an edge?

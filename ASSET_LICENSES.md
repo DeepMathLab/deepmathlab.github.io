@@ -73,3 +73,12 @@ The unchanged font data and omission of WOFF-specific metadata are the basis for
 Their subject matter follows the documented lab research methods: neural-network initialization and signal propagation; physics-informed learning with equation and boundary constraints; and geometry-aware numerical approximation. They are **conceptual method diagrams**, not experimental or computed research results. In particular, the final contours in the modeling SVG are schematic and have no physical units or numerical values.
 
 The typography references the font families listed above, with system fallback fonts. No font binary or glyph outline is embedded inside these SVGs. This provenance record does not declare a separate general reuse license for the SVG artwork.
+
+## 2026-12-31 homepage renovation assets
+
+- `hyunju-kim-new.jpg`: professor-supplied photograph, explicitly designated for the homepage; resized to 1,165 × 1,400 without changing the subject. No general reuse license is asserted.
+- `share-card.svg`, `share-card.png`, `favicon.svg`, inline homepage field illustration and `assets/research-public/mhd-convection-concept.svg`: original artwork made for this renovation. The field/thermal schematics are conceptual illustrations, not actual numerical outputs or reproductions from publisher plates.
+- `assets/research-concepts/`: original broad-theme schematics and separate textbook heat-diffusion teaching model. Images are explicitly labeled schematic only and disclose no unpublished scientific details.
+- `assets/research-public/`: selected conference-title/slide excerpts and professor-provided public AMC research communication artwork. Original conference and journal work remains credited to its authors and publisher/site as applicable; this use is not a blanket third-party reuse grant.
+- `assets/outreach/`: public-safe original and lab-supplied media; see its PROVENANCE.md for details.
+- `education/ef-math/`: copied from the professor-specified public teaching portal source, retaining relevant embedded resource notices. The landing pages alone include a referral link back to the lab's Education page. This record does not change third-party licenses embedded in the materials.

@@ -249,43 +249,29 @@
   "publications": [
     {
       "year": 2026,
+      "title": "Fast and Scalable Caputo Fractional Gradient Descent via Perturbation-Preserving Memory Compression",
+      "authors": "Hwanseo Lee, Junseo Lee, Hyunju Kim",
+      "journal": "Applied Mathematics and Computation",
+      "detail": "Article 130465 · published online December 22, 2026",
+      "doi": "10.1016/j.amc.2026.130465",
+      "topic": "Fractional optimization and scientific AI",
+      "category": "fractional",
+      "bibtype": "article",
+      "share_url": "https://authors.elsevier.com/a/1oJtSLvMgkIch",
+      "share_until": "2027-02-10",
+      "url": "https://doi.org/10.1016/j.amc.2026.130465"
+    },
+    {
+      "year": 2026,
       "title": "Numerical analysis of magnetohydrodynamic free convection hybrid nanofluid flow within a porous cavity containing multiple-heated fins using finite difference scheme",
       "authors": "Thirumalaisamy K., Yunchang Seol, Hyunju Kim",
       "journal": "International Journal of Numerical Methods for Heat & Fluid Flow",
       "detail": "Ahead of print · 1–43",
       "doi": "10.1108/HFF-04-2026-0484",
       "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Constrained weak identification of Allen–Cahn free energies with surface-tension calibration",
-      "authors": "S. Jung, Hyunju Kim",
-      "journal": "arXiv preprint",
-      "detail": "arXiv:2609.18403",
-      "doi": "10.48550/arXiv.2609.18403",
-      "topic": "Numerical methods",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Mechanics-trained neural coordinate mapping for B-spline analysis of crack-tip and corner singularities",
-      "authors": "Hyunju Kim",
-      "journal": "arXiv preprint",
-      "detail": "arXiv:2607.23229",
-      "doi": "10.48550/arXiv.2607.23229",
-      "topic": "Singular differential equations",
-      "category": "singular"
-    },
-    {
-      "year": 2026,
-      "title": "Fast and Scalable Caputo Fractional Gradient Descent via Perturbation-Preserving Memory Compression",
-      "authors": "Hwanseo Lee, Junseo Lee, Hyunju Kim",
-      "journal": "arXiv preprint",
-      "detail": "arXiv:2607.15505",
-      "doi": "10.48550/arXiv.2607.15505",
-      "topic": "Fractional equations",
-      "category": "fractional"
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1108/HFF-04-2026-0484"
     },
     {
       "year": 2025,
@@ -295,7 +281,9 @@
       "detail": "35 · 2 · 491–523",
       "doi": "10.1108/HFF-03-2024-0193",
       "topic": "Computational fluid dynamics",
-      "category": "other"
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1108/HFF-03-2024-0193"
     },
     {
       "year": 2025,
@@ -305,36 +293,69 @@
       "detail": "141 · Article 108455",
       "doi": "10.1016/j.cnsns.2024.108455",
       "topic": "Geometric methods",
-      "category": "geometry"
+      "category": "geometry",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.cnsns.2024.108455"
     },
     {
       "year": 2025,
       "title": "Magnetohydrodynamic buoyancy-driven hybrid nanofluid flow and heat transfer within a partially heated porous square cavity",
       "authors": "K. Thirumalaisamy, Young Duk Lee, Hyunju Kim",
       "journal": "Physics of Fluids",
-      "detail": "37",
+      "detail": "37(4) · Article 042011",
       "doi": "10.1063/5.0264031",
       "topic": "Computational fluid dynamics",
-      "category": "other"
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1063/5.0264031"
     },
     {
       "year": 2025,
       "title": "Computational analysis of magnetohydrodynamic buoyancy-driven flow and thermal transmission within a circular dome-shaped porous enclosure using finite difference scheme",
-      "authors": "Hyunju Kim, K. Thirumalaisamy, Venkatadri Kothuru",
+      "authors": "Hyunju Kim, K. Thirumalaisamy, K. Venkatadri",
       "journal": "International Journal of Numerical Methods for Heat & Fluid Flow",
-      "detail": "Article",
+      "detail": "35(5)",
       "topic": "Computational fluid dynamics",
-      "category": "other"
+      "category": "other",
+      "bibtype": "article",
+      "doi": "10.1108/HFF-12-2024-0905",
+      "url": "https://doi.org/10.1108/HFF-12-2024-0905"
     },
     {
       "year": 2025,
       "title": "Robust Weight Initialization for Tanh Neural Networks with Fixed Point Analysis",
       "authors": "Hyunwoo Lee, Hayoung Choi, Hyunju Kim",
       "journal": "International Conference on Learning Representations (ICLR)",
-      "detail": "Conference paper",
-      "topic": "Numerical methods",
+      "detail": "Proceedings of ICLR 2025",
+      "topic": "Mathematics for AI",
       "category": "other",
-      "bibtype": "inproceedings"
+      "bibtype": "inproceedings",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/71cdf0b117bb85329523fdd26ff195a7-Abstract-Conference.html",
+      "code_url": "https://github.com/1HyunwooLee/Tanh-Init"
+    },
+    {
+      "title": "PQNetSim: Simulator for Measuring PQC Networking Overhead",
+      "authors": "Hakyeong Seong, Yunui Kang, Hyunju Kim, Hyunwoo Lee",
+      "journal": "Conference on Information Security and Cryptography Summer (CISC-S ’25)",
+      "year": 2025,
+      "detail": "Domestic conference proceedings · Vol. 35, No. 1, pp. 964–966 · Seoul, Korea",
+      "doi": "",
+      "topic": "Computational security",
+      "category": "other",
+      "bibtype": "inproceedings",
+      "url": "https://css.kentech.ac.kr/assets/publications/PQNetSim-2025.pdf"
+    },
+    {
+      "title": "HD-NIDSBench: A Benchmarking Framework for Efficient Intrusion Detection Systems Using High-Dimensional Computing",
+      "authors": "Yunui Kang, Jiseung Kim, Yeseong Kim, Hyunju Kim, Hyunwoo Lee",
+      "journal": "Conference on Information Security and Cryptography Winter (CISC-W ’25)",
+      "year": 2025,
+      "detail": "Domestic conference proceedings · Vol. 35, No. 2, pp. 208–210 · Gwangju, Gyeonggi-do, Korea",
+      "doi": "",
+      "topic": "Computational security",
+      "category": "other",
+      "bibtype": "inproceedings",
+      "url": "https://css.kentech.ac.kr/assets/publications/cisc-w_2025_HD-NIDBench.pdf"
     },
     {
       "year": 2024,
@@ -344,17 +365,21 @@
       "detail": "159 · Article 107999",
       "doi": "10.1016/j.icheatmasstransfer.2024.107999",
       "topic": "Computational fluid dynamics",
-      "category": "other"
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2024.107999"
     },
     {
       "year": 2024,
       "title": "Computational analysis of magnetohydrodynamic ternary-hybrid nanofluid flow and heat transfer inside a porous cavity with shape effects",
-      "authors": "Hyunju Kim, Younghae Do, S. Ramachandran, M. Sankar, K. Thirumalaisamy",
+      "authors": "Hyunju Kim, Younghae Do, Sivaraj Ramachandran, M. Sankar, K. Thirumalaisamy",
       "journal": "Physics of Fluids",
-      "detail": "36 · 8",
+      "detail": "36(8) · Article 082008",
       "doi": "10.1063/5.0222802",
       "topic": "Computational fluid dynamics",
-      "category": "other"
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1063/5.0222802"
     },
     {
       "year": 2024,
@@ -364,7 +389,9 @@
       "detail": "217 · 60–79",
       "doi": "10.1016/j.matcom.2023.10.014",
       "topic": "Singular differential equations",
-      "category": "singular"
+      "category": "singular",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.matcom.2023.10.014"
     },
     {
       "year": 2024,
@@ -374,7 +401,9 @@
       "detail": "8 · 1 · Article 65",
       "doi": "10.3390/fractalfract8010065",
       "topic": "Fractional equations",
-      "category": "fractional"
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.3390/fractalfract8010065"
     },
     {
       "year": 2021,
@@ -384,7 +413,9 @@
       "detail": "2021 · Article 193",
       "doi": "10.1186/s13662-021-03355-3",
       "topic": "Fractional equations",
-      "category": "fractional"
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1186/s13662-021-03355-3"
     },
     {
       "year": 2021,
@@ -394,7 +425,9 @@
       "detail": "163 · 57–76",
       "doi": "10.1016/j.apnum.2021.01.013",
       "topic": "Fractional equations",
-      "category": "fractional"
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.apnum.2021.01.013"
     },
     {
       "year": 2020,
@@ -404,7 +437,9 @@
       "detail": "380 · Article 112988",
       "doi": "10.1016/j.cam.2020.112988",
       "topic": "Fractional equations",
-      "category": "fractional"
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.cam.2020.112988"
     },
     {
       "year": 2020,
@@ -414,17 +449,9 @@
       "detail": "379 · Article 125228",
       "doi": "10.1016/j.amc.2020.125228",
       "topic": "Fractional equations",
-      "category": "fractional"
-    },
-    {
-      "year": 2020,
-      "title": "Efficient and fast predictor-corrector method for solving nonlinear fractional differential equations with non-singular kernel",
-      "authors": "Seyeon Lee, Junseo Lee, Hyunju Kim, Bongsoo Jang",
-      "journal": "arXiv preprint",
-      "detail": "arXiv:2010.02664",
-      "doi": "10.48550/arXiv.2010.02664",
-      "topic": "Fractional equations",
-      "category": "fractional"
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.amc.2020.125228"
     },
     {
       "year": 2019,
@@ -433,7 +460,9 @@
       "journal": "Journal of the Korean Society for Industrial and Applied Mathematics",
       "detail": "23(4) · 283–300",
       "topic": "Fractional equations",
-      "category": "fractional"
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://kentech.ac.kr/submenu.do?menuurl=EmPii7OvsAgMn8WvyAXCLg%3D%3D&siteName=hjkim"
     },
     {
       "year": 2019,
@@ -442,7 +471,10 @@
       "journal": "Journal of Applied Mathematics and Physics",
       "detail": "7 · 1572–1598",
       "topic": "Singular differential equations",
-      "category": "singular"
+      "category": "singular",
+      "bibtype": "article",
+      "doi": "10.4236/jamp.2019.77107",
+      "url": "https://doi.org/10.4236/jamp.2019.77107"
     },
     {
       "year": 2018,
@@ -452,7 +484,9 @@
       "detail": "34(6) · 2079–2112",
       "doi": "10.1002/num.22277",
       "topic": "Singular differential equations",
-      "category": "singular"
+      "category": "singular",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1002/num.22277"
     },
     {
       "year": 2016,
@@ -461,7 +495,10 @@
       "journal": "Computational Mechanics",
       "detail": "58(6) · 1019–1038",
       "topic": "Isogeometric analysis",
-      "category": "geometry"
+      "category": "geometry",
+      "bibtype": "article",
+      "doi": "10.1007/s00466-016-1330-y",
+      "url": "https://doi.org/10.1007/s00466-016-1330-y"
     },
     {
       "year": 2014,
@@ -470,7 +507,10 @@
       "journal": "International Journal for Numerical Methods in Engineering",
       "detail": "97(3) · 149–180",
       "topic": "Isogeometric analysis",
-      "category": "geometry"
+      "category": "geometry",
+      "bibtype": "article",
+      "doi": "10.1002/nme.4580",
+      "url": "https://doi.org/10.1002/nme.4580"
     },
     {
       "year": 2013,
@@ -480,17 +520,9 @@
       "detail": "254 · 334–352",
       "doi": "10.1016/j.cma.2012.09.009",
       "topic": "Isogeometric analysis",
-      "category": "geometry"
-    },
-    {
-      "year": 2013,
-      "title": "Isogeometric analysis and patchwise reproducing polynomial particle method for plates",
-      "authors": "Hyunju Kim",
-      "journal": "The University of North Carolina at Charlotte",
-      "detail": "Dissertation",
-      "topic": "Isogeometric analysis",
       "category": "geometry",
-      "bibtype": "phdthesis"
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.cma.2012.09.009"
     },
     {
       "year": 2013,
@@ -499,169 +531,10 @@
       "journal": "Journal of the Korean Society for Industrial and Applied Mathematics",
       "detail": "17(2) · 67–85",
       "topic": "Isogeometric analysis",
-      "category": "geometry"
-    },
-    {
-      "year": 2026,
-      "title": "A Novel PINN–ANFIS Framework for Fractional MHD Flow of Casson HCNTs for High Performance Thermal Systems",
-      "authors": "S Eswaramoorthi, S Nasir, G Sangeetha, P Duraisamy…",
-      "journal": "International Journal of …",
-      "detail": "",
-      "topic": "Fractional equations",
-      "category": "fractional"
-    },
-    {
-      "year": 2026,
-      "title": "Stability and heat transfer of mhd eyring powell tri hybrid nanofluid flow over a permeable shrinking cylinder",
-      "authors": "AR Mohd Kasim, PES Mustafa, A Aljabali, NA Zainal…",
-      "journal": "Discover Nano",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Machine learning analysis for the thermophoretic particle deposition in casson nanofluid with porous medium and heat generation",
-      "authors": "A Abbas, B Dammak, YE Touati, J Djuansjah, D Awaiz…",
-      "journal": "Discover Nano",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Numerical analysis of melting heat transfer in stratified Casson nanofluid flow over an inclined wedge for energy-efficient thermal systems",
-      "authors": "NH Al-Harbi, A Khan, A Riasat, K Javid, Hashim…",
-      "journal": "International Journal of …",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Effects of Marangoni Convection, Variable Viscosity, Thermal Conductivity, and Joule Heating on MHD Free Convection Tri-Hybrid Nanofluid and Nanofluid Flow over …",
-      "authors": "A Rehman, AA Saad, AZA Mazlan, H Ab Samat, R Jan…",
-      "journal": "Journal of Porous Media",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Synergistic effects of surface tension and LTNE on thermocapillary-gravitational micropolar convection and thermal energy conversion in a nano-encapsulated PCM …",
-      "authors": "CR Mirza, T Tayebi, HM Zayani, NA Shah, GA Alsawah…",
-      "journal": "… Communications in Heat …",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Analytical solution and Boundary Value Analysis of Magneto-Thermosolutal Casson Transport with Darcy-Forchheimer Drag and Cross-Diffusion over an inclined …",
-      "authors": "SM Hussain, B Ali, S Jubair, A Bibi, F Jubair, A Flah…",
-      "journal": "Materials Today …",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Fourier Neural Operator for Thermo-Magnetic MHD Casson Flow in a Wavy Porous Cavity with Inverted Cold Obstacle",
-      "authors": "S Aslam, S Zainab, K Batool, SM Hussain…",
-      "journal": "Results in Engineering",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Unsteady MHD Boundary Layer Flow and Heat Transfer of Penta Hybrid Nanofluid Due to a Permeable Stretching/Shrinking Sheet and Velocity Slip",
-      "authors": "AZ Azman, NS Wahid, N Roșca, A Roșca, NM Arifin…",
-      "journal": "ZAMM‐Journal of Applied …",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "A numerical approach of reactive MHD Casson ternary hybrid nanofluid flow over an extended surface with activation energy",
-      "authors": "L Ali, S Khattak, KM Abualnaja, WG Alharbi…",
-      "journal": "Discover Nano",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "AI-driven entropy analysis of Sutterby tetra-hybrid nanofluid energy conversion for electromagnetic peristaltic flow",
-      "authors": "N Fatima, N Ijaz, A Zeeshan, A Albadri, YE Touati…",
-      "journal": "Discover Nano",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "MHD natural convection of a hybrid nanofluid within a cavity containing porous elliptical heat sources",
-      "authors": "M Boucetta, Z Boulahia, A Hader, I Tarras, A Abdenour…",
-      "journal": "Journal of the Brazilian …",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Nonlinear boundary-value analysis and parametric sensitivity of magnetized casson nanofluid flow over a wedge with zero mass flux",
-      "authors": "M Ramzan, Z Hamid, M Bilal, T Sajid, KW Sin…",
-      "journal": "Discover Nano",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Unsteady double-diffusive MHD nanofluid transport over a deformable permeable sheet in a Darcy porous medium: numerical and sensitivity analysis",
-      "authors": "N Ullah, HA Abid, N Ali, IO Shanazarovich…",
-      "journal": "Aerospace Science and …",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Bioconvection flow of Williamson nanofluid due to gyrotactic microorganisms on curved surface with Cattaneo Christov heat and mass fluxes",
-      "authors": "NS Khan, M Mansoor, ASA Omer, S Manzoor…",
-      "journal": "Discover Nano",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Data-Driven Surrogate Modelling of MHD Fe3O4-Al2O3/Water Hybrid Nanofluid Flow for the Thermal Design of a Curved-Wall Triangular Enclosure",
-      "authors": "F Ullah, M Salman, JU Din, F Aslam, AU Yakubu, Y Lin, et al.",
-      "journal": "Results in Engineering",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "AI-driven feedforward neural networks for thermal performance prediction of ternary hybrid nanofluid flow in co-axial cylindrical systems",
-      "authors": "K Batool, S Shakir, S Zainab, W Jamshed, MR Eid, et al.",
-      "journal": "Next Nanotechnology",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
-    },
-    {
-      "year": 2026,
-      "title": "Blood flow over a vertical cylinder using the tetra-hybrid nanofluid Williamson model with MHD and radiation effects",
-      "authors": "K Sudarmozhi, VS Devi, K Saravanan, SC Angela, et al.",
-      "journal": "Journal of Thermal Analysis and Calorimetry",
-      "detail": "",
-      "topic": "Computational fluid dynamics",
-      "category": "other"
+      "category": "geometry",
+      "bibtype": "article",
+      "doi": "10.12941/jksiam.2013.17.067",
+      "url": "https://doi.org/10.12941/jksiam.2013.17.067"
     }
   ],
   "research_url": "https://kentech.ac.kr/submenu.do?menuurl=JPQbgLY0JlNRZPvKXFeixQ%3D%3D&siteName=hjkim",
@@ -696,14 +569,14 @@
     "A CV or personal website, if useful"
   ],
   "design_references": [
-    "https://bair.berkeley.edu/about.html",
-    "https://langerlab.mit.edu/",
-    "https://asl.ethz.ch/",
-    "https://mlg.eng.cam.ac.uk/",
-    "https://is.mpg.de/ps"
+    "https://cse.mit.edu/research/",
+    "https://cdfg.mit.edu/",
+    "https://www.maths.ox.ac.uk/groups/numerical-analysis/members",
+    "https://math.mit.edu/icg/",
+    "https://scail.stanford.edu/"
   ],
-  "site_version": "1.4.1",
-  "updated_on": "2026-10-09",
+  "site_version": "2.0.0",
+  "updated_on": "2026-12-31",
   "brand_full_name": "Deep-learning Engineering and Explanatory Principles in Mathematics",
   "site_description": "Mathematical foundations and a research hub for AI, hydrogen, batteries, power grids, and nuclear research at KENTECH, led by Hyunju Kim.",
   "application_areas": [
@@ -727,18 +600,6 @@
       ],
       "scope": "Deep neural networks; gradient and signal propagation; model compression.",
       "detail": "We study the mathematical structure of neural networks and the choices that affect their training and efficiency. Topics include initialization, the propagation of information through deep networks, and the transfer of knowledge between models.",
-      "figure": {
-        "src": "./research-initialization.webp",
-        "width": 1200,
-        "height": 503,
-        "original": "./research-initialization.png",
-        "title": "Initialization and learning",
-        "alt": "Two loss-versus-iteration plots comparing initialization settings for PINNs solving the Burgers equation.",
-        "caption": "PINN training loss for the Burgers equation under different initialization settings.",
-        "source": "Lab research introduction, 2025",
-        "ppt_media": "ppt/media/image61.png",
-        "reading_note": "The plots compare PINN training-loss trajectories for a Burgers-equation example under different initialization settings."
-      },
       "concept": {
         "src": "./research-concept-ai.svg",
         "alt": "A schematic neural network showing signals passing through weighted layers, with initialization as a mathematical choice.",
@@ -760,18 +621,6 @@
       ],
       "scope": "Differential equations; inverse problems; learning with physical constraints and observations.",
       "detail": "We combine learning methods with equations, boundary conditions, and numerical discretization. Topics include physics-informed neural networks, neural methods coupled with isogeometric collocation, and inference from observed data.",
-      "figure": {
-        "src": "./research-helmholtz.webp",
-        "width": 1200,
-        "height": 1192,
-        "original": "./research-helmholtz.png",
-        "title": "Neural networks and numerical approximation",
-        "alt": "Approximate Helmholtz solution plotted on a curved geometry with x and y coordinates.",
-        "caption": "Helmholtz approximation using isogeometric collocation combined with a neural network.",
-        "source": "Lab research introduction, 2025",
-        "ppt_media": "ppt/media/image14.png",
-        "reading_note": "The surface shows a Helmholtz approximation on curved geometry, combining isogeometric collocation with a neural network."
-      },
       "concept": {
         "src": "./research-concept-pinn.svg",
         "alt": "Coordinates enter a neural approximation that is constrained by PDE residuals and boundary conditions.",
@@ -793,18 +642,6 @@
       ],
       "scope": "Partial differential equations; fluid flow and heat transfer; geometric singularities; fractional dynamical systems and optimization.",
       "detail": "Our numerical work studies how to represent, analyze, and approximate mathematical models. Geometry, physical constraints, and the behavior of the solution guide the construction of computational methods.",
-      "figure": {
-        "src": "./research-phase-field.webp",
-        "width": 1200,
-        "height": 1137,
-        "original": "./research-phase-field.png",
-        "title": "Phase-field modeling",
-        "alt": "Phase-field pattern on a circular domain, shown with coordinate axes and a color scale.",
-        "caption": "Phase-field modeling on a circular domain.",
-        "source": "Lab research introduction, 2025",
-        "ppt_media": "ppt/media/image68.png",
-        "reading_note": "The spatial pattern is a phase-field example on a circular domain. The source does not specify a time or fractional order."
-      },
       "home_title": "Simulation & modeling",
       "concept": {
         "src": "./research-concept-modeling.svg",

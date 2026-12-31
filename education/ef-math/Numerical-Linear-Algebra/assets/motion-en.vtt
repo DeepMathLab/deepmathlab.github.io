@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Estimate the two powers while keeping just three significant digits.
+
+00:00:08.000 --> 00:00:16.000
+A small pivot forces a large subtraction in the lower row.
+
+00:00:16.000 --> 00:00:24.000
+After the row swap, power is one point zero one kilowatts. The panel shows its error.
+
+00:00:24.000 --> 00:00:32.000
+The small difference disappears when two large numbers round identically.
+
+00:00:32.000 --> 00:00:40.000
+Without swapping rows we miss about one kilowatt of power.
+
+00:00:40.000 --> 00:00:48.000
+Which error falls when we keep six significant digits instead?

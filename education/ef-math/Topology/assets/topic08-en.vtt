@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+First join the ends of a three meter strip without twisting.
+
+00:00:08.000 --> 00:00:16.000
+Two half turns join each long edge back to itself.
+
+00:00:16.000 --> 00:00:24.000
+One half turn gives a six meter circuit along both edges.
+
+00:00:24.000 --> 00:00:32.000
+Three is also odd, so we still have one boundary component.
+
+00:00:32.000 --> 00:00:40.000
+Four half twists give two edges. Heating one at four watts per meter takes twelve watts.
+
+00:00:40.000 --> 00:00:48.000
+With five meter edges, how much power would heat both boundaries?

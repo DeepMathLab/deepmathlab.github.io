@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+If every sampled cell passes, is the true pass rate one hundred percent?
+
+00:00:08.000 --> 00:00:16.000
+Read how much probability remains above the chosen lower bound.
+
+00:00:16.000 --> 00:00:24.000
+After four passes, the chance that the pass rate reaches eighty percent is about sixty seven percent.
+
+00:00:24.000 --> 00:00:32.000
+More passing cells from the same process increase this probability.
+
+00:00:32.000 --> 00:00:40.000
+Thirteen passes push the interval probability above ninety five percent.
+
+00:00:40.000 --> 00:00:48.000
+Raise the required pass rate. How much probability remains now?

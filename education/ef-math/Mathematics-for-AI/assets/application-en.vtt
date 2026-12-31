@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How far should we move on each step when improving a power prediction?
+
+00:00:08.000 --> 00:00:16.000
+Set the learning rate to zero point two five. Each update cuts the distance in half.
+
+00:00:16.000 --> 00:00:24.000
+At zero point five, one step reaches the target of four kilowatts.
+
+00:00:24.000 --> 00:00:32.000
+Take larger steps. The prediction crosses the target repeatedly as it moves closer.
+
+00:00:32.000 --> 00:00:40.000
+At a rate of one, the prediction switches sides without getting any closer.
+
+00:00:40.000 --> 00:00:48.000
+Set the rate back to zero point two five. Check the error after six steps.

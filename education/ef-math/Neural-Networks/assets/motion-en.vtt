@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Let’s feed the same scaled voltage deviation into two activation functions.
+
+00:00:08.000 --> 00:00:16.000
+When its input is negative, ReLU passes zero to the next layer.
+
+00:00:16.000 --> 00:00:24.000
+With zero deviation the sigmoid output is zero point five.
+
+00:00:24.000 --> 00:00:32.000
+After four millivolts the sigmoid response is already close to one.
+
+00:00:32.000 --> 00:00:40.000
+At eight millivolts, the score exceeds our review threshold of zero point nine five.
+
+00:00:40.000 --> 00:00:48.000
+What happens at the same voltage if we double the scale?

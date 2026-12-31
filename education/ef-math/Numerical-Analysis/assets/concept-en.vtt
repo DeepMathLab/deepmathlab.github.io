@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+What positive current gives two watts in a one-ohm resistor? Subtract the target power and look for a zero.
+
+00:00:08.000 --> 00:00:16.000
+One ampere gives too little power and two give too much. A continuous curve must cross zero in between.
+
+00:00:16.000 --> 00:00:24.000
+Test the midpoint, one and a half amperes. Power is too high, so keep the left half.
+
+00:00:24.000 --> 00:00:32.000
+The next midpoint is one and a quarter amperes. This gives too little power, so keep the right half.
+
+00:00:32.000 --> 00:00:40.000
+The third midpoint still gives a negative difference. Move the left endpoint up. One eighth of the width remains.
+
+00:00:40.000 --> 00:00:48.000
+The fourth midpoint gives a positive difference. Move the right endpoint down to halve the width again.
+
+00:00:48.000 --> 00:00:56.000
+Take the center of the remaining interval as the estimate. Its error is at most half the width of that interval.

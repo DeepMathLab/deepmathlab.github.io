@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Can a model read a thermal picture as a sequence of patches?
+
+00:00:08.000 --> 00:00:16.000
+Square the number of patches in one row to count them all.
+
+00:00:16.000 --> 00:00:24.000
+In a sixty four by sixty four image, four by four patches give two hundred fifty six tokens.
+
+00:00:24.000 --> 00:00:32.000
+A larger image rapidly increases the number of pair comparisons.
+
+00:00:32.000 --> 00:00:40.000
+On a sixty four by sixty four image, eight by eight patches greatly reduce comparisons.
+
+00:00:40.000 --> 00:00:48.000
+What might happen to a tiny defect inside a very large patch?

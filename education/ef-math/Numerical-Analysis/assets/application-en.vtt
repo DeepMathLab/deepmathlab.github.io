@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+A converter part at sixty degrees Celsius cools in air at twenty. How warm is it after ten minutes?
+
+00:00:08.000 --> 00:00:16.000
+Cooling starts at one tenth of the temperature gap per minute. That is four degrees per minute.
+
+00:00:16.000 --> 00:00:24.000
+Use the starting slope for two minutes. Subtract eight degrees to reach fifty-two.
+
+00:00:24.000 --> 00:00:32.000
+The temperature gap is now thirty-two degrees. Recompute the slope and see how cooling slows.
+
+00:00:32.000 --> 00:00:40.000
+Each step removes twenty percent of the remaining gap. Five steps predict about thirty-three degrees.
+
+00:00:40.000 --> 00:00:48.000
+The exact model gives about thirty-five degrees. Holding each steep slope too long makes our estimate low.
+
+00:00:48.000 --> 00:00:56.000
+Recompute the slope every minute. More frequent updates bring the estimate closer to the exact solution.

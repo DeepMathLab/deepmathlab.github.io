@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Compute the temperature rises along two separate heat removal paths.
+
+00:00:08.000 --> 00:00:16.000
+Use the residual left after the first step to choose another direction.
+
+00:00:16.000 --> 00:00:24.000
+At a ratio of three, two steepest descent steps leave a quarter of the initial residual.
+
+00:00:24.000 --> 00:00:32.000
+Moving along a conjugate direction preserves the condition already achieved.
+
+00:00:32.000 --> 00:00:40.000
+At ratio nine, two steepest descent steps leave sixty four percent. Conjugate gradients leave zero.
+
+00:00:40.000 --> 00:00:48.000
+Will two steps still suffice as the paths become more different?

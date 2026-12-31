@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+We schedule a task in two stages. Which hour gets the most work?
+
+00:00:08.000 --> 00:00:16.000
+A delay of one hour at each stage adds up to two hours altogether.
+
+00:00:16.000 --> 00:00:24.000
+There are two ways to delay once. Both colors contribute to the middle bar.
+
+00:00:24.000 --> 00:00:32.000
+Change the second weight to two. The three bars now measure one, three and two.
+
+00:00:32.000 --> 00:00:40.000
+The last hour gets two sixths of twelve kilowatt hours. That gives four kilowatt hours.
+
+00:00:40.000 --> 00:00:48.000
+Try another weight. Does the middle bar still account for half the total?

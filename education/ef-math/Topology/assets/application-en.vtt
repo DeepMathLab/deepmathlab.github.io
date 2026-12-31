@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Take one lap around a circle. Does the circle always enclose the origin?
+
+00:00:08.000 --> 00:00:16.000
+Look from the origin toward the moving point and track how far your gaze turns.
+
+00:00:16.000 --> 00:00:24.000
+Shift the center two centimeters. The origin stays inside, so we still get one turn.
+
+00:00:24.000 --> 00:00:32.000
+At three centimeters the origin lies outside, so the winding number drops to zero.
+
+00:00:32.000 --> 00:00:40.000
+Our ideal sensor reads zero even while the wire through the origin carries current.
+
+00:00:40.000 --> 00:00:48.000
+Which point must the circle cross for its winding number to change?

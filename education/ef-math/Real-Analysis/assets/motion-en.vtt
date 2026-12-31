@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How tightly must we control the current to keep the power error small enough?
+
+00:00:08.000 --> 00:00:16.000
+At three volts, multiply the current change by three to get the power change.
+
+00:00:16.000 --> 00:00:24.000
+A tolerance of one and a half watts requires current errors below half an ampere.
+
+00:00:24.000 --> 00:00:32.000
+At a tolerance of point six watts, two point two amperes is exactly on the boundary.
+
+00:00:32.000 --> 00:00:40.000
+Raise the tolerance to point nine watts. The same current now lies inside the band.
+
+00:00:40.000 --> 00:00:48.000
+Choose a smaller tolerance. What happens to the width of the vertical strip?

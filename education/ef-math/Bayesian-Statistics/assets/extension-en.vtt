@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Try starting a heat pump twice. How likely is at least one success?
+
+00:00:08.000 --> 00:00:16.000
+Start with the opposite event. The first start has an even chance of failing.
+
+00:00:16.000 --> 00:00:24.000
+Given that first failure, the next chance of failure rises to six elevenths.
+
+00:00:24.000 --> 00:00:32.000
+Change the earlier successes to four. Two future failures become less likely.
+
+00:00:32.000 --> 00:00:40.000
+Subtract the gray bar from the total. The remaining probability exceeds eighty percent.
+
+00:00:40.000 --> 00:00:48.000
+Add another earlier success. Which of the three bars is tallest now?

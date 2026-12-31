@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Move a patch of hot water around a loop for one second.
+
+00:00:08.000 --> 00:00:16.000
+Moving a full cell each step preserves the temperature profile.
+
+00:00:16.000 --> 00:00:24.000
+Two half cell steps leave a peak of forty degrees Celsius.
+
+00:00:24.000 --> 00:00:32.000
+Finer cells recover more of the peak over the same second.
+
+00:00:32.000 --> 00:00:40.000
+Weight each temperature rise by cell length and heat capacity per meter. The sum stays forty kilojoules.
+
+00:00:40.000 --> 00:00:48.000
+Can a lower peak alone tell us that heat escaped?

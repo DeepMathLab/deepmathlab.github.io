@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In LeNet we can pool four neighboring responses into one cell.
+
+00:00:08.000 --> 00:00:16.000
+Even with two hot cells, all four count toward the average.
+
+00:00:16.000 --> 00:00:24.000
+One rise of eight kelvins gives a mean rise of two kelvins.
+
+00:00:24.000 --> 00:00:32.000
+With two hot cells the mean rise reaches four kelvins.
+
+00:00:32.000 --> 00:00:40.000
+With three hot cells, the six kelvin mean exceeds our five kelvin inspection threshold.
+
+00:00:40.000 --> 00:00:48.000
+With uniform heating, do we still have the same peak as before?

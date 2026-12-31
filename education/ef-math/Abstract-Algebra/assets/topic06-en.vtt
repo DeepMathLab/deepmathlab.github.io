@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Start at slot zero and use equal steps around twelve slots.
+
+00:00:08.000 --> 00:00:16.000
+Steps of two visit only even slots before we return.
+
+00:00:16.000 --> 00:00:24.000
+Steps of four return after three moves, giving order three.
+
+00:00:24.000 --> 00:00:32.000
+Six slots make half a turn, so two moves restore the start.
+
+00:00:32.000 --> 00:00:40.000
+Steps of five test all twelve cells. At two joules each, that takes twenty four joules.
+
+00:00:40.000 --> 00:00:48.000
+What is the order of a rotation that moves no slots?

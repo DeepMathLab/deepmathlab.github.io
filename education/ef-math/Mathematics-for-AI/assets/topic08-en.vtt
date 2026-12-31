@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Does a good fit during practice guarantee accurate forecasts on a new day?
+
+00:00:08.000 --> 00:00:16.000
+Use different months for training and for checking new predictions.
+
+00:00:16.000 --> 00:00:24.000
+After two rounds validation error is about three point seven kilowatts.
+
+00:00:24.000 --> 00:00:32.000
+Round three gives the lowest validation error on this curve.
+
+00:00:32.000 --> 00:00:40.000
+By round seven training error has fallen but validation error has grown.
+
+00:00:40.000 --> 00:00:48.000
+What mistake could we make by keeping only the final model?

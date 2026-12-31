@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Pull the mass to the right and release it on a frictionless horizontal rail.
+
+00:00:06.000 --> 00:00:12.000
+The one kilogram mass starts at rest, twenty centimeters to the right of equilibrium.
+
+00:00:12.000 --> 00:00:18.000
+The stiffness is four newtons per meter. At release, the spring pulls left with zero point eight newtons.
+
+00:00:18.000 --> 00:00:24.000
+Take the square root of stiffness divided by mass. We get two radians per second.
+
+00:00:24.000 --> 00:00:30.000
+The mass crosses the center mark when the cosine first reaches zero.
+
+00:00:30.000 --> 00:00:36.000
+Halfway through a cycle the mass stops briefly at the left end and reverses.
+
+00:00:36.000 --> 00:00:42.000
+At two radians per second, one full cycle takes pi seconds.
+
+00:00:42.000 --> 00:00:48.000
+Without damping or an external drive, the peaks keep the same height.

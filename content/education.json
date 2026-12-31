@@ -1,0 +1,375 @@
+{
+  "teaching": [
+    {
+      "title": "EF Math · Interactive mathematics for energy and AI",
+      "description": "An independent bilingual learning portal: 20 courses, 167 topics and 334 short lesson videos. Mathematical concepts connect to concrete engineering examples, interactive simulations, downloadable notes and exercises.",
+      "url": "education/ef-math/en.html",
+      "eyebrow": "FEATURED LEARNING PLATFORM",
+      "image": "education/ef-math/shared/bay.jpg",
+      "alt": "Illustrated coastal energy landscape with a bridge, solar panels and wind turbines",
+      "caption": "English and Korean · Self-paced",
+      "links": [
+        {
+          "label": "Explore in English",
+          "url": "education/ef-math/en.html"
+        },
+        {
+          "label": "한국어로 학습",
+          "url": "education/ef-math/index.html"
+        },
+        {
+          "label": "Simulation catalog",
+          "url": "education/ef-math/en.html#simulations"
+        }
+      ]
+    },
+    {
+      "title": "Foundations of engineering mathematics",
+      "description": "Develop calculus, vectors, matrices, differential equations and probability through applications to energy systems.",
+      "url": "education/ef-math/Calculus/en.html",
+      "eyebrow": "COURSE COLLECTION",
+      "image": "education/ef-math/Calculus/assets/cover.jpg",
+      "alt": "Illustrated calculus course artwork",
+      "caption": "Core mathematical tools for engineers",
+      "links": [
+        {
+          "label": "Calculus",
+          "url": "education/ef-math/Calculus/en.html"
+        },
+        {
+          "label": "Vector calculus",
+          "url": "education/ef-math/Vector-Calculus/en.html"
+        },
+        {
+          "label": "Linear algebra",
+          "url": "education/ef-math/Linear-Algebra/en.html"
+        },
+        {
+          "label": "Engineering mathematics",
+          "url": "education/ef-math/Engineering-Mathematics/en.html"
+        },
+        {
+          "label": "Probability and statistics",
+          "url": "education/ef-math/Probability-and-Statistics/en.html"
+        }
+      ]
+    },
+    {
+      "title": "Analysis, algebra and mathematical structures",
+      "description": "Explore abstract structures and rigorous reasoning: real and complex analysis, algebra, topology and number theory.",
+      "url": "education/ef-math/Real-Analysis/en.html",
+      "eyebrow": "COURSE COLLECTION",
+      "image": "education/ef-math/Abstract-Algebra/assets/cover.jpg",
+      "alt": "Illustrated abstract algebra lesson artwork",
+      "caption": "Mathematical language and reasoning",
+      "links": [
+        {
+          "label": "Real analysis",
+          "url": "education/ef-math/Real-Analysis/en.html"
+        },
+        {
+          "label": "Complex analysis",
+          "url": "education/ef-math/Complex-Analysis/en.html"
+        },
+        {
+          "label": "Abstract algebra",
+          "url": "education/ef-math/Abstract-Algebra/en.html"
+        },
+        {
+          "label": "Topology",
+          "url": "education/ef-math/Topology/en.html"
+        },
+        {
+          "label": "Number theory",
+          "url": "education/ef-math/Number-Theory/en.html"
+        }
+      ]
+    },
+    {
+      "title": "Computational mathematics and geometry",
+      "description": "Connect algorithms and mathematical models through discretization, linear systems, geometry, tensors and numerical differential equations.",
+      "url": "education/ef-math/Numerical-Analysis/en.html",
+      "eyebrow": "COURSE COLLECTION",
+      "image": "education/ef-math/Numerical-Analysis/assets/cover.jpg",
+      "alt": "Illustrated numerical-analysis course artwork",
+      "caption": "From models to algorithms",
+      "links": [
+        {
+          "label": "Numerical analysis",
+          "url": "education/ef-math/Numerical-Analysis/en.html"
+        },
+        {
+          "label": "Numerical methods for ODEs",
+          "url": "education/ef-math/ODE-Studio/docs/en.html"
+        },
+        {
+          "label": "Numerical linear algebra",
+          "url": "education/ef-math/Numerical-Linear-Algebra/en.html"
+        },
+        {
+          "label": "Computational geometry",
+          "url": "education/ef-math/Computational-Geometry/en.html"
+        },
+        {
+          "label": "Tensor analysis",
+          "url": "education/ef-math/Tensor-Analysis/en.html"
+        }
+      ]
+    },
+    {
+      "title": "Mechanics and computational fluid dynamics",
+      "description": "Study how forces, motion and flow are represented by mathematical models and test them in simulation exercises.",
+      "url": "education/ef-math/Computational-Fluid-Dynamics/en.html",
+      "eyebrow": "COURSE COLLECTION",
+      "image": "education/ef-math/Computational-Fluid-Dynamics/assets/cover.jpg",
+      "alt": "Illustrated computational-fluid-dynamics course artwork",
+      "caption": "Physics, models and simulation",
+      "links": [
+        {
+          "label": "Dynamics and kinetics",
+          "url": "education/ef-math/Dynamics-and-Kinetics/en.html"
+        },
+        {
+          "label": "Computational fluid dynamics",
+          "url": "education/ef-math/Computational-Fluid-Dynamics/en.html"
+        }
+      ]
+    },
+    {
+      "title": "Mathematics for machine learning",
+      "description": "Understand optimization, neural computation and probabilistic inference through examples and small, inspectable browser experiments.",
+      "url": "education/ef-math/Mathematics-for-AI/en.html",
+      "eyebrow": "COURSE COLLECTION",
+      "image": "education/ef-math/Mathematics-for-AI/assets/cover.jpg",
+      "alt": "Illustrated mathematics-for-AI course artwork",
+      "caption": "Theory and hands-on learning",
+      "links": [
+        {
+          "label": "Mathematics for AI",
+          "url": "education/ef-math/Mathematics-for-AI/en.html"
+        },
+        {
+          "label": "Neural networks",
+          "url": "education/ef-math/Neural-Networks/en.html"
+        },
+        {
+          "label": "Bayesian statistics",
+          "url": "education/ef-math/Bayesian-Statistics/en.html"
+        }
+      ]
+    },
+    {
+      "title": "Scientific computing playground",
+      "description": "Explore 258 starting examples and compare numerical models or training behavior in the browser. These are illustrative classroom models, not claims of research performance.",
+      "url": "education/ef-math/en.html#simulations",
+      "eyebrow": "INTERACTIVE LABS",
+      "image": "education/ef-math/Neural-Networks/assets/cover.jpg",
+      "alt": "Illustrated neural networks course artwork",
+      "caption": "Experiment and compare",
+      "links": [
+        {
+          "label": "Neural training lab",
+          "url": "education/ef-math/Neural-Networks/playground.html?lang=en&example=1"
+        },
+        {
+          "label": "Transformer explainer",
+          "url": "education/ef-math/Neural-Networks/transformer.html?lang=en"
+        },
+        {
+          "label": "Solar energy simulator",
+          "url": "education/ef-math/simulator.html?course=1&lang=en"
+        },
+        {
+          "label": "Battery cooling experiment",
+          "url": "education/ef-math/ODE-Studio/docs/en.html?model=cooling#compare"
+        }
+      ]
+    },
+    {
+      "title": "Calculus · English mathematical terminology",
+      "description": "Story-based introductory videos that help learners become familiar with English terminology used in calculus.",
+      "url": "https://www.youtube.com/playlist?list=PLDHndKotwaT8",
+      "eyebrow": "VIDEO SERIES · 16 VIDEOS",
+      "image": "education/ef-math/Calculus/assets/cover.jpg",
+      "alt": "Calculus course illustration",
+      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "links": [
+        {
+          "label": "Watch playlist",
+          "url": "https://www.youtube.com/playlist?list=PLDHndKotwaT8"
+        }
+      ]
+    },
+    {
+      "title": "Engineering Mathematics I · English terminology",
+      "description": "Story-based short videos to build familiarity with English mathematical vocabulary used in engineering courses.",
+      "url": "https://www.youtube.com/playlist?list=PLGaMqB9JV-1E",
+      "eyebrow": "VIDEO SERIES · 16 VIDEOS",
+      "image": "education/ef-math/Engineering-Mathematics/assets/cover.jpg",
+      "alt": "Engineering mathematics course illustration",
+      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "links": [
+        {
+          "label": "Watch playlist",
+          "url": "https://www.youtube.com/playlist?list=PLGaMqB9JV-1E"
+        }
+      ]
+    },
+    {
+      "title": "Physics-Informed Machine Learning for Energy Engineering",
+      "description": "Lectures connecting physical models and data-driven learning in energy engineering, including thermal balance and learning methods.",
+      "url": "https://www.youtube.com/playlist?list=PLfISaCgKTXFg",
+      "eyebrow": "VIDEO SERIES · 20 VIDEOS",
+      "image": "education/ef-math/Mathematics-for-AI/assets/cover.jpg",
+      "alt": "Mathematics for AI course illustration",
+      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "links": [
+        {
+          "label": "Watch playlist",
+          "url": "https://www.youtube.com/playlist?list=PLfISaCgKTXFg"
+        }
+      ]
+    },
+    {
+      "title": "Engineering Mathematics · Series solutions",
+      "description": "Lecture on series-solution approaches in engineering mathematics.",
+      "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAp3wZ9bOqZWkbvWH94uA48U",
+      "eyebrow": "VIDEO SERIES · 1 VIDEO",
+      "image": "education/ef-math/Engineering-Mathematics/assets/cover.jpg",
+      "alt": "Engineering mathematics course illustration",
+      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "links": [
+        {
+          "label": "Watch playlist",
+          "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAp3wZ9bOqZWkbvWH94uA48U"
+        }
+      ]
+    },
+    {
+      "title": "Statistical Learning",
+      "description": "An introductory lecture in statistical learning.",
+      "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAo6LzfnJjHcxqC8bLVB0SeP",
+      "eyebrow": "VIDEO SERIES · 1 VIDEO",
+      "image": "education/ef-math/Probability-and-Statistics/assets/cover.jpg",
+      "alt": "Probability and statistics course illustration",
+      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "links": [
+        {
+          "label": "Watch playlist",
+          "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAo6LzfnJjHcxqC8bLVB0SeP"
+        }
+      ]
+    },
+    {
+      "title": "Singular Value Decomposition",
+      "description": "Lectures on singular value decomposition, a foundational tool in numerical linear algebra and data analysis.",
+      "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAowaBtBWsuXWqCO-Fmlqu45",
+      "eyebrow": "VIDEO SERIES · 4 VIDEOS",
+      "image": "education/ef-math/Numerical-Linear-Algebra/assets/cover.jpg",
+      "alt": "Numerical linear algebra course illustration",
+      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "links": [
+        {
+          "label": "Watch playlist",
+          "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAowaBtBWsuXWqCO-Fmlqu45"
+        }
+      ]
+    },
+    {
+      "title": "Ordinary Differential Equations · Oscillation and resonance",
+      "description": "Lectures on oscillatory behavior and resonance in systems described by ordinary differential equations.",
+      "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggArJbWlnaNy6wj-amItmfJCm",
+      "eyebrow": "VIDEO SERIES · 20 VIDEOS",
+      "image": "education/ef-math/ODE-Studio/docs/assets/coast.jpg",
+      "alt": "Illustration accompanying the ODE Studio course",
+      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "links": [
+        {
+          "label": "Watch playlist",
+          "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggArJbWlnaNy6wj-amItmfJCm"
+        }
+      ]
+    },
+    {
+      "title": "Linear Algebra",
+      "description": "Lectures on foundational linear algebra concepts.",
+      "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAppdDoLAnkTvmEU-iiZb1qu",
+      "eyebrow": "VIDEO SERIES · 19 VIDEOS",
+      "image": "education/ef-math/Linear-Algebra/assets/cover.jpg",
+      "alt": "Linear algebra course illustration",
+      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "links": [
+        {
+          "label": "Watch playlist",
+          "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggAppdDoLAnkTvmEU-iiZb1qu"
+        }
+      ]
+    },
+    {
+      "title": "Vector Calculus",
+      "description": "Lectures on vector calculus and the mathematics of fields.",
+      "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggArqDby5k53VY6qOsXXeQltM",
+      "eyebrow": "VIDEO SERIES · 14 VIDEOS",
+      "image": "education/ef-math/Vector-Calculus/assets/cover.jpg",
+      "alt": "Vector calculus course illustration",
+      "caption": "Math Boy · Hyunju Kim · YouTube",
+      "links": [
+        {
+          "label": "Watch playlist",
+          "url": "https://www.youtube.com/playlist?list=PLRrWFdEpggArqDby5k53VY6qOsXXeQltM"
+        }
+      ]
+    }
+  ],
+  "student_projects": [
+    {
+      "title": "From undergraduate research to a published mathematical method",
+      "description": "Hwanseo Lee earned a best-poster distinction at the 2026 KSIAM spring meeting for research on Caputo fractional gradient descent. The project developed into a peer-reviewed article in Applied Mathematics and Computation.",
+      "url": "https://doi.org/10.1016/j.amc.2026.130465",
+      "eyebrow": "STUDENT RESEARCH · 2026",
+      "image": "hwanseo-lee.webp",
+      "alt": "Hwanseo Lee",
+      "caption": "Public achievement",
+      "links": [
+        {
+          "label": "Conference award coverage",
+          "url": "https://www.etnews.com/20260519000044"
+        },
+        {
+          "label": "Published article",
+          "url": "https://doi.org/10.1016/j.amc.2026.130465"
+        }
+      ]
+    },
+    {
+      "title": "Independent Research (IR)",
+      "description": "Students shape a research question, formulate a mathematical model, implement a numerical method and communicate their findings with faculty mentoring.",
+      "url": "https://ugr.kentech.ac.kr/",
+      "eyebrow": "UNDERGRADUATE RESEARCH",
+      "image": "education/ef-math/Numerical-Analysis/assets/cover.jpg",
+      "alt": "Illustrative applied mathematics artwork",
+      "caption": "Student-led inquiry · KENTECH",
+      "links": [
+        {
+          "label": "KENTECH undergraduate research portal",
+          "url": "https://ugr.kentech.ac.kr/"
+        }
+      ]
+    },
+    {
+      "title": "Capstone Design",
+      "description": "Apply mathematical modeling and scientific computing to an engineering question through a project cycle of design, computation, evaluation and communication.",
+      "url": "https://ugr.kentech.ac.kr/",
+      "eyebrow": "PROJECT-BASED LEARNING",
+      "image": "education/ef-math/Computational-Geometry/assets/cover.jpg",
+      "alt": "Illustrative geometry and engineering artwork",
+      "caption": "Applied research training · KENTECH",
+      "links": [
+        {
+          "label": "KENTECH Capstone and IR portal",
+          "url": "https://ugr.kentech.ac.kr/"
+        }
+      ]
+    }
+  ]
+}

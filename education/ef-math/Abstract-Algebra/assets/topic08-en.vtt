@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Compute the powers of two loads sharing the same voltage.
+
+00:00:08.000 --> 00:00:16.000
+Factor out the common voltage and add the two currents first.
+
+00:00:16.000 --> 00:00:24.000
+At setting one, three volts times four amperes gives twelve watts.
+
+00:00:24.000 --> 00:00:32.000
+One current rises as the other falls. Total current stays at four amperes.
+
+00:00:32.000 --> 00:00:40.000
+At setting two, the higher voltage brings power to sixteen watts.
+
+00:00:40.000 --> 00:00:48.000
+If we double the slope, will the quadratic terms still cancel?

@@ -1,0 +1,87 @@
+{
+  "active_research": [
+    {
+      "title": "Scientific AI",
+      "subtitle": "Learning from physical structure",
+      "description": "How can mathematical models and scientific data work together? We investigate scientific machine learning informed by governing principles, numerical structure and the need for reliable predictions in complex systems.",
+      "eyebrow": "RESEARCH IN PROGRESS",
+      "image": "assets/research-concepts/scientific-ai.svg",
+      "alt": "Stylized physical field connected to an abstract learning network.",
+      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+    },
+    {
+      "title": "Computational Mathematics",
+      "subtitle": "Structure, geometry and numerical accuracy",
+      "description": "We develop and study mathematical representations and numerical approaches for challenging scientific problems. Geometry, nonlocal dynamics and computational reliability form a common language across our research.",
+      "eyebrow": "RESEARCH IN PROGRESS",
+      "image": "assets/research-concepts/computational-mathematics.svg",
+      "alt": "Illustrated parametric surface and an abstract control lattice.",
+      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+    },
+    {
+      "title": "Energy Storage",
+      "subtitle": "Understanding coupled battery dynamics",
+      "description": "Our research explores mathematical descriptions of energy storage systems, connecting transport, thermal processes and dynamic behaviour to the wider challenge of dependable modelling and computation.",
+      "eyebrow": "RESEARCH IN PROGRESS",
+      "image": "assets/research-concepts/energy-storage.svg",
+      "alt": "Abstract layered energy-storage architecture and symbolic heat paths.",
+      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+    },
+    {
+      "title": "Hydrogen & Fuel Cells",
+      "subtitle": "Understanding electrochemical systems",
+      "description": "We study mathematical and computational approaches to hydrogen-related energy systems, with a focus on electrochemical phenomena, reactive transport and interactions between physical processes.",
+      "eyebrow": "RESEARCH IN PROGRESS",
+      "image": "assets/research-concepts/hydrogen-energy.svg",
+      "alt": "Symbolic layered electrochemical system with conceptual inflow and outflow.",
+      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+    },
+    {
+      "title": "Thermal & Nuclear Systems",
+      "subtitle": "Fluid flow and thermal transport",
+      "description": "We explore the modelling of thermal and fluid processes relevant to energy conversion and nuclear-energy applications, motivated by the need for accurate and reliable computational predictions.",
+      "eyebrow": "RESEARCH IN PROGRESS",
+      "image": "assets/research-concepts/thermal-systems.svg",
+      "alt": "Non-engineering conceptual thermal cross-section with symbolic flow paths.",
+      "caption": "Original conceptual illustration · schematic only; no computed or measured data.",
+      "links": [
+        {
+          "label": "Explore the textbook heat-diffusion model",
+          "url": "assets/research-concepts/demo.html"
+        }
+      ]
+    },
+    {
+      "title": "Power Semiconductors",
+      "subtitle": "Device physics through mathematical models",
+      "description": "We investigate modelling questions at the interface of computational mathematics and semiconductor device physics, with an emphasis on transport, field interactions and dependable simulation.",
+      "eyebrow": "RESEARCH IN PROGRESS",
+      "image": "assets/research-concepts/power-semiconductors.svg",
+      "alt": "Generic device layers and symbolic field lines, not a device design.",
+      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+    },
+    {
+      "title": "Energy Networks",
+      "subtitle": "Dynamics and reliability across systems",
+      "description": "We explore mathematical and data-informed models of interconnected energy systems, with particular interest in dynamics, prediction and questions of computational reliability.",
+      "eyebrow": "RESEARCH IN PROGRESS",
+      "image": "assets/research-concepts/energy-networks.svg",
+      "alt": "Invented network topology illustrating interconnected dynamics.",
+      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+    }
+  ],
+  "hero": {
+    "image": "assets/research-concepts/research-hero.svg",
+    "alt": "Original illustrative geometric mathematical field, with no computed or measured data.",
+    "caption": "Original conceptual illustration · schematic only."
+  },
+  "demo": {
+    "title": "Explore heat diffusion",
+    "description": "An accessible interactive textbook example of analytical heat diffusion. Change time and diffusion coefficient and compare temperature profiles.",
+    "eyebrow": "INTERACTIVE LEARNING",
+    "image": "assets/research-concepts/thermal-systems.svg",
+    "alt": "Conceptual thermal system schematic, not experimental results.",
+    "caption": "Educational demonstration only; not laboratory research output.",
+    "url": "assets/research-concepts/demo.html"
+  }
+}

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Start with only the constant term at half the reference frequency.
+
+00:00:08.000 --> 00:00:16.000
+Multiply the polynomial by the original denominator. The middle terms cancel.
+
+00:00:16.000 --> 00:00:24.000
+The linear relative error is one quarter, or twenty five percent.
+
+00:00:24.000 --> 00:00:32.000
+Keeping the quadratic term cuts the relative error in half again.
+
+00:00:32.000 --> 00:00:40.000
+The cubic error is six point two five percent, below our ten percent target.
+
+00:00:40.000 --> 00:00:48.000
+At the reference frequency, will increasing the degree still help?

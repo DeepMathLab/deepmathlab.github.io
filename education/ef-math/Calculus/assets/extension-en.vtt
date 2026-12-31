@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Solar power peaks after two hours. How much energy do we collect in four hours?
+
+00:00:08.000 --> 00:00:16.000
+Use the power halfway through the first hour. The rectangle's area estimates that hour's energy.
+
+00:00:16.000 --> 00:00:24.000
+Repeat this for the next three hours. The four areas add up to eleven kilowatt-hours.
+
+00:00:24.000 --> 00:00:32.000
+Keep halving the width. The tops of the rectangles follow the curve more closely.
+
+00:00:32.000 --> 00:00:40.000
+The limit of these sums is the integral. Shade the area up to two hours first.
+
+00:00:40.000 --> 00:00:48.000
+The next two hours add the same area. The total is about ten point six seven kilowatt-hours.
+
+00:00:48.000 --> 00:00:56.000
+The derivative of energy is power. At four hours power reaches zero. The shaded energy remains.

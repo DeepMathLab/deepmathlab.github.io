@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+DenseNet keeps earlier features available for later layers to use.
+
+00:00:08.000 --> 00:00:16.000
+Adding two channels per layer leaves twelve channels after two layers.
+
+00:00:16.000 --> 00:00:24.000
+Adding four per layer gives us twenty channels after three layers.
+
+00:00:24.000 --> 00:00:32.000
+At a hundred and twenty eight bytes each, twenty four channels fill our three thousand and seventy two byte buffer.
+
+00:00:32.000 --> 00:00:40.000
+At five layers the camera needs five hundred and twelve more bytes.
+
+00:00:40.000 --> 00:00:48.000
+If we add just two per layer, will the output fit now?

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+See how closely powers of the input fraction approach the target.
+
+00:00:08.000 --> 00:00:16.000
+Moving the endpoint closer to one can leave a larger error.
+
+00:00:16.000 --> 00:00:24.000
+Squaring point eight gives a maximum error of point six four.
+
+00:00:24.000 --> 00:00:32.000
+Taking the fifth power reduces the worst error over the interval.
+
+00:00:32.000 --> 00:00:40.000
+Multiply the error by ten kilowatts. At power ten, we miss by about one point zero seven kilowatts.
+
+00:00:40.000 --> 00:00:48.000
+With the endpoint at one, what happens just to its left?

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Let’s explore overlapping windows from AlexNet on a single row.
+
+00:00:08.000 --> 00:00:16.000
+Slide a three cell window by two and one cell overlaps.
+
+00:00:16.000 --> 00:00:24.000
+With three in the middle, the outputs are three and four.
+
+00:00:24.000 --> 00:00:32.000
+Raise the middle to four and both windows share the same maximum.
+
+00:00:32.000 --> 00:00:40.000
+Mark windows scoring five or more. One peak of six triggers two marks.
+
+00:00:40.000 --> 00:00:48.000
+If the right peak reaches six too, can these outputs tell us?

@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+One side of a solar yard runs along a wall. We have twenty meters of fence for the other three sides.
+
+00:00:08.000 --> 00:00:16.000
+At four meters deep, the yard is twelve meters wide. Multiply them to get forty-eight square meters.
+
+00:00:16.000 --> 00:00:24.000
+At six meters deep, the width falls to eight. The area is unchanged. Can we do better?
+
+00:00:24.000 --> 00:00:32.000
+Zero depth gives zero area. At ten meters deep, the width vanishes and the area is zero again.
+
+00:00:32.000 --> 00:00:40.000
+The slope is positive at four meters and negative at six. Somewhere between them the tangent is level.
+
+00:00:40.000 --> 00:00:48.000
+Set the slope to zero to find a depth of five meters. Area increases before this point and decreases after it.
+
+00:00:48.000 --> 00:00:56.000
+Two five-meter sides and one ten-meter side use all the fence. The yard covers fifty square meters.

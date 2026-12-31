@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deep-Math Lab at KENTECH · 에너지 실험 기록과 수업 평가</title>
+<style>
+*{box-sizing:border-box}
+:root{font:11pt/1.4 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Arial,sans-serif;color:#112948;background:#edf2f7;--ink:#164d9e;--rule:#a7b8ca}
+:lang(ko){word-break:keep-all}
+body,h1,h2,p{margin:0}
+body{overflow-wrap:anywhere}
+main,nav{max-width:210mm;margin:auto}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px}
+nav p{font-size:10pt;flex-basis:100%}
+button{border:1px solid #164d9e;border-radius:7px;color:var(--ink);background:white;padding:9px 13px;cursor:pointer;font:inherit}
+button[aria-pressed=true],#print{color:white;background:var(--ink)}
+#print{margin-left:auto}
+main{padding:13mm;background:white}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:5mm;border-top:1.25mm solid var(--ink);padding-top:3mm}
+header strong{font-size:11pt;color:var(--ink);white-space:nowrap}
+h1{font-size:19pt;letter-spacing:-.03em}
+header+p{margin:1mm 0 2mm;color:#394e66}
+.row{display:flex;align-items:baseline;gap:3mm}
+.row label{display:flex;align-items:baseline;flex:1;gap:2mm}
+.row label:last-child{flex:1.5}
+input[type=text]{font:inherit;padding:1mm 0;min-width:0;width:0;flex:1;border:0;border-bottom:.28mm solid var(--rule);color:inherit;background:none}
+h2{display:flex;align-items:baseline;gap:2.6mm;color:var(--ink);font-size:11pt;margin:4.5mm 0 1mm}
+h2 b{font-size:10pt;letter-spacing:.06em}
+.answer{font:inherit;display:block;min-height:10mm;padding:1.3mm 0;border-bottom:.28mm solid var(--rule);color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:2mm;text-align:center;font-size:10.4pt}
+th,td{border:.28mm solid var(--rule);padding:1.25mm}
+thead{background:#eef3fa}
+tbody th{text-align:left;font-weight:500}
+tbody th:first-child{padding-left:2.2mm}
+thead th:first-child{width:21%}
+td[contenteditable]{height:10mm}
+td label{display:grid;place-items:center;min-height:5mm;cursor:pointer}
+input[type=radio]{appearance:none;width:3.6mm;height:3.6mm;margin:0;border:.3mm solid #47607d;border-radius:50%;cursor:pointer;background:white}
+input:checked{border:1.35mm solid #112948}
+.ratings th:first-child{width:44%}
+.ratings td{padding:.5mm}
+.ratings thead{font-size:9.6pt}
+.prompt{margin-top:2mm}
+.time label:first-child{flex:0 0 44mm}
+.time label:last-child{flex:1}
+@media screen and (max-width:680px){
+ main{padding:12px}header{display:block}h1{font-size:17pt}
+ .row{display:block}.row label{margin:1mm 0}
+ .row label:only-child{display:block}.row label:only-child input{display:block;width:100%}
+ table,.ratings thead{font-size:9pt}th,td{padding:3px}
+ .ratings th:first-child{width:38%}td label{min-height:32px}
+}
+@page{size:A4;margin:13mm}
+@media print{
+ :root{background:white;print-color-adjust:exact}
+ main{padding:0}
+ nav{display:none}
+ :focus-visible{outline:none}
+}
+</style>
+<nav>
+ <button lang="ko" id="ko">한국어</button><button lang="en" id="en">English</button>
+ <button id="print" data-en="Print / Save PDF">인쇄 / PDF 저장</button>
+ <p data-en="Type in the blanks or print a blank copy. Keep answers short to fit one page. Nothing is sent or saved automatically.">빈칸에 짧게 입력하거나 빈 평가지를 인쇄하세요. 입력한 내용은 자동 저장되거나 전송되지 않습니다.</p>
+</nav>
+<main>
+ <header><strong>Deep-Math Lab at KENTECH</strong><h1 data-en="Energy lab and lesson feedback">에너지 실험 기록과 수업 평가</h1></header>
+ <p data-en="Use one sheet per topic. Leave out personal details.">한 장에 한 주제를 기록하세요. 이름 등 개인 정보는 적지 마세요.</p>
+ <div class="row">
+  <label><span data-en="Course">과목</span><input type="text" autocomplete="off"></label>
+  <label><span data-en="Topic">주제</span><input type="text" autocomplete="off"></label>
+ </div>
+ <h2><b>01</b><span data-en="Make a prediction">실험 전 예측하기</span></h2>
+ <p id="prediction" data-en="What will you change? Predict what will happen and explain why.">무엇을 바꿀 건가요? 결과가 어떻게 달라질지 그 이유와 함께 예상해 보세요.</p>
+ <div class="answer" role="textbox" aria-labelledby="prediction" contenteditable="plaintext-only"></div>
+ <h2><b>02</b><span data-en="Test your prediction">예측 확인하기</span></h2>
+ <div class="row"><label><span data-en="Held constant (e.g. a 2% fault rate)">같게 유지한 조건 (예를 들어 고장률 2%)</span><input type="text" autocomplete="off"></label></div>
+ <table>
+  <thead><tr><th data-en="Trial">실험</th><th data-en="Input, value and unit">조절한 항목과 값 · 단위</th><th data-en="Output, value and unit">관찰한 항목과 값 · 단위</th></tr></thead>
+  <tbody>
+   <tr><th scope="row" data-en="Before">바꾸기 전</th><td contenteditable="plaintext-only"></td><td contenteditable="plaintext-only"></td></tr>
+   <tr><th scope="row" data-en="After">바꾼 뒤</th><td contenteditable="plaintext-only"></td><td contenteditable="plaintext-only"></td></tr>
+  </tbody>
+ </table>
+ <h2><b>03</b><span data-en="Use the evidence">수치로 판단하기</span></h2>
+ <p id="compare" data-en="How did the results compare with your prediction? Use a number from the table.">예측과 실제 결과를 비교해 보세요. 표의 수치를 근거로 쓰세요.</p>
+ <div class="answer" role="textbox" aria-labelledby="compare" contenteditable="plaintext-only"></div>
+ <p id="decision" class="prompt" data-en="What would you decide in the energy example? Which value supports your choice?">에너지공학 응용 문제에서 어떤 결정을 내릴 건가요? 어떤 값이 그 결정을 뒷받침하나요?</p>
+ <div class="answer" role="textbox" aria-labelledby="decision" contenteditable="plaintext-only"></div>
+ <h2><b>04</b><span data-en="Help improve the lesson">수업 평가하기</span></h2>
+ <p data-en="Mark one circle in each row.">각 문장에 가장 잘 맞는 항목을 하나씩 표시하세요.</p>
+ <table class="ratings">
+  <thead><tr><th data-en="My experience">내 경험</th><th data-en="No">아니다</th><th data-en="Partly">일부만</th><th data-en="Yes">그렇다</th><th data-en="Not used">미사용</th></tr></thead>
+  <tbody>
+   <tr><th scope="row" data-en="I could follow the main idea.">강의의 핵심 개념을 이해했다.</th></tr>
+   <tr><th scope="row" data-en="The video made each step clear.">영상에서 각 단계를 따라갈 수 있었다.</th></tr>
+   <tr><th scope="row" data-en="I could explain the change I saw.">실험에서 본 변화를 설명할 수 있다.</th></tr>
+   <tr><th scope="row" data-en="I could understand the narration.">음성 해설을 알아듣기 쉬웠다.</th></tr>
+  </tbody>
+ </table>
+ <p class="prompt" data-en="If narration sounded odd or cut out, note the time, language and what you heard.">해설이 어색하거나 끊겼다면 시각, 사용 언어와 들린 말을 기록하세요.</p>
+ <div class="row time">
+  <label><span data-en="Min / sec">분 / 초</span><input type="text" autocomplete="off"></label>
+  <label><span data-en="Language and words">언어와 들린 말</span><input type="text" autocomplete="off"></label>
+ </div>
+ <p id="explain" class="prompt" data-en="How would you explain this idea to a friend in one sentence?">친구에게 이 주제를 처음 설명한다면 어떤 한 문장으로 시작할까요?</p>
+ <div class="answer" role="textbox" aria-labelledby="explain" contenteditable="plaintext-only"></div>
+ <p id="suggest" class="prompt" data-en="Where did you first get stuck? What change would help?">처음 막힌 곳은 어디였나요? 무엇을 바꾸면 더 이해하기 쉬울까요?</p>
+ <div class="answer" role="textbox" aria-labelledby="suggest" contenteditable="plaintext-only"></div>
+</main>
+<script>
+const labels=document.querySelectorAll('[data-en]');
+for(const el of labels)el.dataset.ko=el.textContent;
+const ratings=document.querySelector('.ratings');
+for(const row of ratings.tBodies[0].rows){
+ for(const column of [...ratings.tHead.rows[0].cells].slice(1)){
+  const label=document.createElement('label');
+  const radio=document.createElement('input');
+  radio.type='radio';
+  radio.name='rating'+row.rowIndex;
+  label.append(radio);
+  row.insertCell().append(label);
+ }
+}
+function language(lang){
+ document.documentElement.lang=lang;
+ for(const el of labels)el.textContent=el.dataset[lang];
+ document.title='Deep-Math Lab at KENTECH · '+document.querySelector('h1').textContent;
+ for(const el of document.querySelectorAll('nav button[lang]'))el.setAttribute('aria-pressed',el.lang===lang);
+ for(const el of document.querySelectorAll('td')){
+  const table=el.closest('table');
+  const label=el.parentElement.cells[0].textContent+' · '+table.tHead.rows[0].cells[el.cellIndex].textContent;
+  (el.querySelector('input')||el).setAttribute('aria-label',label);
+ }
+}
+for(const el of document.querySelectorAll('nav button[lang]'))el.onclick=()=>language(el.lang);
+document.getElementById('print').onclick=()=>window.print();
+language(new URLSearchParams(location.search).get('lang')==='en'?'en':'ko');
+</script>
+</html>

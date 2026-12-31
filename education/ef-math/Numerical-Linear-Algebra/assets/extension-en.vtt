@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Factor the equations for two thermally linked components just once.
+
+00:00:08.000 --> 00:00:16.000
+Solve the lower triangle first and work backward through the upper triangle.
+
+00:00:16.000 --> 00:00:24.000
+Six watts at the first component raise its temperature by four kelvins.
+
+00:00:24.000 --> 00:00:32.000
+Both temperatures rise when the second component starts generating heat.
+
+00:00:32.000 --> 00:00:40.000
+Raising the second load from zero to three watts warms the first component by one kelvin.
+
+00:00:40.000 --> 00:00:48.000
+Will equal loads give equal temperatures for these two components?

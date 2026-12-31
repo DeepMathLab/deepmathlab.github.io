@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Why do two identical pendulums move differently in this simulation?
+
+00:00:06.000 --> 00:00:12.000
+We ignore friction. Theta is the angle and omega is the angular velocity.
+
+00:00:12.000 --> 00:00:18.000
+For small swings, the restoring torque is proportional to the angle.
+
+00:00:18.000 --> 00:00:24.000
+The bob starts at rest, so Euler keeps the angle unchanged on the first step.
+
+00:00:24.000 --> 00:00:30.000
+Fourth-order Runge-Kutta samples four slopes. This gives a more accurate first step.
+
+00:00:30.000 --> 00:00:36.000
+We take a step every tenth of a second. Watch the orange peaks.
+
+00:00:36.000 --> 00:00:42.000
+The orange swings grow wider. The mint dots stay close to the dashed white curve.
+
+00:00:42.000 --> 00:00:48.000
+After six seconds, Euler is off by about zero point three two radians.
+
+00:00:48.000 --> 00:00:54.000
+At this step size, Euler adds four percent to the computed energy each step.
+
+00:00:54.000 --> 00:01:00.000
+What happens to the angle error if we take twice as many steps in six seconds?
+
+00:01:00.000 --> 00:01:06.000
+Euler’s error drops to about zero point one three radians. Try a smaller step.

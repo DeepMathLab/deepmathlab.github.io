@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Compare the slopes along both axes when mixing in the conjugate.
+
+00:00:08.000 --> 00:00:16.000
+Conjugation keeps real steps and reverses the sign of imaginary steps.
+
+00:00:16.000 --> 00:00:24.000
+At point two the slopes are one point two and zero point eight.
+
+00:00:24.000 --> 00:00:32.000
+Halving the coefficient also cuts the gap between slopes in half.
+
+00:00:32.000 --> 00:00:40.000
+At zero mix, a five-volt step gives five volts on each channel.
+
+00:00:40.000 --> 00:00:48.000
+If the coefficient reaches one, which direction loses its response?

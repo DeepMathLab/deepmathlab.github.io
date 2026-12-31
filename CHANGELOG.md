@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.0.0 — 2026-12-31
+
+- Redesign the lab website with navy editorial hero, research spotlight and responsive shared page design.
+- Add verified published bibliography, conference talks, public media and RC–CCP outreach.
+- Integrate EF Math course portal, student research information, public Math Boy lecture playlists, and a separate educational heat-diffusion model.
+- Add original conceptual illustrations of current research questions without unpublished scientific details.
+- Use professor-supplied updated portrait; preserve existing page routes and improve canonical metadata.
+- Keep one static, dependency-free generation workflow and validate desktop/mobile layouts and links.
+
 ## 1.4.1 — 2026-10-09
 
 - Remove the personal creator credit from every page's shared footer.

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Start with one heater element and build a square grid.
+
+00:00:08.000 --> 00:00:16.000
+Count the corner only once and the second layer adds three cells.
+
+00:00:16.000 --> 00:00:24.000
+With four cells per side, the last seven bring us to sixteen.
+
+00:00:24.000 --> 00:00:32.000
+Layer five adds five cells across and four more down.
+
+00:00:32.000 --> 00:00:40.000
+At two watts per cell, thirty six cells draw seventy two watts.
+
+00:00:40.000 --> 00:00:48.000
+With eight cells per side, how many did the last layer add?

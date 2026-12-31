@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How many three kilowatt and five kilowatt units should we switch on?
+
+00:00:08.000 --> 00:00:16.000
+After adding a five kilowatt unit, calculate the remaining power again.
+
+00:00:16.000 --> 00:00:24.000
+We can reach fifteen kilowatts with two different combinations of units.
+
+00:00:24.000 --> 00:00:32.000
+At twenty kilowatts, we again find two possible combinations of units.
+
+00:00:32.000 --> 00:00:40.000
+Each unit draws at most five kilowatts. Thirty divided by five gives a minimum of six units.
+
+00:00:40.000 --> 00:00:48.000
+Can the remaining power explain why seven kilowatts is impossible here?

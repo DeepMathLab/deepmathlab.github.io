@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How can the same weather produce different simulated power readings?
+
+00:00:08.000 --> 00:00:16.000
+Add noise times the spread to the mean to make a code.
+
+00:00:16.000 --> 00:00:24.000
+This sample gives an output of twenty three kilowatts.
+
+00:00:24.000 --> 00:00:32.000
+Keep the noise fixed and change only the spread.
+
+00:00:32.000 --> 00:00:40.000
+The sample rises to twenty five kilowatts but the mean stays fixed.
+
+00:00:40.000 --> 00:00:48.000
+With negative noise, which way does the sample move from the mean?

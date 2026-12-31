@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How many complete groups can we make by packing solar modules in fives?
+
+00:00:08.000 --> 00:00:16.000
+Each full row holds five modules. The count of full rows gives the quotient.
+
+00:00:16.000 --> 00:00:24.000
+Thirteen modules fill two rows and leave three extra. The remainder is three.
+
+00:00:24.000 --> 00:00:32.000
+Fourteen modules leave four unused, so only two groups supply power in our model.
+
+00:00:32.000 --> 00:00:40.000
+One more module completes the third group. The four spare modules also produce power.
+
+00:00:40.000 --> 00:00:48.000
+Sixteen leaves one spare module. How many more would complete the next group?

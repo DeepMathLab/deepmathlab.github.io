@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Choose two charging requests, each at most eight kilowatts in size.
+
+00:00:08.000 --> 00:00:16.000
+First add the requests, then trim any excess above the cap.
+
+00:00:16.000 --> 00:00:24.000
+Three kilowatts plus four kilowatts still fits under the cap.
+
+00:00:24.000 --> 00:00:32.000
+Two requests of four kilowatts each reach the cap exactly.
+
+00:00:32.000 --> 00:00:40.000
+Demanding ten kilowatts for one hour leaves two kilowatt hours unmet.
+
+00:00:40.000 --> 00:00:48.000
+Can the capped output alone tell us the original total request?

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How fast should the model respond to a passing cloud?
+
+00:00:08.000 --> 00:00:16.000
+Give the previous state and the new candidate different weights.
+
+00:00:16.000 --> 00:00:24.000
+Keeping twenty percent of the old state turns a positive value into a negative one.
+
+00:00:24.000 --> 00:00:32.000
+Equal weights put the result back above zero.
+
+00:00:32.000 --> 00:00:40.000
+With eighty percent retention the model keeps its rising trend.
+
+00:00:40.000 --> 00:00:48.000
+If only the old state remains, how much new information enters?

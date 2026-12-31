@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Each supply must deliver five kilowatt-hours. How long should each machine run?
+
+00:00:08.000 --> 00:00:16.000
+From supply one, machine A draws two kilowatts and B draws one. Multiply each by its running time and add.
+
+00:00:16.000 --> 00:00:24.000
+From supply two, A draws one kilowatt and B draws three. Which point lies on both lines?
+
+00:00:24.000 --> 00:00:32.000
+Each matrix row describes one supply. The two columns list the power drawn by A and B.
+
+00:00:32.000 --> 00:00:40.000
+Double the second equation and subtract the first. The x terms cancel, leaving one hour for B.
+
+00:00:40.000 --> 00:00:48.000
+Put one hour for B into the first equation. Machine A must run for two hours.
+
+00:00:48.000 --> 00:00:56.000
+Check the times at the intersection in both equations. Each supply delivers exactly five kilowatt-hours.

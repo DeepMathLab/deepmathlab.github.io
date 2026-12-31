@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+After four seconds of flow, which cell should contain the hot water?
+
+00:00:08.000 --> 00:00:16.000
+Moving one cell each step brings all the hot water to cell five.
+
+00:00:16.000 --> 00:00:24.000
+For shorter steps, blend the temperature of each cell with its left neighbour’s temperature.
+
+00:00:24.000 --> 00:00:32.000
+With eight steps, each update gives equal weight to the two cell temperatures.
+
+00:00:32.000 --> 00:00:40.000
+Did heat disappear from the pipe? Check the bars in neighbouring cells too.
+
+00:00:40.000 --> 00:00:48.000
+Repeated averaging makes the heat appear to spread. We call this numerical diffusion.

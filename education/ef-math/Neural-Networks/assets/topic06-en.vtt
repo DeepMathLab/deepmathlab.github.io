@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+A convolutional network reuses the same filter at the next position.
+
+00:00:08.000 --> 00:00:16.000
+Subtract left from right in each pair and keep the larger response.
+
+00:00:16.000 --> 00:00:24.000
+A jump of six kelvins in the second interval marks a clear edge.
+
+00:00:24.000 --> 00:00:32.000
+Raise the middle slightly and the largest change becomes five kelvins.
+
+00:00:32.000 --> 00:00:40.000
+Two jumps of three kelvins each fall below our five kelvin threshold.
+
+00:00:40.000 --> 00:00:48.000
+Can we locate the jump if we keep only the largest response?

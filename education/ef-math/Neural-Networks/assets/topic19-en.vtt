@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+EfficientNet version two combines two operations in its early blocks.
+
+00:00:08.000 --> 00:00:16.000
+The fused filter reads neighbors while expanding the number of channels.
+
+00:00:16.000 --> 00:00:24.000
+At two channels the fused design uses eighty multiplications per site.
+
+00:00:24.000 --> 00:00:32.000
+At three channels, fused uses double the work. Rates are eight fused or four separate multiplies per microsecond.
+
+00:00:32.000 --> 00:00:40.000
+At four channels separate operations finish six microseconds sooner here.
+
+00:00:40.000 --> 00:00:48.000
+If only expansion doubles, will the faster design change too?

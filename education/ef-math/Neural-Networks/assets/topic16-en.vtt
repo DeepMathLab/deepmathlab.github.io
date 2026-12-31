@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+MobileNet first examines nearby pixels within each separate input channel.
+
+00:00:08.000 --> 00:00:16.000
+Then it mixes values at each location to form new channels.
+
+00:00:16.000 --> 00:00:24.000
+With four inputs and four outputs each site needs fifty two multiplications.
+
+00:00:24.000 --> 00:00:32.000
+Even with six outputs the spatial filtering cost stays the same.
+
+00:00:32.000 --> 00:00:40.000
+Across a hundred sites, sixty eight each gives six thousand eight hundred multiplications.
+
+00:00:40.000 --> 00:00:48.000
+Which operation costs less if we keep just one output channel?

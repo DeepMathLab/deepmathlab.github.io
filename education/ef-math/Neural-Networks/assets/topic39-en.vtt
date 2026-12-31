@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How can we infer a hidden word in an operating log?
+
+00:00:08.000 --> 00:00:16.000
+Use clues from both sides of the missing word.
+
+00:00:16.000 --> 00:00:24.000
+When clues cancel, charging and discharging are equally likely.
+
+00:00:24.000 --> 00:00:32.000
+The right clue is zero. The left clue is one, so charging is more likely.
+
+00:00:32.000 --> 00:00:40.000
+Both clues now favor charging so its probability rises.
+
+00:00:40.000 --> 00:00:48.000
+When clues disagree, which one has the stronger influence?

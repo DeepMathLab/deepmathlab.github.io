@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+CoAtNet reads neighbors first and then compares distant sites too.
+
+00:00:08.000 --> 00:00:16.000
+Equal direction and distance let different pairs share a bias.
+
+00:00:16.000 --> 00:00:24.000
+Four columns and three rows require thirty five distinct bias entries.
+
+00:00:24.000 --> 00:00:32.000
+One extra column introduces ten more possible displacements on this grid.
+
+00:00:32.000 --> 00:00:40.000
+Fifty five biases at two bytes each use a hundred and ten bytes.
+
+00:00:40.000 --> 00:00:48.000
+With an extra row too, how many scores must we compute?

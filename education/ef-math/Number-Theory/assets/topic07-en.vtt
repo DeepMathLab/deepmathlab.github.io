@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Two clocks start together and ring every four and six minutes respectively.
+
+00:00:08.000 --> 00:00:16.000
+Delay the second by four minutes and both ring then.
+
+00:00:16.000 --> 00:00:24.000
+A delay of one minute separates even minutes from odd ones.
+
+00:00:24.000 --> 00:00:32.000
+Three minutes is also an odd delay, so they never meet.
+
+00:00:32.000 --> 00:00:40.000
+A two minute delay gives two matches. At three joules each, the relay uses six joules.
+
+00:00:40.000 --> 00:00:48.000
+With a six minute delay, what happens to the initial coincidence?

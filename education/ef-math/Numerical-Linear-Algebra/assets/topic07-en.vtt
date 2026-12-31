@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Vary the middle reading and fit a line. The curve shows the sum of squared residuals.
+
+00:00:08.000 --> 00:00:16.000
+Centering the time column makes it perpendicular to the constant column.
+
+00:00:16.000 --> 00:00:24.000
+Power rises two kilowatts each hour so the fit is exact.
+
+00:00:24.000 --> 00:00:32.000
+Raising only the middle reading lifts the intercept without changing the slope.
+
+00:00:32.000 --> 00:00:40.000
+With seven kilowatts measured halfway the line predicts five kilowatts there.
+
+00:00:40.000 --> 00:00:48.000
+How does the slope change when the last reading rises too?

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+When sunlight covers the whole demand, how much power must the battery supply?
+
+00:00:08.000 --> 00:00:16.000
+The function returns zero for negative differences. This leaves just the shortfall.
+
+00:00:16.000 --> 00:00:24.000
+The graph bends where demand matches generation at four kilowatts of power.
+
+00:00:24.000 --> 00:00:32.000
+Raise demand to five kilowatts. The battery must now supply one kilowatt.
+
+00:00:32.000 --> 00:00:40.000
+A gap of two kilowatts needs four kilowatt hours over two hours.
+
+00:00:40.000 --> 00:00:48.000
+Now demand is higher. Will five kilowatt hours last for two hours?

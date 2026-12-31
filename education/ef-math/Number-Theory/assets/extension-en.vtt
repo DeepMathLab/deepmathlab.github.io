@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Can we cut two different cables into equal pieces without leaving any scraps?
+
+00:00:08.000 --> 00:00:16.000
+The largest whole number dividing both lengths exactly is their greatest common divisor.
+
+00:00:16.000 --> 00:00:24.000
+Cut eighteen and twelve meters into six meter lengths. That gives five pieces in total.
+
+00:00:24.000 --> 00:00:32.000
+Change the second cable to thirteen meters. The longest common piece is now one meter.
+
+00:00:32.000 --> 00:00:40.000
+Attach a connector to both ends of each piece. Thirty-one pieces need sixty-two connectors.
+
+00:00:40.000 --> 00:00:48.000
+Try a second cable of fifteen meters. How many connectors would we need now?

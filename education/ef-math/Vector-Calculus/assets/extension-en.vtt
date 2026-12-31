@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Start one meter along each axis of a thin cooling plate. Here the temperature is twenty-three degrees Celsius.
+
+00:00:08.000 --> 00:00:16.000
+The bright blue curve has a constant temperature. Which direction gives the fastest increase?
+
+00:00:16.000 --> 00:00:24.000
+Hold the vertical coordinate fixed. At our starting point the rate to the right is two degrees per meter.
+
+00:00:24.000 --> 00:00:32.000
+The upward rate is also two degrees per meter. These two partial derivatives form the gradient vector.
+
+00:00:32.000 --> 00:00:40.000
+Take the dot product with a unit vector. Point it to the right and we get a rate of two again.
+
+00:00:40.000 --> 00:00:48.000
+Turn forty-five degrees to line up with the gradient. The dot product is now as large as possible.
+
+00:00:48.000 --> 00:00:56.000
+At one hundred thirty-five degrees we point along the tangent. It is perpendicular to the gradient, so the rate is zero.

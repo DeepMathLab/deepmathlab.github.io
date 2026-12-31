@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+We start at height one. How high will we be half a unit later?
+
+00:00:08.000 --> 00:00:16.000
+Our equation says the slope at each point equals its height.
+
+00:00:16.000 --> 00:00:24.000
+Euler’s method uses the starting slope to estimate the rise over one step.
+
+00:00:24.000 --> 00:00:32.000
+Move right by one half. With a slope of one, the rise is also one half.
+
+00:00:32.000 --> 00:00:40.000
+Add the rise to the starting height. Euler’s estimate is one point five.
+
+00:00:40.000 --> 00:00:48.000
+The exact curve steepens as it rises. Our straight path ends below it.
+
+00:00:48.000 --> 00:00:56.000
+The vertical gap at the same time is the absolute error, about zero point one four nine.
+
+00:00:56.000 --> 00:01:04.000
+Split the step in two. The first half step takes us to one point two five.
+
+00:01:04.000 --> 00:01:12.000
+Use one point two five as the new slope. How much did the error shrink?

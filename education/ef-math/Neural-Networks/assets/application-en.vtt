@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Let’s trace how the first weight affects loss using backpropagation.
+
+00:00:08.000 --> 00:00:16.000
+Start at the end and multiply the slopes backward through each layer.
+
+00:00:16.000 --> 00:00:24.000
+At a four kilowatt prediction the loss gradient is minus eight.
+
+00:00:24.000 --> 00:00:32.000
+At our target of six kilowatts the loss drops to zero.
+
+00:00:32.000 --> 00:00:40.000
+Predicting eight kilowatts now means we should decrease the weight.
+
+00:00:40.000 --> 00:00:48.000
+Can you explain why loss stays high despite a zero gradient?

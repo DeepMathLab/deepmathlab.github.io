@@ -1,0 +1,2184 @@
+[
+ {
+  "path": [
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    2
+   ],
+   [
+    5.5,
+    2
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "speech": [
+   [
+    "퍼셉트론은 두 입력을 받아 한 가지 결정을 내릴 수 있어요.",
+    "A perceptron can take two inputs and make one decision."
+   ],
+   [
+    "건물의 전력 수요에서 같은 시각의 발전 전력을 빼요.",
+    "Subtract power generated at that moment from the building’s power demand."
+   ],
+   [
+    "수요가 오 킬로와트라면 지금 순수요는 삼 킬로와트예요.",
+    "At five kilowatts of demand the net is now three kilowatts."
+   ],
+   [
+    "수요를 조금 늘려도 아직 알림 문턱에는 못 미쳐요.",
+    "A small rise in demand still leaves us below the alert threshold."
+   ],
+   [
+    "순수요가 사 킬로와트에 닿는 순간 알림이 켜져요.",
+    "The alert turns on as net demand reaches four kilowatts."
+   ],
+   [
+    "발전만 일 킬로와트 늘어나면 알림은 어떻게 될까요?",
+    "What happens to the alert if generation alone increases by one kilowatt?"
+   ]
+  ],
+  "python": "s=x-y-4\nreturn s,int(s>=0),x-y"
+ },
+ {
+  "path": [
+   [
+    -4,
+    2
+   ],
+   [
+    -2,
+    2
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    8,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "활성화 함수 두 가지에 같은 전압 편차를 넣어 봐요.",
+    "Let’s feed the same scaled voltage deviation into two activation functions."
+   ],
+   [
+    "렐루 함수는 음수를 모두 영으로 바꿔서 다음 층에 보냅니다.",
+    "When its input is negative, ReLU passes zero to the next layer."
+   ],
+   [
+    "편차가 영이면 시그모이드의 출력은 영 점 오예요.",
+    "With zero deviation the sigmoid output is zero point five."
+   ],
+   [
+    "사 밀리볼트 오르면 시그모이드가 벌써 일에 가까워져요.",
+    "After four millivolts the sigmoid response is already close to one."
+   ],
+   [
+    "팔 밀리볼트에서 점수가 검토 기준인 영 점 구오를 넘어요.",
+    "At eight millivolts, the score exceeds our review threshold of zero point nine five."
+   ],
+   [
+    "같은 전압이라도 기준 눈금을 두 배로 바꾸면 어떨까요?",
+    "What happens at the same voltage if we double the scale?"
+   ]
+  ],
+  "python": "z=x/y\ns=1/(1+math.exp(-z))\nreturn s,max(0,z),s*(1-s)"
+ },
+ {
+  "path": [
+   [
+    0,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0.5,
+    1
+   ]
+  ],
+  "speech": [
+   [
+    "두 신호 가운데 하나만 켜진 경우를 골라 볼게요.",
+    "Let’s pick out cases where exactly one signal is on."
+   ],
+   [
+    "은닉층에서 낮은 문턱과 높은 문턱을 따로 확인해요.",
+    "The hidden layer checks a lower and a higher threshold separately."
+   ],
+   [
+    "첫 신호만 켜지면 낮은 문턱만 넘어 출력이 일이에요.",
+    "Only the first signal is on, so just the lower test fires."
+   ],
+   [
+    "두 신호를 맞바꿔도 합이 같으니 판정도 그대로예요.",
+    "Swapping the two signals preserves their sum and the decision."
+   ],
+   [
+    "둘 다 켜지면 서로 일치하니까 불일치 기록은 멈춰요.",
+    "With both indicators on they agree and the mismatch log stops."
+   ],
+   [
+    "시험값이 높은 문턱에 딱 닿으면 어떤 결과가 나올까요?",
+    "What happens if the test sum reaches the upper threshold exactly?"
+   ]
+  ],
+  "python": "a=int(x+y>=0.5)\nb=int(x+y>=1.5)\nreturn a-b,a,b"
+ },
+ {
+  "path": [
+   [
+    0.5,
+    1
+   ],
+   [
+    0.5,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1.5,
+    2
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    -1,
+    2
+   ]
+  ],
+  "speech": [
+   [
+    "역전파로 첫 가중치가 손실에 미치는 영향을 찾아봐요.",
+    "Let’s trace how the first weight affects loss using backpropagation."
+   ],
+   [
+    "끝에서부터 각 층의 기울기를 거꾸로 곱해 나가요.",
+    "Start at the end and multiply the slopes backward through each layer."
+   ],
+   [
+    "예측이 사 킬로와트면 손실 기울기는 마이너스 팔이에요.",
+    "At a four kilowatt prediction the loss gradient is minus eight."
+   ],
+   [
+    "목표인 육 킬로와트에 정확히 닿으면 손실은 영이 돼요.",
+    "At our target of six kilowatts the loss drops to zero."
+   ],
+   [
+    "팔 킬로와트를 예측하니 이제 가중치를 줄여야 해요.",
+    "Predicting eight kilowatts now means we should decrease the weight."
+   ],
+   [
+    "기울기가 영인데도 손실이 여전히 큰 까닭을 찾아보세요.",
+    "Can you explain why loss stays high despite a zero gradient?"
+   ]
+  ],
+  "python": "w,signal=x,y\np=2*max(0,w*signal)\ng=(p-6)*2*signal if w*signal>0 else 0\nreturn g,p,(p-6)**2/2"
+ },
+ {
+  "path": [
+   [
+    0.1,
+    0
+   ],
+   [
+    0.2,
+    0
+   ],
+   [
+    0.5,
+    0
+   ],
+   [
+    0.5,
+    0.2
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    2,
+    0
+   ]
+  ],
+  "speech": [
+   [
+    "가중치를 두 번 옮겨 가며 목표에 다가가 볼게요.",
+    "Let’s update the weight twice to move toward our target."
+   ],
+   [
+    "모멘텀은 지금의 기울기에 앞선 기울기도 일부 더해요.",
+    "Momentum adds part of the earlier gradient to the current one."
+   ],
+   [
+    "기억이 전혀 없으면 두 번째 예측은 삼 킬로와트예요.",
+    "Without memory the second prediction comes to three kilowatts here."
+   ],
+   [
+    "앞선 기울기를 조금 남기면 목표 쪽으로 더 움직여요.",
+    "Keeping some of the previous gradient moves us farther toward the target."
+   ],
+   [
+    "절반을 기억하니 펌프 부하인 사 킬로와트를 맞혔어요.",
+    "Keeping half gives us the pump load of four kilowatts."
+   ],
+   [
+    "기억을 끄고 보폭을 크게 하면 손실이 줄어들까요?",
+    "Without memory will a very large step still reduce the loss?"
+   ]
+  ],
+  "python": "w=4*x\nv=-4*y+w-4\nu=w-x*v\nreturn u,w,(u-4)**2/2"
+ },
+ {
+  "path": [
+   [
+    2,
+    2
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    5,
+    8
+   ],
+   [
+    8,
+    8
+   ]
+  ],
+  "speech": [
+   [
+    "합성곱 신경망은 같은 필터를 한 칸씩 옮겨 적용해요.",
+    "A convolutional network reuses the same filter at the next position."
+   ],
+   [
+    "오른쪽 값에서 왼쪽 값을 빼고 큰 반응을 남겨요.",
+    "Subtract left from right in each pair and keep the larger response."
+   ],
+   [
+    "둘째 구간에서 육 켈빈 뛰니 뚜렷한 경계가 보여요.",
+    "A jump of six kelvins in the second interval marks a clear edge."
+   ],
+   [
+    "가운데를 조금 높이니 가장 큰 변화가 오 켈빈이에요.",
+    "Raise the middle slightly and the largest change becomes five kelvins."
+   ],
+   [
+    "두 구간 모두 삼 켈빈씩 오르면 오 켈빈 기준에 못 미쳐요.",
+    "Two jumps of three kelvins each fall below our five kelvin threshold."
+   ],
+   [
+    "가장 큰 값만 남기면 어느 쪽에서 뛰었는지 알 수 있을까요?",
+    "Can we locate the jump if we keep only the largest response?"
+   ]
+  ],
+  "python": "a=x-2\nb=y-x\nreturn max(0,a,b),a,b"
+ },
+ {
+  "path": [
+   [
+    4,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    6,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "르넷은 이웃한 네 칸의 반응을 한 칸에 모을 수 있어요.",
+    "In LeNet we can pool four neighboring responses into one cell."
+   ],
+   [
+    "두 칸만 뜨거워도 네 칸을 모두 세어 평균을 내요.",
+    "Even with two hot cells, all four count toward the average."
+   ],
+   [
+    "한 칸이 팔 켈빈 오르면 평균은 이 켈빈만 올라요.",
+    "One rise of eight kelvins gives a mean rise of two kelvins."
+   ],
+   [
+    "뜨거운 칸을 둘로 늘리니 평균 상승은 사 켈빈이죠.",
+    "With two hot cells the mean rise reaches four kelvins."
+   ],
+   [
+    "세 칸이 뜨거우면 평균 육 켈빈이 검사 기준 오 켈빈을 넘어요.",
+    "With three hot cells, the six kelvin mean exceeds our five kelvin inspection threshold."
+   ],
+   [
+    "네 칸이 고르게 오르면 방금 전과 최대도 같을까요?",
+    "With uniform heating, do we still have the same peak as before?"
+   ]
+  ],
+  "python": "return x*y/4,x"
+ },
+ {
+  "path": [
+   [
+    0,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    6,
+    6
+   ]
+  ],
+  "speech": [
+   [
+    "알렉스넷에서 쓰는 겹친 창을 한 줄로 줄여 볼게요.",
+    "Let’s explore overlapping windows from AlexNet on a single row."
+   ],
+   [
+    "세 칸짜리 창을 두 칸 옮기면 가운데 칸을 같이 써요.",
+    "Slide a three cell window by two and one cell overlaps."
+   ],
+   [
+    "가운데 반응이 삼이면 왼쪽은 삼이고 오른쪽은 사예요.",
+    "With three in the middle, the outputs are three and four."
+   ],
+   [
+    "가운데를 사로 높이니 이제 두 창의 최댓값이 같아요.",
+    "Raise the middle to four and both windows share the same maximum."
+   ],
+   [
+    "오 이상을 표시하면 높이가 육인 봉우리 하나로 두 창에 표시돼요.",
+    "Mark windows scoring five or more. One peak of six triggers two marks."
+   ],
+   [
+    "오른쪽도 육이 되면 두 출력만 보고 구별할 수 있을까요?",
+    "If the right peak reaches six too, can these outputs tell us?"
+   ]
+  ],
+  "python": "a=max(2,x)\nb=max(x,y)\nreturn a+b,a,b"
+ },
+ {
+  "path": [
+   [
+    11,
+    2
+   ],
+   [
+    11,
+    3
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    9,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "제트에프넷의 첫 필터가 움직이는 간격을 살펴봐요.",
+    "In ZFNet, how far does the first filter move?"
+   ],
+   [
+    "끝을 벗어나는 창은 빼고 처음 놓은 창도 세어 주세요.",
+    "Skip windows that cross the edge and count the starting window too."
+   ],
+   [
+    "열한 칸을 네 칸씩 옮기면 한 줄에 여섯 곳을 봐요.",
+    "With width eleven and stride four we get six positions per row."
+   ],
+   [
+    "폭만 일곱 칸으로 줄이면 한 줄에 한 곳이 더 생겨요.",
+    "Shrinking the width to seven adds one position to each row."
+   ],
+   [
+    "한 화소가 일 밀리미터면 두 칸 보폭에서 백육십구 곳을 봐요.",
+    "At one millimeter per pixel, a stride of two pixels gives a hundred and sixty nine sites."
+   ],
+   [
+    "폭 아홉 칸에 보폭이 네 칸이면 오른쪽 끝에 몇 칸이 남을까요?",
+    "At width nine and stride four, how many columns on the right stay unused?"
+   ]
+  ],
+  "python": "n=(31-x)//y+1\nreturn n,n*n,31-x-(n-1)*y"
+ },
+ {
+  "path": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "브이지지넷처럼 작은 필터를 여러 층으로 쌓아 볼게요.",
+    "Let’s stack small filters in sequence as V G G Net does."
+   ],
+   [
+    "층마다 양쪽으로 한 칸씩 더 넓은 범위를 살펴봐요.",
+    "Each layer reaches one pixel farther out on either side."
+   ],
+   [
+    "두 층에 채널이 네 개면 가중치가 이백팔십팔 개예요.",
+    "With two layers and four channels we need two hundred and eighty eight weights."
+   ],
+   [
+    "세 층이면 채널을 줄여도 일곱 칸을 볼 수 있어요.",
+    "Three layers still cover seven pixels with fewer channels here."
+   ],
+   [
+    "한 화소가 이 밀리미터라 일곱 칸은 십사 밀리미터예요.",
+    "At two millimeters per pixel, seven pixels cover the full fourteen millimeters."
+   ],
+   [
+    "다섯 층이 보는 폭을 필터 하나로 얻으려면 얼마나 클까요?",
+    "How wide must one filter be to match the reach of five layers?"
+   ]
+  ],
+  "python": "r=1+2*x\nreturn 9*x*y*y,r,r*r*y*y"
+ },
+ {
+  "path": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    8,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "구글넷의 인셉션은 같은 영상을 여러 갈래로 살펴봐요.",
+    "In GoogLeNet, the Inception module examines one image through several parallel branches."
+   ],
+   [
+    "한 갈래에서 이웃을 보기 전에 채널부터 섞어 줘요.",
+    "One branch mixes channels at each point before looking at neighbors."
+   ],
+   [
+    "중간 채널이 여섯이면 가중치가 이백육십사 개예요.",
+    "Six intermediate channels here require two hundred and sixty four weights."
+   ],
+   [
+    "중간을 넷으로 좁혀도 합친 뒤에는 열 채널이 남아요.",
+    "Narrowing the middle to four still leaves ten channels after merging."
+   ],
+   [
+    "가중치마다 두 바이트면, 여섯 채널을 둘로 줄여 삼백오십이 바이트를 아껴요.",
+    "At two bytes per weight, going from six channels to two saves three hundred and fifty two bytes."
+   ],
+   [
+    "여덟 채널을 그대로 두면 오히려 비용이 드는 까닭은 뭘까요?",
+    "Why might keeping all eight channels actually cost extra weights?"
+   ]
+  ],
+  "python": "w=x*(8+9*y)\nreturn w,72*y-w,y+6"
+ },
+ {
+  "path": [
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    0.5
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    0.25
+   ],
+   [
+    4,
+    0.5
+   ],
+   [
+    4,
+    -1
+   ]
+  ],
+  "speech": [
+   [
+    "레즈넷에서는 입력을 그대로 보내는 지름길을 둬요.",
+    "In ResNet a shortcut can carry the input straight through."
+   ],
+   [
+    "지름길로 들어온 값에 다른 경로의 보정량을 더해요.",
+    "Add the correction from the other branch to the shortcut value."
+   ],
+   [
+    "보정이 없으면 사 킬로와트가 그대로 출력에 남아요.",
+    "Without any correction the output stays at four kilowatts here."
+   ],
+   [
+    "여기서 입력의 사분의 일을 더하면 오 킬로와트가 되죠.",
+    "Adding a quarter of the input brings us to five kilowatts."
+   ],
+   [
+    "절반을 더하면 관측값인 육 킬로와트와 딱 맞아요.",
+    "Adding half the baseline gives exactly the observed six kilowatts."
+   ],
+   [
+    "두 경로가 서로 지우면 기울기도 사라지는지 살펴보세요.",
+    "When both paths cancel, check what happens to the slope too."
+   ]
+  ],
+  "python": "return x+x*y,x*y,1+y"
+ },
+ {
+  "path": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    5,
+    2
+   ]
+  ],
+  "speech": [
+   [
+    "덴스넷은 앞에서 얻은 특징을 뒤에서도 다시 사용해요.",
+    "DenseNet keeps earlier features available for later layers to use."
+   ],
+   [
+    "한 층에서 둘씩 더하면 두 층 뒤에는 열두 채널이에요.",
+    "Adding two channels per layer leaves twelve channels after two layers."
+   ],
+   [
+    "한 층에 넷씩 더하면 세 층 뒤에 스무 채널이 돼요.",
+    "Adding four per layer gives us twenty channels after three layers."
+   ],
+   [
+    "채널마다 백이십팔 바이트씩, 스물네 채널이 삼천칠십이 바이트를 꽉 채워요.",
+    "At a hundred and twenty eight bytes each, twenty four channels fill our three thousand and seventy two byte buffer."
+   ],
+   [
+    "다섯 층이면 검사기에 오백십이 바이트가 더 필요해요.",
+    "At five layers the camera needs five hundred and twelve more bytes."
+   ],
+   [
+    "층마다 둘씩만 늘린다면 이제 저장 공간이 충분할까요?",
+    "If we add just two per layer, will the output fit now?"
+   ]
+  ],
+  "python": "c=8+x*y\nreturn c,64*c,128*c"
+ },
+ {
+  "path": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "speech": [
+   [
+    "엑셉션 실습에서는 먼저 같은 위치의 두 신호를 섞어요.",
+    "In this Xception example we first mix two signals at each site."
+   ],
+   [
+    "각 지점에서 주변 값을 뺀 뒤 양쪽의 차를 구해요.",
+    "Subtract the ambient reading at each site and then compare the sides."
+   ],
+   [
+    "왼쪽이 일 켈빈이고 오른쪽이 삼 켈빈이면 차는 이 켈빈이죠.",
+    "One kelvin on the left and three on the right differ by two kelvins."
+   ],
+   [
+    "오른쪽 주변만 더 따뜻해지니 차가 일 켈빈으로 줄어요.",
+    "Only the air on the right warms by one kelvin. The difference drops to one kelvin."
+   ],
+   [
+    "오른쪽 주변의 온도 상승이 사 켈빈이면 두 보정값이 같아요.",
+    "A right ambient rise of four kelvins makes the adjusted readings equal."
+   ],
+   [
+    "양쪽 주변 온도를 똑같이 일 켈빈 올려도 차이가 생길까요?",
+    "Raise both ambient temperatures by one kelvin. Does a difference appear?"
+   ]
+  ],
+  "python": "u=2-x\nv=5-y\nreturn v-u,u,v"
+ },
+ {
+  "path": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1.1
+   ],
+   [
+    1,
+    1.2
+   ],
+   [
+    1,
+    1.25
+   ],
+   [
+    2,
+    1.25
+   ]
+  ],
+  "speech": [
+   [
+    "이피션트넷의 깊이와 폭과 해상도를 함께 키워 봐요.",
+    "In EfficientNet we can grow depth, width and resolution together."
+   ],
+   [
+    "입출력 채널과 층만 늘려도 여기서는 연산량이 두 배가 돼요.",
+    "Here increasing just channels and depth already doubles the work."
+   ],
+   [
+    "가로와 세로를 각각 십 퍼센트 늘리면 연산량은 이 점 사 이 배예요.",
+    "Growing each side by ten percent brings us to two point four two times."
+   ],
+   [
+    "한 변을 이십 퍼센트 늘리면 연산량은 세 배에 가까워요.",
+    "With twenty percent longer sides the work has almost tripled."
+   ],
+   [
+    "한 변을 이십오 퍼센트 늘리면 기준 연산량의 세 배인 예산을 넘어요.",
+    "Adding a quarter to each side exceeds our budget of three times the original cost."
+   ],
+   [
+    "한 단계 더 가면 비용을 더할까요 아니면 곱할까요?",
+    "For another step, should we add the cost factor or multiply again?"
+   ]
+  ],
+  "python": "area=y**(2*x)\nreturn 2**x*area,area,1.28**x"
+ },
+ {
+  "path": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    1,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "모바일넷은 먼저 각 채널 안에서 이웃을 살펴봐요.",
+    "MobileNet first examines nearby pixels within each separate input channel."
+   ],
+   [
+    "그다음 같은 위치의 값들을 섞어 출력 채널을 만들어요.",
+    "Then it mixes values at each location to form new channels."
+   ],
+   [
+    "네 채널을 넷으로 바꾸면 한 위치에서 쉰두 번 곱해요.",
+    "With four inputs and four outputs each site needs fifty two multiplications."
+   ],
+   [
+    "출력이 여섯이어도 이웃을 읽는 비용은 그대로예요.",
+    "Even with six outputs the spatial filtering cost stays the same."
+   ],
+   [
+    "백 곳에서 각각 예순여덟 번, 모두 육천팔백 번 곱해요.",
+    "Across a hundred sites, sixty eight each gives six thousand eight hundred multiplications."
+   ],
+   [
+    "출력을 하나로 줄이면 어느 쪽이 곱셈을 덜 할까요?",
+    "Which operation costs less if we keep just one output channel?"
+   ]
+  ],
+  "python": "m=9*y+x*y\nd=9*x*y\nreturn m,d,d-m"
+ },
+ {
+  "path": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    4,
+    0
+   ]
+  ],
+  "speech": [
+   [
+    "유넷은 영상의 각 칸이 어디에 속하는지 가려낼 수 있어요.",
+    "U Net can assign a separate label to each image pixel."
+   ],
+   [
+    "작은 지도를 키우고 앞에서 건너온 특징을 나란히 붙여요.",
+    "Enlarge the coarse map and append features from an earlier layer."
+   ],
+   [
+    "실제 오염은 둘째와 넷째 칸인데, 보정 전에는 셋째와 넷째를 표시해요.",
+    "Pixels two and four are dirty, but without corrections we mark pixels three and four."
+   ],
+   [
+    "셋째가 두 점이면 아직 문턱에 걸려 표시가 남아요.",
+    "The third pixel still counts because it reaches our threshold of two."
+   ],
+   [
+    "셋째를 한 점 더 낮추니 이제 두 곳을 정확히 찾았어요.",
+    "Lowering the third score one more point locates both dirty pixels correctly."
+   ],
+   [
+    "가운데 점수 차가 같아도 표시한 곳이 달라질까요?",
+    "Can the same middle score gap lead to different marked pixels?"
+   ]
+  ],
+  "python": "a=1+x\nb=3-y\nreturn a-b,a,b"
+ },
+ {
+  "path": [
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    8,
+    2
+   ]
+  ],
+  "speech": [
+   [
+    "컨브넥스트에서 한 위치의 세 채널을 함께 비교해요.",
+    "In ConvNeXt, compare three channels at the same location."
+   ],
+   [
+    "각 값에서 평균을 뺀 다음 퍼진 정도로 나눠 주세요.",
+    "Subtract the mean from each value and divide by the spread."
+   ],
+   [
+    "기준값은 육, 이, 사예요. 첫 값 육에서 평균 사를 빼면 이가 남아요.",
+    "Our baseline is six, two and four. Six minus the mean of four gives two."
+   ],
+   [
+    "모두 하나씩 커지니 평균도 하나만큼 따라 올라가요.",
+    "Increase every value by one and the mean also increases by one."
+   ],
+   [
+    "기준보다 모두 이 켈빈 올라도 첫 정규값은 그대로예요.",
+    "Raise all three baseline values by two kelvins. The first normalized value stays fixed."
+   ],
+   [
+    "기준으로 돌아가 첫 채널만 이 켈빈 올리면 어떻게 달라질까요?",
+    "Return to the baseline. What if only the first channel rises by two kelvins?"
+   ]
+  ],
+  "python": "m=(x+2*y+2)/3\nv=((x-m)**2+(y-m)**2+(y+2-m)**2)/3\nreturn (x-m)/math.sqrt(v+1e-6),m,v"
+ },
+ {
+  "path": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "이피션트넷 브이투는 앞에서 두 계산을 한데 묶어요.",
+    "EfficientNet version two combines two operations in its early blocks."
+   ],
+   [
+    "채널을 넓히면서 이웃까지 한꺼번에 읽는 방식이에요.",
+    "The fused filter reads neighbors while expanding the number of channels."
+   ],
+   [
+    "두 채널일 때 한데 묶어 계산하면 팔십 번을 곱해요.",
+    "At two channels the fused design uses eighty multiplications per site."
+   ],
+   [
+    "결합형의 곱셈은 분리형의 두 배예요. 마이크로초당 여덟 번과 네 번이라 시간은 같아요.",
+    "At three channels, fused uses double the work. Rates are eight fused or four separate multiplies per microsecond."
+   ],
+   [
+    "네 채널에서는 따로 계산해야 육 마이크로초 더 빨라요.",
+    "At four channels separate operations finish six microseconds sooner here."
+   ],
+   [
+    "확장 배율만 두 배로 하면 시간의 순서도 달라질까요?",
+    "If only expansion doubles, will the faster design change too?"
+   ]
+  ],
+  "python": "f=10*y*x*x\nm=y*x*(2*x+9)\nreturn f,m,f/m"
+ },
+ {
+  "path": [
+   [
+    0,
+    10
+   ],
+   [
+    0.1,
+    10
+   ],
+   [
+    0.25,
+    10
+   ],
+   [
+    0.5,
+    10
+   ],
+   [
+    0.75,
+    10
+   ],
+   [
+    1,
+    10
+   ]
+  ],
+  "speech": [
+   [
+    "인턴 이미지의 표본점을 한 줄 위에서 움직여 볼게요.",
+    "Let’s move one sampling point along a row in InternImage."
+   ],
+   [
+    "오른쪽으로 갈수록 오른쪽 값에 무게를 더 실어요.",
+    "As we move right we give the right reading more weight."
+   ],
+   [
+    "한 칸의 사분의 일만 가면 사 켈빈을 읽게 돼요.",
+    "Moving one quarter of a pixel gives a reading of four kelvins."
+   ],
+   [
+    "한가운데서는 평균인 육 켈빈이라 이때부터 따뜻한 곳으로 표시해요.",
+    "Halfway across, the average reaches six kelvins. That already counts as warm."
+   ],
+   [
+    "사분의 삼을 가면 팔 켈빈이라 따뜻한 곳으로 표시해요.",
+    "Three quarters across we read eight kelvins and mark the spot warm."
+   ],
+   [
+    "두 끝보다 뜨거운 곳도 이렇게 찾아낼 수 있을까요?",
+    "Could interpolation find a point warmer than both of our endpoints?"
+   ]
+  ],
+  "python": "a=2*(1-x)\nb=x*y\nreturn a+b,a,b"
+ },
+ {
+  "path": [
+   [
+    -2,
+    2
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0.5,
+    2
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "speech": [
+   [
+    "혼합 모형은 가까운 특징과 먼 특징을 함께 읽어요.",
+    "A hybrid model can read nearby features and distant ones together."
+   ],
+   [
+    "두 구역의 점수를 비중으로 바꿔 온도 상승을 섞어요.",
+    "Turn the two scores into weights and mix the temperature rises."
+   ],
+   [
+    "두 구역의 비중이 서로 같으면 평균인 오 켈빈이 나와요.",
+    "Equal weights give the midpoint of five kelvins in our example."
+   ],
+   [
+    "먼 곳에 조금 더 무게를 두니 오 켈빈을 넘었어요.",
+    "A little more weight on the distant region brings us above five kelvins."
+   ],
+   [
+    "먼 쪽에 가중치의 삼분의 이를 주면 육 켈빈이라 다시 살펴봐요.",
+    "With two thirds on the distant region, six kelvins triggers a recheck."
+   ],
+   [
+    "섞은 값이 커지면 가까운 곳도 실제로 뜨거워졌을까요?",
+    "Does a larger mixture mean the nearby region actually got warmer?"
+   ]
+  ],
+  "python": "w=2**x/(1+2**x)\nreturn (1-w)*y+8*w,w,1-w"
+ },
+ {
+  "path": [
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    6,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "코앳넷은 가까운 이웃을 먼저 읽고 먼 곳까지 비교해요.",
+    "CoAtNet reads neighbors first and then compares distant sites too."
+   ],
+   [
+    "방향과 거리가 같으면 같은 보정값을 꺼내 쓸 수 있어요.",
+    "Equal direction and distance let different pairs share a bias."
+   ],
+   [
+    "가로 넷에 세로 셋이면 보정값은 서른다섯 개예요.",
+    "Four columns and three rows require thirty five distinct bias entries."
+   ],
+   [
+    "가로 차이 두 가지를 세로 다섯 가지와 짝지으니 열 가지가 늘어요.",
+    "One extra column introduces ten more possible displacements on this grid."
+   ],
+   [
+    "보정값 한 개에 두 바이트씩, 쉰다섯 개에 백십 바이트예요.",
+    "Fifty five biases at two bytes each use a hundred and ten bytes."
+   ],
+   [
+    "세로도 한 줄 늘리면 비교할 점수는 몇 개가 될까요?",
+    "With an extra row too, how many scores must we compute?"
+   ]
+  ],
+  "python": "n=x*y\nreturn (2*x-1)*(2*y-1),n*n,n"
+ },
+ {
+  "path": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    3,
+    2
+   ]
+  ],
+  "speech": [
+   [
+    "모바일 브이아이티에서 가로세로 여덟 칸인 지도를 두 칸씩 정사각형으로 나눠요.",
+    "In Mobile V I T, split an eight by eight grid into two by two patches."
+   ],
+   [
+    "각 조각 안에서도 왼쪽 위를 영으로 놓고 세어 가요.",
+    "Inside each patch we start counting from zero at the top left."
+   ],
+   [
+    "첫 조각의 오른쪽 아래는 펼쳤을 때 번호가 삼이에요.",
+    "The bottom right of our first patch gets index three when unfolded."
+   ],
+   [
+    "옆 조각의 왼쪽 아래로 옮기면 번호가 육이 돼요.",
+    "Move to the next patch’s bottom left and the index becomes six."
+   ],
+   [
+    "전지의 열점이 오른쪽 한 칸으로 가면 번호는 칠이에요.",
+    "One more cell to the right gives the hot spot index seven."
+   ],
+   [
+    "한 줄 아래로 내려가면 어떤 조각에 들어가는지 찾아보세요.",
+    "Move one row down and identify which patch now contains the spot."
+   ]
+  ],
+  "python": "p=4*(y//2)+x//2\nq=2*(y%2)+x%2\nreturn 4*p+q,p,q"
+ },
+ {
+  "path": [
+   [
+    0,
+    6
+   ],
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    6,
+    6
+   ]
+  ],
+  "speech": [
+   [
+    "욜로가 찾은 상자와 정답 상자를 포개어 살펴봐요.",
+    "Let’s overlay a box from YOLO on its matching reference box."
+   ],
+   [
+    "가로 육 화소, 세로 사 화소인 두 상자의 넓이를 더하고 겹친 부분을 한 번 빼요.",
+    "Both boxes are six pixels wide and four high. Add their areas and subtract the overlap once."
+   ],
+   [
+    "한 화소 어긋나면 겹친 넓이는 이십 제곱 화소예요.",
+    "A shift of one pixel leaves twenty square pixels in common."
+   ],
+   [
+    "두 화소 옮기면 겹친 넓이가 합집합의 절반이라 기준에 딱 맞아요.",
+    "At a two pixel shift, half the union overlaps, exactly meeting our threshold."
+   ],
+   [
+    "세 화소 어긋나면 손상 위치를 맞혔다고 보기 어려워요.",
+    "A three pixel shift fails our test for locating the damage."
+   ],
+   [
+    "두 상자의 변만 맞닿으면 겹친 넓이는 얼마나 될까요?",
+    "How much area overlaps when the boxes only touch along an edge?"
+   ]
+  ],
+  "python": "i=4*max(0,y-x)\nu=8*y-i\nreturn i/u,i,u"
+ },
+ {
+  "path": [
+   [
+    0,
+    0.5
+   ],
+   [
+    1,
+    0.5
+   ],
+   [
+    2,
+    0.5
+   ],
+   [
+    3,
+    0.5
+   ],
+   [
+    4,
+    0.5
+   ],
+   [
+    4,
+    1
+   ]
+  ],
+  "speech": [
+   [
+    "한 번 들어온 진동 신호를 순환망은 얼마나 오래 기억할까요?",
+    "How long can a recurrent network remember a single pulse of vibration?"
+   ],
+   [
+    "이전 상태에 가중치를 곱하고 큰 값을 부드럽게 눌러요.",
+    "Multiply the previous state by a weight and gently compress large values."
+   ],
+   [
+    "두 걸음 뒤에도 상태가 기준인 영 점 일보다 큽니다.",
+    "After two steps the state is still above our threshold of zero point one."
+   ],
+   [
+    "같은 계산을 반복하니 처음 진동의 흔적이 작아져요.",
+    "Repeating the calculation leaves a smaller trace of the original vibration."
+   ],
+   [
+    "네 걸음 뒤에는 기준 아래로 내려가서 표시가 사라집니다.",
+    "After four steps the trace falls below the display threshold."
+   ],
+   [
+    "가중치를 일로 바꿔도 기억이 조금씩 줄어드는 이유를 찾아보세요.",
+    "Why does the trace still shrink with a weight of one?"
+   ]
+  ],
+  "python": "h=1\nfor _ in range(x):\n    h=math.tanh(y*h)\nreturn h,y**x"
+ },
+ {
+  "path": [
+   [
+    0,
+    0.5
+   ],
+   [
+    1,
+    0.5
+   ],
+   [
+    3,
+    0.5
+   ],
+   [
+    3,
+    0.7
+   ],
+   [
+    3,
+    0.9
+   ],
+   [
+    10,
+    0.9
+   ]
+  ],
+  "speech": [
+   [
+    "오래 기억할 정보와 지금 보여 줄 정보를 구별해 볼까요?",
+    "How does the stored value differ from the output?"
+   ],
+   [
+    "셀에 남아 있는 값에 보존율을 곱합니다.",
+    "Multiply the stored cell by the fraction that should survive."
+   ],
+   [
+    "절반씩 세 번 남기면 처음 기억의 팔분의 일이 돼요.",
+    "Keeping half three times leaves one eighth of the original memory."
+   ],
+   [
+    "같은 세 시간 동안 보존율만 높여 보세요.",
+    "Raise only the retention fraction for the same three hours."
+   ],
+   [
+    "구십 퍼센트씩 남기면 처음의 절반보다 많이 남습니다.",
+    "Keeping ninety percent each time preserves more than half the original peak."
+   ],
+   [
+    "열 시간이 지나도 절반 이상이 남는지 셀 값을 읽어 보세요.",
+    "Read the cell after ten hours. Does at least half remain?"
+   ]
+  ],
+  "python": "return y**x,.8*math.tanh(y**x)"
+ },
+ {
+  "path": [
+   [
+    0,
+    -0.4
+   ],
+   [
+    0.1,
+    -0.4
+   ],
+   [
+    0.2,
+    -0.4
+   ],
+   [
+    0.5,
+    -0.4
+   ],
+   [
+    0.8,
+    -0.4
+   ],
+   [
+    1,
+    -0.4
+   ]
+  ],
+  "speech": [
+   [
+    "구름이 지나간 뒤 새 관측에 얼마나 빨리 반응할까요?",
+    "How fast should the model respond to a passing cloud?"
+   ],
+   [
+    "이전 상태와 새 후보에 서로 다른 비중을 줍니다.",
+    "Give the previous state and the new candidate different weights."
+   ],
+   [
+    "이전 상태를 이십 퍼센트만 반영하면 양수였던 값이 음수가 돼요.",
+    "Keeping twenty percent of the old state turns a positive value into a negative one."
+   ],
+   [
+    "두 값에 같은 비중을 주면 양수로 돌아옵니다.",
+    "Equal weights put the result back above zero."
+   ],
+   [
+    "이전 비중이 팔십 퍼센트면 상승 추세를 유지합니다.",
+    "With eighty percent retention the model keeps its rising trend."
+   ],
+   [
+    "이전 상태만 남기면 새 정보는 얼마나 반영될까요?",
+    "If only the old state remains, how much new information enters?"
+   ]
+  ],
+  "python": "return .8*x+(1-x)*y,.8*x,(1-x)*y"
+ },
+ {
+  "path": [
+   [
+    0,
+    0.8
+   ],
+   [
+    -0.4,
+    0.8
+   ],
+   [
+    -0.8,
+    0.8
+   ],
+   [
+    0,
+    0.8
+   ],
+   [
+    0.8,
+    0.8
+   ],
+   [
+    0.8,
+    -0.8
+   ]
+  ],
+  "speech": [
+   [
+    "지난 기록의 빈칸을 앞뒤에서 동시에 읽어 볼까요?",
+    "Can we read a gap in a completed record from both sides?"
+   ],
+   [
+    "과거에서 온 값과 미래에서 온 값을 따로 구합니다.",
+    "Calculate one state from the past and one from the future."
+   ],
+   [
+    "두 신호의 크기가 같고 부호가 반대여서 평균이 영이에요.",
+    "Equal magnitudes with opposite signs give an average of zero."
+   ],
+   [
+    "미래 신호만 바꾸면 정방향 값은 그대로입니다.",
+    "Changing only the future leaves the forward state untouched."
+   ],
+   [
+    "양쪽 입력이 영 점 팔이면, 갱신한 두 값과 평균은 모두 약 영 점 삼팔이에요.",
+    "Both incoming states are zero point eight. The updated values and their mean are about zero point three eight."
+   ],
+   [
+    "실시간 예측에서는 어느 쪽 정보가 아직 없을까요?",
+    "Which side of the record is missing in a live forecast?"
+   ]
+  ],
+  "python": "f=math.tanh(.5*y)\nb=math.tanh(.5*x)\nreturn (f+b)/2,f,b"
+ },
+ {
+  "path": [
+   [
+    20,
+    20
+   ],
+   [
+    22,
+    20
+   ],
+   [
+    24,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    28,
+    20
+   ],
+   [
+    40,
+    40
+   ]
+  ],
+  "speech": [
+   [
+    "두 온도를 숫자 하나로 줄여도 원래대로 돌릴 수 있을까요?",
+    "Can one number preserve two different temperature readings?"
+   ],
+   [
+    "평균 하나를 구한 뒤 두 칸에 같은 값을 복사합니다.",
+    "Take the mean and copy it into both reconstructed cells."
+   ],
+   [
+    "온도 차가 사 켈빈이면, 평균 제곱 오차는 사 제곱켈빈이에요.",
+    "A gap of four kelvins gives a mean squared error of four square kelvins."
+   ],
+   [
+    "두 온도의 차이가 커지면 평균 제곱 복원 오차도 커져요.",
+    "A larger temperature gap increases the mean squared reconstruction error."
+   ],
+   [
+    "온도 차가 사 켈빈에서 팔 켈빈으로 커지면 평균 제곱 오차는 네 배예요.",
+    "Doubling the gap from four to eight kelvins quadruples the mean squared error."
+   ],
+   [
+    "두 곳이 함께 뜨거워지면 이 지표만으로 알아낼 수 있을까요?",
+    "Can this error alone detect two cells heating up together?"
+   ]
+  ],
+  "python": "return (x-y)**2/4,(x+y)/2"
+ },
+ {
+  "path": [
+   [
+    0,
+    0.5
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    1,
+    0.5
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1.5
+   ],
+   [
+    -1,
+    1.5
+   ]
+  ],
+  "speech": [
+   [
+    "같은 날씨 조건에서 서로 다른 발전 출력을 어떻게 만들까요?",
+    "How can the same weather produce different simulated power readings?"
+   ],
+   [
+    "평균에 잡음과 표준편차의 곱을 더해 코드를 만듭니다.",
+    "Add noise times the spread to the mean to make a code."
+   ],
+   [
+    "이 코드를 풀면 이십삼 킬로와트가 나옵니다.",
+    "This sample gives an output of twenty three kilowatts."
+   ],
+   [
+    "잡음을 고정하고 분포의 폭만 바꿔 보세요.",
+    "Keep the noise fixed and change only the spread."
+   ],
+   [
+    "출력은 이십오 킬로와트가 됐지만 분포의 평균은 같습니다.",
+    "The sample rises to twenty five kilowatts but the mean stays fixed."
+   ],
+   [
+    "음의 잡음을 넣으면 출력이 평균에서 어느 쪽으로 갈까요?",
+    "With negative noise, which way does the sample move from the mean?"
+   ]
+  ],
+  "python": "return 22+2*y*x,1+y*x,2*y"
+ },
+ {
+  "path": [
+   [
+    0.1
+   ],
+   [
+    0.15
+   ],
+   [
+    0.2
+   ],
+   [
+    0.5
+   ],
+   [
+    0.8
+   ],
+   [
+    0.95
+   ]
+  ],
+  "speech": [
+   [
+    "가상 파형 하나를 두 신경망이 왜 다르게 평가할까요?",
+    "Why do two networks judge the same generated signal differently?"
+   ],
+   [
+    "판별자는 가짜를 잘 찾으려고 하고 생성자는 반대로 학습해요.",
+    "The discriminator learns to spot generated samples. The generator tries to fool it."
+   ],
+   [
+    "진짜 점수가 낮아서 생성자의 손실이 큽니다.",
+    "The low realness score gives the generator a large loss."
+   ],
+   [
+    "점수가 절반이면 화면의 두 손실이 같아집니다.",
+    "At a score of one half these two losses coincide."
+   ],
+   [
+    "점수가 오르면 생성자의 손실은 줄고, 이 가짜 표본에 대한 판별자의 손실은 커져요.",
+    "A higher score lowers generator loss and raises the fake detection loss."
+   ],
+   [
+    "점수만으로 다양한 파형을 만들었다고 판단할 수 있을까요?",
+    "Can one high score tell us whether the waveforms are diverse?"
+   ]
+  ],
+  "python": "return -math.log(x),-math.log(1-x)"
+ },
+ {
+  "path": [
+   [
+    0,
+    0.6
+   ],
+   [
+    0.3,
+    0.6
+   ],
+   [
+    0.7,
+    0.6
+   ],
+   [
+    0.9,
+    0.6
+   ],
+   [
+    1,
+    0.6
+   ],
+   [
+    1.2,
+    0.2
+   ]
+  ],
+  "speech": [
+   [
+    "잡음이 섞인 열화상에서 원래 밝기를 어떻게 찾을까요?",
+    "How can we recover brightness from a noisy thermal image?"
+   ],
+   [
+    "관측값에서 예측한 잡음 성분을 빼고 신호 계수로 나눕니다.",
+    "Subtract the predicted noise component from the observation, then divide by the signal coefficient."
+   ],
+   [
+    "잡음을 작게 잡으니 원래보다 밝게 복원됐어요.",
+    "Underestimating noise makes the restored pixel brighter than the original."
+   ],
+   [
+    "잡음 예측을 조금씩 고치면 복원 오차가 줄어듭니다.",
+    "Improve the noise prediction gradually and watch the restoration error fall."
+   ],
+   [
+    "잡음을 정확히 맞히면 밝기가 다시 이가 됩니다.",
+    "Predicting the exact noise restores the original brightness of two."
+   ],
+   [
+    "신호가 약할 때 작은 예측 오차가 얼마나 커지는지 보세요.",
+    "Weaken the signal. How much can a small noise error grow?"
+   ]
+  ],
+  "python": "b=math.sqrt(1-y*y)\nz=2+b*(1-x)/y\nreturn z,2*y+b,abs(z-2)"
+ },
+ {
+  "path": [
+   [
+    4,
+    0
+   ],
+   [
+    4,
+    0.5
+   ],
+   [
+    8,
+    0.5
+   ],
+   [
+    10,
+    0.5
+   ],
+   [
+    12,
+    0.5
+   ],
+   [
+    12,
+    1
+   ]
+  ],
+  "speech": [
+   [
+    "건물 사이의 연결을 수요 예측에 어떻게 쓸까요?",
+    "How can connections between buildings help us predict demand?"
+   ],
+   [
+    "연결선을 따라 이웃의 수요를 모아 평균을 구합니다.",
+    "Collect demand along each edge and average the neighboring readings."
+   ],
+   [
+    "현재는 이웃 평균과 가운데 값이 모두 육 킬로와트예요.",
+    "The local value and the neighbor mean both equal six kilowatts."
+   ],
+   [
+    "한 이웃의 수요만 올려도 가운데 특성이 달라집니다.",
+    "Changing just one neighbor also changes the feature at the center."
+   ],
+   [
+    "육 점 오 킬로와트부터 검토 대상이에요. 이제 칠 킬로와트예요.",
+    "Review starts at six point five kilowatts. Now the feature is seven kilowatts."
+   ],
+   [
+    "이웃 정보만 사용하면 가운데 값은 어떻게 될까요?",
+    "What does the center report if we use only its neighbors?"
+   ]
+  ],
+  "python": "return (1-y)*6+y*(x+4)/2,(x+4)/2"
+ },
+ {
+  "path": [
+   [
+    2,
+    8
+   ],
+   [
+    3,
+    8
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    9,
+    8
+   ],
+   [
+    16,
+    8
+   ],
+   [
+    16,
+    16
+   ]
+  ],
+  "speech": [
+   [
+    "연결이 많은 센서의 영향은 어떻게 조절할까요?",
+    "How can we scale a message from a highly connected sensor?"
+   ],
+   [
+    "보내는 쪽과 받는 쪽의 연결 수를 함께 씁니다.",
+    "Use connection counts from both ends of the edge."
+   ],
+   [
+    "양쪽 연결이 네 개씩이면, 팔 점을 넷으로 나눠서 이 점을 얻어요.",
+    "With both degrees equal to four, a score of eight becomes two."
+   ],
+   [
+    "연결 수가 커지면 한 연결의 가중치는 작아집니다.",
+    "As the degree grows, the weight on one edge decreases."
+   ],
+   [
+    "송신 쪽 연결이 네 개일 때와 비교해요. 열여섯 개면 기여가 절반이에요.",
+    "Increasing sender connections from four to sixteen reduces the contribution from two to one."
+   ],
+   [
+    "신호를 두 배로 키우면 원래 기여를 되찾을까요?",
+    "Can doubling the signal restore the original contribution?"
+   ]
+  ],
+  "python": "return y/math.sqrt(4*x),1/math.sqrt(4*x)"
+ },
+ {
+  "path": [
+   [
+    -2
+   ],
+   [
+    -1
+   ],
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "같은 이웃이라도 상황에 따라 다른 비중을 줄 수 있을까요?",
+    "Can the same neighbors receive different weights as conditions change?"
+   ],
+   [
+    "점수의 차이를 첫 이웃의 비중으로 바꿉니다.",
+    "Convert the score gap into the first neighbor’s share."
+   ],
+   [
+    "점수가 같으면 팔과 이의 평균인 오를 얻습니다.",
+    "Equal scores give five, the average of eight and two."
+   ],
+   [
+    "첫 점수를 올리면 큰 진동 특성에 더 주목합니다.",
+    "Raising the first score favors the larger vibration feature."
+   ],
+   [
+    "첫 점수가 두 점 더 높으면 결과가 검토 기준인 칠을 넘습니다.",
+    "A score gap of two pushes the result above seven."
+   ],
+   [
+    "더 키우면 결과가 팔보다 커질 수 있을까요?",
+    "Can raising this score ever move the mixture above eight?"
+   ]
+  ],
+  "python": "a=1/(1+math.exp(-x))\nreturn 2+6*a,100*a"
+ },
+ {
+  "path": [
+   [
+    -2
+   ],
+   [
+    -1
+   ],
+   [
+    0
+   ],
+   [
+    0.5
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "speech": [
+   [
+    "같은 전력 기록을 두 가지 시선으로 읽어 볼까요?",
+    "Can two attention heads interpret the same power log differently?"
+   ],
+   [
+    "첫 헤드는 질의와 열쇠를 곱하고, 둘째 헤드는 질의의 부호를 바꿔서 곱해요.",
+    "The first head multiplies the query by each key. The second uses the opposite query."
+   ],
+   [
+    "질의가 영이면 두 헤드가 모두 평균인 사를 내요.",
+    "A zero query makes both heads return the mean of four."
+   ],
+   [
+    "양수로 바꾸면 두 헤드가 서로 다른 시간대를 강조해요.",
+    "A positive query makes the heads favor different intervals."
+   ],
+   [
+    "첫 헤드는 작은 값에 둘째는 큰 값에 가까워집니다.",
+    "The first head favors the smaller value and the second favors the larger."
+   ],
+   [
+    "질의가 마이너스 이였던 첫 장면과 비교하면 두 출력이 어떻게 바뀌었나요?",
+    "Compare this with the first scene, where the query was minus two. What happened to the outputs?"
+   ]
+  ],
+  "python": "w=1/(1+math.exp(-2*x))\nreturn 6-4*w,2+4*w,100*w"
+ },
+ {
+  "path": [
+   [
+    1,
+    32
+   ],
+   [
+    2,
+    32
+   ],
+   [
+    2,
+    64
+   ],
+   [
+    2,
+    96
+   ],
+   [
+    3,
+    64
+   ],
+   [
+    4,
+    64
+   ]
+  ],
+  "speech": [
+   [
+    "열화상 한 장을 작은 조각으로 나눠서 읽어 볼까요?",
+    "Can a model read a thermal picture as a sequence of patches?"
+   ],
+   [
+    "한 줄의 조각 수를 제곱하면 전체 개수입니다.",
+    "Square the number of patches in one row to count them all."
+   ],
+   [
+    "가로세로 육십사 픽셀인 영상을 네 픽셀씩 정사각형으로 나누면 조각이 이백쉰여섯 개예요.",
+    "In a sixty four by sixty four image, four by four patches give two hundred fifty six tokens."
+   ],
+   [
+    "영상이 커지면 조각끼리 비교할 쌍도 빠르게 늘어납니다.",
+    "A larger image rapidly increases the number of pair comparisons."
+   ],
+   [
+    "다시 육십사 픽셀 영상에서 한 변이 여덟 픽셀인 조각을 쓰면 비교할 쌍이 크게 줄어요.",
+    "On a sixty four by sixty four image, eight by eight patches greatly reduce comparisons."
+   ],
+   [
+    "조각을 계속 키우면 작은 결함을 놓치지 않을까요?",
+    "What might happen to a tiny defect inside a very large patch?"
+   ]
+  ],
+  "python": "n=(y//(2**x))**2\nreturn n,2**x,n*n"
+ },
+ {
+  "path": [
+   [
+    0,
+    24
+   ],
+   [
+    3,
+    24
+   ],
+   [
+    6,
+    24
+   ],
+   [
+    12,
+    24
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    24,
+    18
+   ]
+  ],
+  "speech": [
+   [
+    "입력 순서를 바꾸면 왜 시간의 의미까지 달라질까요?",
+    "Why does rearranging observations change their meaning in time?"
+   ],
+   [
+    "하루를 한 바퀴로 잡고 각 시각을 원 위의 점으로 표시해요.",
+    "Start with a twenty four hour cycle. Mark each time by a point on the circle."
+   ],
+   [
+    "여섯 시간 차이는 직각이라 내적이 영입니다.",
+    "Six hours gives a right angle and a dot product of zero."
+   ],
+   [
+    "열두 시간이 지나면 두 벡터는 서로 반대를 향해요.",
+    "After twelve hours the two vectors point in opposite directions."
+   ],
+   [
+    "하루 전 같은 시각은 원에서 같은 위치입니다.",
+    "The same hour yesterday occupies the same place on our circle."
+   ],
+   [
+    "주기를 바꾸면 어제와 오늘이 여전히 겹칠까요?",
+    "Change the period. Do yesterday and today still coincide?"
+   ]
+  ],
+  "python": "return math.cos(2*math.pi*x/y),360*x/y"
+ },
+ {
+  "path": [
+   [
+    -3,
+    1
+   ],
+   [
+    -2,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    -3
+   ]
+  ],
+  "speech": [
+   [
+    "운전 기록에서 가려진 낱말을 어떻게 찾을까요?",
+    "How can we infer a hidden word in an operating log?"
+   ],
+   [
+    "빈칸 앞과 뒤의 단서를 함께 사용합니다.",
+    "Use clues from both sides of the missing word."
+   ],
+   [
+    "두 단서가 상쇄되면 충전과 방전이 똑같이 유력해요.",
+    "When clues cancel, charging and discharging are equally likely."
+   ],
+   [
+    "오른쪽 단서는 영, 왼쪽은 일이에요. 충전이 더 유력해요.",
+    "The right clue is zero. The left clue is one, so charging is more likely."
+   ],
+   [
+    "두 단서가 충전을 가리키니 확률이 크게 올라갑니다.",
+    "Both clues now favor charging so its probability rises."
+   ],
+   [
+    "단서가 충돌하면 어느 쪽이 더 강한지 살펴보세요.",
+    "When clues disagree, which one has the stronger influence?"
+   ]
+  ],
+  "python": "p=100/(1+math.exp(-x-y))\nreturn p,100-p"
+ },
+ {
+  "path": [
+   [
+    0.25,
+    1
+   ],
+   [
+    0.75,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1.5,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    -1
+   ]
+  ],
+  "speech": [
+   [
+    "문장을 이어 쓸 때 다음 낱말은 어떻게 정해질까요?",
+    "How does a language model choose the next part of a sentence?"
+   ],
+   [
+    "이전 기록만 보고 첫 후보인 상승과 둘째 후보인 하락에 점수를 매겨요.",
+    "Use only previous words to score two choices. The first is rise and the second is fall."
+   ],
+   [
+    "뽑은 난수 영 점 칠보다 첫 확률이 커서 상승을 골라요.",
+    "The first probability exceeds our fixed draw of seventy percent, selecting rise."
+   ],
+   [
+    "온도를 높이면 두 확률의 차이가 줄어듭니다.",
+    "Raise the temperature and the two probabilities move closer."
+   ],
+   [
+    "같은 난수를 써도 이번에는 하락을 뽑습니다.",
+    "Using the same random draw now selects the word fall."
+   ],
+   [
+    "점수가 높은 후보와 실제로 뽑는 후보는 항상 같을까요?",
+    "Must the sampled token always be the one with the highest score?"
+   ]
+  ],
+  "python": "p=100/(1+math.exp(-y/x))\nreturn p,100-p"
+ }
+]

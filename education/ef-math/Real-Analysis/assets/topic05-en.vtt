@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Compare later estimates of the power produced by a generator.
+
+00:00:08.000 --> 00:00:16.000
+Find the least upper bound on how much more change is possible.
+
+00:00:16.000 --> 00:00:24.000
+Updates four and eight differ by exactly one kilowatt of power.
+
+00:00:24.000 --> 00:00:32.000
+Starting at update six, the next four steps give a smaller change.
+
+00:00:32.000 --> 00:00:40.000
+From update eight onward, no two readings differ by a full kilowatt.
+
+00:00:40.000 --> 00:00:48.000
+After twelve more steps, can an unattained upper bound be a maximum?

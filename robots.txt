@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://deepmathlab.github.io/sitemap.xml
+Sitemap: https://deepmathlab.github.io/Homepage/sitemap.xml

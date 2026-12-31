@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+A perceptron can take two inputs and make one decision.
+
+00:00:08.000 --> 00:00:16.000
+Subtract power generated at that moment from the building’s power demand.
+
+00:00:16.000 --> 00:00:24.000
+At five kilowatts of demand the net is now three kilowatts.
+
+00:00:24.000 --> 00:00:32.000
+A small rise in demand still leaves us below the alert threshold.
+
+00:00:32.000 --> 00:00:40.000
+The alert turns on as net demand reaches four kilowatts.
+
+00:00:40.000 --> 00:00:48.000
+What happens to the alert if generation alone increases by one kilowatt?

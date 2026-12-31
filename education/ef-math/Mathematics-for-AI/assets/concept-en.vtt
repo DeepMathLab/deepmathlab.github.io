@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Our greenhouse has a five kilowatt limit. How many zones can we light while watering?
+
+00:00:08.000 --> 00:00:16.000
+With lights and pump off, the controller still draws one kilowatt. This baseline is the bias.
+
+00:00:16.000 --> 00:00:24.000
+Lighting two zones adds one kilowatt. Each zone contributes half a kilowatt.
+
+00:00:24.000 --> 00:00:32.000
+Turning the pump on adds two kilowatts, bringing the total to four.
+
+00:00:32.000 --> 00:00:40.000
+Six lit zones bring demand to six kilowatts. That is one kilowatt over budget.
+
+00:00:40.000 --> 00:00:48.000
+Two kilowatts remain for lights. Divide by half a kilowatt per zone to get four zones.

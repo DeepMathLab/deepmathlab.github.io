@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Six sites share a connected network. What happens if we remove just one link?
+
+00:00:08.000 --> 00:00:16.000
+Six connected vertices with just five edges form a tree with no loops.
+
+00:00:16.000 --> 00:00:24.000
+Add a link on the left. We can now walk around the entire perimeter.
+
+00:00:24.000 --> 00:00:32.000
+The middle link splits the rectangle into two faces, giving two independent loops.
+
+00:00:32.000 --> 00:00:40.000
+A diagonal pipe gives three independent loops, two triangles and a rectangle.
+
+00:00:40.000 --> 00:00:48.000
+Keep just the perimeter loop. Can we find a detour around any single closed pipe?

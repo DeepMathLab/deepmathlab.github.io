@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+If an alarm sounds, how likely is the solar inverter to be faulty?
+
+00:00:08.000 --> 00:00:16.000
+With ten faulty devices in a hundred, expect eight alarms from real faults.
+
+00:00:16.000 --> 00:00:24.000
+Include the eighteen alarms from healthy devices when counting all the alarms.
+
+00:00:24.000 --> 00:00:32.000
+Double the fault rate and the two kinds of alarms become equally common.
+
+00:00:32.000 --> 00:00:40.000
+Now we expect half the inverters with alarms to have real faults.
+
+00:00:40.000 --> 00:00:48.000
+What happens when faults become rarer? Compare the two expected alarm counts.

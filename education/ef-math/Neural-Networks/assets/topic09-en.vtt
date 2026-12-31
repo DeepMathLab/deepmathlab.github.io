@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In ZFNet, how far does the first filter move?
+
+00:00:08.000 --> 00:00:16.000
+Skip windows that cross the edge and count the starting window too.
+
+00:00:16.000 --> 00:00:24.000
+With width eleven and stride four we get six positions per row.
+
+00:00:24.000 --> 00:00:32.000
+Shrinking the width to seven adds one position to each row.
+
+00:00:32.000 --> 00:00:40.000
+At one millimeter per pixel, a stride of two pixels gives a hundred and sixty nine sites.
+
+00:00:40.000 --> 00:00:48.000
+At width nine and stride four, how many columns on the right stay unused?

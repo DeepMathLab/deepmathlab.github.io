@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How does a language model choose the next part of a sentence?
+
+00:00:08.000 --> 00:00:16.000
+Use only previous words to score two choices. The first is rise and the second is fall.
+
+00:00:16.000 --> 00:00:24.000
+The first probability exceeds our fixed draw of seventy percent, selecting rise.
+
+00:00:24.000 --> 00:00:32.000
+Raise the temperature and the two probabilities move closer.
+
+00:00:32.000 --> 00:00:40.000
+Using the same random draw now selects the word fall.
+
+00:00:40.000 --> 00:00:48.000
+Must the sampled token always be the one with the highest score?

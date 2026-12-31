@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How much does changing one weight affect loss through two stages?
+
+00:00:08.000 --> 00:00:16.000
+Work backward, multiplying the local slope at each stage.
+
+00:00:16.000 --> 00:00:24.000
+The prediction is three kilowatts below target, giving a negative gradient.
+
+00:00:24.000 --> 00:00:32.000
+Increasing the weight slightly lowers both loss and the gradient magnitude.
+
+00:00:32.000 --> 00:00:40.000
+At the nine kilowatt target, both loss and gradient reach zero.
+
+00:00:40.000 --> 00:00:48.000
+We overshot the target. Which way should the weight move now?

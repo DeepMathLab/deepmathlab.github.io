@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Travel around a circle back to the start. Must the integral be zero?
+
+00:00:08.000 --> 00:00:16.000
+Divide each tiny displacement along the circle by its complex position and add.
+
+00:00:16.000 --> 00:00:24.000
+Here the imaginary part of the integral measures the angle swept in radians.
+
+00:00:24.000 --> 00:00:32.000
+If heat spreads evenly from the center of a disk, half crosses a semicircle.
+
+00:00:32.000 --> 00:00:40.000
+Three quarters of the circle carry three quarters of the total heat flow.
+
+00:00:40.000 --> 00:00:48.000
+At the starting point again, the imaginary part still records one full turn.

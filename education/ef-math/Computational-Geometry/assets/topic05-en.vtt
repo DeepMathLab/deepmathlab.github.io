@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Draw both pipe centerlines as segments in the same plane.
+
+00:00:08.000 --> 00:00:16.000
+Place the midpoint of the sloping segment at the left endpoint for a single contact.
+
+00:00:16.000 --> 00:00:24.000
+The right endpoint at six meters also gives a single contact.
+
+00:00:24.000 --> 00:00:32.000
+Even with a gentler slope, only the midpoint meets the other segment.
+
+00:00:32.000 --> 00:00:40.000
+Once the two pipes line up, they overlap for one meter.
+
+00:00:40.000 --> 00:00:48.000
+If the midpoint moves to seven meters, are the pipes completely separate?

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Start both temperatures at zero and update them in turn.
+
+00:00:08.000 --> 00:00:16.000
+Use the new first value immediately in the second calculation.
+
+00:00:16.000 --> 00:00:24.000
+After two sweeps the simultaneous update leaves twenty five percent error.
+
+00:00:24.000 --> 00:00:32.000
+One more sweep reduces the errors for both update methods.
+
+00:00:32.000 --> 00:00:40.000
+After four sweeps, sequential updating leaves one sixteenth the Jacobi error in the second temperature.
+
+00:00:40.000 --> 00:00:48.000
+Will both methods converge when the coupling grows larger than one?

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Let’s pick out cases where exactly one signal is on.
+
+00:00:08.000 --> 00:00:16.000
+The hidden layer checks a lower and a higher threshold separately.
+
+00:00:16.000 --> 00:00:24.000
+Only the first signal is on, so just the lower test fires.
+
+00:00:24.000 --> 00:00:32.000
+Swapping the two signals preserves their sum and the decision.
+
+00:00:32.000 --> 00:00:40.000
+With both indicators on they agree and the mismatch log stops.
+
+00:00:40.000 --> 00:00:48.000
+What happens if the test sum reaches the upper threshold exactly?

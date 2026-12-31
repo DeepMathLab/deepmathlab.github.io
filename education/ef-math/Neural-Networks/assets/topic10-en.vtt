@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Let’s stack small filters in sequence as V G G Net does.
+
+00:00:08.000 --> 00:00:16.000
+Each layer reaches one pixel farther out on either side.
+
+00:00:16.000 --> 00:00:24.000
+With two layers and four channels we need two hundred and eighty eight weights.
+
+00:00:24.000 --> 00:00:32.000
+Three layers still cover seven pixels with fewer channels here.
+
+00:00:32.000 --> 00:00:40.000
+At two millimeters per pixel, seven pixels cover the full fourteen millimeters.
+
+00:00:40.000 --> 00:00:48.000
+How wide must one filter be to match the reach of five layers?

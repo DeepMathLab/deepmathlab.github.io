@@ -1,0 +1,390 @@
+{
+  "publications": [
+    {
+      "year": 2026,
+      "title": "Fast and Scalable Caputo Fractional Gradient Descent via Perturbation-Preserving Memory Compression",
+      "authors": "Hwanseo Lee, Junseo Lee, Hyunju Kim",
+      "journal": "Applied Mathematics and Computation",
+      "detail": "Article 130465 · published online December 22, 2026",
+      "doi": "10.1016/j.amc.2026.130465",
+      "topic": "Fractional optimization and scientific AI",
+      "category": "fractional",
+      "bibtype": "article",
+      "share_url": "https://authors.elsevier.com/a/1oJtSLvMgkIch",
+      "share_until": "2027-02-10",
+      "url": "https://doi.org/10.1016/j.amc.2026.130465"
+    },
+    {
+      "year": 2026,
+      "title": "Numerical analysis of magnetohydrodynamic free convection hybrid nanofluid flow within a porous cavity containing multiple-heated fins using finite difference scheme",
+      "authors": "Thirumalaisamy K., Yunchang Seol, Hyunju Kim",
+      "journal": "International Journal of Numerical Methods for Heat & Fluid Flow",
+      "detail": "Ahead of print · 1–43",
+      "doi": "10.1108/HFF-04-2026-0484",
+      "topic": "Computational fluid dynamics",
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1108/HFF-04-2026-0484"
+    },
+    {
+      "year": 2025,
+      "title": "Buoyancy-driven heat transfer and entropy analysis of a hydromagnetic GO-Fe3O4/H2O hybrid nanofluid in an energy storage enclosure partially filled with non-Darcy porous medium under an oblique magnetic field",
+      "authors": "H. Thameem Basha, Hyunju Kim, Bongsoo Jang",
+      "journal": "International Journal of Numerical Methods for Heat & Fluid Flow",
+      "detail": "35 · 2 · 491–523",
+      "doi": "10.1108/HFF-03-2024-0193",
+      "topic": "Computational fluid dynamics",
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1108/HFF-03-2024-0193"
+    },
+    {
+      "year": 2025,
+      "title": "The time-fractional Allen–Cahn equation on geometric computational domains",
+      "authors": "Dongsun Lee, Hyunju Kim",
+      "journal": "Communications in Nonlinear Science and Numerical Simulation",
+      "detail": "141 · Article 108455",
+      "doi": "10.1016/j.cnsns.2024.108455",
+      "topic": "Geometric methods",
+      "category": "geometry",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.cnsns.2024.108455"
+    },
+    {
+      "year": 2025,
+      "title": "Magnetohydrodynamic buoyancy-driven hybrid nanofluid flow and heat transfer within a partially heated porous square cavity",
+      "authors": "K. Thirumalaisamy, Young Duk Lee, Hyunju Kim",
+      "journal": "Physics of Fluids",
+      "detail": "37(4) · Article 042011",
+      "doi": "10.1063/5.0264031",
+      "topic": "Computational fluid dynamics",
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1063/5.0264031"
+    },
+    {
+      "year": 2025,
+      "title": "Computational analysis of magnetohydrodynamic buoyancy-driven flow and thermal transmission within a circular dome-shaped porous enclosure using finite difference scheme",
+      "authors": "Hyunju Kim, K. Thirumalaisamy, K. Venkatadri",
+      "journal": "International Journal of Numerical Methods for Heat & Fluid Flow",
+      "detail": "35(5)",
+      "topic": "Computational fluid dynamics",
+      "category": "other",
+      "bibtype": "article",
+      "doi": "10.1108/HFF-12-2024-0905",
+      "url": "https://doi.org/10.1108/HFF-12-2024-0905"
+    },
+    {
+      "year": 2025,
+      "title": "Robust Weight Initialization for Tanh Neural Networks with Fixed Point Analysis",
+      "authors": "Hyunwoo Lee, Hayoung Choi, Hyunju Kim",
+      "journal": "International Conference on Learning Representations (ICLR)",
+      "detail": "Proceedings of ICLR 2025",
+      "topic": "Mathematics for AI",
+      "category": "other",
+      "bibtype": "inproceedings",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/71cdf0b117bb85329523fdd26ff195a7-Abstract-Conference.html",
+      "code_url": "https://github.com/1HyunwooLee/Tanh-Init"
+    },
+    {
+      "title": "PQNetSim: Simulator for Measuring PQC Networking Overhead",
+      "authors": "Hakyeong Seong, Yunui Kang, Hyunju Kim, Hyunwoo Lee",
+      "journal": "Conference on Information Security and Cryptography Summer (CISC-S ’25)",
+      "year": 2025,
+      "detail": "Domestic conference proceedings · Vol. 35, No. 1, pp. 964–966 · Seoul, Korea",
+      "doi": "",
+      "topic": "Computational security",
+      "category": "other",
+      "bibtype": "inproceedings",
+      "url": "https://css.kentech.ac.kr/assets/publications/PQNetSim-2025.pdf"
+    },
+    {
+      "title": "HD-NIDSBench: A Benchmarking Framework for Efficient Intrusion Detection Systems Using High-Dimensional Computing",
+      "authors": "Yunui Kang, Jiseung Kim, Yeseong Kim, Hyunju Kim, Hyunwoo Lee",
+      "journal": "Conference on Information Security and Cryptography Winter (CISC-W ’25)",
+      "year": 2025,
+      "detail": "Domestic conference proceedings · Vol. 35, No. 2, pp. 208–210 · Gwangju, Gyeonggi-do, Korea",
+      "doi": "",
+      "topic": "Computational security",
+      "category": "other",
+      "bibtype": "inproceedings",
+      "url": "https://css.kentech.ac.kr/assets/publications/cisc-w_2025_HD-NIDBench.pdf"
+    },
+    {
+      "year": 2024,
+      "title": "Exploring bioconvection dynamics within an inclined porous annulus: Integration of CFD and AI on the synergistic effects of hybrid nanofluids, oxytactic microorganisms, and magnetic field",
+      "authors": "H. A. Kumara Swamy, Daesick Ryu, Hyunju Kim, M. Sankar, Younghae Do",
+      "journal": "International Communications in Heat and Mass Transfer",
+      "detail": "159 · Article 107999",
+      "doi": "10.1016/j.icheatmasstransfer.2024.107999",
+      "topic": "Computational fluid dynamics",
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.icheatmasstransfer.2024.107999"
+    },
+    {
+      "year": 2024,
+      "title": "Computational analysis of magnetohydrodynamic ternary-hybrid nanofluid flow and heat transfer inside a porous cavity with shape effects",
+      "authors": "Hyunju Kim, Younghae Do, Sivaraj Ramachandran, M. Sankar, K. Thirumalaisamy",
+      "journal": "Physics of Fluids",
+      "detail": "36(8) · Article 082008",
+      "doi": "10.1063/5.0222802",
+      "topic": "Computational fluid dynamics",
+      "category": "other",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1063/5.0222802"
+    },
+    {
+      "year": 2024,
+      "title": "Mapping techniques for collocation method of time-fractional convection–diffusion equations in domains with cracks",
+      "authors": "Bongsoo Jang, Hyunju Kim",
+      "journal": "Mathematics and Computers in Simulation",
+      "detail": "217 · 60–79",
+      "doi": "10.1016/j.matcom.2023.10.014",
+      "topic": "Singular differential equations",
+      "category": "singular",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.matcom.2023.10.014"
+    },
+    {
+      "year": 2024,
+      "title": "A Novel Numerical Method for Solving Nonlinear Fractional-Order Differential Equations and Its Applications",
+      "authors": "Seyeon Lee, Hyunju Kim, Bongsoo Jang",
+      "journal": "Fractal and Fractional",
+      "detail": "8 · 1 · Article 65",
+      "doi": "10.3390/fractalfract8010065",
+      "topic": "Fractional equations",
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.3390/fractalfract8010065"
+    },
+    {
+      "year": 2021,
+      "title": "An efficient numerical approach for solving two-point fractional order nonlinear boundary value problems with Robin boundary conditions",
+      "authors": "Hyunju Kim, Junseo Lee, Bongsoo Jang",
+      "journal": "Advances in Difference Equations",
+      "detail": "2021 · Article 193",
+      "doi": "10.1186/s13662-021-03355-3",
+      "topic": "Fractional equations",
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1186/s13662-021-03355-3"
+    },
+    {
+      "year": 2021,
+      "title": "A fast and high-order numerical method for nonlinear fractional-order differential equations with non-singular kernel",
+      "authors": "Seyeon Lee, Junseo Lee, Hyunju Kim, Bongsoo Jang",
+      "journal": "Applied Numerical Mathematics",
+      "detail": "163 · 57–76",
+      "doi": "10.1016/j.apnum.2021.01.013",
+      "topic": "Fractional equations",
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.apnum.2021.01.013"
+    },
+    {
+      "year": 2020,
+      "title": "Shifted Jacobi spectral-Galerkin method for solving fractional order initial value problems",
+      "authors": "Hyunju Kim, Keon Ho Kim, Bongsoo Jang",
+      "journal": "Journal of Computational and Applied Mathematics",
+      "detail": "380 · Article 112988",
+      "doi": "10.1016/j.cam.2020.112988",
+      "topic": "Fractional equations",
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.cam.2020.112988"
+    },
+    {
+      "year": 2020,
+      "title": "New explicit and accelerated techniques for solving fractional order differential equations",
+      "authors": "Hyunju Kim, Keon Ho Kim, Seyeon Lee, Bongsoo Jang",
+      "journal": "Applied Mathematics and Computation",
+      "detail": "379 · Article 125228",
+      "doi": "10.1016/j.amc.2020.125228",
+      "topic": "Fractional equations",
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.amc.2020.125228"
+    },
+    {
+      "year": 2019,
+      "title": "Enhanced semi-analytic method for solving nonlinear differential equations of fractional order",
+      "authors": "Bongsoo Jang, Hyunju Kim",
+      "journal": "Journal of the Korean Society for Industrial and Applied Mathematics",
+      "detail": "23(4) · 283–300",
+      "topic": "Fractional equations",
+      "category": "fractional",
+      "bibtype": "article",
+      "url": "https://kentech.ac.kr/submenu.do?menuurl=EmPii7OvsAgMn8WvyAXCLg%3D%3D&siteName=hjkim"
+    },
+    {
+      "year": 2019,
+      "title": "Patchwise mapping method for solving elliptic boundary value problems containing multiple singularities",
+      "authors": "Hyunju Kim",
+      "journal": "Journal of Applied Mathematics and Physics",
+      "detail": "7 · 1572–1598",
+      "topic": "Singular differential equations",
+      "category": "singular",
+      "bibtype": "article",
+      "doi": "10.4236/jamp.2019.77107",
+      "url": "https://doi.org/10.4236/jamp.2019.77107"
+    },
+    {
+      "year": 2018,
+      "title": "Implicitly enriched Galerkin methods for numerical solutions of fourth-order partial differential equations containing singularities",
+      "authors": "Sinae Kim, Hae-Soo Oh, Birce Palta, Hyunju Kim",
+      "journal": "Numerical Methods for Partial Differential Equations",
+      "detail": "34(6) · 2079–2112",
+      "doi": "10.1002/num.22277",
+      "topic": "Singular differential equations",
+      "category": "singular",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1002/num.22277"
+    },
+    {
+      "year": 2016,
+      "title": "Partition of unity isogeometric analysis of two dimensional elliptic singular perturbation problems",
+      "authors": "Bongsoo Jang, Hyunju Kim, Hae-Soo Oh, Sinae Kim",
+      "journal": "Computational Mechanics",
+      "detail": "58(6) · 1019–1038",
+      "topic": "Isogeometric analysis",
+      "category": "geometry",
+      "bibtype": "article",
+      "doi": "10.1007/s00466-016-1330-y",
+      "url": "https://doi.org/10.1007/s00466-016-1330-y"
+    },
+    {
+      "year": 2014,
+      "title": "Enriched isogeometric analysis of elliptic boundary value problems in domains with cracks and/or corners",
+      "authors": "Hae-Soo Oh, Hyunju Kim, Jae Woo Jeong",
+      "journal": "International Journal for Numerical Methods in Engineering",
+      "detail": "97(3) · 149–180",
+      "topic": "Isogeometric analysis",
+      "category": "geometry",
+      "bibtype": "article",
+      "doi": "10.1002/nme.4580",
+      "url": "https://doi.org/10.1002/nme.4580"
+    },
+    {
+      "year": 2013,
+      "title": "Mapping techniques for isogeometric analysis of elliptic boundary value problems containing singularities",
+      "authors": "Jae Woo Jeong, Hae-Soo Oh, Sunbu Kang, Hyunju Kim",
+      "journal": "Computer Methods in Applied Mechanics and Engineering",
+      "detail": "254 · 334–352",
+      "doi": "10.1016/j.cma.2012.09.009",
+      "topic": "Isogeometric analysis",
+      "category": "geometry",
+      "bibtype": "article",
+      "url": "https://doi.org/10.1016/j.cma.2012.09.009"
+    },
+    {
+      "year": 2013,
+      "title": "Patchwise Reproducing Polynomial Particle Method for Thick Plates: bending, free vibration, and buckling",
+      "authors": "Hyunju Kim, Bongsoo Jang",
+      "journal": "Journal of the Korean Society for Industrial and Applied Mathematics",
+      "detail": "17(2) · 67–85",
+      "topic": "Isogeometric analysis",
+      "category": "geometry",
+      "bibtype": "article",
+      "doi": "10.12941/jksiam.2013.17.067",
+      "url": "https://doi.org/10.12941/jksiam.2013.17.067"
+    }
+  ],
+  "talks": [
+    {
+      "title": "Fast and Scalable Caputo Fractional Gradient Descent",
+      "description": "Research presentation on reducing the cost of long-memory optimization while preserving the mathematical structure of fractional descent.",
+      "url": "https://doi.org/10.1016/j.amc.2026.130465",
+      "eyebrow": "KSIAM · MAY 15, 2026",
+      "image": "./assets/research-public/ksiam-2026-caputo.jpg",
+      "alt": "Fast and Scalable Caputo Fractional Gradient Descent presentation title slide",
+      "caption": "Original title slide · Hyunju Kim · KSIAM · MAY 15, 2026",
+      "links": [
+        {
+          "label": "Selected slides (PDF · 9 pages)",
+          "url": "./assets/research-public/ksiam-2026-caputo-selected-slides.pdf"
+        },
+        {
+          "label": "Related published paper · Applied Mathematics and Computation",
+          "url": "https://doi.org/10.1016/j.amc.2026.130465"
+        }
+      ]
+    },
+    {
+      "title": "Time-Fractional Allen–Cahn Equation on Polyhedral Domains",
+      "description": "Research seminar on numerical phase-field evolution on complex geometric surfaces.",
+      "url": "https://doi.org/10.1016/j.cnsns.2024.108455",
+      "eyebrow": "PUSAN NATIONAL UNIVERSITY · JAN 6, 2025",
+      "image": "./assets/research-public/pnu-2025-allen-cahn.jpg",
+      "alt": "Time-Fractional Allen–Cahn Equation on Polyhedral Domains presentation title slide",
+      "caption": "Original title slide · Hyunju Kim · PUSAN NATIONAL UNIVERSITY · JAN 6, 2025",
+      "links": [
+        {
+          "label": "Selected slides (PDF · 3 pages)",
+          "url": "./assets/research-public/pnu-2025-allen-cahn-selected-slides.pdf"
+        },
+        {
+          "label": "Related published paper · Communications in Nonlinear Science and Numerical Simulation",
+          "url": "https://doi.org/10.1016/j.cnsns.2024.108455"
+        }
+      ]
+    },
+    {
+      "title": "Time-Fractional Curve Shortening Flow on Polyhedral Surfaces",
+      "description": "Presentation of numerical phase-field simulations on cubes, tetrahedra, prisms and circular cones.",
+      "url": "https://doi.org/10.1016/j.cnsns.2024.108455",
+      "eyebrow": "KYUNGJU WORKSHOP · DEC 19, 2024",
+      "image": "./assets/research-public/kyungju-2024-curves.jpg",
+      "alt": "Time-Fractional Curve Shortening Flow on Polyhedral Surfaces presentation title slide",
+      "caption": "Original title slide · Hyunju Kim · KYUNGJU WORKSHOP · DEC 19, 2024",
+      "links": [
+        {
+          "label": "Selected slides (PDF · 3 pages)",
+          "url": "./assets/research-public/kyungju-2024-curves-selected-slides.pdf"
+        },
+        {
+          "label": "Related published paper · Communications in Nonlinear Science and Numerical Simulation",
+          "url": "https://doi.org/10.1016/j.cnsns.2024.108455"
+        }
+      ]
+    },
+    {
+      "title": "Time-Fractional Allen–Cahn Equation on Polyhedral Domains",
+      "description": "Talk on isogeometric collocation and phase evolution with fractional time dynamics.",
+      "url": "https://doi.org/10.1016/j.cnsns.2024.108455",
+      "eyebrow": "KSIAM · DEC 5, 2024",
+      "image": "./assets/research-public/ksiam-2024-allen-cahn.jpg",
+      "alt": "Time-Fractional Allen–Cahn Equation on Polyhedral Domains presentation title slide",
+      "caption": "Original title slide · Hyunju Kim · KSIAM · DEC 5, 2024",
+      "links": [
+        {
+          "label": "Selected slides (PDF · 4 pages)",
+          "url": "./assets/research-public/ksiam-2024-allen-cahn-selected-slides.pdf"
+        },
+        {
+          "label": "Related published paper · Communications in Nonlinear Science and Numerical Simulation",
+          "url": "https://doi.org/10.1016/j.cnsns.2024.108455"
+        }
+      ]
+    },
+    {
+      "title": "Mapping Techniques for Collocation Method of Time-Fractional Convection–Diffusion Equations in Domains with Cracks",
+      "description": "Research talk introducing geometrical mappings and a collocation strategy for time-fractional equations on cracked domains.",
+      "url": "https://doi.org/10.1016/j.matcom.2023.10.014",
+      "eyebrow": "KNU · OCT 29, 2022",
+      "image": "./assets/research-public/knu-2022-cracks.jpg",
+      "alt": "Mapping Techniques for Collocation Method of Time-Fractional Convection–Diffusion Equations in Domains with Cracks presentation title slide",
+      "caption": "Original title slide · Hyunju Kim · KNU · OCT 29, 2022",
+      "links": [
+        {
+          "label": "Selected slides (PDF · 3 pages)",
+          "url": "./assets/research-public/knu-2022-cracks-selected-slides.pdf"
+        },
+        {
+          "label": "Related published paper · Mathematics and Computers in Simulation",
+          "url": "https://doi.org/10.1016/j.matcom.2023.10.014"
+        }
+      ]
+    }
+  ]
+}

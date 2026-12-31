@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How can connections between buildings help us predict demand?
+
+00:00:08.000 --> 00:00:16.000
+Collect demand along each edge and average the neighboring readings.
+
+00:00:16.000 --> 00:00:24.000
+The local value and the neighbor mean both equal six kilowatts.
+
+00:00:24.000 --> 00:00:32.000
+Changing just one neighbor also changes the feature at the center.
+
+00:00:32.000 --> 00:00:40.000
+Review starts at six point five kilowatts. Now the feature is seven kilowatts.
+
+00:00:40.000 --> 00:00:48.000
+What does the center report if we use only its neighbors?

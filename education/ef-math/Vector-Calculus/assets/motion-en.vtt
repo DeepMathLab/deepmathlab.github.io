@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Water flows at a fixed speed. What changes when we tilt the surface?
+
+00:00:06.000 --> 00:00:12.000
+The orange normal points straight out of the surface. Measure its angle to the flow.
+
+00:00:12.000 --> 00:00:18.000
+Water travels at three meters per second through a face of two square meters.
+
+00:00:18.000 --> 00:00:24.000
+Only motion along the normal crosses the face. Multiply speed by the cosine.
+
+00:00:24.000 --> 00:00:30.000
+The cosine of sixty degrees is one half, so the volume flow rate halves too.
+
+00:00:30.000 --> 00:00:36.000
+Flow along the face has no motion along the normal. What is the flux?
+
+00:00:36.000 --> 00:00:42.000
+At a right angle to the normal, the water moves but none crosses the face.
+
+00:00:42.000 --> 00:00:48.000
+Return to thirty degrees. About five point two cubic meters cross each second.

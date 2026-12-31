@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Find the shortest distance among all three pairs of sites.
+
+00:00:08.000 --> 00:00:16.000
+Comparing squared distances gives us the same closest pair of sites.
+
+00:00:16.000 --> 00:00:24.000
+Two distances equal five meters, so two pairs tie for closest.
+
+00:00:24.000 --> 00:00:32.000
+Moving right leaves just one closest pair with the rightmost site.
+
+00:00:32.000 --> 00:00:40.000
+Now the six meters between the two fixed sites is shortest.
+
+00:00:40.000 --> 00:00:48.000
+Will this method still work when two sites share a location?

@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Power rises with the square of time. How much energy does the generator produce in two hours?
+
+00:00:06.000 --> 00:00:12.000
+At hourly intervals we read zero, one and four kilowatts.
+
+00:00:12.000 --> 00:00:18.000
+Average the first two powers and multiply by one hour. We get half a kilowatt hour.
+
+00:00:18.000 --> 00:00:24.000
+One and four average to two point five. This gives two point five kilowatt hours.
+
+00:00:24.000 --> 00:00:30.000
+Adding the two areas gives an estimate of three kilowatt hours.
+
+00:00:30.000 --> 00:00:36.000
+The straight segments lie above the curve, so the estimate is too large.
+
+00:00:36.000 --> 00:00:42.000
+With half-hour intervals, the four areas add up to two point seven five kilowatt hours.
+
+00:00:42.000 --> 00:00:48.000
+In this example, doubling the interval count cuts the error to one quarter.

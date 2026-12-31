@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Can two attention heads interpret the same power log differently?
+
+00:00:08.000 --> 00:00:16.000
+The first head multiplies the query by each key. The second uses the opposite query.
+
+00:00:16.000 --> 00:00:24.000
+A zero query makes both heads return the mean of four.
+
+00:00:24.000 --> 00:00:32.000
+A positive query makes the heads favor different intervals.
+
+00:00:32.000 --> 00:00:40.000
+The first head favors the smaller value and the second favors the larger.
+
+00:00:40.000 --> 00:00:48.000
+Compare this with the first scene, where the query was minus two. What happened to the outputs?

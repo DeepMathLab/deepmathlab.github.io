@@ -1,0 +1,258 @@
+{
+  "news": [
+    {
+      "title": "Undergraduate-led AI research compresses learning history",
+      "description": "Hwanseo Lee, Junseo Lee and Hyunju Kim developed a memory-compression method for fractional gradient descent, reducing the growth of history computation from quadratic to N log N. The study includes signal-recovery and battery-health demonstrations.",
+      "url": "https://www.etnews.com/20261224000125",
+      "eyebrow": "DEC 28, 2026 · KENTECH press / Dec 24 media",
+      "image": "assets/outreach/fgd-press.png",
+      "alt": "Original press graphic illustrating a hierarchy of compressed gradient history",
+      "caption": "Lab-created press illustration (2026).",
+      "links": [
+        {
+          "label": "Published paper",
+          "url": "https://doi.org/10.1016/j.amc.2026.130465"
+        },
+        {
+          "label": "KENTECH press listing",
+          "url": "https://www.kentech.ac.kr/submenu.do?boardid=77&categoryid=204&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D&pageNo=1&searchNo=&searchtext=&siteName=AD"
+        },
+        {
+          "label": "ETNews",
+          "url": "https://www.etnews.com/20261224000125"
+        }
+      ]
+    },
+    {
+      "title": "Student wins outstanding poster award at KSIAM",
+      "description": "Hwanseo Lee received an outstanding poster award at the May 15 KSIAM spring meeting at UNIST for research into efficient memory-aware Caputo fractional gradient descent.",
+      "url": "https://www.etnews.com/20260519000044",
+      "eyebrow": "MAY 19, 2026 · STUDENT HONORS",
+      "image": "assets/outreach/research.svg",
+      "alt": "Conceptual research presentation illustration",
+      "caption": "Illustrative artwork; not a photograph of the award ceremony.",
+      "links": [
+        {
+          "label": "KENTECH press listing",
+          "url": "https://www.kentech.ac.kr/submenu.do?menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D"
+        },
+        {
+          "label": "ETNews",
+          "url": "https://www.etnews.com/20260519000044"
+        }
+      ]
+    },
+    {
+      "title": "Fixed-point analysis of robust weight initialization accepted at ICLR 2025",
+      "description": "A collaboration with Kyungpook National University introduced a fixed-point-informed initialization method for deep tanh neural networks, addressing signal propagation in scientific machine learning.",
+      "url": "https://kentech.ac.kr/detail.do?board_seq=6807&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
+      "eyebrow": "FEB 6, 2025 · RESEARCH NEWS",
+      "image": "research-concept-ai.svg",
+      "alt": "Conceptual neural network initialization diagram",
+      "caption": "Original schematic from the lab website.",
+      "links": []
+    },
+    {
+      "title": "Phase separation on heterogeneous geometric domains",
+      "description": "A study with Incheon National University examined the time-fractional Allen–Cahn equation on connected surfaces with different mathematical characteristics, opening new modeling perspectives for materials science.",
+      "url": "https://kentech.ac.kr/detail.do?board_seq=6750&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
+      "eyebrow": "NOV 28, 2024 · RESEARCH NEWS",
+      "image": "research-concept-modeling.svg",
+      "alt": "Conceptual mathematical model of geometric computation",
+      "caption": "Original schematic from the lab website.",
+      "links": []
+    },
+    {
+      "title": "Project-based mathematics reaches Neungju High School",
+      "description": "Prof. Kim redesigned advanced mathematics for high-school learners, integrating mathematics, science, computing and data science into team-based inquiry projects.",
+      "url": "https://kentech.ac.kr/detail.do?board_seq=6529&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
+      "eyebrow": "JUL 2, 2024 · EDUCATION",
+      "image": "assets/outreach/research.svg",
+      "alt": "Conceptual illustration of project-based learning",
+      "caption": "Illustrative artwork; see the official release for event photos.",
+      "links": []
+    },
+    {
+      "title": "Education innovation beyond campus",
+      "description": "At Neungju High School’s November 17 humanities and science camp, Prof. Kim introduced project-based mathematics as part of KENTECH’s regional education partnership.",
+      "url": "https://kentech.ac.kr/detail.do?board_seq=6107&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
+      "eyebrow": "NOV 27, 2023 · OUTREACH",
+      "image": "assets/outreach/research.svg",
+      "alt": "Conceptual workshop illustration",
+      "caption": "Illustrative artwork; official release contains event documentation.",
+      "links": []
+    },
+    {
+      "title": "Dohyeon Lee wins KSNRE best paper award",
+      "description": "The undergraduate researcher was recognized for a short-term wind forecasting study based on reservoir computing at the Korean Society for New and Renewable Energy spring conference.",
+      "url": "https://kentech.ac.kr/detail.do?board_seq=5761&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
+      "eyebrow": "JUL 4, 2023 · STUDENT HONORS",
+      "image": "assets/outreach/numerics.svg",
+      "alt": "Illustrative time-series forecasting lines",
+      "caption": "Conceptual illustration, not measured data.",
+      "links": []
+    },
+    {
+      "title": "Dohyeon Lee receives KSIAM poster award",
+      "description": "The May 20 KSIAM spring conference recognized undergraduate research on wind-speed forecasting using reservoir computing with empirical mode decomposition.",
+      "url": "https://kentech.ac.kr/detail.do?board_seq=5724&menuurl=ewqEXIJgqdAxm80DGyH78g%3D%3D",
+      "eyebrow": "JUN 12, 2023 · STUDENT HONORS",
+      "image": "assets/outreach/numerics.svg",
+      "alt": "Conceptual time-series forecasting lines",
+      "caption": "Illustrative, not computed research data.",
+      "links": []
+    }
+  ],
+  "outreach": [
+    {
+      "title": "MATLAB & Simulink Bootcamp",
+      "description": "Engineering computation, scripting, data analysis, modeling and simulation are brought together in a structured summer program.",
+      "eyebrow": "SUMMER 2026 · RC-CCP",
+      "image": "assets/outreach/numerics.svg",
+      "alt": "Original conceptual illustration for MATLAB & Simulink Bootcamp",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    },
+    {
+      "title": "Edge AI Applications Studio",
+      "description": "From neural models to deployed systems: practical exploration of camera inference, sequential prediction, lightweight language models and performance-aware implementation.",
+      "eyebrow": "SPRING 2026 · RC-CCP",
+      "image": "assets/outreach/circuits.svg",
+      "alt": "Original conceptual illustration for Edge AI Applications Studio",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    },
+    {
+      "title": "AI Self-Driving RC Car",
+      "description": "Participants integrated sensors, computer vision and feedback control in hands-on model-car projects, learning the engineering pathway from perception to motion.",
+      "eyebrow": "WINTER 2026 · RC-CCP",
+      "image": "assets/outreach/vehicle.svg",
+      "alt": "Original conceptual illustration for AI Self-Driving RC Car",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    },
+    {
+      "title": "AI Architectures in Action",
+      "description": "Neural-network fundamentals, convolution, recurrent networks, transformers and edge-device implementation in a practical learning series.",
+      "eyebrow": "WINTER 2025–26 · RC-CCP",
+      "image": "assets/outreach/circuits.svg",
+      "alt": "Original conceptual illustration for AI Architectures in Action",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    },
+    {
+      "title": "Makers Lab: Smart Device Design & Fabrication",
+      "description": "CAD, 3D modeling, embedded systems, digital fabrication and electronics in an integrated maker experience.",
+      "eyebrow": "FALL 2025 · RC-CCP",
+      "image": "assets/outreach/fabrication.svg",
+      "alt": "Original conceptual illustration for Makers Lab: Smart Device Design & Fabrication",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    },
+    {
+      "title": "3D Printing for Beginners",
+      "description": "Six-session summer workshop introducing Fusion 360, sketching, parametric design, solid modeling and 3D-printer workflows.",
+      "eyebrow": "SUMMER 2025 · RC-CCP",
+      "image": "assets/outreach/fabrication.svg",
+      "alt": "Original conceptual illustration for 3D Printing for Beginners",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    },
+    {
+      "title": "Arduino for Beginners",
+      "description": "Hands-on electronics and embedded programming, with sensors, motors and a solar-tracker design activity. Workshops documented in fall 2024 and summer 2025.",
+      "eyebrow": "2024–25 · RC-CCP",
+      "image": "assets/outreach/circuits.svg",
+      "alt": "Original conceptual illustration for Arduino for Beginners",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    },
+    {
+      "title": "Kart Rider: Electric Go-Kart Engineering",
+      "description": "Repeated project workshops in 2023 and 2024 explored vehicle assembly, electric drive components, wheel alignment, tuning and maintenance, bridging mechanics and electrical engineering.",
+      "eyebrow": "2023–24 · RC-CCP",
+      "image": "assets/outreach/vehicle.svg",
+      "alt": "Original conceptual illustration for Kart Rider: Electric Go-Kart Engineering",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    },
+    {
+      "title": "Scientific Investigation Squad (SIS)",
+      "description": "Interdisciplinary seminars and guided student research workshops connected mathematics, chemistry and data science; students explored research ideas, received mentoring and revised presentations.",
+      "eyebrow": "FALL 2023 · RC-CCP",
+      "image": "assets/outreach/research.svg",
+      "alt": "Original conceptual illustration for Scientific Investigation Squad (SIS)",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    },
+    {
+      "title": "Woodworking & Car Maintenance",
+      "description": "Early hands-on programs introduced students to making and maintaining physical systems. KENTECH’s RC Education Center lists both as featured Co-Curricular Program videos.",
+      "eyebrow": "WINTER 2022–23 · RC-CCP",
+      "image": "assets/outreach/wood.svg",
+      "alt": "Original conceptual illustration for Woodworking & Car Maintenance",
+      "caption": "Conceptual artwork; not event photography.",
+      "url": "",
+      "links": [
+        {
+          "label": "KENTECH RC Education Center",
+          "url": "https://rc.kentech.ac.kr/rc/main.do"
+        }
+      ]
+    }
+  ]
+}

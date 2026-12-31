@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+When a sensor disagrees with a forecast, which should we trust more?
+
+00:00:08.000 --> 00:00:16.000
+A smaller variance gives higher precision and a larger weight.
+
+00:00:16.000 --> 00:00:24.000
+With the precise sensor we estimate twenty four degrees Celsius.
+
+00:00:24.000 --> 00:00:32.000
+Equal standard deviations put the estimate halfway between the two temperatures.
+
+00:00:32.000 --> 00:00:40.000
+More noise pulls the estimate down to twenty one degrees Celsius.
+
+00:00:40.000 --> 00:00:48.000
+Does the same rule work when the sensor reads below the forecast?

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How can we find the time when generator power crosses five kilowatts?
+
+00:00:08.000 --> 00:00:16.000
+A continuous curve going from negative to positive must pass through zero somewhere along the way.
+
+00:00:16.000 --> 00:00:24.000
+At two and a half hours the power exceeds our target. Keep the left half.
+
+00:00:24.000 --> 00:00:32.000
+Power at the new midpoint still exceeds the target slightly. Keep the left half again.
+
+00:00:32.000 --> 00:00:40.000
+After four steps the interval is three and three quarter minutes wide. The midpoint error is at most half that.
+
+00:00:40.000 --> 00:00:48.000
+Split the interval in two again. The midpoint error is now under one minute.

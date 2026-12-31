@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Close the prism and count its vertices, edges and faces.
+
+00:00:08.000 --> 00:00:16.000
+The two rims and the vertical edges give three equal groups.
+
+00:00:16.000 --> 00:00:24.000
+A square prism has eight vertices and twelve edges in all.
+
+00:00:24.000 --> 00:00:32.000
+Include the faces of a hexagonal prism and the characteristic stays two.
+
+00:00:32.000 --> 00:00:40.000
+Inspecting each edge takes two watt hours. The octagonal prism needs forty eight watt hours.
+
+00:00:40.000 --> 00:00:48.000
+How does the characteristic change if we remove just the top panel?

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+After turning the square frame, can we bring the marked sensor back home?
+
+00:00:08.000 --> 00:00:16.000
+A counterclockwise quarter turn moves our sensor to the upper left corner.
+
+00:00:16.000 --> 00:00:24.000
+Three further quarter turns in the same direction undo the first turn, giving its inverse.
+
+00:00:24.000 --> 00:00:32.000
+Starting from the position after two turns, we need two further turns to return.
+
+00:00:32.000 --> 00:00:40.000
+After three turns, only one remains. This reset costs two joules in our model.
+
+00:00:40.000 --> 00:00:48.000
+Four turns restore the starting configuration. An operation leaving everything unchanged is the identity.

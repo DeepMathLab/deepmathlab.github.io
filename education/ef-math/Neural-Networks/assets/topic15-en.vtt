@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In EfficientNet we can grow depth, width and resolution together.
+
+00:00:08.000 --> 00:00:16.000
+Here increasing just channels and depth already doubles the work.
+
+00:00:16.000 --> 00:00:24.000
+Growing each side by ten percent brings us to two point four two times.
+
+00:00:24.000 --> 00:00:32.000
+With twenty percent longer sides the work has almost tripled.
+
+00:00:32.000 --> 00:00:40.000
+Adding a quarter to each side exceeds our budget of three times the original cost.
+
+00:00:40.000 --> 00:00:48.000
+For another step, should we add the cost factor or multiply again?

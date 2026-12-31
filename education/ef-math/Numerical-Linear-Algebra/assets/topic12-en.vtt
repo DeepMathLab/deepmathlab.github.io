@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Arrange two temperature deviations from each of three sensors in a table.
+
+00:00:08.000 --> 00:00:16.000
+Separate the pattern shared across times from the pattern that reverses.
+
+00:00:16.000 --> 00:00:24.000
+At one kelvin, we retain about ninety seven percent of the sum of squares.
+
+00:00:24.000 --> 00:00:32.000
+A larger middle swing increases the size of the discarded pattern.
+
+00:00:32.000 --> 00:00:40.000
+At four kelvins, we retain only two thirds of the sum of squares.
+
+00:00:40.000 --> 00:00:48.000
+Can strengthening the outer signals recover the missing middle swing?

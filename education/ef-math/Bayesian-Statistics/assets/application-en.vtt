@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Inspection means missing some generation. When does it make sense to inspect?
+
+00:00:08.000 --> 00:00:16.000
+Multiply the failure probability by the energy lost during failure to find the expected loss.
+
+00:00:16.000 --> 00:00:24.000
+At twenty percent risk, both choices lose the same energy on average.
+
+00:00:24.000 --> 00:00:32.000
+At twenty five percent risk, waiting loses fifteen kilowatt hours on average.
+
+00:00:32.000 --> 00:00:40.000
+Choosing inspection in this case saves three kilowatt hours of energy on average.
+
+00:00:40.000 --> 00:00:48.000
+Raise the risk again. How large is the gap between the expected losses?

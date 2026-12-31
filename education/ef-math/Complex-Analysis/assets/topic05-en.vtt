@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Keep the complex number at length four and vary its angle.
+
+00:00:08.000 --> 00:00:16.000
+Squaring doubles the angle, so halve it to find a root.
+
+00:00:16.000 --> 00:00:24.000
+For one hundred twenty degrees, the first root lies at sixty degrees.
+
+00:00:24.000 --> 00:00:32.000
+When the target reaches half a turn, the roots lie on the imaginary axis.
+
+00:00:32.000 --> 00:00:40.000
+Each amplifier shifts the phase by one hundred twenty degrees. Together they give two hundred forty degrees.
+
+00:00:40.000 --> 00:00:48.000
+After one full turn of the target, did our chosen root return?

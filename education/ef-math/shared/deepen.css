@@ -1,0 +1,21 @@
+#deepen{margin:38px 0 20px;line-height:1.7;overflow-wrap:anywhere;color:#1a3250;container-type:inline-size;scroll-margin-top:90px}
+#deepen .dx-intro{max-width:78ch;margin:0 0 21px}
+#deepen .dx-label{font-weight:750;color:#086957;font-size:14px;letter-spacing:.035em}
+#deepen h3{font-size:clamp(21px,3.4cqw,29px);line-height:1.35;margin:5px 0 10px}
+#deepen p{margin:0;color:#304a65;line-height:1.72}
+#deepen .dx-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+#deepen form{--tone:#1d53a6;min-width:0;display:flex;flex-direction:column;background:white;border:1px solid #d8e3ee;border-top:4px solid var(--tone);padding:clamp(14px,3cqw,24px);border-radius:12px}
+#deepen form+form{--tone:#006b5d}
+#deepen h4{margin:0 0 7px;font-size:18px;color:var(--tone)}
+#deepen label{display:block;flex:1;margin-bottom:19px;font-size:16px;font-weight:500}
+#deepen .dx-row{display:flex;align-items:center;gap:8px;margin-bottom:15px;font-size:15px}
+#deepen input{cursor:text;min-width:0;width:0;flex:1;border-radius:7px;border:1px solid #8498b1;padding:8px;height:44px;font:inherit;font-size:16px;color:#102744;background:white}
+#deepen button{background:var(--tone);color:white;border-radius:7px;padding:8px 16px;min-height:44px;font-weight:700;border:none;cursor:pointer}
+#deepen [role=status]:not(:empty){margin:0 0 12px;color:#98430b;font-weight:650}
+#deepen [data-correct=true]:not(:empty){color:#006653}
+#deepen details{border-top:1px solid #dce4ec}
+#deepen summary{cursor:pointer;padding:9px 0;color:var(--tone);font-size:15px;font-weight:650}
+#deepen details p{font-size:15px;padding-bottom:12px}
+#deepen aside{margin-top:18px;padding:clamp(15px,3cqw,26px);background:#eef6f8;border-radius:12px}
+#deepen aside p{margin:6px 0 9px}
+#deepen aside a{font-size:15px;text-decoration:underline;text-underline-offset:3px;color:#114e92}

@@ -1,0 +1,2 @@
+# Outreach and news visuals
+The six SVG diagrams in this folder are original conceptual artwork created for the lab website, not photos or numerical results. The DHDC PNG was created for the professor-approved public 2026 AMC press package (not extracted from the publisher PDF). Source: KENTECH Service/News/2026/AMC/AMC_보도자료_그림/그림1_DHDC_학습이력_압축.png. No attendance lists, identifiable student photographs, internal forms, or unreleased press releases were copied. Other original conceptual assets retain their existing provenance.

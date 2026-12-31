@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In Mobile V I T, split an eight by eight grid into two by two patches.
+
+00:00:08.000 --> 00:00:16.000
+Inside each patch we start counting from zero at the top left.
+
+00:00:16.000 --> 00:00:24.000
+The bottom right of our first patch gets index three when unfolded.
+
+00:00:24.000 --> 00:00:32.000
+Move to the next patch’s bottom left and the index becomes six.
+
+00:00:32.000 --> 00:00:40.000
+One more cell to the right gives the hot spot index seven.
+
+00:00:40.000 --> 00:00:48.000
+Move one row down and identify which patch now contains the spot.

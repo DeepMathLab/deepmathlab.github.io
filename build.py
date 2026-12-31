@@ -1,248 +1,177 @@
 #!/usr/bin/env python3
-"""Build an English-only research website with Python's standard library."""
-import html
-import json
-import re
+"""Static, dependency-free Deep-Math Lab site generator.
+Curated additions live in content/*.json. Re-run after updating them.
+"""
+import html, json, re, sys
 from pathlib import Path
 from urllib.parse import quote
-
-ROOT = Path(__file__).resolve().parent
-DATA = json.loads((ROOT / 'site.json').read_text(encoding='utf-8'))
-PUBLIC_ORIGIN = 'https://deepmathlab.github.io/'
-ASSET_VERSION = DATA['site_version']
-SHARE_IMAGE = PUBLIC_ORIGIN + 'share-card.png?v=' + ASSET_VERSION
-PAGES = ['home', 'research', 'people', 'publications', 'news', 'join', 'contact', 'not-found']
-if DATA.get('resources'):
-    PAGES.append('resources')
-SYMBOLS = {
-    'geometry': '<path d="M8 39 24 9l28 10-14 28Z M8 39l44-20M24 9l14 38M14 28l29-4M18 19l28 11M18 42l13-31M28 45l12-30"/><circle cx="24" cy="9" r="2"/><circle cx="38" cy="47" r="2"/>',
-    'fractional': '<path d="M8 46h46M12 48V10M12 42C16 21 19 15 23 29s7 13 11 2 7-6 10-3 5 2 9-1"/><path d="M12 42c8-5 13-9 20-12s13-5 21-6" stroke-dasharray="3 4"/>',
-    'mechanics': '<path d="m10 40 30 9 14-23-30-9Z M10 40l14-23M20 43l14-23M30 46l14-23M15 32l30 9M20 25l30 9"/><path d="M28 8v11m-4-4 4 4 4-4M41 10v13m-4-4 4 4 4-4"/>'
-}
-
-
-def esc(value):
-    return html.escape(str(value), quote=True)
-
-
-def route(page, lang='en'):
-    if page == 'not-found':
-        return '404.html'
-    return 'index.html' if page == 'home' else page + '.html'
-
-
+ROOT=Path(__file__).resolve().parent
+D=json.loads((ROOT/'site.json').read_text(encoding='utf-8'))
+ORIGIN='https://deepmathlab.github.io/Homepage/'
+VERSION='2.0.0'
+C=D['copy']
+SECTIONS={k:[] for k in ['teaching','student_projects','talks','outreach','news','active_research']}
+PUBS=[]
+for p in sorted((ROOT/'content').glob('*.json')):
+    data=json.loads(p.read_text(encoding='utf-8'))
+    for k,v in data.items():
+        if k in SECTIONS:
+            SECTIONS[k].extend(v)
+        elif k=='publications':
+            PUBS.extend(v)
+# Never publish the old unverified catalog if curated manifest is not yet available.
+def unique(items, key):
+    seen=set(); output=[]
+    for it in items:
+        ident=key(it)
+        if ident in seen: continue
+        seen.add(ident); output.append(it)
+    return output
+PUBS=sorted(unique(PUBS,lambda i:i.get('doi','').lower() or i['title'].lower()),key=lambda i:-int(i['year']))
+for key in SECTIONS: SECTIONS[key]=unique(SECTIONS[key],lambda i:(i['title'],i.get('eyebrow','')))
+NAV={'research':'Research','publications':'Publications','education':'Education','people':'People','talks':'Talks','news':'News','outreach':'Outreach','join':'Join'}
+TITLES={'home':'Mathematical intelligence for energy','research':'Research','publications':'Publications','education':'Education','people':'People','talks':'Talks','news':'News','outreach':'Outreach','join':'Join the lab','contact':'Contact','not-found':'Page not found','resources':'Resources'}
+def e(x): return html.escape(str(x or ''),quote=True)
+def plain(x): return e(x).replace('\n','<br>')
+def href(x):
+    x=str(x or '')
+    if x.startswith(('https://','http://','mailto:','#')): return x
+    if x.startswith('/') or x.startswith('file:') or '..' in Path(x).parts: return ''
+    return x
+def route(page): return 'index.html' if page=='home' else '404.html' if page=='not-found' else page+'.html'
+def a(label,url,cls='text-link'):
+    u=href(url)
+    if not u:return ''
+    ext=u.startswith(('https://','http://'))
+    return f'<a class="{cls}" href="{e(u)}"'+(' target="_blank" rel="noopener noreferrer"' if ext else '')+f'>{e(label)} <span aria-hidden="true">{"↗" if ext else "→"}</span></a>'
+def heading(k,title,sub='',link=None):
+    return f'<div class="section-heading"><div><p class="kicker">{e(k)}</p><h2>{e(title)}</h2></div><div class="section-support">{f"<p>{e(sub)}</p>" if sub else ""}{a(*link) if link else ""}</div></div>'
+def intro(k,title,sub):
+    return f'<section class="page-hero"><div class="wrap"><p class="kicker">{e(k)}</p><h1>{e(title)}</h1><p>{e(sub)}</p></div></section>'
+def image(src,alt='',cls=''):
+    u=href(src)
+    if not u:return ''
+    if not u.startswith(('http','https')) and not (ROOT/u).is_file():return ''
+    return f'<img class="{cls}" src="{e(u)}" alt="{e(alt)}" loading="lazy" decoding="async">'
+def card(it):
+    visual=image(it.get('image',''),it.get('alt',it['title']))
+    cap='<figcaption>'+e(it['caption'])+'</figcaption>' if it.get('caption') else ''
+    im=f'<figure class="card-visual">{visual}{cap}</figure>' if visual else ''
+    links=''.join(a(z.get('label','Explore'),z.get('url','')) for z in it.get('links',[]))
+    link=a(it.get('link_label','Explore'),it.get('url',''))
+    eyebrow=it.get('eyebrow') or it.get('date') or it.get('type') or ''
+    ident=f' id="{e(it["id"])}"' if it.get('id') else ''
+    return f'<article class="card"{ident}>{im}<div class="card-body"><p class="kicker">{e(eyebrow)}</p><h3>{e(it["title"])}</h3><p>{plain(it.get("description") or it.get("summary") or "")}</p><div class="card-links">{link}{links}</div></div></article>'
+def grid(items):return '<div class="card-grid">'+''.join(map(card,items))+'</div>' if items else ''
+def section(k,title,items,sub='',link=None,cls='',ident=''):
+    if not items:return ''
+    return f'<section class="section {cls}"'+(f' id="{e(ident)}"' if ident else '')+f'><div class="wrap">{heading(k,title,sub,link)}{grid(items)}</div></section>'
+def paper(item,cite=False):
+    doi=item.get('doi')
+    url=f'https://doi.org/{doi}' if doi else item.get('url')
+    title=a(item['title'],url,'paper-link') if url else e(item['title'])
+    cat=item.get('category','other')
+    label=("Conference proceedings · " if item.get("bibtype")=="inproceedings" else "")+item.get("topic","Research article")
+    data=' '.join([item['title'],item.get('authors',''),item.get('journal',''),doi or '']).lower()
+    citation=''
+    if cite:
+        bib=bibtex(item)
+        citation=f'<details class="bibtex-entry"><summary>BibTeX citation</summary><pre tabindex="0"><code>{e(bib)}</code></pre><button type="button" class="copy-citation">Copy citation</button><span class="copy-status" role="status"></span></details>'
+    return f'<article class="paper publication" data-year="{e(item["year"])}" data-topic="{e(cat)}" data-search="{e(data)}"><span class="paper-year">{e(item["year"])}</span><div><p class="kicker">{e(label)}</p><h3>{title}</h3><p class="authors">{e(item.get("authors"))}</p><p><strong>{e(item.get("journal"))}</strong> {e(item.get("detail",""))}</p>{citation}</div></article>'
 def bibtex(item):
-    ident = item.get('doi') or ' '.join(re.sub(r'[^A-Za-z0-9 ]+', ' ', item['title']).split()[:6]) + ' ' + str(item['year'])
-    key = 'deepmathlab-' + re.sub(r'[^A-Za-z0-9]+', '-', ident).strip('-')
-    bibtype = item.get('bibtype', 'article')
-    venue_field = {'article': 'journal', 'inproceedings': 'booktitle', 'phdthesis': 'school'}[bibtype]
-    fields = {'title': item['title'], 'author': item['authors'].replace(', ', ' and '),
-              venue_field: item['journal'], 'year': str(item['year'])}
-    if item.get('doi'):
-        fields['doi'] = item['doi']
-    return '@' + bibtype + '{' + key + ',\n' + ',\n'.join('  ' + k + ' = {' + v + '}' for k, v in fields.items()) + '\n}'
-
-
-def render(page='home', page_path=None):
-    lang = 'en'
-    def t(value):
-        raw = value.get(lang, value.get('en', '')) if isinstance(value, dict) else value
-        return esc(raw).replace('\n', '<br>\n').replace('&lt;br&gt;', '<br>\n').replace('&lt;span&gt;', '<span>').replace('&lt;/span&gt;', '</span>')
-
-    def c(key):
-        return t(DATA['copy'][key])
-
-    def r(key):
-        return './' + route(key, lang)
-
-    def link(label, url, cls='text-link', download=False, new_tab=False):
-        external = ' target="_blank" rel="noopener noreferrer"' if url.startswith('https:') or new_tab else ''
-        download_attr = ' download' if download else ''
-        glyph = '↓' if download else '↑' if url == '#top' else '↗' if external else '→'
-        kind = 'external' if external else 'internal'
-        return f'<a class="{cls}" data-link-kind="{kind}" href="{esc(url)}"{external}{download_attr}>{label}<span aria-hidden="true">{glyph}</span></a>'
-
-    def group_summary():
-        return f'<div class="group-summary"><p class="eyebrow">KENTECH / ENERGY ENGINEERING</p><h3>{c("group_panel_title")}</h3><dl class="group-facts"><div><dt>{c("location_label")}</dt><dd>{c("group_panel_location")}</dd></div><div><dt>{t(DATA["nav"]["research"])}</dt><dd>{c("group_panel_research")}</dd></div></dl>{link(c("all_people"), r("people"))}</div>'
-
-    def media(key, label):
-        item = DATA.get('media', {}).get(key)
-        if item and item.get('src'):
-            return f'<figure class="media-slot media-slot--filled"><img src="{esc(item["src"])}" alt="{t(item.get("alt", label))}" loading="lazy"><figcaption>{t(item.get("caption", label))}</figcaption></figure>'
-        return ''
-
-    def source_figure(item, compact=False):
-        figure = item.get('figure')
-        if not figure:
-            return ''
-        cls = 'research-preview' if compact else 'research-figure'
-        caption = t(figure['title'] if compact else figure['caption'])
-        return f'''<figure class="{cls}"><div class="research-image"><img src="{esc(figure['src'])}" width="{int(figure['width'])}" height="{int(figure['height'])}" alt="{t(figure['alt'])}" loading="lazy" decoding="async"></div><figcaption><p>{caption}</p><span class="figure-source">{t(figure['source'])}</span>{link(c('view_figure'), figure['original'], 'figure-view', new_tab=True)}</figcaption></figure>'''
-
-    def concept_figure(item):
-        concept = item['concept']
-        return f'''<figure class="concept-figure"><img src="{esc(concept['src'])}" width="800" height="500" alt="{t(concept['alt'])}" loading="lazy" decoding="async"><figcaption><span>CONCEPT</span>{t(concept['caption'])}</figcaption></figure>'''
-
-    def people_preview():
-        cards = []
-        for person in DATA['members']:
-            photo = person.get('photo')
-            visual = f'<img src="{esc(photo)}" alt="{t(person["name"])}" width="{int(person["photo_width"])}" height="{int(person["photo_height"])}" loading="lazy" decoding="async">' if photo else esc(person['initials'])
-            fit = ' people-peek--contain' if person.get('photo_fit') == 'contain' else ''
-            cards.append(f'<li><a class="people-peek{fit}" href="{r("people")}#member-{esc(person["initials"].lower())}"><div class="peek-portrait">{visual}</div><span>{t(person["name"])}</span></a></li>')
-        return '<ul class="people-preview" aria-label="Group members">' + ''.join(cards) + '</ul>'
-
-    def foundation_diagram():
-        methods = ['Mathematical analysis', 'Learning methods', 'Simulation & modeling']
-        method_list = ''.join(f'<li>{esc(method)}</li>' for method in methods)
-        areas = ''.join(f'<li>{t(area)}</li>' for area in DATA['application_areas'])
-        return f'''<figure class="foundation-map"><figcaption class="eyebrow">{c('foundation_label')}</figcaption><div class="foundation-core"><h3>{c('foundation_title')}</h3><ul class="foundation-methods" aria-label="Common methods">{method_list}</ul></div><div class="foundation-branches" aria-hidden="true"></div><ul class="foundation-areas" aria-label="Research connections">{areas}</ul></figure>'''
-
-    def papers(items, citations=False, heading_level=3):
-        result = []
-        heading = 'h' + str(heading_level)
-        for item in items:
-            if item.get('doi'):
-                title_html = f'<a href="https://doi.org/{esc(item["doi"])}" target="_blank" rel="noopener noreferrer">{esc(item["title"])}<span class="pub-arrow" aria-hidden="true">↗</span></a>'
-                doi_html = f'<a class="pub-doi" href="https://doi.org/{esc(item["doi"])}" target="_blank" rel="noopener noreferrer">DOI: {esc(item["doi"])}<span aria-hidden="true">↗</span></a>'
-            else:
-                title_html = esc(item['title'])
-                doi_html = ''
-            cite = f'<details class="bibtex-entry"><summary>BibTeX</summary><div class="citation-tools"><button class="copy-citation" type="button" data-label-copy="{c("copy_citation")}" data-label-copied="{c("copied_citation")}" data-label-failed="{c("copy_failed")}" hidden>{c("copy_citation")}</button><span class="copy-status" role="status" aria-live="polite"></span></div><pre tabindex="0"><code>{esc(bibtex(item))}</code></pre></details>' if citations else ''
-            search = esc(' '.join([item['title'], item['authors'], item['journal'], item.get('doi', '')]).lower())
-            result.append(f'''<article class="publication" data-year="{item['year']}" data-topic="{esc(item.get('category', 'other'))}" data-search="{search}">
-              <span class="pub-year">{item['year']}</span><div class="pub-body"><span class="pub-type">{t(item['topic'])}</span>
-              <{heading}>{title_html}</{heading}>
-              <p class="pub-authors">{esc(item['authors'])}</p><p class="pub-journal"><span>{esc(item['journal'])}</span> · {esc(item['detail'])}</p>
-              {doi_html}{cite}</div></article>''')
-        return ''.join(result)
-
-    def profiles(items):
-        rows = []
-        for person in items:
-            photo = person.get('photo')
-            dimensions = f' width="{int(person["photo_width"])}" height="{int(person["photo_height"])}"' if photo and person.get('photo_width') and person.get('photo_height') else ''
-            visual = f'<img src="{esc(photo)}"{dimensions} alt="{t(person["name"])}" loading="lazy" decoding="async">' if photo else esc(person['initials'])
-            portrait_class = 'portrait-slot portrait-slot--photo' if photo else 'portrait-slot'
-            if photo and person.get('photo_fit') == 'contain':
-                portrait_class += ' portrait-slot--contain'
-            profile_link = link(t(person.get('url_label', DATA['copy']['member_website_label'])), person['url']) if person.get('url') else ''
-            interests = person.get('research_interests', [])
-            research = f'<div class="profile-interests"><h4>{c("member_research_label")}</h4><ul>{"".join(f"<li>{t(interest)}</li>" for interest in interests)}</ul></div>' if interests else ''
-            email = f'<a class="profile-email" href="mailto:{esc(person["email"])}">{esc(person["email"])}</a>' if person.get('email') else ''
-            rows.append(f'''<article class="profile-card" id="member-{esc(person['initials'].lower())}"><div class="{portrait_class}">{visual}</div><div class="profile-copy"><h3>{t(person['name'])}</h3><p class="profile-role">{t(person['role'])}</p><p class="profile-affiliation">{t(person['detail'])}</p>{research}<div class="profile-links">{email}{profile_link}</div></div></article>''')
-        return ''.join(rows)
-
-    def page_hero(title, intro):
-        label = DATA['nav'].get(page, {'en': page, 'ko': page})
-        return f'<section class="page-hero container"><p class="eyebrow">DEEP-MATH / {t(label)}</p><div class="page-hero-layout"><h1>{title}</h1><p class="page-intro">{intro}</p></div></section>'
-
-    research_cards = ''.join(f'''<article class="research-item" id="research-{esc(item['id'])}">
-      <div class="research-card-top"><span class="item-number">{esc(item['number'])} / RESEARCH</span></div>
-      <div class="research-titles"><h3 class="research-title"><a href="{r('research')}#{esc(item['id'])}">{t(item.get('home_title', item['title']))}<span class="research-title-arrow" aria-hidden="true">→</span></a></h3></div>
-      <div class="research-detail"><p>{t(item['home_description'])}</p></div>{concept_figure(item)}</article>''' for item in DATA['research_axes'])
-    pi = f'''<article class="pi-profile" id="hyunju-kim"><figure class="pi-portrait"><img src="./hyunju-kim-portrait.webp" width="640" height="800" alt="{c('pi_name')}" loading="lazy" decoding="async"><figcaption>KENTECH · HYUNJU KIM</figcaption></figure>
-      <div class="pi-text"><p class="eyebrow">{c('pi_label')}</p><h3>{c('pi_name')}</h3><p class="pi-role">{c('pi_role')}</p><p class="pi-department">{c('pi_department')}</p><p class="pi-description">{c('pi_description')}</p><p class="pi-education"><span>{c('education_label')}</span>{c('pi_education')}</p><div class="faculty-links">{link(c('profile_link'), DATA['academic_url'])}{link('Research themes', r('research'))}</div></div></article>'''
-    join_cards = ''.join(f'<article class="join-card"><p class="eyebrow">0{i+1} / ENQUIRY</p><h2>{t(item["title"])}</h2><p>{t(item["description"])}</p>{link("Enquire about " + t(item["title"]).lower(), "mailto:" + DATA["email"] + "?subject=" + quote("DEEP-MATH enquiry: " + item["title"]))}</article>' for i, item in enumerate(DATA['join_paths']))
-    title = 'DEEP-MATH Lab | Mathematics for AI and Energy | KENTECH'
-    if page != 'home':
-        title = f'{t(DATA["nav"].get(page, page))} | DEEP-MATH Lab | KENTECH'
-    description = DATA['site_description'] if page == 'home' else DATA['copy'].get('page_' + page + '_intro', DATA['copy'].get(page + '_intro', DATA['site_description']))
-    canonical = PUBLIC_ORIGIN + ('' if page == 'home' else route(page, lang))
-    share_url = PUBLIC_ORIGIN + (page_path if page_path is not None else ('' if page == 'home' else route(page, lang)))
-    if page == 'home':
-        featured = [DATA['publications'][0]] + [item for item in DATA['publications'] if item['year'] in (2018, 2013)]
-        news = ''
-        if DATA.get('news'):
-            news = f'<section class="section container"><div class="section-head"><h2>{c("news_title")}</h2>{link(c("news_title"), r("news"))}</div>' + ''.join(f'<article class="content-callout"><p class="eyebrow">{esc(item["date"])}</p><h3>{t(item["title"])}</h3><p>{t(item["summary"])}</p></article>' for item in DATA['news'][:3]) + '</section>'
-        hero_fields = ''.join(f'<li><span class="field-index" aria-hidden="true">0{i+1}</span><span>{t(area)}</span></li>' for i, area in enumerate(DATA['application_areas']))
-        content = f'''<section class="hero container" aria-labelledby="hero-title"><div class="hero-copy"><div class="hero-eyebrow"><span class="eyebrow">DEEP-MATH LAB / KENTECH</span><a class="hero-leader" href="{r('people')}#hyunju-kim">{c('pi_name')}<span aria-hidden="true">↗</span></a></div>
-          <h1 id="hero-title">{c('hero_title')}</h1><div class="hero-support"><p class="hero-intro">{c('hero_intro')}</p><div class="hero-buttons">{link(c('hero_cta'), r('research'), 'button-primary')}{link(c('hero_secondary'), r('publications'), 'text-link')}</div></div></div>
-          <div class="hero-strip"><p class="strip-label">RESEARCH CONNECTIONS</p><ul class="hero-fields" aria-label="Research connections">{hero_fields}</ul></div></section>
-          <section class="section research-section" id="research"><div class="container"><div class="section-head"><div><p class="eyebrow section-number">01 / {t(DATA['nav']['research'])}</p><h2>{c('research_heading')}</h2></div><div class="research-overview"><p class="section-intro">{c('research_intro')}</p>{link(c('all_research'), r('research'), 'text-link section-link')}</div></div><div class="research-list">{research_cards}</div></div></section>
-          <section class="section overview-section container" id="people"><div class="lab-overview"><div class="overview-copy"><p class="eyebrow section-number">02 / {t(DATA['nav']['people'])}</p><h2>{c('about_heading')}</h2><p>{c('about_intro')}</p><p class="lab-name-note">{c('about_detail')}</p>{link(c('all_people'), r('people'))}</div>{people_preview()}</div></section>
-          <section class="section publications-section" id="publications"><div class="container"><div class="section-head"><div><p class="eyebrow section-number">03 / {t(DATA['nav']['publications'])}</p><h2>{c('publications_heading')}</h2></div>{link(c('all_publications'), r('publications'))}</div><p class="publications-intro">{c('publications_intro')}</p><div id="publication-list">{papers(featured)}</div></div></section>
-          {news}<section class="contact-section" id="contact"><div class="container contact-layout"><div class="contact-copy"><p class="eyebrow section-number">04 / {t(DATA['nav']['join'])}</p><h2>{c('join_heading')}</h2><p>{c('join_home_intro')}</p>{link(c('join_link'), r('join'), 'button-primary')}</div><div class="contact-location"><p class="eyebrow">{c('location_label')}</p><p>{c('location')}</p>{link(c('page_contact_title'), r('contact'))}</div></div></section>'''
-    elif page == 'research':
-        foundations = []
-        for item in DATA['research']:
-            related = [pub for pub in DATA['publications'] if pub.get('doi') in item['related_dois']]
-            foundations.append(f'''<details class="research-foundation" id="{esc(item['id'])}"><summary><h3>{t(item['title'])}<span class="foundation-toggle" aria-hidden="true"></span></h3></summary><div class="foundation-content"><p>{t(item['description'])}</p><dl class="research-meta"><div><dt>{c('methods_label')}</dt><dd>{' / '.join(esc(x) for x in item['tags'])}</dd></div><div><dt>{c('problems_label')}</dt><dd>{t(item['scope'])}</dd></div></dl>{media(item['id'], t(item['title']) + ' / ' + c('research_visual'))}<h4>{c('related_papers')}</h4>{papers(related, heading_level=5)}</div></details>''')
-        blocks = []
-        for item in DATA['research_axes']:
-            numerical = f'<div class="numerical-foundations"><p class="eyebrow">{c("numerical_foundations_heading")}</p>{"".join(foundations)}</div>' if item['id'] == 'simulation-modeling' else ''
-            focus = ''.join(f'<li>{esc(part.strip().rstrip("."))}</li>' for part in item['scope'].split(';'))
-            methods = ''.join(f'<li>{esc(tag)}</li>' for tag in item['tags'])
-            blocks.append(f'''<article class="research-detail-block" id="{esc(item['id'])}"><div class="research-spread{" research-spread--wide" if item["id"] == "mathematics-for-ai" else ""}"><div class="research-spread-copy"><p class="eyebrow">{esc(item['number'])} / RESEARCH DIRECTION</p><h2>{t(item['title'])}</h2><p class="research-question">{t(item['question'])}</p><p class="research-description">{t(item['description'])}</p><dl class="axis-summary"><div><dt>{c('research_focus_label')}</dt><dd><ul>{focus}</ul></dd></div><div><dt>{c('research_method_label')}</dt><dd><ul>{methods}</ul></dd></div></dl></div><div class="research-example"><p class="eyebrow">RESEARCH EXAMPLE / 2025</p>{source_figure(item)}<p class="example-reading">{t(item['figure']['reading_note'])}</p></div></div>{numerical}</article>''')
-        index = ''.join(f'<a href="#{esc(item["id"])}"><span class="chapter-number">{esc(item["number"])}</span><span>{t(item.get("home_title", item["title"]))}</span><span aria-hidden="true">↓</span></a>' for item in DATA['research_axes'])
-        connections = f'<section class="research-connections" id="research-connections"><div><p class="eyebrow">RESEARCH ROLE</p><h2>A common foundation.<br>A connected research hub.</h2><p>{c("foundation_intro")}</p>{link(c("research_source"), DATA["research_url"])}</div>{foundation_diagram()}</section>'
-        content = page_hero(c('page_research_title'), c('page_research_intro')) + f'<section class="page-content container"><nav class="research-chapters" aria-label="Research directions">{index}</nav>{"".join(blocks)}{connections}</section>'
-    elif page == 'people':
-        alumni = f'<h2>{c("alumni_heading")}</h2><div class="people-grid">{profiles(DATA["alumni"])}</div>' if DATA.get('alumni') else ''
-        group_image = media('group', c('group_photo'))
-        group_image = f'<div class="group-image">{group_image}</div>' if group_image else ''
-        members_note = f'<p class="members-note">{c("members_note")}</p>' if DATA['copy'].get('members_note') else ''
-        content = page_hero(c('page_people_title'), c('page_people_intro')) + f'<section class="page-content container"><nav class="directory-nav" aria-label="People sections">{link("Faculty", "#hyunju-kim")}{link("Group members", "#researchers")}</nav><h2 class="eyebrow section-number">{c("faculty_label")}</h2>{pi}<div class="members-heading" id="researchers"><div><p class="eyebrow">THE GROUP</p><h2>{c("current_members")}</h2></div>{link("Research enquiries", r("join"))}</div><div class="people-grid">{profiles(DATA["members"])}</div>{members_note}{alumni}{group_image}</section>'
-    elif page == 'publications':
-        options = ''.join(f'<option value="{year}">{year}</option>' for year in sorted({x['year'] for x in DATA['publications']}, reverse=True))
-        topic_buttons = ''.join(f'<button type="button" class="filter-chip" data-topic-filter="{topic}" aria-pressed="{str(topic == "all").lower()}">{c(key)}</button>' for topic, key in [('all', 'all_topics'), ('fractional', 'topic_fractional'), ('geometry', 'topic_geometry'), ('singular', 'topic_singular')])
-        years = sorted({x['year'] for x in DATA['publications']}, reverse=True)
-        groups = ''.join(f'<section class="publication-year-group" data-publication-group><h2>{year}</h2><div>{papers([pub for pub in DATA["publications"] if pub["year"] == year], True, heading_level=3)}</div></section>' for year in years)
-        content = page_hero(c('page_publications_title'), c('page_publications_intro')) + f'''<section class="page-content container"><div class="collection-heading"><p><strong>{len(DATA['publications'])} selected papers</strong><span>{min(years)}–{max(years)} · Numerical research foundations</span></p><div class="bibliography-links">{link(c('publications_source'), DATA['publications_url'])}{link(c('bibtex_download'), './publications.bib', download=True)}</div></div><div class="catalog-controls"><div class="publication-tools" hidden><label class="search-box"><span>{c('search_label')}</span><input id="publication-search" type="search" placeholder="{c('search_placeholder')}" autocomplete="off"></label><label class="year-filter"><span>Publication year</span><select id="publication-year"><option value="all">{c('filter_all_years')}</option>{options}</select></label></div><div class="catalog-filter-row"><div class="publication-filters" role="group" aria-label="Publication topics" hidden>{topic_buttons}</div><div class="publication-summary"><span id="result-status" role="status" aria-live="polite"></span><button type="button" class="search-clear" hidden>{c('reset_filters')}</button></div></div></div><noscript><p>All selected papers are shown below.</p></noscript><div id="publication-list">{groups}</div><p class="no-results" hidden>{c('no_results')}</p></section>'''
-    elif page == 'join':
-        fields = ''.join(f'<li>{t(x)}</li>' for x in DATA['enquiry_fields'])
-        steps = [('Introduce yourself', 'Share your institution, current role and mathematical or computational background.'), ('Share a question', 'Tell us what you would like to investigate and why it interests you.'), ('Suggest a connection', 'Describe the study, collaboration or visit you have in mind, with an intended period.')]
-        process = ''.join(f'<li><span class="eyebrow">0{i+1}</span><div><h3>{esc(title)}</h3><p>{esc(body)}</p></div></li>' for i, (title, body) in enumerate(steps))
-        content = page_hero(c('page_join_title'), c('page_join_intro')) + f'<section class="page-content container"><div class="join-grid">{join_cards}</div><div class="enquiry-preparation"><div><p class="eyebrow">START HERE</p><h2>{c("join_prepare")}</h2><ol class="enquiry-process">{process}</ol>{link(c("join_email_cta"), "mailto:" + DATA["email"], "button-primary")}</div><aside class="enquiry-aside"><h3>Useful to include</h3><ul class="enquiry-list">{fields}</ul><div class="join-note"><p>{c("join_status")}</p>{link(c("university_info"), DATA["institution_url"])}</div></aside></div></section>'
-    elif page == 'contact':
-        content = page_hero(c('page_contact_title'), c('page_contact_intro')) + f'''<section class="page-content container"><div class="contact-spread"><div class="contact-primary"><p class="eyebrow">LABORATORY / GENERAL ENQUIRIES</p><h2><a href="mailto:{esc(DATA['email'])}">{esc(DATA['email'])}<span aria-hidden="true">↗</span></a></h2><p>Write to the group about a mathematical question, research study, collaboration or visit.</p><div class="contact-routes"><article><h3>Research study & visits</h3><p>Prepare a concise introduction and research interests.</p>{link('How to enquire', r('join'))}</article><article><h3>Faculty</h3><p>Hyunju Kim · {c('pi_role')}</p>{link('Official faculty profile', DATA['profile_url'])}</article><article><h3>Group members</h3><p>Find individual research interests and public contacts.</p>{link('Meet the group', r('people')+'#researchers')}</article></div></div><aside class="campus-card"><p class="eyebrow">KENTECH / REPUBLIC OF KOREA</p><h2>Naju.</h2><p class="campus-institution">Korea Institute of<br>Energy Technology</p><address>{c('campus_address')}</address><p class="visit-information">{c('visit_note')}</p>{link(c('institution_link'), DATA['institution_url'])}</aside></div></section>'''
-    elif page == 'not-found':
-        title = 'Page not found | DEEP-MATH Lab'
-        description = 'Find research, people, publications and contact information at DEEP-MATH Lab.'
-        content = f'<section class="page-hero container"><p class="eyebrow">DEEP-MATH / 404</p><h1>Page not found.</h1><p class="page-intro">This address is unavailable. Explore the lab using the navigation above, or return to the homepage.</p><div class="hero-buttons">{link("Back to the lab", r("home"), "button-primary")}{link("Browse research", r("research"), "text-link")}</div></section>'
-    else:
-        entries = DATA[page]
-        cards = ''.join(f'<article class="content-callout"><p class="eyebrow">{esc(item.get("date", item.get("type", "")))}</p><h2>{t(item["title"])}</h2><p>{t(item.get("summary", item.get("description", "")))}</p>{link(t(item["title"]), item["url"]) if item.get("url") else ""}</article>' for item in entries)
-        if not cards:
-            cards = f'<p class="empty-state">{c(page + "_empty")}</p>'
-        content = page_hero(c(page + '_title'), c(page + '_intro')) + f'<section class="page-content container">{cards}</section>'
-
-    nav_items = dict(DATA['nav'])
-    if 'resources' in PAGES:
-        nav_items['resources'] = {'en': 'Resources', 'ko': '자료'}
-    navigation = ''.join('<a href="{}"{}>{}</a>'.format(r(key), ' aria-current="page"' if key == page else '', t(label)) for key, label in nav_items.items())
-    footer_links = ''.join(f'<a href="{r(key)}">{t(label)}</a>' for key, label in nav_items.items())
+    key='DeepMath-'+re.sub(r'[^a-zA-Z0-9]+','-',item.get('doi') or item['title']).strip('-')
+    kind=item.get('bibtype','article'); venue='booktitle' if kind=='inproceedings' else 'journal'
+    fields={'title':item['title'],'author':item.get('authors','').replace(', ',' and '),venue:item.get('journal',''),'year':str(item['year'])}
+    if item.get('doi'):fields['doi']=item['doi']
+    return '@'+kind+'{'+key+',\n'+',\n'.join('  '+k+' = {'+v+'}' for k,v in fields.items())+'\n}'
+def paperlist(items,cite=False):return '<div class="paper-list">'+''.join(paper(i,cite) for i in items)+'</div>'
+def profile(person):
+    photo=image(person.get('photo'),person['name'])
+    if not photo: photo='<div class="initials">'+e(person.get('initials'))+'</div>'
+    details=''.join('<li>'+e(z)+'</li>' for z in person.get('research_interests',[]))
+    links=(a('Profile',person.get('url')) if person.get('url') else '')+(a('Email','mailto:'+person['email']) if person.get('email') else '')
+    return f'<article class="profile" id="member-{e(person.get("initials","").lower())}"><div class="profile-photo">{photo}</div><div><p class="kicker">{e(person.get("role"))}</p><h3>{e(person["name"])}</h3><p>{e(person.get("detail"))}</p>{f"<ul class=tags>{details}</ul>" if details else ""}<div class="card-links">{links}</div></div></article>'
+def published_feature():
+    amc=next((i for i in PUBS if i.get('doi')=='10.1016/j.amc.2026.130465'),None)
+    if not amc:return ''
+    return '<section class="section feature"><div class="wrap">'+heading('Research spotlight','Fractional optimization and scalable memory','A published contribution to the mathematics of learning.',('Published article','https://doi.org/'+amc['doi']))+'<div class="feature-layout"><figure>'+image('assets/research-public/caputo-memory-press-diagram.png','Lab visualization of the memory-compression concept in the published AMC study')+'<figcaption>Lab visualization for published AMC research; prepared for public research communication.</figcaption></figure><div><p class="kicker">APPLIED MATHEMATICS AND COMPUTATION · 2026</p><h3>'+e(amc['title'])+'</h3><p>'+e(amc['authors'])+'</p><p>Long-history fractional optimization creates a computational memory challenge. This work studies a compressed history representation and its numerical behavior.</p>'+a('Read the published paper','https://doi.org/'+amc['doi'],'button-primary')+'</div></div><div class="spotlight-grid"><figure>'+image('assets/research-public/beale-objective-press.png','Beale objective landscape and contours')+'<figcaption>Beale objective landscape, illustrating a benchmark in the published study.</figcaption></figure><figure>'+image('assets/research-public/fractional-order-convergence-press.png','Illustration of fixed-order convergence curves')+'<figcaption>Approximate digitization of published benchmark convergence curves for fixed orders; not an adaptive schedule.</figcaption></figure></div></div></section>'
+def hff_feature():
+    hff=next((i for i in PUBS if i.get("doi","").lower()=="10.1108/hff-04-2026-0484"),None)
+    if not hff:return ''
+    return '<section class="section"><div class="wrap">'+heading("Published research / Thermal transport","Numerical fluid dynamics in porous enclosures","A peer-reviewed study of magnetohydrodynamic free convection and heat transfer.",("Published article","https://doi.org/"+hff["doi"]))+'<div class="feature-layout"><figure>'+image("assets/research-public/mhd-convection-concept.svg","Conceptual thermal convection with heated fins in a porous enclosure")+'<figcaption>Original conceptual schematic; not a reproduced figure or computed field from the article.</figcaption></figure><div><p class="kicker">INTERNATIONAL JOURNAL OF NUMERICAL METHODS FOR HEAT & FLUID FLOW · 2026</p><h3>'+e(hff["title"])+'</h3><p>'+e(hff["authors"])+'</p><p>Finite difference analysis of a coupled heat-transfer and flow problem in a porous enclosure with heated fins.</p>'+a("Read the published article","https://doi.org/"+hff["doi"],"button-primary")+'</div></div></div></section>'
+def educational_demo():
+    return '<section class="section tint"><div class="wrap">'+heading("Interactive learning / Textbook model","Explore a heat-diffusion demonstration","A simple analytical teaching example, independent of ongoing research.")+'<div class="feature-layout"><figure>'+image("assets/research-concepts/thermal-systems.svg","Conceptual heat-transfer schematic")+'<figcaption>Conceptual illustration. The demo uses a standard educational model.</figcaption></figure><div><h3>Change an initial profile, adjust diffusivity and observe the evolution.</h3><p>Use the interactive demonstration to connect mathematical structure to physical intuition. This is not a research benchmark or unpublished experiment.</p>'+a("Launch the heat-diffusion demonstration","assets/research-concepts/demo.html","button-primary")+'</div></div></div></section>'
+def research_cards():
+    return [dict(title=i['title'],description=i['home_description'],image=i.get('concept',{}).get('src'),alt=i.get('concept',{}).get('alt'),caption='Conceptual illustration',eyebrow='RESEARCH THEME / '+i['number'],url='research.html#'+i['id']) for i in D['research_axes']]
+def leader():
+    return f'<div class="leader" id="hyunju-kim"><div class="leader-photo"><img src="hyunju-kim-new.jpg" alt="Professor Hyunju Kim" loading="lazy"></div><div><p class="kicker">Principal investigator</p><h2>Hyunju Kim, Ph.D.</h2><p class="leader-role">{e(C["pi_role"])} · KENTECH</p><p>{plain(C["pi_department"])}</p><p>{e(C["pi_description"])}</p><p>{e(C["pi_education"])}</p><div class="card-links">{a("Official faculty profile",D["profile_url"])}{a("Research profile",D["research_url"])}</div></div></div>'
+def render_content(page):
+    if page=='home':
+        hero='''<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="kicker">KOREA INSTITUTE OF ENERGY TECHNOLOGY / DEEP-MATH LAB</p><h1>Mathematics<br>for a <span>computable</span><br>energy future.</h1><p class="hero-dek">From rigorous mathematical analysis to scientific AI and energy-system simulation, we explore how computation can make complex physics more understandable.</p><div class="hero-actions">'''+a("Explore our research","research.html","button-primary")+a("Discover our publications","publications.html","button-ghost")+'''</div></div><div class="hero-art"><div class="art-top"><span>THE RESEARCH LANDSCAPE</span><span>CONCEPTUAL</span></div><svg viewBox="0 0 600 480" role="img" aria-label="Conceptual geometric mesh flowing into energy and learning systems"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#a7b9ff"/><stop offset="1" stop-color="#50e0cb"/></linearGradient><radialGradient id="glow"><stop stop-color="#365bff" stop-opacity=".38"/><stop offset="1" stop-color="#365bff" stop-opacity="0"/></radialGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b2c6ef" stroke-opacity=".11"/></pattern></defs><rect width="600" height="480" fill="url(#grid)"/><circle cx="310" cy="220" r="260" fill="url(#glow)"/><g stroke="url(#g)" fill="none" opacity=".9">'''+''.join(f'<path d="M{i*29+30} 360 Q{180+i*6} {80+i*7}, {320+i*8} 180 T{560-i*4} {70+i*20}" stroke-width="{1.4 if i%3 else 2.5}"/>' for i in range(15))+''.join(f'<path d="M80 {240+i*14} Q290 {110+i*20}, 520 {220+i*12}" opacity=".55"/>' for i in range(12))+'''</g><g fill="#50e0cb"><circle cx="160" cy="165" r="5"/><circle cx="310" cy="180" r="6"/><circle cx="474" cy="149" r="5"/><circle cx="285" cy="290" r="5"/></g><g fill="#d3e6ff" font-size="12" font-family="monospace"><text x="28" y="35">01 / GEOMETRY</text><text x="405" y="442">03 / ENERGY SYSTEMS</text><text x="29" y="442">02 / SCIENTIFIC AI</text></g></svg><div class="art-bottom"><span>THEORY → COMPUTATION → APPLICATION</span></div></div></div><div class="wrap hero-fields">'''+''.join(f'<span>{e(i)}</span>' for i in D['application_areas'])+'''<span>Power semiconductors</span></div></section>'''
+        themes=section('01 / Research','Three converging research directions',research_cards(),'Mathematics grounds the algorithms; scientific AI expands the tools; physical systems provide the questions.',('All research','research.html'),ident='research')
+        pub=f'<section class="section tint" id="publications"><div class="wrap">{heading("02 / Publications","Research in the literature","Peer-reviewed articles with links to the published record.",("Explore bibliography","publications.html"))}{paperlist(PUBS[:4])}</div></section>' if PUBS else ''
+        learning=section('03 / Education','Learning by doing',SECTIONS['teaching'][:3]+SECTIONS['student_projects'][:3],'Interactive mathematics and student research connect classroom theory with engineering problems.',('Explore education','education.html'))
+        news=section('04 / Lab in the news','Research and community',SECTIONS['news'][:3]+SECTIONS['outreach'][:2],'Discover public research milestones and outreach.',('All news','news.html'),'tint')
+        active=section('Research in progress','Explore emerging research themes',SECTIONS['active_research'][:3],'Original conceptual illustrations. No unpublished numerical results or methods are disclosed.',('All research directions','research.html'))
+        return hero+themes+published_feature()+hff_feature()+pub+active+learning+news+'<section class="section" id="people"><div class="wrap">'+leader()+'</div></section><section class="section invitation"><div class="wrap"><p class="kicker">WORK WITH US</p><h2>Bring an interesting mathematical question.</h2><p>We welcome enquiries about research, study and collaboration.</p>'+a("Join the lab","join.html","button-primary")+'</div></section>'
+    if page=='research':
+        out=intro('Research / Our approach','From mathematical structure to energy systems.','Our research spans numerical analysis, machine learning, and physically meaningful simulation and modeling.')
+        for i in D['research_axes']:
+            cpt=i.get('concept',{})
+            tags=''.join(f'<li>{e(j)}</li>' for j in i['tags'])
+            out+=f'<section class="section research-detail" id="{e(i["id"])}"><div class="wrap split"><div><p class="kicker">RESEARCH THEME / {e(i["number"])}</p><h2>{e(i["title"])}</h2><p class="large">{e(i["description"])}</p><p>{e(i.get("detail",""))}</p><ul class="tags">{tags}</ul></div><figure>{image(cpt.get("src"),cpt.get("alt"))}<figcaption>Conceptual illustration · {e(cpt.get("caption"))}</figcaption></figure></div></section>'
+        foundations=[dict(id=i['id'],title=i['title'],description=i['description'],eyebrow='MATHEMATICAL FOUNDATION',links=[dict(label='Related paper',url='https://doi.org/'+doi) for doi in i.get('related_dois',[]) if any(p.get('doi')==doi for p in PUBS)]) for i in D['research']]
+        out+=section('Foundations','Numerical methods and mathematical structures',foundations)
+        out+=published_feature()+hff_feature()
+        out+=section('Research in progress','Where our questions lead next',SECTIONS['active_research'],'Conceptual visualizations illustrate broad themes; they are not unpublished numerical results, experimental measurements or disclosed methodologies.',None,'tint')
+        out+=educational_demo()
+        out+='<section class="section"><div class="wrap">'+heading('Related literature','Explore our published research','Read the record of completed work in the bibliography.',('Publications','publications.html'))+'</div></section>'
+        return out
+    if page=='publications':
+        years=sorted({int(i['year']) for i in PUBS},reverse=True); opts=''.join(f'<option value="{i}">{i}</option>' for i in years)
+        cats=sorted({i.get('category','other') for i in PUBS})
+        catopts=''.join(f'<option value="{e(i)}">{e(i.replace("-"," ").title())}</option>' for i in cats)
+        return intro('Publications / Research record','Published research','Browse the verified published bibliography by title, authors, venue and year. DOI links lead to the official record.')+f'<section class="section"><div class="wrap"><div class="catalog-head"><strong>{len(PUBS)} published works</strong>{a("Download BibTeX","publications.bib")}</div><div class="catalog-controls"><label>Search<input type="search" id="publication-search" placeholder="Title, author, journal, DOI"></label><label>Year<select id="publication-year"><option value="all">All years</option>{opts}</select></label><label>Theme<select id="publication-topic"><option value="all">All themes</option>{catopts}</select></label><button id="clear-search">Reset</button></div><p id="result-status" role="status"></p><div id="publication-list">{paperlist(PUBS,True)}</div></div></section>'
+    if page in ('education','resources'):
+        course=[i for i in SECTIONS['teaching'] if not i.get('eyebrow','').startswith('VIDEO SERIES')]
+        videos=[i for i in SECTIONS['teaching'] if i.get('eyebrow','').startswith('VIDEO SERIES')]
+        featured=course[0] if course else None
+        feature=''
+        if featured:
+            feature='<section class="section" id="teaching"><div class="wrap">'+heading("Featured learning platform","EF Math","Explore self-paced courses, engineering examples, interactive simulations and lesson videos.")+'<div class="feature-layout"><figure>'+image(featured.get("image"),featured.get("alt"))+'<figcaption>'+e(featured.get("caption"))+'</figcaption></figure><div><p class="kicker">'+e(featured.get("eyebrow"))+'</p><h3>'+e(featured["title"])+'</h3><p>'+e(featured["description"])+'</p><div class="card-links">'+''.join(a(i["label"],i["url"],"button-primary" if n==0 else "text-link") for n,i in enumerate(featured.get("links",[])))+'</div></div></div></div></section>'
+        return intro('Education / Learning resources','Learn mathematics. Build with it.','Courses, interactive resources, video lectures and student-led projects in applied mathematics, scientific AI and energy.')+'<nav class="wrap section-jump" aria-label="Education sections">'+a("EF Math portal","#teaching")+a("Course collections","#course-collections")+a("Math Boy video library","#videos")+a("Student projects","#student-projects")+'</nav>'+feature+section('01 / Teaching','Course collections and interactive labs',course[1:],'Explore the lab’s educational materials.',ident='course-collections')+section('02 / Video lectures','Math Boy lecture library',videos,'Selected public YouTube playlists for mathematical foundations, modeling and scientific AI.',cls='tint',ident='videos')+section('03 / Student projects','Independent research & capstone design',SECTIONS['student_projects'],'Publicly shareable student research and presentation material.',ident='student-projects')+'<section class="section"><div class="wrap">'+heading('Working with students','Discover research opportunities','Independent research and capstone projects connect classroom foundations to open research questions.',('Join the lab','join.html'))+'</div></section>'
+    if page=='people':
+        return intro('People / Our community','Meet the lab','A research group working across mathematics, scientific computing and energy engineering.')+'<section class="section" id="people"><div class="wrap">'+leader()+'</div></section><section class="section tint" id="researchers"><div class="wrap">'+heading('The group','Lab members','Research interests and individual profiles.')+'<div class="profile-grid">'+''.join(profile(p) for p in D['members'])+'</div></div></section>'
+    if page=='talks':
+        return intro('Talks / Scientific communication','Conference presentations','Public talks connected to published research; each entry identifies the event and related work where available.')+section('Talk archive','Selected presentations',SECTIONS['talks'])+ '<section class="section"><div class="wrap">'+heading('Published record','Explore related publications','Our complete curated paper archive is available here.',('Publications','publications.html'))+'</div></section>'
+    if page=='news':
+        return intro('News / Research milestones','Lab news and media','Public announcements, student research recognition and published research stories.')+section('Press & recognition','Latest verified coverage',SECTIONS['news'])+section('Community','Outreach and educational activity',SECTIONS['outreach'],link=('Outreach','outreach.html'),cls='tint')
+    if page=='outreach':
+        return intro('Outreach / Campus and community','Mathematics beyond the lab','Connecting research, education and hands-on learning through public campus and community activities.')+section('RC–CCP and outreach','Education and service',SECTIONS['outreach'])+section('Media','Public research coverage',SECTIONS['news'],link=('News','news.html'),cls='tint')
+    if page=='join':
+        return intro('Join / Research enquiries','Research begins with a question.','Tell us what you would like to learn, investigate or build.')+section('Ways to connect','Find your research pathway',[dict(title=i['title'],description=i['description'],eyebrow='ENQUIRY',url='mailto:'+D['email']+'?subject='+quote('Deep-Math Lab inquiry: '+i['title'])) for i in D['join_paths']])+f'<section class="section tint"><div class="wrap split"><div><p class="kicker">BEFORE YOU WRITE</p><h2>Tell us a little about yourself.</h2><ul class="steps">{"".join(f"<li>{e(i)}</li>" for i in D["enquiry_fields"])}</ul></div><div><p>{e(C["join_status"])}</p>{a("Email the lab","mailto:"+D["email"],"button-primary")}</div></div></section>'
+    if page=='contact':
+        return intro('Contact / KENTECH','Get in touch','Research enquiries, collaboration, visiting, and prospective student questions.')+f'<section class="section"><div class="wrap split"><div><p class="kicker">LAB EMAIL</p><h2>{a(D["email"],"mailto:"+D["email"])}</h2>{a("Official faculty profile",D["profile_url"])}<p>{e(C["visit_note"])}</p></div><div><p class="kicker">CAMPUS</p><h2>Korea Institute of Energy Technology</h2><p>{plain(C["campus_address"])}</p>{a("KENTECH website",D["institution_url"])}</div></div></section>'
+    return intro('404 / Not found','This page is unavailable.','Explore the lab or return to the homepage.')+'<div class="wrap">'+a("Return home","index.html","button-primary")+'</div>'
+def render(page,alias=None):
+    name=TITLES[page]
+    url=ORIGIN+(route(page) if page!='home' else '')
+    nav=''.join(f'<a href="{route(k)}"'+(' aria-current="page"' if page==k or (page=='resources' and k=='education') else '')+f'>{e(v)}</a>' for k,v in NAV.items())
+    footer=''.join(f'<a href="{route(k)}">{e(v)}</a>' for k,v in NAV.items())+'<a href="contact.html">Contact</a>'
+    content=render_content(page)
+    base='<base href="/Homepage/">' if page=='not-found' else ''
     return f'''<!doctype html>
-<html lang="{lang}"><head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  {'<base href="/">' if page == 'not-found' else ''}
-  <meta name="color-scheme" content="light"><meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>{title}</title><meta name="description" content="{esc(description)}">
-  <meta name="theme-color" content="#ffffff"><meta name="robots" content="{'noindex,follow' if page == 'not-found' else 'noindex,nofollow' if DATA['preview'] else 'index,follow'}">
-  <link rel="canonical" href="{canonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="{t(DATA['brand'])}">
-  <meta property="og:title" content="{title}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{share_url}">
-  <meta property="og:locale" content="{'ko_KR' if lang == 'ko' else 'en_US'}"><meta property="og:image" content="{SHARE_IMAGE}"><meta property="og:image:secure_url" content="{SHARE_IMAGE}">
-  <meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="DEEP-MATH Lab — Mathematical foundations for AI and energy at KENTECH">
-  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{SHARE_IMAGE}"><link rel="image_src" href="{SHARE_IMAGE}">
-  <link rel="icon" href="./favicon.svg?v={ASSET_VERSION}" type="image/svg+xml"><link rel="stylesheet" href="./styles.css?v={ASSET_VERSION}">
-  <script src="./app.js?v={ASSET_VERSION}" defer></script>
-</head><body class="lang-{lang} page-{page}" id="top">
-  <a class="skip-link" href="#main">{c('skip')}</a><header class="site-header"><div class="container header-inner"><a class="wordmark" href="{r('home')}" aria-label="DEEP-MATH Lab home">
-    <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="6" fill="#365BFF"/><path d="M11 29V11h7a8 8 0 0 1 0 18h-7m12-18v18m-7-18v18" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg><span><strong>{t(DATA['brand'])}</strong><small>{t(DATA['brand_sub'])}</small></span></a>
-    <div class="header-actions"><nav id="navigation" aria-label="{'Primary navigation' if lang == 'en' else '주 메뉴'}">{navigation}</nav><button class="menu-toggle" aria-label="{c('menu')}" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button></div></div></header>
-  <main id="main" tabindex="-1">{content}</main><footer class="site-footer"><div class="container"><div class="footer-top"><div><strong>{t(DATA['brand'])}</strong><span>{c('footer_tagline')}</span></div>{link(c('back_top'), '#top')}</div><nav class="footer-navigation" aria-label="{c('footer_navigation')}">{footer_links}<a href="mailto:{esc(DATA['email'])}">{esc(DATA['email'])}</a></nav><div class="footer-bottom"><span>© 2026 · {t(DATA['brand'])} · KENTECH · <a class="font-license-link" href="https://github.com/DeepMathLab/DeepMathLab.github.io/blob/main/ASSET_LICENSES.md" target="_blank" rel="noopener noreferrer">Font licenses</a></span></div></div></footer>
-</body></html>'''
-
-
-built = []
-for key in PAGES:
-    name = route(key)
-    (ROOT / name).write_text(render(key), encoding='utf-8')
-    built.append(name)
-(ROOT / 'home.html').write_text(render('home', 'home.html'), encoding='utf-8')
-(ROOT / 'publications.bib').write_text('\n\n'.join(bibtex(x) for x in DATA['publications']) + '\n', encoding='utf-8')
-indexable = [key for key in PAGES if key != 'not-found']
-sitemap_urls = [PUBLIC_ORIGIN + ('' if key == 'home' else route(key)) for key in indexable]
-(ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'  <url><loc>{esc(url)}</loc><lastmod>{esc(DATA["updated_on"])}</lastmod></url>\n' for url in sitemap_urls) + '</urlset>\n', encoding='utf-8')
-(ROOT / 'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: ' + PUBLIC_ORIGIN + 'sitemap.xml\n', encoding='utf-8')
-print('Built', ', '.join(built), ', home.html, publications.bib, sitemap.xml and robots.txt')
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{base}
+<title>{e(name)} | Deep-Math Lab · KENTECH</title><meta name="description" content="{e(D["site_description"])}"><meta name="theme-color" content="#111b35">
+<meta name="robots" content="{"noindex,follow" if page=="not-found" else "index,follow"}"><link rel="canonical" href="{url}"><meta property="og:type" content="website"><meta property="og:title" content="{e(name)} | Deep-Math Lab"><meta property="og:description" content="{e(D["site_description"])}"><meta property="og:url" content="{ORIGIN+(alias or (route(page) if page!="home" else ""))}"><meta property="og:image" content="{ORIGIN}share-card.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v={VERSION}"><script src="app.js?v={VERSION}" defer></script></head>
+<body id="top" class="page-{page}"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap nav-inner"><a class="wordmark" href="index.html" aria-label="Deep-Math Lab homepage"><span class="logo-mark" aria-hidden="true">DM<span>·</span></span><span><strong>DEEP-MATH<span class="brand-lab"> LAB</span></strong><small>KENTECH / COMPUTATIONAL MATHEMATICS</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Primary navigation">{nav}</nav></div></header>
+<main id="main">{content}</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-top"><div><p class="kicker">KENTECH · NAJU, REPUBLIC OF KOREA</p><h2>DEEP-MATH Lab</h2><p>{e(D["brand_full_name"])}</p></div><div>{a("Contact the lab","contact.html")}{a("Back to top","#top")}</div></div><nav aria-label="Footer navigation">{footer}</nav><div class="footer-bottom"><small>© 2026 Deep-Math Lab · Korea Institute of Energy Technology · <a href="https://github.com/DeepMathLab/Homepage/blob/main/ASSET_LICENSES.md">Asset licenses</a></small><small>Conceptual visualizations are illustrative unless identified as published research.</small></div></div></footer></body></html>'''
+pages=['home','research','publications','education','people','talks','news','outreach','join','contact','resources','not-found']
+for p in pages:(ROOT/route(p)).write_text(render(p),encoding='utf-8')
+(ROOT/'home.html').write_text(render('home','home.html'),encoding='utf-8')
+(ROOT/'publications.bib').write_text('\n\n'.join(bibtex(i) for i in PUBS)+'\n',encoding='utf-8')
+(ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+("" if p=="home" else route(p))}</loc></url>\n' for p in pages if p not in ('not-found','resources'))+'</urlset>\n',encoding='utf-8')
+(ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'sitemap.xml\n',encoding='utf-8')
+print(f'Built {len(pages)+1} HTML pages, {len(PUBS)} publications; section counts: '+str({k:len(v) for k,v in SECTIONS.items()}))

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In this Xception example we first mix two signals at each site.
+
+00:00:08.000 --> 00:00:16.000
+Subtract the ambient reading at each site and then compare the sides.
+
+00:00:16.000 --> 00:00:24.000
+One kelvin on the left and three on the right differ by two kelvins.
+
+00:00:24.000 --> 00:00:32.000
+Only the air on the right warms by one kelvin. The difference drops to one kelvin.
+
+00:00:32.000 --> 00:00:40.000
+A right ambient rise of four kelvins makes the adjusted readings equal.
+
+00:00:40.000 --> 00:00:48.000
+Raise both ambient temperatures by one kelvin. Does a difference appear?

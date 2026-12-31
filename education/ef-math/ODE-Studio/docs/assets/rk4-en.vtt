@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+How close can we get if we check four slopes within one step?
+
+00:00:08.000 --> 00:00:16.000
+Find the first slope at the start. In this problem, height gives the slope.
+
+00:00:16.000 --> 00:00:24.000
+Try half a step with the first slope. The second slope is one point two five.
+
+00:00:24.000 --> 00:00:32.000
+Start again with the second slope. The time is the same, but the trial height changes.
+
+00:00:32.000 --> 00:00:40.000
+Try a full step from the start using the third slope. Read the fourth slope there.
+
+00:00:40.000 --> 00:00:48.000
+These four slopes belong to a single step. Count each middle slope twice.
+
+00:00:48.000 --> 00:00:56.000
+We counted six contributions. Divide their sum by six to get the weighted mean slope.
+
+00:00:56.000 --> 00:01:04.000
+Multiply the mean slope by the step size. Add that rise to the starting height.
+
+00:01:04.000 --> 00:01:12.000
+The two points nearly overlap. Look at the fourth digit after the decimal point.
+
+00:01:12.000 --> 00:01:20.000
+With four slope calculations each, how does one R K four step compare with four Euler steps?

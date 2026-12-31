@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Draw a ray to the right from outside the notched cover.
+
+00:00:08.000 --> 00:00:16.000
+First check whether the point sits on an edge or a corner.
+
+00:00:16.000 --> 00:00:24.000
+At one meter, three crossings to the right place us inside.
+
+00:00:24.000 --> 00:00:32.000
+At two meters we land on the boundary of the notch.
+
+00:00:32.000 --> 00:00:40.000
+At three meters only two crossings remain, ruling out sensor placement.
+
+00:00:40.000 --> 00:00:48.000
+What happens if we lower the height there to one meter?

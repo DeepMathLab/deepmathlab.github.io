@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Allow heat to pass only between immediate neighbors along a rod.
+
+00:00:08.000 --> 00:00:16.000
+Attach column indices to nonzero values and mark each row start.
+
+00:00:16.000 --> 00:00:24.000
+With ten nodes we need only twenty eight values for multiplication.
+
+00:00:24.000 --> 00:00:32.000
+Each additional interior node adds three more values to storage.
+
+00:00:32.000 --> 00:00:40.000
+Twenty nodes require seven hundred eighty bytes in compressed storage.
+
+00:00:40.000 --> 00:00:48.000
+How much wider does the storage gap become with more nodes?

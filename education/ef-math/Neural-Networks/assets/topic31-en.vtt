@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Why do two networks judge the same generated signal differently?
+
+00:00:08.000 --> 00:00:16.000
+The discriminator learns to spot generated samples. The generator tries to fool it.
+
+00:00:16.000 --> 00:00:24.000
+The low realness score gives the generator a large loss.
+
+00:00:24.000 --> 00:00:32.000
+At a score of one half these two losses coincide.
+
+00:00:32.000 --> 00:00:40.000
+A higher score lowers generator loss and raises the fake detection loss.
+
+00:00:40.000 --> 00:00:48.000
+Can one high score tell us whether the waveforms are diverse?

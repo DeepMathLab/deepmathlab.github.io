@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Can two priors with the same mean respond differently to evidence?
+
+00:00:08.000 --> 00:00:16.000
+Think of prior weight as a number of equivalent trials.
+
+00:00:16.000 --> 00:00:24.000
+Nine starts succeeded in ten trials. The prediction is about eighty three percent.
+
+00:00:24.000 --> 00:00:32.000
+Ten equivalent prior trials give equal weight to both rates.
+
+00:00:32.000 --> 00:00:40.000
+Stronger prior information pulls the prediction down to sixty percent.
+
+00:00:40.000 --> 00:00:48.000
+With fewer successes, which way does the prior pull the estimate?

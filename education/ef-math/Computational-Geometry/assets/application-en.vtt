@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Can we find a roof's area for solar panels from just its corner coordinates?
+
+00:00:08.000 --> 00:00:16.000
+List the points around the boundary and repeat the starting point at the end.
+
+00:00:16.000 --> 00:00:24.000
+Multiply crosswise and subtract for each pair to get twice each triangle's signed area.
+
+00:00:24.000 --> 00:00:32.000
+Slide the top vertex right. The area grows to thirty nine square meters.
+
+00:00:32.000 --> 00:00:40.000
+Multiply three quarters of the roof area by point two kilowatts per square meter.
+
+00:00:40.000 --> 00:00:48.000
+Move the vertex farther. How much additional rated power could the roof support?

@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+Let’s update the weight twice to move toward our target.
+
+00:00:08.000 --> 00:00:16.000
+Momentum adds part of the earlier gradient to the current one.
+
+00:00:16.000 --> 00:00:24.000
+Without memory the second prediction comes to three kilowatts here.
+
+00:00:24.000 --> 00:00:32.000
+Keeping some of the previous gradient moves us farther toward the target.
+
+00:00:32.000 --> 00:00:40.000
+Keeping half gives us the pump load of four kilowatts.
+
+00:00:40.000 --> 00:00:48.000
+Without memory will a very large step still reduce the loss?

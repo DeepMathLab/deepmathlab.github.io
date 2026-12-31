@@ -1,0 +1,418 @@
+[
+ {
+  "path": [
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    4
+   ],
+   [
+    4
+   ],
+   [
+    5
+   ]
+  ],
+  "speech": [
+   [
+    "양쪽에서 수레를 당길 때 어느 쪽으로 얼마나 빨라질까요?",
+    "Pull a cart from both sides. Which way will it accelerate and how quickly?"
+   ],
+   [
+    "오른쪽 십이 뉴턴에서 왼쪽 사 뉴턴을 빼면 팔 뉴턴이 남아요.",
+    "Twelve newtons to the right minus four to the left leaves eight newtons."
+   ],
+   [
+    "질량이 사 킬로그램이라서 이 초 뒤 속력은 초속 사 미터예요.",
+    "With four kilograms of mass, speed reaches four metres per second after two seconds."
+   ],
+   [
+    "시간을 두 배로 늘리면 삼각형의 넓이인 이동 거리는 네 배가 돼요.",
+    "Double the time. Distance, the area of the triangle, increases by a factor of four."
+   ],
+   [
+    "모터가 한 일을 구하려면 십이 뉴턴에 이동 거리를 곱해요.",
+    "Multiply the distance travelled by twelve newtons to find the work done by the motor."
+   ],
+   [
+    "오 초에는 이십오 미터를 갑니다. 저항력 사 뉴턴을 이기는 데 몇 줄이 들까요?",
+    "At five seconds the cart has gone twenty five meters. How much work overcame four newtons of resistance?"
+   ]
+  ],
+  "python": "a = (12-4)/4\nreturn (a, a*x, a*x*x/2)"
+ },
+ {
+  "path": [
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    3
+   ],
+   [
+    4.5
+   ],
+   [
+    6
+   ],
+   [
+    6
+   ]
+  ],
+  "speech": [
+   [
+    "움직이던 운반차가 멈추는 동안 운동에너지는 어디로 갈까요?",
+    "When a moving carrier brakes to a stop, where does its kinetic energy go?"
+   ],
+   [
+    "삼십 뉴턴으로 제동하면 일 미터마다 운동에너지가 삼십 줄씩 줄어요.",
+    "A braking force of thirty newtons removes thirty joules for every metre travelled."
+   ],
+   [
+    "삼 미터에서 운동에너지는 절반이지만 속력은 아직 절반보다 커요.",
+    "At three metres, half the energy remains but speed is still above half."
+   ],
+   [
+    "처음 운동에너지의 사분의 일만 남으면 속력이 절반이 됩니다.",
+    "When only a quarter of the original energy remains, speed drops to half."
+   ],
+   [
+    "육 미터에서 멈춰요. 운동에너지의 팔십 퍼센트를 회수해 볼까요?",
+    "The carrier stops after six metres. Suppose the battery recovers eighty percent of the energy."
+   ],
+   [
+    "저장한 에너지와 열로 바뀐 에너지를 더해 처음 값과 비교하세요.",
+    "Add the energy stored and the heat released. Compare their sum with the starting energy."
+   ]
+  ],
+  "python": "initial = 10*6**2/2\nremoved = 30*x\nleft = initial-removed\nreturn (left, removed, math.sqrt(2*left/10))"
+ },
+ {
+  "path": [
+   [
+    0.5
+   ],
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ],
+   [
+    2
+   ],
+   [
+    3
+   ]
+  ],
+  "speech": [
+   [
+    "가장 큰 힘이 같아도 더 오래 밀면 운동량이 더 커질까요?",
+    "If the peak force stays the same, will a longer push produce more momentum?"
+   ],
+   [
+    "힘과 시간 그래프 아래의 삼각형 넓이가 운동량의 변화량이에요.",
+    "The area under the force graph gives the change in momentum during the push."
+   ],
+   [
+    "한 번 미는 시간이 일 초이면 초속 삼 미터에 도달해요.",
+    "With a push lasting one second, speed reaches three metres per second."
+   ],
+   [
+    "이 초 동안 밀면 충격량이 두 배가 돼서 초속 오 미터에 도달해요.",
+    "A push lasting two seconds doubles impulse. Speed reaches five metres per second."
+   ],
+   [
+    "운동에너지 증가량이 이십사 줄에서 칠십이 줄로 세 배가 돼요.",
+    "The six kilogram slider gains three times as much kinetic energy from the longer push."
+   ],
+   [
+    "처음 속력은 그대로예요. 삼 초 동안 밀면 속력이 얼마가 될까요?",
+    "Keep the same starting speed. Predict the final speed for a push lasting three seconds."
+   ]
+  ],
+  "python": "impulse = 24*x/2\nmomentum = 6+impulse\nreturn (impulse, momentum/6, momentum)"
+ },
+ {
+  "path": [
+   [
+    0.1
+   ],
+   [
+    0.2
+   ],
+   [
+    0.25
+   ],
+   [
+    0.5
+   ],
+   [
+    0.5
+   ],
+   [
+    0.25
+   ]
+  ],
+  "speech": [
+   [
+    "같은 힘으로 바퀴를 더 빨리 돌리려면 어디를 밀어야 할까요?",
+    "Where should you push to make a wheel turn faster with the same force?"
+   ],
+   [
+    "반지름에 직각으로 밀어요. 축에서 멀수록 토크가 커져요.",
+    "Push at right angles to the radius. More distance from the axis gives more torque."
+   ],
+   [
+    "축에서 이십오 센티미터 떨어진 곳을 이 초간 밀면 사 줄이 저장돼요.",
+    "After two seconds, pushing at twenty-five centimetres from the axis stores four joules."
+   ],
+   [
+    "작용 반지름을 두 배로 늘리면 각속도도 두 배가 됩니다.",
+    "Double the lever arm. The angular speed after two seconds doubles as well."
+   ],
+   [
+    "회전 에너지는 각속도의 제곱에 비례하므로 십육 줄이 저장돼요.",
+    "Stored energy scales with angular speed squared, so the wheel now stores sixteen joules."
+   ],
+   [
+    "힘을 더 안쪽에서 가하면 저장 에너지가 얼마나 줄어들까요?",
+    "Move the force closer to the axis. How much less energy does the wheel store?"
+   ]
+  ],
+  "python": "inertia = 2\ntorque = 8*x\nomega = torque/inertia*2\nreturn (torque, omega, inertia*omega**2/2)"
+ },
+ {
+  "path": [
+   [
+    10,
+    8
+   ],
+   [
+    20,
+    10
+   ],
+   [
+    30,
+    10
+   ],
+   [
+    45,
+    10
+   ],
+   [
+    60,
+    10
+   ],
+   [
+    80,
+    10
+   ]
+  ],
+  "speech": [
+   [
+    "공기 저항을 무시하고 발사각에 따라 수평 도달 거리가 어떻게 바뀌는지 봐요.",
+    "Ignoring air resistance, compare the horizontal ranges at different launch angles."
+   ],
+   [
+    "가로 속력에 공중에 머문 시간을 곱하면 거리가 나와요.",
+    "Multiply horizontal speed by time in the air to find range."
+   ],
+   [
+    "삼십 도로 쏘면 일 초 만에 처음 높이로 돌아와요.",
+    "At thirty degrees the drop returns to launch height in one second."
+   ],
+   [
+    "사십오 도로 올리면 수평 거리가 십 미터로 늘어요.",
+    "At forty five degrees the horizontal range reaches ten meters."
+   ],
+   [
+    "육십 도에서는 자유 비행 높이가 삼 미터를 넘어 천장에 먼저 닿아요.",
+    "At sixty degrees the free path rises above three meters, so the drop would hit the ceiling."
+   ],
+   [
+    "각도를 더 높이면 가로로 가는 속력은 어떻게 될까요?",
+    "What happens to horizontal speed as the angle rises further?"
+   ]
+  ],
+  "python": "a=math.radians(x)\nw=y*math.sin(a)\nreturn y*y*math.sin(2*a)/10,w*w/20,w/5"
+ },
+ {
+  "path": [
+   [
+    0,
+    0.4
+   ],
+   [
+    20,
+    0.4
+   ],
+   [
+    40,
+    0.4
+   ],
+   [
+    42,
+    0.4
+   ],
+   [
+    50,
+    0.4
+   ],
+   [
+    50,
+    0.6
+   ]
+  ],
+  "speech": [
+   [
+    "힘을 바꿀 때마다 정지해 있는 운반대를 당겨 봐요.",
+    "Start the sled from rest for each new horizontal force."
+   ],
+   [
+    "아직 움직이지 않으면 마찰력이 당기는 힘을 상쇄해요.",
+    "While the sled remains still, friction balances the applied force."
+   ],
+   [
+    "사십 뉴턴에서는 정지 마찰이 버틸 수 있는 한계예요.",
+    "Forty newtons brings static friction right up to its limit."
+   ],
+   [
+    "조금 더 당기면 미끄러지면서 마찰력이 삼십 뉴턴이 돼요.",
+    "Push slightly harder and sliding reduces friction to thirty newtons."
+   ],
+   [
+    "오십 뉴턴으로 당기면 첫 일 초에 일 미터를 움직여요.",
+    "Fifty newtons moves the sled one meter in the first second."
+   ],
+   [
+    "더 거친 바닥에서도 같은 힘으로 출발할 수 있을까요?",
+    "Will the same force start the sled on this rougher surface?"
+   ]
+  ],
+  "python": "limit=round(100*y,8)\nf=x if x<=limit else 0.75*limit\nreturn (x-f)/10,f,limit"
+ },
+ {
+  "path": [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    0.5,
+    4
+   ],
+   [
+    0.75,
+    4
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    8
+   ]
+  ],
+  "speech": [
+   [
+    "각각 이 킬로그램인 두 수레 중 하나가 멈춘 다른 수레와 충돌해요.",
+    "One two-kilogram cart hits an identical cart at rest."
+   ],
+   [
+    "충돌하고 나서 멀어지는 속력을, 접근 속력으로 나눠 봐요.",
+    "Divide their separation speed by their approach speed to find restitution."
+   ],
+   [
+    "운동 에너지 십육 줄 중에서 육 줄이 줄어 십 줄이 남아요.",
+    "We start with sixteen joules of kinetic energy, lose six, and keep ten."
+   ],
+   [
+    "더 잘 튀는 완충기를 쓰면 둘째 수레가 더 빨라져요.",
+    "A springier buffer sends the second cart away even faster."
+   ],
+   [
+    "탄성 충돌에서는 둘째 수레가 십육 줄을 모두 가져가요.",
+    "In an elastic collision the second cart takes all sixteen joules."
+   ],
+   [
+    "접근 속력이 두 배면 전달된 에너지는 몇 배일까요?",
+    "By what factor does the transferred energy grow if approach speed doubles?"
+   ]
+  ],
+  "python": "v=(1-x)*y/2\nreturn (1-x*x)*y*y/2,v,y-v"
+ },
+ {
+  "path": [
+   [
+    1,
+    2
+   ],
+   [
+    1.2,
+    2
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    0.8,
+    4
+   ],
+   [
+    0.5,
+    4
+   ],
+   [
+    2,
+    4
+   ]
+  ],
+  "speech": [
+   [
+    "회전팔의 추를 옮긴 뒤 원운동에 필요한 힘을 살펴봐요.",
+    "Find the force needed for circular motion after moving the mass."
+   ],
+   [
+    "중심만 향하는 힘은 회전축에 토크를 가하지 않아요.",
+    "A purely central force provides no torque about the axis."
+   ],
+   [
+    "반지름이 일 미터일 때는 두 경우 모두 십육 뉴턴이에요.",
+    "At one meter both modes require an inward force of sixteen newtons."
+   ],
+   [
+    "안으로 당기니 토크가 없는 쪽에서 더 빠르게 돌아요.",
+    "Pull inward and the mass spins faster when torque is absent."
+   ],
+   [
+    "반지름을 절반으로 줄이면 두 장력이 열여섯 배 차이 나요.",
+    "At half the original radius, the two tensions differ by a factor of sixteen."
+   ],
+   [
+    "반대로 반지름을 늘리면 어느 쪽에 더 큰 힘이 들까요?",
+    "Which mode needs more force when we move the mass outward?"
+   ]
+  ],
+  "python": "w=y/(x*x)\nreturn x*w*w,x*y*y,w"
+ }
+]
