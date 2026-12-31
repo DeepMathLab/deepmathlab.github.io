@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.2.0 — 2026-12-31
+
+- Provide full English and Korean main-site versions through a common static generator, shared assets, language-aware navigation, original bibliography metadata and localized publication search controls.
+- Promote the seven current research frontiers near the top of the homepage and offer individual on-page links.
+- Add the professor’s verified research and professional profile links to the homepage, People and Contact pages.
+
+## 2.1.0 — 2026-12-31
+
+- Replace placeholder-style graphics throughout the research and outreach pages with original Blender engineering geometry, analytically evaluated surfaces and technical visualization.
+- Add a prominent, seven-domain Research Frontiers presentation explaining the scientific challenges and relevance of each area.
+- Add published-topic visual atlas, exact mathematical benchmark illustrations and an independently computed MATLAB thermal-conduction example, explicitly distinguishing illustrative geometry and textbook computations from research results.
+- Optimize new images to WebP and retain static responsive site architecture.
+
 ## 2.0.0 — 2026-12-31
 
 - Redesign the lab website with navy editorial hero, research spotlight and responsive shared page design.

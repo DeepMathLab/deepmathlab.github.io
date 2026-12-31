@@ -1,4 +1,7 @@
 # Deep-Math Lab — KENTECH
+
+The English site is the default. The complete Korean version is at https://deepmathlab.github.io/Homepage/ko/. Every main site page has a language switch, with shared assets and unchanged original publication titles and citation metadata. Korean translations are maintained in `localization/ko-*.json`; `localize.py` localizes the generated HTML, links and metadata during the build. EF Math retains its own independent bilingual portal and shared assets; the 415 MB portal is not duplicated.
+
 Static GitHub Pages site for Deep-learning Engineering and Explanatory Principles in Mathematics, led by Hyunju Kim. Public project origin: https://deepmathlab.github.io/Homepage/.
 
 ## Build and preview

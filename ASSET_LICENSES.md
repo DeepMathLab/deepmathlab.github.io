@@ -82,3 +82,11 @@ The typography references the font families listed above, with system fallback f
 - `assets/research-public/`: selected conference-title/slide excerpts and professor-provided public AMC research communication artwork. Original conference and journal work remains credited to its authors and publisher/site as applicable; this use is not a blanket third-party reuse grant.
 - `assets/outreach/`: public-safe original and lab-supplied media; see its PROVENANCE.md for details.
 - `education/ef-math/`: copied from the professor-specified public teaching portal source, retaining relevant embedded resource notices. The landing pages alone include a referral link back to the lab's Education page. This record does not change third-party licenses embedded in the materials.
+
+## 2026-12-31 engineering visualization upgrade
+
+- `assets/engineering-math/`: original Blender 3D scenes of an explicitly analytic scalar field, a curvilinear mathematical parameterization, a synthetic feed-forward graph and sigmoid response, a synthetic weighted network, and a generic heated-fin cavity. The cavity path lines are illustrative, not CFD streamlines. The rendered field values are elementary analytic functions and do not represent unpublished simulation results.
+- `assets/engineering-published/`: original Blender plots of standard analytic Beale objective, Caputo L1 weights, rational cubic geometry and prescribed diffuse-interface field; related published works are linked in the page copy. These are not reproductions of publisher figures or new measurements.
+- `assets/engineering/`: original Blender CAD-style battery, fuel-cell, thermal-exchange and semiconductor-package illustrations. Generic device concepts only, not production designs or computational results. Includes exact textbook heat-equation visualization produced in MATLAB.
+- `assets/engineering-matlab/steady-plate.png`: independent finite-difference calculation using two synthetic heat sources in a classical dimensionless Poisson plate model. Relative linear residual is a solver residual, not a physical validation metric.
+- `assets/engineering-outreach/`: original 3D program illustrations, not event photographs, hardware specifications or production designs.

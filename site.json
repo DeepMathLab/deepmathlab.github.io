@@ -575,7 +575,7 @@
     "https://math.mit.edu/icg/",
     "https://scail.stanford.edu/"
   ],
-  "site_version": "2.0.0",
+  "site_version": "2.2.0",
   "updated_on": "2026-12-31",
   "brand_full_name": "Deep-learning Engineering and Explanatory Principles in Mathematics",
   "site_description": "Mathematical foundations and a research hub for AI, hydrogen, batteries, power grids, and nuclear research at KENTECH, led by Hyunju Kim.",
@@ -601,9 +601,9 @@
       "scope": "Deep neural networks; gradient and signal propagation; model compression.",
       "detail": "We study the mathematical structure of neural networks and the choices that affect their training and efficiency. Topics include initialization, the propagation of information through deep networks, and the transfer of knowledge between models.",
       "concept": {
-        "src": "./research-concept-ai.svg",
-        "alt": "A schematic neural network showing signals passing through weighted layers, with initialization as a mathematical choice.",
-        "caption": "Signals, weights and initialization."
+        "src": "assets/engineering-published/caputo-memory-3d.webp",
+        "alt": "Analytical Caputo L1 history weights as a three-dimensional surface",
+        "caption": "Original analytical rendering of fractional history weights; not optimization timing or performance data."
       },
       "question": "How do signals and gradients travel through a neural network?",
       "home_description": "Study the mathematical structure of deep learning, from initialization to efficient models."
@@ -622,9 +622,9 @@
       "scope": "Differential equations; inverse problems; learning with physical constraints and observations.",
       "detail": "We combine learning methods with equations, boundary conditions, and numerical discretization. Topics include physics-informed neural networks, neural methods coupled with isogeometric collocation, and inference from observed data.",
       "concept": {
-        "src": "./research-concept-pinn.svg",
-        "alt": "Coordinates enter a neural approximation that is constrained by PDE residuals and boundary conditions.",
-        "caption": "Learning with physical constraints."
+        "src": "assets/engineering-math/scientific-ai.webp",
+        "alt": "Physically shaded three-dimensional model of synthetic neural network layers and analytic activation response",
+        "caption": "Blender model of an illustrative feed-forward graph and standard sigmoid response; no trained model or results."
       },
       "question": "How can learning methods respect equations and physical constraints?",
       "home_description": "Combine neural approximation, differential equations and numerical analysis."
@@ -644,9 +644,9 @@
       "detail": "Our numerical work studies how to represent, analyze, and approximate mathematical models. Geometry, physical constraints, and the behavior of the solution guide the construction of computational methods.",
       "home_title": "Simulation & modeling",
       "concept": {
-        "src": "./research-concept-modeling.svg",
-        "alt": "A conceptual sequence from curved geometry to discretization and a schematic field representation.",
-        "caption": "From geometry to a numerical model."
+        "src": "assets/engineering-math/computational-mathematics.webp",
+        "alt": "Curvilinear mathematical surface with mapped parameter samples and grid lines",
+        "caption": "Blender rendering of an explicitly defined analytical parameterization; no simulated PDE data."
       },
       "question": "How can we represent geometry, memory and physical dynamics?",
       "home_description": "Develop mathematical models and numerical methods for physical systems."

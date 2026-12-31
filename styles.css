@@ -25,3 +25,45 @@
 .page-hero h1{font-size:clamp(2.4rem,4.7vw,4.6rem)}
 .section-jump{display:flex;gap:8px 25px;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--line);padding-block:16px}.section-jump+.section{padding-top:47px}
 @media(max-width:650px){.page-hero{padding-block:42px}.page-hero h1{font-size:clamp(2.2rem,8.5vw,3.3rem)}.section-jump{padding-block:10px;gap:0 15px}}
+/* 2.1 visual renovation: photo-quality scientific geometry rendered offline. */
+.hero-art img{width:100%;aspect-ratio:145/110;object-fit:contain;background:#101b30}
+.hero-art .art-bottom{color:#c5d4ef;font-size:10px}
+.card-visual img{aspect-ratio:8/5;object-fit:contain;background:#ecf1f6}
+.research-detail figure img{object-fit:contain}
+.numerical-feature{border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:0 12px 35px #17264f0b;padding:18px}
+.numerical-feature img{width:100%;object-fit:contain}
+.numerical-feature figcaption{padding:8px 8px 0}
+/* Dedicated research frontier presentation — detailed visual + public scientific rationale. */
+.frontier-nav{display:flex;flex-wrap:wrap;gap:8px 10px;padding:16px 0 22px;border-bottom:1px solid #d7e2ed;margin-bottom:24px}
+.frontier-nav a{display:inline-flex;align-items:center;font-size:.81rem;font-weight:700;line-height:1.25;min-height:42px;border:1px solid #bccbe2;border-radius:7px;background:white;padding:8px 12px;color:#3154a5}
+.frontier-panel{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,4.5vw,64px);align-items:center;padding:clamp(36px,6vw,78px) 0;border-bottom:1px solid #d7e2ed;scroll-margin-top:35px}
+.frontier-panel:nth-of-type(even) .frontier-media{order:2}
+.frontier-media,.frontier-copy{min-width:0}
+.frontier-media{background:#fff;border:1px solid var(--line);overflow:hidden;border-radius:15px;box-shadow:0 14px 32px #17264f12}
+.frontier-media img{width:100%;aspect-ratio:8/5;object-fit:contain;background:#e4ecf5}
+.frontier-media figcaption{margin:0;padding:15px 18px 17px;line-height:1.5;font-size:.76rem}
+.figure-tag{display:block;font:600 .68rem/1.4 Plex,monospace;color:#3154a5;letter-spacing:.04em;margin-bottom:5px}
+.frontier-copy h3{font-size:clamp(1.9rem,3.1vw,3.02rem);line-height:1.13;margin:.1em 0 .3em}
+.frontier-subtitle{color:#3154a5;font:600 clamp(.95rem,1.6vw,1.14rem)/1.5 Manrope,Inter,sans-serif;margin-bottom:20px}
+.frontier-details{margin:0}.frontier-details dt{font:700 .83rem/1.55 Inter,sans-serif;color:#1e355c;letter-spacing:.01em;margin-top:18px}.frontier-details dd{margin:6px 0 12px;color:var(--muted);font-size:.95rem;line-height:1.65}
+.frontier-details dt:before{display:inline-block;content:"";width:.55rem;height:.55rem;background:#4d9fbd;border-radius:1px;margin-right:8px}
+.frontier-panel .tags{margin:16px 0 0}
+@media(max-width:760px){.frontier-panel{grid-template-columns:minmax(0,1fr);gap:20px;padding-block:35px}.frontier-panel:nth-of-type(even) .frontier-media{order:0}.frontier-nav a{font-size:.77rem}.frontier-copy h3{font-size:2rem}}
+/* Bilingual 2.2 header with independent, accessible language switch. */
+.locale-switch{display:inline-flex;align-items:center;gap:7px;flex-shrink:0;font-size:.73rem;line-height:1.25;font-weight:650;white-space:nowrap;border-left:1px solid var(--line);padding-left:12px;color:#8998af}
+.locale-switch a{color:#536278;padding:7px 1px}.locale-switch a[aria-current="true"]{color:#2443bb;text-decoration:underline;text-underline-offset:4px}
+html[lang="ko"] body{font-family:Inter,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3{font-family:Manrope,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;letter-spacing:-.045em;word-break:keep-all;line-height:1.19}
+html[lang="ko"] .hero h1{font-size:clamp(2.8rem,5.8vw,5.6rem);line-height:1.13;letter-spacing:-.066em}html[lang="ko"] .kicker{font-family:Plex,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;letter-spacing:.03em}
+html[lang="ko"] .wordmark small{letter-spacing:0;line-height:1.5}
+html[lang="ko"] .paper h3{word-break:normal;letter-spacing:-.025em}
+html[lang="ko"] .frontier-subtitle{font-family:Manrope,"Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+.home-frontier-nav{padding:0 0 45px;border:0;margin-top:-25px;margin-bottom:0}
+@media(min-width:901px) and (max-width:1260px){.nav-inner{gap:12px}.locale-switch{padding-left:8px;gap:5px}#navigation{gap:9px}#navigation a{font-size:.74rem}.wordmark small{display:none}}
+@media(max-width:1050px){.nav-inner{min-height:72px;gap:10px;flex-wrap:wrap;position:relative;padding:10px 0}.menu-toggle{display:block;margin-left:auto}.nav-ready #navigation{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:16px;border:1px solid var(--line);border-radius:0 0 12px 12px;box-shadow:0 16px 25px #16254016;flex-direction:column;align-items:stretch;z-index:3}.nav-ready #navigation.open{display:flex}.nav-ready #navigation a{padding:9px;font-size:.94rem;min-height:44px}.nav-ready #navigation a[aria-current]{background:var(--tint);border-color:transparent}.wordmark small{display:none}.locale-switch{padding-left:8px}}
+@media(max-width:650px){.nav-inner{gap:7px}.locale-switch{padding-left:7px;gap:4px;font-size:.7rem}.menu-toggle{font-size:.8rem;padding:8px 9px}.wordmark strong{font-size:14px}.wordmark .logo-mark{width:32px;height:32px}.wordmark{gap:7px}html[lang="ko"] .hero h1{font-size:clamp(2.55rem,10.5vw,3.85rem)}.home-frontier-nav{padding-bottom:36px;margin-top:-15px}}
+.profile-social{border-top:1px solid var(--line);padding-top:20px;margin-top:20px}
+.profile-social .kicker{margin-bottom:10px}
+.profile-social-links{display:flex;flex-wrap:wrap;gap:8px}
+.social-link{display:inline-flex;align-items:center;gap:7px;padding:10px 13px;font-size:.84rem;font-weight:650;line-height:1.3;min-height:42px;color:#1e4289;background:#f1f5fc;border:1px solid #d0dced;border-radius:7px}
+.social-link:hover{background:#e3ecfb;text-decoration:none;border-color:#8faadc}

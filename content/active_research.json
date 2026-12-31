@@ -1,79 +1,135 @@
 {
   "active_research": [
     {
-      "title": "Scientific AI",
-      "subtitle": "Learning from physical structure",
-      "description": "How can mathematical models and scientific data work together? We investigate scientific machine learning informed by governing principles, numerical structure and the need for reliable predictions in complex systems.",
+      "title": "Computational Mathematics & Numerical Analysis",
+      "subtitle": "Geometry, stability and error-controlled computation",
+      "description": "Rigorous foundations are essential for predictive models that remain reliable as geometry, resolution and operating conditions change.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/research-concepts/scientific-ai.svg",
-      "alt": "Stylized physical field connected to an abstract learning network.",
-      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+      "image": "assets/engineering-math/computational-mathematics.webp",
+      "alt": "Curvilinear surface with mapped parameter samples",
+      "caption": "Original analytical parameterization rendered in Blender; not a computed PDE solution.",
+      "challenge": "High-dimensional, multiscale and history-dependent systems challenge classical discretizations through geometric complexity, stiff dynamics and escalating memory and computational cost. We investigate the mathematical structure of approximation, stability, convergence and error propagation across scientific computing.",
+      "significance": "Rigorous foundations are essential for predictive models that remain reliable as geometry, resolution and operating conditions change.",
+      "tags": [
+        "Approximation theory",
+        "Geometric discretization",
+        "Nonlocal dynamics",
+        "Numerical error"
+      ]
     },
     {
-      "title": "Computational Mathematics",
-      "subtitle": "Structure, geometry and numerical accuracy",
-      "description": "We develop and study mathematical representations and numerical approaches for challenging scientific problems. Geometry, nonlocal dynamics and computational reliability form a common language across our research.",
+      "title": "Physics-informed & Scientific AI",
+      "subtitle": "Physical consistency and learning beyond observed conditions",
+      "description": "Reliable scientific AI can accelerate modeling and uncertainty-aware decisions while retaining physical interpretability.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/research-concepts/computational-mathematics.svg",
-      "alt": "Illustrated parametric surface and an abstract control lattice.",
-      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+      "image": "assets/engineering-math/scientific-ai.webp",
+      "alt": "Synthetic three-dimensional feed-forward architecture with illustrative activation response",
+      "caption": "Original Blender 3D rendering of a synthetic graph and analytic sigmoid response; not a trained model or research result.",
+      "challenge": "Scientific learning must infer complex dynamics from incomplete observations while preserving physical constraints, numerical consistency and generalization beyond training conditions. We investigate principled interactions between governing equations, numerical solvers, data and learning.",
+      "significance": "Reliable scientific AI can accelerate modeling and uncertainty-aware decisions while retaining physical interpretability.",
+      "tags": [
+        "Governing equations",
+        "Data-informed modeling",
+        "Generalization",
+        "Scientific learning"
+      ]
     },
     {
-      "title": "Energy Storage",
-      "subtitle": "Understanding coupled battery dynamics",
-      "description": "Our research explores mathematical descriptions of energy storage systems, connecting transport, thermal processes and dynamic behaviour to the wider challenge of dependable modelling and computation.",
+      "title": "Electrochemical Energy Storage",
+      "subtitle": "Coupled charge, heat and degradation",
+      "description": "Accurate models are essential for safety, lifetime prediction, thermal management and trustworthy battery monitoring.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/research-concepts/energy-storage.svg",
-      "alt": "Abstract layered energy-storage architecture and symbolic heat paths.",
-      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+      "image": "assets/engineering/battery-module-3d.webp",
+      "alt": "Cylindrical cell module with visible coolant path",
+      "caption": "Original Blender 3D geometry; illustrative engineering concept, not a simulation result or actual device design.",
+      "challenge": "Battery behavior spans coupled charge transport, electrochemical kinetics, heat generation and material degradation, with state variables that cannot be measured directly. We study computational descriptions of coupled transient behavior and the mathematical challenges of inference from limited observations.",
+      "significance": "Accurate models are essential for safety, lifetime prediction, thermal management and trustworthy battery monitoring.",
+      "tags": [
+        "Charge transport",
+        "Electrochemical kinetics",
+        "Heat generation",
+        "Limited observations"
+      ]
     },
     {
-      "title": "Hydrogen & Fuel Cells",
-      "subtitle": "Understanding electrochemical systems",
-      "description": "We study mathematical and computational approaches to hydrogen-related energy systems, with a focus on electrochemical phenomena, reactive transport and interactions between physical processes.",
+      "title": "Hydrogen Conversion & Fuel Cells",
+      "subtitle": "Multiphysics of electrochemical conversion",
+      "description": "Predictive modeling supports understanding and improvement of low-carbon energy conversion, efficiency and operational reliability.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/research-concepts/hydrogen-energy.svg",
-      "alt": "Symbolic layered electrochemical system with conceptual inflow and outflow.",
-      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+      "image": "assets/engineering/electrochemical-stack-3d.webp",
+      "alt": "Exploded interconnect, electrode and electrolyte stack",
+      "caption": "Original Blender 3D geometry; illustrative engineering concept, not a simulation result or actual device design.",
+      "challenge": "Electrochemical energy conversion involves coupled reactive species transport, heat and charge transfer, nonlinear interfacial processes and strong spatial gradients. We investigate mathematical and computational representations of these interacting physical phenomena.",
+      "significance": "Predictive modeling supports understanding and improvement of low-carbon energy conversion, efficiency and operational reliability.",
+      "tags": [
+        "Reactive species transport",
+        "Heat and charge transfer",
+        "Interfacial processes",
+        "Multiphysics"
+      ]
     },
     {
-      "title": "Thermal & Nuclear Systems",
-      "subtitle": "Fluid flow and thermal transport",
-      "description": "We explore the modelling of thermal and fluid processes relevant to energy conversion and nuclear-energy applications, motivated by the need for accurate and reliable computational predictions.",
+      "title": "Thermal–Fluid & Nuclear Energy Systems",
+      "subtitle": "Multiscale transport and complex geometry",
+      "description": "High-fidelity understanding of heat and mass transfer is foundational to reliable thermal management and safety-informed engineering analysis for advanced energy systems.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/research-concepts/thermal-systems.svg",
-      "alt": "Non-engineering conceptual thermal cross-section with symbolic flow paths.",
-      "caption": "Original conceptual illustration · schematic only; no computed or measured data.",
+      "image": "assets/engineering/thermal-exchanger-3d.webp",
+      "alt": "Generic shell-and-tube heat exchanger cutaway",
+      "caption": "Original Blender 3D geometry; illustrative engineering concept, not a simulation result or actual device design.",
       "links": [
         {
           "label": "Explore the textbook heat-diffusion model",
           "url": "assets/research-concepts/demo.html"
         }
+      ],
+      "challenge": "Complex geometries, coupled thermal-fluid transport, transient operating conditions and disparate spatial and temporal scales impose severe computational demands. We investigate mathematical modeling and reliable numerical simulation of these coupled phenomena.",
+      "significance": "High-fidelity understanding of heat and mass transfer is foundational to reliable thermal management and safety-informed engineering analysis for advanced energy systems.",
+      "tags": [
+        "Thermal-fluid transport",
+        "Transient dynamics",
+        "Complex geometry",
+        "Heat and mass transfer"
       ]
     },
     {
-      "title": "Power Semiconductors",
-      "subtitle": "Device physics through mathematical models",
-      "description": "We investigate modelling questions at the interface of computational mathematics and semiconductor device physics, with an emphasis on transport, field interactions and dependable simulation.",
+      "title": "Power Semiconductor Device Physics",
+      "subtitle": "Coupled electronic and thermal behavior",
+      "description": "Accurate understanding of power electronics supports efficient, reliable electrification and next-generation power conversion.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/research-concepts/power-semiconductors.svg",
-      "alt": "Generic device layers and symbolic field lines, not a device design.",
-      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+      "image": "assets/engineering/power-device-package-3d.webp",
+      "alt": "Power-device package with wire bonds and conceptual layered detail",
+      "caption": "Original Blender 3D geometry; illustrative engineering concept, not a simulation result or actual device design.",
+      "challenge": "Wide-bandgap semiconductor devices exhibit strongly coupled electrostatic, carrier-transport and thermal dynamics, spanning widely separated time and length scales. We study mathematical models and scientific computing approaches that address reliable simulation of device behavior.",
+      "significance": "Accurate understanding of power electronics supports efficient, reliable electrification and next-generation power conversion.",
+      "tags": [
+        "Electrostatics",
+        "Carrier transport",
+        "Thermal dynamics",
+        "Multiscale device physics"
+      ]
     },
     {
-      "title": "Energy Networks",
-      "subtitle": "Dynamics and reliability across systems",
-      "description": "We explore mathematical and data-informed models of interconnected energy systems, with particular interest in dynamics, prediction and questions of computational reliability.",
+      "title": "Energy Networks & Dynamic Systems",
+      "subtitle": "Nonlinear dynamics and uncertain observations",
+      "description": "Reliable predictive understanding supports resilient energy systems under changing generation and demand.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/research-concepts/energy-networks.svg",
-      "alt": "Invented network topology illustrating interconnected dynamics.",
-      "caption": "Original conceptual illustration · schematic only; no computed or measured data."
+      "image": "assets/engineering-math/energy-networks.webp",
+      "alt": "Synthetic graph with raised nodes and three-dimensional connecting lines",
+      "caption": "Original Blender model of a synthetic network; not a physical grid or measured power-flow result.",
+      "challenge": "Modern energy networks combine nonlinear dynamics, distributed components, variable renewable generation and noisy partial observations. Mathematically sound models must capture transient behavior, uncertainty and coupling across scales.",
+      "significance": "Reliable predictive understanding supports resilient energy systems under changing generation and demand.",
+      "tags": [
+        "Nonlinear dynamics",
+        "Distributed systems",
+        "Uncertainty",
+        "Coupled energy networks"
+      ]
     }
   ],
   "hero": {
-    "image": "assets/research-concepts/research-hero.svg",
-    "alt": "Original illustrative geometric mathematical field, with no computed or measured data.",
-    "caption": "Original conceptual illustration · schematic only."
+    "image": "assets/engineering-math/hero-analytic-field.webp",
+    "alt": "Physically shaded analytic scalar field and its reference-plane projection",
+    "caption": "Analytic scalar field and projection, rendered in Blender; demonstration, not research data."
   },
   "demo": {
     "title": "Explore heat diffusion",
