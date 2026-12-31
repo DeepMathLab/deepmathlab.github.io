@@ -8,7 +8,7 @@ from urllib.parse import quote
 ROOT=Path(__file__).resolve().parent
 D=json.loads((ROOT/'site.json').read_text(encoding='utf-8'))
 ORIGIN='https://deepmathlab.github.io/'
-VERSION='2.6.1'
+VERSION='2.6.2'
 sys.dont_write_bytecode=True
 from localize import bilingual_page
 from research_map import render_map

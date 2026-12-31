@@ -81,7 +81,7 @@ def render_map(axes,frontiers,frontier_id,publications):
         for sub,(tid,title,ko,category,summary,summary_ko) in enumerate(TOPICS[id]):
             # Four equally spaced topics per sector make the outer ring legible.
             xx,yy=pos(angle+(sub-1.5)*360/28,530,352)
-            nodes[tid]=dict(x=xx,y=yy,label=(("Net-zero emissions" if tid=="t-decarbon" else title),),kind="topic",title=title,href="#"+frontier_id(a["title"]),summary=summary,category=category,parent=id,sector=sector)
+            nodes[tid]=dict(x=xx,y=yy,label=({"t-decarbon":"Net-zero emissions","t-pinn":"PINNs / PIML"}.get(tid,title),),kind="topic",title=title,href="#"+frontier_id(a["title"]),summary=summary,category=category,parent=id,sector=sector)
         for sub,(cid,title,ko,summary,summary_ko,connections) in enumerate(CAREERS[id]):
             xx,yy=pos(angle+(sub-1)*360/21,680,469)
             nodes[cid]=dict(x=xx,y=yy,label=(title,),kind="career",title=title,href="#"+frontier_id(a["title"]),summary=summary,parent=id,sector=sector)
@@ -150,7 +150,7 @@ def render_map(axes,frontiers,frontier_id,publications):
         more=f'<a class="button-primary map-detail-link" href="{e(n["href"])}">{action} <span aria-hidden="true">→</span></a>' if id!="mission" else '<a class="text-link" href="#research-methodology">See research foundations <span aria-hidden="true">→</span></a>'
         stats='<div class="map-stats"><div><strong>3</strong><span>Core pillars</span></div><div><strong>7</strong><span>Frontiers</span></div><div><strong>28</strong><span>Connected topics</span></div><div><strong>21</strong><span>Careers</span></div></div>' if id=="mission" else ""
         hint='<p class="map-hint">Select any node to reveal the related methods and research areas.</p>' if id=="mission" else ""
-        return f'<article class="map-panel" data-map-panel="{id}"'+(' hidden' if id!="mission" else '')+f'><p class="kicker">{role}</p><h3>{e(n["title"])}</h3>{brief}<p>{e(n["summary"])}</p>{stats}{hint}'+(f'<ul class="tags">{tags}</ul>' if tags else '')+area+question_list+links+paper_list+more+'</article>'
+        return f'<article class="map-panel" data-map-panel="{id}"'+(' hidden' if id!="mission" else '')+f'><p class="kicker">{role}</p><h3>{e(n["title"])}</h3>{brief}<p>{e(n["summary"])}</p>{stats}{hint}'+(f'<ul class="tags">{tags}</ul>' if tags else '')+area+question_list+links+paper_list+more+'<a href="#research-map" class="map-return">Back to the research map <span aria-hidden="true">↑</span></a></article>'
     mobile='<div class="map-mobile-index"><p class="kicker">Methodological pillars</p><div>'+''.join(node(p[0],nodes[p[0]],True) for p in PILLARS)+'</div><p class="kicker">Research frontiers, topics & career pathways</p>'+''.join(f'<details class="map-mobile-sector"><summary>{e(nodes[f[0]]["title"])}</summary><div>'+node(f[0],nodes[f[0]],True)+''.join(node(t[0],nodes[t[0]],True) for t in TOPICS[f[0]])+''.join(node(c[0],nodes[c[0]],True) for c in CAREERS[f[0]])+'</div></details>' for f in FRONTIERS)+'</div>'
     panels=''.join(panel(id,n) for id,n in nodes.items())
     legend='<span><i class="legend-pillar"></i>Methodological pillars</span><span><i class="legend-frontier"></i>Research frontiers</span>'+''.join(f'<span><i style="background:{TOPIC_COLORS[k]}"></i>{e(label)}</span>' for k,label in CATEGORIES.items())+'<span><i class="legend-career"></i>Career pathways</span>'

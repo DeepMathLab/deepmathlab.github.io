@@ -230,3 +230,9 @@ html[lang="ko"] .frontier-subtitle{font-family:Manrope,"Apple SD Gothic Neo","No
  .map-information{overflow:visible;max-height:none}
  .map-panel:not([hidden]){position:sticky;top:100px;max-height:calc(100vh - 140px);overflow-y:auto;scrollbar-width:thin;padding-right:5px}
 }
+.map-return{display:none}
+@media(max-width:1330px){
+ .map-information{scroll-margin-top:0}
+ .map-return{display:table;margin-top:17px;font-size:.85rem;font-weight:700;color:var(--accent)}
+ .map-return:hover{text-decoration:underline}
+}

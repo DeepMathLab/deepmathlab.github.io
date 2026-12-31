@@ -43,7 +43,7 @@ if(researchMap){
    }
    for(const p of panels)p.hidden=p.dataset.mapPanel!==id;
  }
- researchMap.addEventListener("click",event=>{const link=event.target.closest("[data-map-select]");if(!link||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();selectMap(link.dataset.mapSelect);if(matchMedia("(max-width:650px)").matches&&link.dataset.mapSelect!=="mission")researchMap.querySelector(".map-information").scrollIntoView({block:"nearest",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
+ researchMap.addEventListener("click",event=>{const link=event.target.closest("[data-map-select]");if(!link||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();selectMap(link.dataset.mapSelect);if(matchMedia("(max-width:1330px)").matches&&link.dataset.mapSelect!=="mission")researchMap.querySelector(".map-information").scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
  let graphZoom=1;
  researchMap.querySelectorAll("[data-map-zoom]").forEach(button=>button.addEventListener("click",()=>{
    graphZoom=button.dataset.mapZoom==="fit"?1:Math.min(1.8,Math.max(1,graphZoom+(button.dataset.mapZoom==="in"?.2:-.2)));
@@ -55,7 +55,8 @@ if(researchMap){
    researchMap.querySelector('[data-map-zoom="in"]').disabled=graphZoom>=1.8;
  }));
  researchMap.querySelector('[data-map-zoom="out"]').disabled=true;
- selectMap("mission");
+ const requestedNode=new URLSearchParams(location.search).get("node");
+ selectMap(panels.some(p=>p.dataset.mapPanel===requestedNode)?requestedNode:"mission");
 }
 function expandResearchAnchor(){
  if(!location.hash)return;

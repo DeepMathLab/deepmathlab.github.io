@@ -95,5 +95,7 @@
   "Supply-demand scenarios incorporating distributed generation and storage": "분산전원 및 저장장치를 고려한 수급 시나리오",
   "Network constraints, reliability and sensitivity across operating scenarios": "운전 시나리오별 네트워크 제약, 신뢰성 및 민감도",
   "Impact of renewable-generation variability on network dynamics": "재생발전 변동성이 네트워크 동역학에 미치는 영향",
-  "Storage response and grid frequency under changing renewable output": "재생에너지 출력 변화에 따른 저장장치 응답 및 계통 주파수"
+  "Storage response and grid frequency under changing renewable output": "재생에너지 출력 변화에 따른 저장장치 응답 및 계통 주파수",
+  "PINNs / PIML": "PINN · 물리정보학습",
+  "Back to the research map": "연구 지도로 돌아가기"
 }
