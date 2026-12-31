@@ -191,12 +191,18 @@
   ],
   "members": [
     {
-      "initials": "DK",
-      "name": "Donghyeok Kim",
-      "role": "Undergraduate Researcher",
-      "detail": "KENTECH · Senior",
-      "category": "undergraduate",
-      "source": "User-provided AGENTS.md instructions, 2026-10-07"
+      "name": "Junseo Lee",
+      "initials": "JL",
+      "role": "Postdoctoral Researcher",
+      "detail": "KENTECH · Department of Energy Engineering",
+      "category": "postdoctoral"
+    },
+    {
+      "name": "Thirumalaisamy Kandasamy",
+      "initials": "TK",
+      "role": "Postdoctoral Researcher",
+      "detail": "KENTECH · Department of Energy Engineering",
+      "category": "postdoctoral"
     },
     {
       "name": "Hansu Kim",
@@ -244,6 +250,20 @@
       "photo_height": 992,
       "photo_fit": "contain",
       "url": null
+    },
+    {
+      "name": "Junseo Park",
+      "initials": "JP",
+      "role": "Undergraduate Researcher",
+      "detail": "KENTECH · Department of Energy Engineering",
+      "category": "undergraduate"
+    },
+    {
+      "name": "Taehyung Kim",
+      "initials": "THK",
+      "role": "Undergraduate Student",
+      "detail": "KENTECH · First cohort",
+      "category": "undergraduate"
     }
   ],
   "publications": [
@@ -622,9 +642,9 @@
       "scope": "Differential equations; inverse problems; learning with physical constraints and observations.",
       "detail": "We combine learning methods with equations, boundary conditions, and numerical discretization. Topics include physics-informed neural networks, neural methods coupled with isogeometric collocation, and inference from observed data.",
       "concept": {
-        "src": "assets/engineering-math/scientific-ai.webp",
-        "alt": "Physically shaded three-dimensional model of synthetic neural network layers and analytic activation response",
-        "caption": "Blender model of an illustrative feed-forward graph and standard sigmoid response; no trained model or results."
+        "src": "assets/editorial/ai.webp",
+        "alt": "High-performance scientific computing hardware and optical visualization bench",
+        "caption": "Photorealistic scientific-computing concept artwork; not actual laboratory equipment or trained-model results."
       },
       "question": "How can learning methods respect equations and physical constraints?",
       "home_description": "Combine neural approximation, differential equations and numerical analysis."
@@ -644,9 +664,9 @@
       "detail": "Our numerical work studies how to represent, analyze, and approximate mathematical models. Geometry, physical constraints, and the behavior of the solution guide the construction of computational methods.",
       "home_title": "Simulation & modeling",
       "concept": {
-        "src": "assets/engineering-math/computational-mathematics.webp",
-        "alt": "Curvilinear mathematical surface with mapped parameter samples and grid lines",
-        "caption": "Blender rendering of an explicitly defined analytical parameterization; no simulated PDE data."
+        "src": "assets/editorial/mathematics.webp",
+        "alt": "Precision-machined curvilinear surface with engraved mathematical coordinates",
+        "caption": "Photorealistic mathematical concept artwork; not a computed PDE solution."
       },
       "question": "How can we represent geometry, memory and physical dynamics?",
       "home_description": "Develop mathematical models and numerical methods for physical systems."

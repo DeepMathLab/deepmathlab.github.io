@@ -69,3 +69,8 @@
 - Add the Google Search Console ownership-verification file for the laboratory account.
 
 Earlier changes remain available in Git history, including the English-only site and the cleaned faculty portrait.
+
+## 2.3.0 — 2026-12-31
+- Replaced generic research and educational device illustrations with 14 photorealistic editorial assets; preserved numerical plots and analytical figures.
+- Updated member roster and split postdoctoral and student groups.
+- Renamed the Mathematics portal and Deep-Math Lab lecture library.

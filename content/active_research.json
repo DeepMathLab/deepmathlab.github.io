@@ -5,9 +5,9 @@
       "subtitle": "Geometry, stability and error-controlled computation",
       "description": "Rigorous foundations are essential for predictive models that remain reliable as geometry, resolution and operating conditions change.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/engineering-math/computational-mathematics.webp",
-      "alt": "Curvilinear surface with mapped parameter samples",
-      "caption": "Original analytical parameterization rendered in Blender; not a computed PDE solution.",
+      "image": "assets/editorial/mathematics.webp",
+      "alt": "Precision-machined curvilinear surface with engraved mathematical coordinates",
+      "caption": "Photorealistic mathematical concept artwork; not a computed PDE solution.",
       "challenge": "High-dimensional, multiscale and history-dependent systems challenge classical discretizations through geometric complexity, stiff dynamics and escalating memory and computational cost. We investigate the mathematical structure of approximation, stability, convergence and error propagation across scientific computing.",
       "significance": "Rigorous foundations are essential for predictive models that remain reliable as geometry, resolution and operating conditions change.",
       "tags": [
@@ -22,9 +22,9 @@
       "subtitle": "Physical consistency and learning beyond observed conditions",
       "description": "Reliable scientific AI can accelerate modeling and uncertainty-aware decisions while retaining physical interpretability.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/engineering-math/scientific-ai.webp",
-      "alt": "Synthetic three-dimensional feed-forward architecture with illustrative activation response",
-      "caption": "Original Blender 3D rendering of a synthetic graph and analytic sigmoid response; not a trained model or research result.",
+      "image": "assets/editorial/ai.webp",
+      "alt": "High-performance scientific computing hardware and optical visualization bench",
+      "caption": "Photorealistic scientific-computing concept artwork; not actual laboratory equipment or trained-model results.",
       "challenge": "Scientific learning must infer complex dynamics from incomplete observations while preserving physical constraints, numerical consistency and generalization beyond training conditions. We investigate principled interactions between governing equations, numerical solvers, data and learning.",
       "significance": "Reliable scientific AI can accelerate modeling and uncertainty-aware decisions while retaining physical interpretability.",
       "tags": [
@@ -39,9 +39,9 @@
       "subtitle": "Coupled charge, heat and degradation",
       "description": "Accurate models are essential for safety, lifetime prediction, thermal management and trustworthy battery monitoring.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/engineering/battery-module-3d.webp",
-      "alt": "Cylindrical cell module with visible coolant path",
-      "caption": "Original Blender 3D geometry; illustrative engineering concept, not a simulation result or actual device design.",
+      "image": "assets/editorial/battery.webp",
+      "alt": "Illustrative cylindrical battery module with busbars and a cutaway cooling plate",
+      "caption": "Photorealistic engineering concept; not an actual device design or simulation result.",
       "challenge": "Battery behavior spans coupled charge transport, electrochemical kinetics, heat generation and material degradation, with state variables that cannot be measured directly. We study computational descriptions of coupled transient behavior and the mathematical challenges of inference from limited observations.",
       "significance": "Accurate models are essential for safety, lifetime prediction, thermal management and trustworthy battery monitoring.",
       "tags": [
@@ -56,9 +56,9 @@
       "subtitle": "Multiphysics of electrochemical conversion",
       "description": "Predictive modeling supports understanding and improvement of low-carbon energy conversion, efficiency and operational reliability.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/engineering/electrochemical-stack-3d.webp",
-      "alt": "Exploded interconnect, electrode and electrolyte stack",
-      "caption": "Original Blender 3D geometry; illustrative engineering concept, not a simulation result or actual device design.",
+      "image": "assets/editorial/fuelcell.webp",
+      "alt": "Illustrative electrochemical stack with porous ceramic and metallic interconnect layers",
+      "caption": "Photorealistic engineering concept; not an actual device design or simulation result.",
       "challenge": "Electrochemical energy conversion involves coupled reactive species transport, heat and charge transfer, nonlinear interfacial processes and strong spatial gradients. We investigate mathematical and computational representations of these interacting physical phenomena.",
       "significance": "Predictive modeling supports understanding and improvement of low-carbon energy conversion, efficiency and operational reliability.",
       "tags": [
@@ -73,9 +73,9 @@
       "subtitle": "Multiscale transport and complex geometry",
       "description": "High-fidelity understanding of heat and mass transfer is foundational to reliable thermal management and safety-informed engineering analysis for advanced energy systems.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/engineering/thermal-exchanger-3d.webp",
-      "alt": "Generic shell-and-tube heat exchanger cutaway",
-      "caption": "Original Blender 3D geometry; illustrative engineering concept, not a simulation result or actual device design.",
+      "image": "assets/editorial/thermal.webp",
+      "alt": "Shell-and-tube heat exchanger with exposed tube bundle and baffles",
+      "caption": "Photorealistic engineering concept; not an actual device design or simulation result.",
       "links": [
         {
           "label": "Explore the textbook heat-diffusion model",
@@ -96,9 +96,9 @@
       "subtitle": "Coupled electronic and thermal behavior",
       "description": "Accurate understanding of power electronics supports efficient, reliable electrification and next-generation power conversion.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/engineering/power-device-package-3d.webp",
-      "alt": "Power-device package with wire bonds and conceptual layered detail",
-      "caption": "Original Blender 3D geometry; illustrative engineering concept, not a simulation result or actual device design.",
+      "image": "assets/editorial/semiconductor.webp",
+      "alt": "Illustrative power semiconductor package with dies, bonding wires and copper substrate",
+      "caption": "Photorealistic engineering concept; not an actual device design or simulation result.",
       "challenge": "Wide-bandgap semiconductor devices exhibit strongly coupled electrostatic, carrier-transport and thermal dynamics, spanning widely separated time and length scales. We study mathematical models and scientific computing approaches that address reliable simulation of device behavior.",
       "significance": "Accurate understanding of power electronics supports efficient, reliable electrification and next-generation power conversion.",
       "tags": [
@@ -113,9 +113,9 @@
       "subtitle": "Nonlinear dynamics and uncertain observations",
       "description": "Reliable predictive understanding supports resilient energy systems under changing generation and demand.",
       "eyebrow": "RESEARCH IN PROGRESS",
-      "image": "assets/engineering-math/energy-networks.webp",
-      "alt": "Synthetic graph with raised nodes and three-dimensional connecting lines",
-      "caption": "Original Blender model of a synthetic network; not a physical grid or measured power-flow result.",
+      "image": "assets/editorial/grid.webp",
+      "alt": "Generic electrical substation and transmission infrastructure at dusk",
+      "caption": "Photorealistic energy-network concept artwork; not a specific site or measured power-flow result.",
       "challenge": "Modern energy networks combine nonlinear dynamics, distributed components, variable renewable generation and noisy partial observations. Mathematically sound models must capture transient behavior, uncertainty and coupling across scales.",
       "significance": "Reliable predictive understanding supports resilient energy systems under changing generation and demand.",
       "tags": [
@@ -127,9 +127,9 @@
     }
   ],
   "hero": {
-    "image": "assets/engineering-math/hero-analytic-field.webp",
-    "alt": "Physically shaded analytic scalar field and its reference-plane projection",
-    "caption": "Analytic scalar field and projection, rendered in Blender; demonstration, not research data."
+    "image": "assets/editorial/hero.webp",
+    "alt": "Precision-machined mathematical surface with optical grid projections",
+    "caption": "Photorealistic concept artwork; not laboratory photography or research data."
   },
   "demo": {
     "title": "Explore heat diffusion",

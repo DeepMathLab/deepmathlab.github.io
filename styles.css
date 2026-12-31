@@ -67,3 +67,6 @@ html[lang="ko"] .frontier-subtitle{font-family:Manrope,"Apple SD Gothic Neo","No
 .profile-social-links{display:flex;flex-wrap:wrap;gap:8px}
 .social-link{display:inline-flex;align-items:center;gap:7px;padding:10px 13px;font-size:.84rem;font-weight:650;line-height:1.3;min-height:42px;color:#1e4289;background:#f1f5fc;border:1px solid #d0dced;border-radius:7px}
 .social-link:hover{background:#e3ecfb;text-decoration:none;border-color:#8faadc}
+
+/* Editorial research imagery and member grouping */
+.hero-art img{aspect-ratio:4/3;object-fit:cover}.member-group-title{margin:32px 0 16px;font-size:1.2rem;color:var(--ink,#14213e)}.frontier-media img[src*="assets/editorial/"]{aspect-ratio:3/2;object-fit:cover}
