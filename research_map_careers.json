@@ -1,0 +1,37 @@
+{
+ "f-numerics": [
+  ["c-numerical-algorithms","Numerical algorithms researcher","수치 알고리즘 연구원","Develops stable, accurate algorithms for differential equations, optimization and large-scale scientific problems.","미분방정식, 최적화 및 대규모 과학계산 문제를 위한 안정적이고 정확한 알고리즘을 개발하는 전문직입니다.",["t-pde","t-optimization"]],
+  ["c-iga","Computational geometry engineer","계산기하·등기하해석 엔지니어","Builds geometry-aware simulation tools and discretizations for complex CAD domains and engineering analysis.","복잡한 CAD 형상과 공학해석을 위한 기하 기반 시뮬레이션 도구 및 이산화 기법을 개발합니다.",["t-iga","t-pde"]],
+  ["c-scicomp","Scientific software engineer","과학계산 소프트웨어 엔지니어","Implements and tests numerical solvers, scientific libraries, and efficient computational software.","수치해석 솔버, 과학계산 라이브러리 및 효율적인 계산 소프트웨어를 구현하고 검증합니다.",["t-optimization","t-fractional"]]
+ ],
+ "f-ai": [
+  ["c-piml","Physics-informed ML researcher","물리정보기반 머신러닝 연구원","Develops learning methods constrained by physical models and scientific data for prediction and simulation.","물리 모델과 과학 데이터를 결합한 예측·시뮬레이션용 머신러닝 기법을 연구합니다.",["t-pinn","t-operator"]],
+  ["c-sciai","Scientific AI engineer","과학 AI 엔지니어","Builds and validates machine learning systems used in scientific computing and engineering workflows.","과학계산 및 공학 업무에 활용되는 머신러닝 시스템을 구축하고 검증합니다.",["t-operator","t-trust"]],
+  ["c-inverse","Inverse modeling engineer","역해석·매개변수 추정 엔지니어","Estimates material parameters, hidden states and model uncertainty from experimental measurements.","실험 측정을 이용해 물성 매개변수, 숨겨진 상태 변수 및 모델 불확실성을 추정합니다.",["t-inverse","t-trust"]]
+ ],
+ "f-battery": [
+  ["c-cell","Battery cell modeling engineer","배터리 셀 모델링 엔지니어","Simulates electrochemical reactions, ion transport, voltage response and degradation in battery cells.","배터리 셀의 전기화학 반응, 이온 수송, 전압 응답 및 열화를 시뮬레이션합니다.",["t-lithium","t-battery-safety"]],
+  ["c-bms","BMS algorithm engineer","BMS 상태추정 알고리즘 엔지니어","Develops state-of-charge, state-of-health and fault-detection algorithms for battery management systems.","배터리 관리 시스템의 충전상태·건강상태 추정 및 이상 감지 알고리즘을 개발합니다.",["t-lithium","t-ev"]],
+  ["c-thermalbattery","Battery thermal engineer","배터리 열관리 엔지니어","Analyzes battery temperature distributions, cooling systems and thermal safety for modules and packs.","배터리 모듈 및 팩의 온도 분포, 냉각 시스템 및 열적 안전성을 해석합니다.",["t-battery-safety","t-ess"]]
+ ],
+ "f-hydrogen": [
+  ["c-sofc","SOFC simulation engineer","고체산화물 연료전지 해석 엔지니어","Models coupled electrochemistry, species transport and heat transfer in solid oxide fuel cell systems.","고체산화물 연료전지 시스템의 전기화학, 물질 수송 및 열전달을 연성 해석합니다.",["t-sofc","t-ammonia"]],
+  ["c-h2process","Hydrogen process engineer","수소·암모니아 공정 엔지니어","Analyzes hydrogen production, storage and carrier conversion processes with attention to energy efficiency.","수소 생산, 저장 및 운반체 변환 공정을 에너지 효율 관점에서 분석합니다.",["t-greenh2","t-ammonia"]],
+  ["c-electro","Electrochemical systems engineer","전기화학 에너지 시스템 엔지니어","Designs and evaluates electrochemical energy conversion system models, performance and operating conditions.","전기화학 에너지 변환 시스템의 모델, 성능 및 운전 조건을 설계하고 평가합니다.",["t-sofc","t-decarbon"]]
+ ],
+ "f-nuclear": [
+  ["c-nuclear","Nuclear thermal-hydraulics analyst","원자력 열수력 해석 연구원","Analyzes heat and fluid transport in civilian nuclear energy systems and supports reliable engineering evaluation.","민간 원자력 에너지 시스템의 열·유체 수송을 해석하여 신뢰성 있는 공학적 평가를 지원합니다.",["t-smr","t-cfd"]],
+  ["c-cfd","CFD simulation engineer","전산유체역학 해석 엔지니어","Builds and verifies computational fluid dynamics models for flows, heat transfer and complex geometries.","유동, 열전달 및 복잡한 형상의 전산유체역학 모델을 구축하고 검증합니다.",["t-cfd","t-nanofluid"]],
+  ["c-heatex","Heat exchanger design engineer","열교환기 설계 엔지니어","Uses heat transfer and fluid mechanics to evaluate cooling designs, pressure losses and thermal performance.","열전달과 유체역학을 활용하여 냉각 설계, 압력 손실 및 열성능을 평가합니다.",["t-cfd","t-efficient"]]
+ ],
+ "f-semiconductor": [
+  ["c-tcad","TCAD device simulation engineer","TCAD 반도체 소자 해석 엔지니어","Simulates semiconductor device electrostatics, carrier transport, current-voltage behavior and thermal effects.","반도체 소자의 정전기학, 전하 운반자 수송, 전류·전압 특성 및 열효과를 시뮬레이션합니다.",["t-tcad","t-wbg"]],
+  ["c-wbg","GaN/SiC device R&D engineer","GaN·SiC 전력반도체 소자 연구원","Investigates wide-bandgap device physics, materials, performance and reliability through computational and experimental analysis.","전산해석 및 실험 분석을 통해 와이드밴드갭 소자의 물리, 소재, 성능 및 신뢰성을 연구합니다.",["t-wbg","t-tcad"]],
+  ["c-power","Power electronics simulation engineer","전력전자 회로·변환기 해석 엔지니어","Models the behavior and thermal performance of power converters, switching devices and electricity conversion systems.","전력 변환기, 스위칭 소자 및 전력 변환 시스템의 거동과 열성능을 모델링합니다.",["t-power","t-electrify"]]
+ ],
+ "f-grid": [
+  ["c-stability","Power system stability engineer","전력계통 동특성·안정도 해석 엔지니어","Analyzes frequency, voltage and transient stability in electrical networks under varying generation and demand.","발전 및 수요 변화에 따른 전력망의 주파수, 전압 및 과도 안정도를 해석합니다.",["t-smartgrid","t-resilience"]],
+  ["c-gridplan","Grid planning & operations analyst","전력망 계획·운영 분석가","Studies network capacity, reliability, load and generation scenarios to inform grid planning and operations.","전력망 계획 및 운용을 위해 계통 용량, 신뢰성, 부하 및 발전 시나리오를 분석합니다.",["t-smartgrid","t-security"]],
+  ["c-renewable","Renewable integration engineer","재생에너지 계통연계 엔지니어","Evaluates how variable renewable generation, energy storage and network constraints affect grid integration.","변동성 재생에너지, 에너지저장장치 및 전력망 제약이 계통연계에 미치는 영향을 평가합니다.",["t-renewable","t-ess"]]
+ ]
+}

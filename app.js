@@ -28,7 +28,7 @@ if(researchMap){
    const related=new Set();
    for(const edge of edges){const hit=edge.dataset.from===id||edge.dataset.to===id;edge.classList.toggle("is-related",hit);if(hit)related.add(edge.dataset.from===id?edge.dataset.to:edge.dataset.from)}
    const secondary=new Set();
-   if(id.startsWith("t-")){
+   if(id.startsWith("t-")||id.startsWith("c-")){
       for(const edge of edges){
         const a=edge.dataset.from,b=edge.dataset.to;
         if(a.startsWith("p-")&&related.has(b)){edge.classList.add("is-secondary");secondary.add(a)}
@@ -44,6 +44,17 @@ if(researchMap){
    for(const p of panels)p.hidden=p.dataset.mapPanel!==id;
  }
  researchMap.addEventListener("click",event=>{const link=event.target.closest("[data-map-select]");if(!link||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();selectMap(link.dataset.mapSelect);if(matchMedia("(max-width:650px)").matches&&link.dataset.mapSelect!=="mission")researchMap.querySelector(".map-information").scrollIntoView({block:"nearest",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
+ let graphZoom=1;
+ researchMap.querySelectorAll("[data-map-zoom]").forEach(button=>button.addEventListener("click",()=>{
+   graphZoom=button.dataset.mapZoom==="fit"?1:Math.min(1.8,Math.max(1,graphZoom+(button.dataset.mapZoom==="in"?.2:-.2)));
+   canvas.style.width=(graphZoom*100)+"%";
+   canvas.style.minWidth=(graphZoom*1000)+"px";
+   const scroll=researchMap.querySelector(".map-scroll");
+   if(graphZoom===1){scroll.scrollLeft=0;scroll.scrollTop=0}
+   researchMap.querySelector('[data-map-zoom="out"]').disabled=graphZoom<=1;
+   researchMap.querySelector('[data-map-zoom="in"]').disabled=graphZoom>=1.8;
+ }));
+ researchMap.querySelector('[data-map-zoom="out"]').disabled=true;
  selectMap("mission");
 }
 function expandResearchAnchor(){

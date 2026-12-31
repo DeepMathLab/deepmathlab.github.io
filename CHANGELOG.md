@@ -90,3 +90,7 @@ Earlier changes remain available in Git history, including the English-only site
 - Added 28 specific research, engineering, industry and societal topics as a third, color-coded layer around seven research frontiers.
 - Mapped relevant interdisciplinary connections across energy storage, hydrogen, thermal-fluid/nuclear energy, semiconductors, power networks, numerical analysis and scientific AI; each node has a bilingual contextual explanation.
 - Increased canvas density, improved outer-ring layout and mobile topic navigation.
+
+## 2.6.0 — Specialized career pathways
+- Added a fourth ring with 21 concrete scientific, energy-engineering and industry career roles. Each role connects to the corresponding frontier and two relevant technical subjects, with bilingual descriptions.
+- The research map now supports career and interdisciplinary exploration with 60 interactive nodes.

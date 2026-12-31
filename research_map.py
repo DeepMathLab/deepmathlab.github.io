@@ -9,14 +9,15 @@ from pathlib import Path
 import json
 
 def e(s): return escape(str(s),quote=True)
-W,H=1200,820
-CX,CY=600,410
+W,H=1500,1050
+CX,CY=750,525
 TOPICS=json.loads((Path(__file__).parent/'research_map_topics.json').read_text())
+CAREERS=json.loads((Path(__file__).parent/'research_map_careers.json').read_text())
 CORE=("mission",CX,CY,("Mathematics","and AI","for energy"))
 PILLARS=[
-    ("p-math-ai",600,273,("Mathematics","for AI"),"mathematics-for-ai"),
-    ("p-ai-math",747,477,("AI for","mathematics"),"ai-for-mathematics"),
-    ("p-simulation",453,477,("Simulation","& modeling"),"simulation-modeling"),
+    ("p-math-ai",750,388,("Mathematics","for AI"),"mathematics-for-ai"),
+    ("p-ai-math",897,592,("AI for","mathematics"),"ai-for-mathematics"),
+    ("p-simulation",603,592,("Simulation","& modeling"),"simulation-modeling"),
 ]
 def pos(angle,rx,ry):
     a=radians(angle)
@@ -48,6 +49,7 @@ CROSS=[
     ("f-nuclear","t-security"),("f-battery","t-security"),("f-ai","t-resilience"),
 ]
 COLORS={"p-math-ai":"#83b4ff","p-ai-math":"#7fdfd0","p-simulation":"#d2b5ff"}
+CAREER_COLOR="#b6ea86"
 TOPIC_COLORS={"science":"#b7a5ff","engineering":"#60d9da","industry":"#f9c875","society":"#ff9d9b"}
 CATEGORIES={"science":"Scientific research","engineering":"Engineering application","industry":"Industrial sector","society":"Societal impact"}
 SECTOR_COLORS=["#9faeff","#7fbce9","#69d6bc","#c0e48a","#fdc688","#fca1a3","#aabdf8"]
@@ -66,14 +68,19 @@ def render_map(axes,frontiers,frontier_id):
             # Four equally spaced topics per sector make the outer ring legible.
             xx,yy=pos(angle+(sub-1.5)*360/28,530,352)
             nodes[tid]=dict(x=xx,y=yy,label=(title,),kind="topic",title=title,href="#"+frontier_id(a["title"]),summary=summary,category=category,parent=id,sector=sector)
-    edges=[("mission",p[0]) for p in PILLARS]+LINKS+[(id,t[0]) for id,_,_ in FRONTIERS for t in TOPICS[id]]+CROSS
+        for sub,(cid,title,ko,summary,summary_ko,connections) in enumerate(CAREERS[id]):
+            xx,yy=pos(angle+(sub-1)*360/21,680,469)
+            nodes[cid]=dict(x=xx,y=yy,label=(title,),kind="career",title=title,href="#"+frontier_id(a["title"]),summary=summary,parent=id,sector=sector)
+    edges=[("mission",p[0]) for p in PILLARS]+LINKS+[(id,t[0]) for id,_,_ in FRONTIERS for t in TOPICS[id]]+CROSS+[(source,c[0]) for id,_,_ in FRONTIERS for c in CAREERS[id] for source in [id]+c[-1]]
     edges=list(dict.fromkeys(edges))
     def edge(i,j):
         a,b=nodes[i],nodes[j]
         x,y,u,v=a["x"],a["y"],b["x"],b["y"]; dx,dy=u-x,v-y
         length=hypot(dx,dy) or 1
         cross=(i,j) in CROSS and (i!=b.get("parent"))
-        if b["kind"]=="topic":
+        if b["kind"]=="career":
+            level="career" if a["kind"]=="topic" else "career-cross";col=CAREER_COLOR;shift=12 if level=="career" else 30
+        elif b["kind"]=="topic":
             level="cross" if cross else "outer"
             col=TOPIC_COLORS[b["category"]]
             shift=44 if cross else 17
@@ -84,7 +91,7 @@ def render_map(axes,frontiers,frontier_id):
     def arc(angle,rX,rY,col):
         x0,y0=pos(angle-24,rX,rY);x1,y1=pos(angle+24,rX,rY)
         return f'<path class="map-sector-arc" d="M{x0:.1f} {y0:.1f} A{rX} {rY} 0 0 1 {x1:.1f} {y1:.1f}" stroke="{col}" fill="none"/>'
-    svg=f'<svg class="map-connections" viewBox="0 0 {W} {H}" aria-hidden="true"><ellipse class="orbit-ring" cx="{CX}" cy="{CY}" rx="530" ry="352"/><ellipse class="orbit-ring" cx="{CX}" cy="{CY}" rx="326" ry="234"/><ellipse class="orbit-ring inner" cx="{CX}" cy="{CY}" rx="165" ry="139"/>'+''.join(arc(-90+i*360/7,480,313,SECTOR_COLORS[i]) for i in range(7))+''.join(edge(i,j) for i,j in edges)+'</svg>'
+    svg=f'<svg class="map-connections" viewBox="0 0 {W} {H}" aria-hidden="true"><ellipse class="orbit-ring career-ring" cx="{CX}" cy="{CY}" rx="680" ry="469"/><ellipse class="orbit-ring" cx="{CX}" cy="{CY}" rx="530" ry="352"/><ellipse class="orbit-ring" cx="{CX}" cy="{CY}" rx="326" ry="234"/><ellipse class="orbit-ring inner" cx="{CX}" cy="{CY}" rx="165" ry="139"/>'+''.join(arc(-90+i*360/7,480,313,SECTOR_COLORS[i]) for i in range(7))+''.join(edge(i,j) for i,j in edges)+'</svg>'
     def node(id,n,mobile=False):
         classes=f'map-node map-{n["kind"]}'+(" is-active" if id=="mission" else "")
         if mobile: classes="map-mobile-node"+(" is-active" if id=="mission" else "")
@@ -92,26 +99,29 @@ def render_map(axes,frontiers,frontier_id):
         if n["kind"]=="topic":
             classes+=f' topic-{n["category"]}'
             style+=f'--topic-color:{TOPIC_COLORS[n["category"]]};'
+        if n["kind"]=="career":
+            classes+=" topic-career";style+=f'--topic-color:{CAREER_COLOR};'
         if n["kind"]=="frontier":style+=f'--sector-color:{SECTOR_COLORS[n["sector"]]};'
         label='<span>'+e(' '.join(n["label"]))+'</span>' if not mobile else e(n["title"])
         return f'<a class="{classes}" data-map-select="{id}" href="{e(n["href"])}" aria-label="{e(n["title"])}" style="{style}">{label}</a>'
     def panel(id,n):
-        role={"core":"Research mission","pillar":"Methodological pillar","frontier":"Research frontier","topic":CATEGORIES.get(n.get("category"),"Connected topic")}[n["kind"]]
+        role={"core":"Research mission","pillar":"Methodological pillar","frontier":"Research frontier","topic":CATEGORIES.get(n.get("category"),"Connected topic"),"career":"Specialized career pathway"}[n["kind"]]
         related=list(dict.fromkeys(j if i==id else i for i,j in edges if id in (i,j) and (j if i==id else i)!="mission"))
         if id=="mission":
             related=[p[0] for p in PILLARS]+[f[0] for f in FRONTIERS]
         elif n["kind"]=="frontier":
             related.sort(key=lambda j:0 if nodes[j].get("parent")==id else 1 if nodes[j]["kind"]=="pillar" else 2)
-        elif n["kind"]=="topic":
+        elif n["kind"] in ("topic","career"):
             related.sort(key=lambda j:0 if j==n["parent"] else 1)
         links=''.join(f'<a href="{e(nodes[j]["href"])}" class="map-related" data-map-select="{j}">{e(nodes[j]["title"])} <span aria-hidden="true">↗</span></a>' for j in related)
         tags=''.join('<li>'+e(tag)+'</li>' for tag in n.get("tags",[]))
         brief=f'<p class="map-panel-subtitle">{e(n["subtitle"])}</p>' if n.get("subtitle") else ""
-        more=f'<a class="button-primary map-detail-link" href="{e(n["href"])}">Explore this research <span aria-hidden="true">→</span></a>' if id!="mission" else '<a class="text-link" href="#research-methodology">See research foundations <span aria-hidden="true">→</span></a>'
-        stats='<div class="map-stats"><div><strong>3</strong><span>Core pillars</span></div><div><strong>7</strong><span>Frontiers</span></div><div><strong>28</strong><span>Connected topics</span></div></div>' if id=="mission" else ""
+        action="Explore related research" if n["kind"]=="career" else "Explore this research"
+        more=f'<a class="button-primary map-detail-link" href="{e(n["href"])}">{action} <span aria-hidden="true">→</span></a>' if id!="mission" else '<a class="text-link" href="#research-methodology">See research foundations <span aria-hidden="true">→</span></a>'
+        stats='<div class="map-stats"><div><strong>3</strong><span>Core pillars</span></div><div><strong>7</strong><span>Frontiers</span></div><div><strong>28</strong><span>Connected topics</span></div><div><strong>21</strong><span>Careers</span></div></div>' if id=="mission" else ""
         hint='<p class="map-hint">Select any node to reveal the related methods and research areas.</p>' if id=="mission" else ""
         return f'<article class="map-panel" data-map-panel="{id}"'+(' hidden' if id!="mission" else '')+f'><p class="kicker">{role}</p><h3>{e(n["title"])}</h3>{brief}<p>{e(n["summary"])}</p>{stats}{hint}'+(f'<ul class="tags">{tags}</ul>' if tags else '')+(f'<div class="map-related-list"><h4>Connected research</h4>{links}</div>' if links else '')+more+'</article>'
-    mobile='<div class="map-mobile-index"><p class="kicker">Methodological pillars</p><div>'+''.join(node(p[0],nodes[p[0]],True) for p in PILLARS)+'</div><p class="kicker">Research frontiers & connected topics</p>'+''.join(f'<details class="map-mobile-sector"><summary>{e(nodes[f[0]]["title"])}</summary><div>'+node(f[0],nodes[f[0]],True)+''.join(node(t[0],nodes[t[0]],True) for t in TOPICS[f[0]])+'</div></details>' for f in FRONTIERS)+'</div>'
+    mobile='<div class="map-mobile-index"><p class="kicker">Methodological pillars</p><div>'+''.join(node(p[0],nodes[p[0]],True) for p in PILLARS)+'</div><p class="kicker">Research frontiers, topics & career pathways</p>'+''.join(f'<details class="map-mobile-sector"><summary>{e(nodes[f[0]]["title"])}</summary><div>'+node(f[0],nodes[f[0]],True)+''.join(node(t[0],nodes[t[0]],True) for t in TOPICS[f[0]])+''.join(node(c[0],nodes[c[0]],True) for c in CAREERS[f[0]])+'</div></details>' for f in FRONTIERS)+'</div>'
     panels=''.join(panel(id,n) for id,n in nodes.items())
-    legend='<span><i class="legend-pillar"></i>Methodological pillars</span><span><i class="legend-frontier"></i>Research frontiers</span>'+''.join(f'<span><i style="background:{TOPIC_COLORS[k]}"></i>{e(label)}</span>' for k,label in CATEGORIES.items())
-    return '<section id="research-map" class="section map-section"><div class="wrap"><div class="map-intro"><div><p class="kicker">RESEARCH TRANSFORMATION MAP</p><h2>One mission. Three pillars. Seven frontiers.</h2></div><p>Explore 28 interconnected scientific topics, engineering applications, industrial sectors and societal impacts. Select a node to discover how the research connects.</p></div><div class="map-shell"><div class="map-visual"><div class="map-toolbar"><div class="map-legend">'+legend+'</div><a href="#research-map" class="map-reset" data-map-select="mission">Show all connections <span aria-hidden="true">⟲</span></a></div><div class="map-scroll" tabindex="0" aria-label="Interactive research network"><div class="map-canvas">'+svg+''.join(node(id,n) for id,n in nodes.items())+'</div></div><p class="map-mobile-tip">Swipe to explore the circular map, or select a topic below.</p>'+mobile+'<p class="map-credit">Visualization inspired by the <a href="https://initiatives.weforum.org/global-future-council/si-insights" target="_blank" rel="noopener noreferrer">World Economic Forum’s transformation-map format</a>.</p></div><div class="map-information" aria-live="polite">'+panels+'</div></div></div></section>'
+    legend='<span><i class="legend-pillar"></i>Methodological pillars</span><span><i class="legend-frontier"></i>Research frontiers</span>'+''.join(f'<span><i style="background:{TOPIC_COLORS[k]}"></i>{e(label)}</span>' for k,label in CATEGORIES.items())+'<span><i class="legend-career"></i>Career pathways</span>'
+    return '<section id="research-map" class="section map-section"><div class="wrap"><div class="map-intro"><div><p class="kicker">RESEARCH TRANSFORMATION MAP</p><h2>One mission. Three pillars. Seven frontiers.</h2></div><p>Explore 28 interdisciplinary topics and 21 specialized career pathways spanning scientific research, engineering, industry and society. Select any node to discover its connections.</p></div><div class="map-shell"><div class="map-visual"><div class="map-toolbar"><div class="map-legend">'+legend+'</div><div class="map-controls"><div class="map-zoom" role="group" aria-label="Map zoom"><button type="button" data-map-zoom="out" aria-label="Zoom out">−</button><button type="button" data-map-zoom="fit">Fit</button><button type="button" data-map-zoom="in" aria-label="Zoom in">+</button></div><a href="#research-map" class="map-reset" data-map-select="mission">Show all connections <span aria-hidden="true">⟲</span></a></div></div><div class="map-scroll" tabindex="0" aria-label="Interactive research network"><div class="map-canvas">'+svg+''.join(node(id,n) for id,n in nodes.items())+'</div></div><p class="map-mobile-tip">Swipe to explore the circular map, or select a topic below.</p>'+mobile+'<p class="map-credit">Visualization inspired by the <a href="https://initiatives.weforum.org/global-future-council/si-insights" target="_blank" rel="noopener noreferrer">World Economic Forum’s transformation-map format</a>.</p></div><div class="map-information" aria-live="polite">'+panels+'</div></div></div></section>'
