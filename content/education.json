@@ -160,7 +160,7 @@
     },
     {
       "title": "Scientific computing playground",
-      "description": "Explore 258 starting examples and compare numerical models or training behavior in the browser. These are illustrative classroom models, not claims of research performance.",
+      "description": "Explore 258 starting examples and compare numerical models or training behavior in the browser through interactive classroom models.",
       "url": "education/ef-math/en.html#simulations",
       "eyebrow": "INTERACTIVE LABS",
       "image": "education/ef-math/Neural-Networks/assets/cover.jpg",

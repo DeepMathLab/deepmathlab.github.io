@@ -7,7 +7,7 @@
       "eyebrow": "RESEARCH IN PROGRESS",
       "image": "assets/editorial/mathematics.webp",
       "alt": "Precision-machined curvilinear surface with engraved mathematical coordinates",
-      "caption": "Photorealistic mathematical concept artwork; not a computed PDE solution.",
+      "caption": "Curvilinear geometry and discretization · Illustration",
       "challenge": "High-dimensional, multiscale and history-dependent systems challenge classical discretizations through geometric complexity, stiff dynamics and escalating memory and computational cost. We investigate the mathematical structure of approximation, stability, convergence and error propagation across scientific computing.",
       "significance": "Rigorous foundations are essential for predictive models that remain reliable as geometry, resolution and operating conditions change.",
       "tags": [
@@ -24,7 +24,7 @@
       "eyebrow": "RESEARCH IN PROGRESS",
       "image": "assets/editorial/ai.webp",
       "alt": "High-performance scientific computing hardware and optical visualization bench",
-      "caption": "Photorealistic scientific-computing concept artwork; not actual laboratory equipment or trained-model results.",
+      "caption": "Scientific computing infrastructure · Illustration",
       "challenge": "Scientific learning must infer complex dynamics from incomplete observations while preserving physical constraints, numerical consistency and generalization beyond training conditions. We investigate principled interactions between governing equations, numerical solvers, data and learning.",
       "significance": "Reliable scientific AI can accelerate modeling and uncertainty-aware decisions while retaining physical interpretability.",
       "tags": [
@@ -41,7 +41,7 @@
       "eyebrow": "RESEARCH IN PROGRESS",
       "image": "assets/editorial/battery.webp",
       "alt": "Illustrative cylindrical battery module with busbars and a cutaway cooling plate",
-      "caption": "Photorealistic engineering concept; not an actual device design or simulation result.",
+      "caption": "Battery module and thermal management · Illustration",
       "challenge": "Battery behavior spans coupled charge transport, electrochemical kinetics, heat generation and material degradation, with state variables that cannot be measured directly. We study computational descriptions of coupled transient behavior and the mathematical challenges of inference from limited observations.",
       "significance": "Accurate models are essential for safety, lifetime prediction, thermal management and trustworthy battery monitoring.",
       "tags": [
@@ -58,7 +58,7 @@
       "eyebrow": "RESEARCH IN PROGRESS",
       "image": "assets/editorial/fuelcell.webp",
       "alt": "Illustrative electrochemical stack with porous ceramic and metallic interconnect layers",
-      "caption": "Photorealistic engineering concept; not an actual device design or simulation result.",
+      "caption": "Electrochemical stack architecture · Illustration",
       "challenge": "Electrochemical energy conversion involves coupled reactive species transport, heat and charge transfer, nonlinear interfacial processes and strong spatial gradients. We investigate mathematical and computational representations of these interacting physical phenomena.",
       "significance": "Predictive modeling supports understanding and improvement of low-carbon energy conversion, efficiency and operational reliability.",
       "tags": [
@@ -75,7 +75,7 @@
       "eyebrow": "RESEARCH IN PROGRESS",
       "image": "assets/editorial/thermal.webp",
       "alt": "Shell-and-tube heat exchanger with exposed tube bundle and baffles",
-      "caption": "Photorealistic engineering concept; not an actual device design or simulation result.",
+      "caption": "Shell-and-tube heat transfer architecture · Illustration",
       "links": [
         {
           "label": "Explore the textbook heat-diffusion model",
@@ -98,7 +98,7 @@
       "eyebrow": "RESEARCH IN PROGRESS",
       "image": "assets/editorial/semiconductor.webp",
       "alt": "Illustrative power semiconductor package with dies, bonding wires and copper substrate",
-      "caption": "Photorealistic engineering concept; not an actual device design or simulation result.",
+      "caption": "Power semiconductor packaging · Illustration",
       "challenge": "Wide-bandgap semiconductor devices exhibit strongly coupled electrostatic, carrier-transport and thermal dynamics, spanning widely separated time and length scales. We study mathematical models and scientific computing approaches that address reliable simulation of device behavior.",
       "significance": "Accurate understanding of power electronics supports efficient, reliable electrification and next-generation power conversion.",
       "tags": [
@@ -115,7 +115,7 @@
       "eyebrow": "RESEARCH IN PROGRESS",
       "image": "assets/editorial/grid.webp",
       "alt": "Generic electrical substation and transmission infrastructure at dusk",
-      "caption": "Photorealistic energy-network concept artwork; not a specific site or measured power-flow result.",
+      "caption": "Energy transmission infrastructure · Illustration",
       "challenge": "Modern energy networks combine nonlinear dynamics, distributed components, variable renewable generation and noisy partial observations. Mathematically sound models must capture transient behavior, uncertainty and coupling across scales.",
       "significance": "Reliable predictive understanding supports resilient energy systems under changing generation and demand.",
       "tags": [
@@ -129,15 +129,15 @@
   "hero": {
     "image": "assets/editorial/hero.webp",
     "alt": "Precision-machined mathematical surface with optical grid projections",
-    "caption": "Photorealistic concept artwork; not laboratory photography or research data."
+    "caption": "Curved mathematical surface and light · Illustration"
   },
   "demo": {
     "title": "Explore heat diffusion",
     "description": "An accessible interactive textbook example of analytical heat diffusion. Change time and diffusion coefficient and compare temperature profiles.",
     "eyebrow": "INTERACTIVE LEARNING",
     "image": "assets/research-concepts/thermal-systems.svg",
-    "alt": "Conceptual thermal system schematic, not experimental results.",
-    "caption": "Educational demonstration only; not laboratory research output.",
+    "alt": "Heat-diffusion teaching model",
+    "caption": "Classical heat-diffusion teaching model",
     "url": "assets/research-concepts/demo.html"
   }
 }

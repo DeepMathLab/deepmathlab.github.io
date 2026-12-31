@@ -312,45 +312,7 @@
     },
     {
       "title": "Time-Fractional Allen–Cahn Equation on Polyhedral Domains",
-      "description": "Research seminar on numerical phase-field evolution on complex geometric surfaces.",
-      "url": "https://doi.org/10.1016/j.cnsns.2024.108455",
-      "eyebrow": "PUSAN NATIONAL UNIVERSITY · JAN 6, 2025",
-      "image": "./assets/research-public/pnu-2025-allen-cahn.jpg",
-      "alt": "Time-Fractional Allen–Cahn Equation on Polyhedral Domains presentation title slide",
-      "caption": "Original title slide · Hyunju Kim · PUSAN NATIONAL UNIVERSITY · JAN 6, 2025",
-      "links": [
-        {
-          "label": "Selected slides (PDF · 3 pages)",
-          "url": "./assets/research-public/pnu-2025-allen-cahn-selected-slides.pdf"
-        },
-        {
-          "label": "Related published paper · Communications in Nonlinear Science and Numerical Simulation",
-          "url": "https://doi.org/10.1016/j.cnsns.2024.108455"
-        }
-      ]
-    },
-    {
-      "title": "Time-Fractional Curve Shortening Flow on Polyhedral Surfaces",
-      "description": "Presentation of numerical phase-field simulations on cubes, tetrahedra, prisms and circular cones.",
-      "url": "https://doi.org/10.1016/j.cnsns.2024.108455",
-      "eyebrow": "KYUNGJU WORKSHOP · DEC 19, 2024",
-      "image": "./assets/research-public/kyungju-2024-curves.jpg",
-      "alt": "Time-Fractional Curve Shortening Flow on Polyhedral Surfaces presentation title slide",
-      "caption": "Original title slide · Hyunju Kim · KYUNGJU WORKSHOP · DEC 19, 2024",
-      "links": [
-        {
-          "label": "Selected slides (PDF · 3 pages)",
-          "url": "./assets/research-public/kyungju-2024-curves-selected-slides.pdf"
-        },
-        {
-          "label": "Related published paper · Communications in Nonlinear Science and Numerical Simulation",
-          "url": "https://doi.org/10.1016/j.cnsns.2024.108455"
-        }
-      ]
-    },
-    {
-      "title": "Time-Fractional Allen–Cahn Equation on Polyhedral Domains",
-      "description": "Talk on isogeometric collocation and phase evolution with fractional time dynamics.",
+      "description": "Talk on isogeometric collocation and phase evolution with fractional time dynamics. Related presentations were also delivered at the Kyungju Workshop (Dec. 19, 2024) and Pusan National University (Jan. 6, 2025).",
       "url": "https://doi.org/10.1016/j.cnsns.2024.108455",
       "eyebrow": "KSIAM · DEC 5, 2024",
       "image": "./assets/research-public/ksiam-2024-allen-cahn.jpg",

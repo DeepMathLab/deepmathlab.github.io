@@ -134,7 +134,11 @@
     "research_focus_label": "Focus",
     "view_figure": "View full-size figure",
     "figure_source_label": "Source",
-    "foundation_intro": "Our mathematical and computational methods provide a shared foundation for research across these fields."
+    "foundation_intro": "Our mathematical and computational methods provide a shared foundation for research across these fields.",
+    "pi_affiliations": [
+      "CTO at SOLA Lab",
+      "Researcher, Research Institute of Nuclear Energy"
+    ]
   },
   "research": [
     {
@@ -623,7 +627,7 @@
       "concept": {
         "src": "assets/engineering-published/caputo-memory-3d.webp",
         "alt": "Analytical Caputo L1 history weights as a three-dimensional surface",
-        "caption": "Original analytical rendering of fractional history weights; not optimization timing or performance data."
+        "caption": "Fractional memory and long-range temporal interactions · Analytical visualization"
       },
       "question": "How do signals and gradients travel through a neural network?",
       "home_description": "Study the mathematical structure of deep learning, from initialization to efficient models."
@@ -644,7 +648,7 @@
       "concept": {
         "src": "assets/editorial/ai.webp",
         "alt": "High-performance scientific computing hardware and optical visualization bench",
-        "caption": "Photorealistic scientific-computing concept artwork; not actual laboratory equipment or trained-model results."
+        "caption": "Scientific computing and optical systems · Illustration"
       },
       "question": "How can learning methods respect equations and physical constraints?",
       "home_description": "Combine neural approximation, differential equations and numerical analysis."
@@ -666,7 +670,7 @@
       "concept": {
         "src": "assets/editorial/mathematics.webp",
         "alt": "Precision-machined curvilinear surface with engraved mathematical coordinates",
-        "caption": "Photorealistic mathematical concept artwork; not a computed PDE solution."
+        "caption": "Curvilinear geometry and coordinate mappings · Illustration"
       },
       "question": "How can we represent geometry, memory and physical dynamics?",
       "home_description": "Develop mathematical models and numerical methods for physical systems."

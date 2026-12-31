@@ -7,7 +7,7 @@
       "eyebrow": "DEC 28, 2026 · KENTECH press / Dec 24 media",
       "image": "assets/engineering-published/caputo-memory-3d.webp",
       "alt": "Analytical illustration of Caputo L1 weight",
-      "caption": "Original analytical kernel visualization related to the published work; not a measured outcome.",
+      "caption": "Caputo fractional memory · Analytical visualization",
       "links": [
         {
           "label": "Published paper",
@@ -30,7 +30,7 @@
       "eyebrow": "MAY 19, 2026 · STUDENT HONORS",
       "image": "assets/editorial/mathematics.webp",
       "alt": "Precision-machined curvilinear surface with engraved mathematical coordinates",
-      "caption": "Photorealistic concept artwork; not the award-winning poster or event photography.",
+      "caption": "Mathematical geometry · Editorial illustration",
       "links": [
         {
           "label": "KENTECH press listing",
@@ -49,7 +49,7 @@
       "eyebrow": "FEB 6, 2025 · RESEARCH NEWS",
       "image": "assets/editorial/ai.webp",
       "alt": "High-performance scientific computing hardware and optical visualization bench",
-      "caption": "Photorealistic concept artwork; not a trained model or results from the paper.",
+      "caption": "Scientific computing · Editorial illustration",
       "links": []
     },
     {
@@ -59,7 +59,7 @@
       "eyebrow": "NOV 28, 2024 · RESEARCH NEWS",
       "image": "assets/engineering-published/allen-cahn-polyhedral-interface-3d.webp",
       "alt": "Diffuse-interface field on polyhedral faces",
-      "caption": "Analytical field illustration; not a reported PDE solution.",
+      "caption": "Diffuse-interface field · Analytical visualization",
       "links": []
     },
     {
@@ -69,7 +69,7 @@
       "eyebrow": "JUL 2, 2024 · EDUCATION",
       "image": "assets/engineering-outreach/numerical-surface.webp",
       "alt": "Analytic mathematical surface",
-      "caption": "Analytical demonstration illustration; not event photography.",
+      "caption": "Mathematical surface · Analytical visualization",
       "links": []
     },
     {
@@ -79,7 +79,7 @@
       "eyebrow": "NOV 27, 2023 · OUTREACH",
       "image": "assets/editorial/embedded.webp",
       "alt": "Generic embedded development board with camera and measurement probes",
-      "caption": "Photorealistic educational equipment concept; not event photography.",
+      "caption": "Embedded electronics · Illustration",
       "links": []
     },
     {
@@ -89,7 +89,7 @@
       "eyebrow": "JUL 4, 2023 · STUDENT HONORS",
       "image": "assets/engineering-outreach/numerical-surface.webp",
       "alt": "Analytic mathematical surface",
-      "caption": "Generic analytical illustration; not the awarded presentation or event photography.",
+      "caption": "Mathematical surface · Analytical visualization",
       "links": []
     },
     {
@@ -99,7 +99,7 @@
       "eyebrow": "JUN 12, 2023 · STUDENT HONORS",
       "image": "assets/editorial/mathematics.webp",
       "alt": "Precision-machined curvilinear surface with engraved mathematical coordinates",
-      "caption": "Photorealistic concept artwork; not the award-winning poster or event photography.",
+      "caption": "Geometric modeling · Illustration",
       "links": []
     }
   ],
@@ -110,7 +110,7 @@
       "eyebrow": "SUMMER 2026 · RC-CCP",
       "image": "assets/engineering-outreach/numerical-surface.webp",
       "alt": "Analytic mathematical surface",
-      "caption": "Analytical demonstration surface rendered in Blender; not experimental data.",
+      "caption": "Numerical modeling · Analytical visualization",
       "url": "",
       "links": [
         {
@@ -125,7 +125,7 @@
       "eyebrow": "SPRING 2026 · RC-CCP",
       "image": "assets/editorial/embedded.webp",
       "alt": "Generic embedded development board with camera and measurement probes",
-      "caption": "Photorealistic educational equipment concept; not event photography.",
+      "caption": "Embedded AI systems · Illustration",
       "url": "",
       "links": [
         {
@@ -140,7 +140,7 @@
       "eyebrow": "WINTER 2026 · RC-CCP",
       "image": "assets/editorial/rc-car.webp",
       "alt": "Autonomous RC rover on an illustrative line-following track",
-      "caption": "Photorealistic educational equipment concept; not event photography.",
+      "caption": "Autonomous vehicle · Illustration",
       "url": "",
       "links": [
         {
@@ -155,7 +155,7 @@
       "eyebrow": "WINTER 2025–26 · RC-CCP",
       "image": "assets/editorial/embedded.webp",
       "alt": "Generic embedded development board with camera and measurement probes",
-      "caption": "Photorealistic educational equipment concept; not event photography.",
+      "caption": "AI computing hardware · Illustration",
       "url": "",
       "links": [
         {
@@ -170,7 +170,7 @@
       "eyebrow": "FALL 2025 · RC-CCP",
       "image": "assets/editorial/3d-printer.webp",
       "alt": "Generic FDM 3D printer fabrication concept",
-      "caption": "Photorealistic educational equipment concept; not event photography.",
+      "caption": "Digital fabrication · Illustration",
       "url": "",
       "links": [
         {
@@ -185,7 +185,7 @@
       "eyebrow": "SUMMER 2025 · RC-CCP",
       "image": "assets/editorial/3d-printer.webp",
       "alt": "Generic FDM 3D printer fabrication concept",
-      "caption": "Photorealistic educational equipment concept; not event photography.",
+      "caption": "Additive manufacturing · Illustration",
       "url": "",
       "links": [
         {
@@ -200,7 +200,7 @@
       "eyebrow": "2024–25 · RC-CCP",
       "image": "assets/editorial/embedded.webp",
       "alt": "Generic embedded development board with camera and measurement probes",
-      "caption": "Photorealistic educational equipment concept; not event photography.",
+      "caption": "Microcontroller electronics · Illustration",
       "url": "",
       "links": [
         {
@@ -215,7 +215,7 @@
       "eyebrow": "2023–24 · RC-CCP",
       "image": "assets/editorial/kart.webp",
       "alt": "Generic electric go-kart workshop concept",
-      "caption": "Photorealistic educational equipment concept; not event photography.",
+      "caption": "Electric go-kart engineering · Illustration",
       "url": "",
       "links": [
         {
@@ -230,7 +230,7 @@
       "eyebrow": "FALL 2023 · RC-CCP",
       "image": "assets/engineering-outreach/numerical-surface.webp",
       "alt": "Analytic mathematical surface",
-      "caption": "Analytical demonstration surface rendered in Blender; not experimental data.",
+      "caption": "Scientific modeling · Analytical visualization",
       "url": "",
       "links": [
         {
@@ -245,7 +245,7 @@
       "eyebrow": "WINTER 2022–23 · RC-CCP",
       "image": "assets/editorial/wood.webp",
       "alt": "Precision timber joinery and geometric wooden prototype",
-      "caption": "Photorealistic educational equipment concept; not event photography.",
+      "caption": "Precision woodworking · Illustration",
       "url": "",
       "links": [
         {
