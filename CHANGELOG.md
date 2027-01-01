@@ -1,3 +1,9 @@
+## 3.1.0 — 2027-01-01
+
+- Expand all 14 main-site routes to nine languages: English, Korean, Simplified Chinese, Japanese, Spanish, French, Hindi, Arabic (RTL) and German. Localized page text, metadata, language-preserving links and responsive language menu; citations and original learning resources preserve their source language.
+- Localize the interactive Atlas controls, search and curated mathematical, interdisciplinary, course and research topic labels; localize country names and preserve official institutional names. Add a distinct other-research-organizations directory sector (658 nodes, 1,422 initial links) and avoid implying academic programs for registry results.
+- Preserve the static build workflow and legacy URL redirects; improve typography and responsive handling of long translated labels.
+
 ## 3.0.0 — 2027-01-01
 
 - Added bilingual Global Knowledge Atlas between Education and People: interactive perspective knowledge sphere, rotation, zoom, search and filters.

@@ -1,0 +1,1604 @@
+{
+  "root": [
+    "数学",
+    "数学",
+    "Matemáticas",
+    "Mathématiques",
+    "गणित",
+    "الرياضيات",
+    "Mathematik"
+  ],
+  "sector-math": [
+    "数学科学",
+    "数理科学",
+    "Ciencias matemáticas",
+    "Sciences mathématiques",
+    "गणितीय विज्ञान",
+    "العلوم الرياضية",
+    "Mathematische Wissenschaften"
+  ],
+  "sector-computing": [
+    "计算与人工智能",
+    "コンピューティング・AI",
+    "Computación e IA",
+    "Informatique et IA",
+    "कंप्यूटिंग और AI",
+    "الحوسبة والذكاء الاصطناعي",
+    "Informatik und KI"
+  ],
+  "sector-physical": [
+    "物理科学",
+    "物理科学",
+    "Ciencias físicas",
+    "Sciences physiques",
+    "भौतिक विज्ञान",
+    "العلوم الفيزيائية",
+    "Naturwissenschaften"
+  ],
+  "sector-engineering": [
+    "工程学",
+    "工学",
+    "Ingeniería",
+    "Ingénierie",
+    "इंजीनियरिंग",
+    "الهندسة",
+    "Ingenieurwesen"
+  ],
+  "sector-energy": [
+    "能源与环境",
+    "エネルギー・環境",
+    "Energía y medio ambiente",
+    "Énergie et environnement",
+    "ऊर्जा और पर्यावरण",
+    "الطاقة والبيئة",
+    "Energie und Umwelt"
+  ],
+  "sector-life": [
+    "生命与健康",
+    "生命・健康",
+    "Vida y salud",
+    "Vie et santé",
+    "जीवन और स्वास्थ्य",
+    "الحياة والصحة",
+    "Leben und Gesundheit"
+  ],
+  "sector-society": [
+    "社会与经济",
+    "社会・経済",
+    "Sociedad y economía",
+    "Société et économie",
+    "समाज और अर्थव्यवस्था",
+    "المجتمع والاقتصاد",
+    "Gesellschaft und Wirtschaft"
+  ],
+  "sector-humanities": [
+    "人文与设计",
+    "人文・デザイン",
+    "Humanidades y diseño",
+    "Sciences humaines et design",
+    "मानविकी और डिज़ाइन",
+    "العلوم الإنسانية والتصميم",
+    "Geisteswissenschaften und Gestaltung"
+  ],
+  "sector-university": [
+    "大学与研究所",
+    "大学・研究所",
+    "Universidades e institutos",
+    "Universités et instituts",
+    "विश्वविद्यालय और संस्थान",
+    "الجامعات والمعاهد",
+    "Universitäten und Institute"
+  ],
+  "sector-industry": [
+    "企业与产业",
+    "企業・産業",
+    "Empresas e industria",
+    "Entreprises et industrie",
+    "कंपनियाँ और उद्योग",
+    "الشركات والصناعة",
+    "Unternehmen und Industrie"
+  ],
+  "sector-organizations": [
+    "其他研究机构",
+    "その他の研究機関",
+    "Otros organismos de investigación",
+    "Autres organismes de recherche",
+    "अन्य शोध संस्थान",
+    "مؤسسات بحثية أخرى",
+    "Weitere Forschungseinrichtungen"
+  ],
+  "m-algebra": [
+    "代数与数论",
+    "代数・数論",
+    "Álgebra y teoría de números",
+    "Algèbre et théorie des nombres",
+    "बीजगणित और संख्या सिद्धांत",
+    "الجبر ونظرية الأعداد",
+    "Algebra und Zahlentheorie"
+  ],
+  "m-analysis": [
+    "分析与微积分",
+    "解析・微積分",
+    "Análisis y cálculo",
+    "Analyse et calcul",
+    "विश्लेषण और कलन",
+    "التحليل والتفاضل والتكامل",
+    "Analysis und Infinitesimalrechnung"
+  ],
+  "m-geometry": [
+    "几何与拓扑",
+    "幾何・位相",
+    "Geometría y topología",
+    "Géométrie et topologie",
+    "ज्यामिति और टोपोलॉजी",
+    "الهندسة والطوبولوجيا",
+    "Geometrie und Topologie"
+  ],
+  "m-linear": [
+    "线性代数",
+    "線形代数",
+    "Álgebra lineal",
+    "Algèbre linéaire",
+    "रैखिक बीजगणित",
+    "الجبر الخطي",
+    "Lineare Algebra"
+  ],
+  "m-probability": [
+    "概率与统计",
+    "確率・統計",
+    "Probabilidad y estadística",
+    "Probabilités et statistique",
+    "प्रायिकता और सांख्यिकी",
+    "الاحتمالات والإحصاء",
+    "Wahrscheinlichkeit und Statistik"
+  ],
+  "m-dynamics": [
+    "微分方程与动力学",
+    "微分方程式・力学系",
+    "Ecuaciones diferenciales y dinámica",
+    "Équations différentielles et dynamique",
+    "अवकल समीकरण और गतिकी",
+    "المعادلات التفاضلية والديناميكيات",
+    "Differentialgleichungen und Dynamik"
+  ],
+  "m-numerics": [
+    "数值与计算数学",
+    "数値・計算数学",
+    "Matemáticas numéricas y computacionales",
+    "Mathématiques numériques et calcul scientifique",
+    "संख्यात्मक और संगणकीय गणित",
+    "الرياضيات العددية والحاسوبية",
+    "Numerische und Computermathematik"
+  ],
+  "m-optimization": [
+    "优化与控制",
+    "最適化・制御",
+    "Optimización y control",
+    "Optimisation et contrôle",
+    "अनुकूलन और नियंत्रण",
+    "التحسين والتحكم",
+    "Optimierung und Regelung"
+  ],
+  "m-discrete": [
+    "离散数学与图论",
+    "離散数学・グラフ",
+    "Matemática discreta y grafos",
+    "Mathématiques discrètes et graphes",
+    "विविक्त गणित और ग्राफ़",
+    "الرياضيات المتقطعة والرسوم البيانية",
+    "Diskrete Mathematik und Graphen"
+  ],
+  "m-information": [
+    "信息与信号理论",
+    "情報・信号理論",
+    "Teoría de la información y señales",
+    "Théorie de l’information et du signal",
+    "सूचना और संकेत सिद्धांत",
+    "نظرية المعلومات والإشارات",
+    "Informations- und Signaltheorie"
+  ],
+  "m-logic": [
+    "逻辑与基础",
+    "論理・基礎",
+    "Lógica y fundamentos",
+    "Logique et fondements",
+    "तर्क और नींव",
+    "المنطق والأسس",
+    "Logik und Grundlagen"
+  ],
+  "m-modeling": [
+    "数学建模",
+    "数理モデリング",
+    "Modelización matemática",
+    "Modélisation mathématique",
+    "गणितीय मॉडलिंग",
+    "النمذجة الرياضية",
+    "Mathematische Modellierung"
+  ],
+  "d-physics": [
+    "物理学",
+    "物理学",
+    "Física",
+    "Physique",
+    "भौतिकी",
+    "الفيزياء",
+    "Physik"
+  ],
+  "d-chemistry": [
+    "化学",
+    "化学",
+    "Química",
+    "Chimie",
+    "रसायन विज्ञान",
+    "الكيمياء",
+    "Chemie"
+  ],
+  "d-astronomy": [
+    "天文学与天体物理",
+    "天文学・宇宙物理学",
+    "Astronomía y astrofísica",
+    "Astronomie et astrophysique",
+    "खगोल विज्ञान और खगोल भौतिकी",
+    "الفلك والفيزياء الفلكية",
+    "Astronomie und Astrophysik"
+  ],
+  "d-earth": [
+    "地球与行星科学",
+    "地球・惑星科学",
+    "Ciencias de la Tierra y planetarias",
+    "Sciences de la Terre et des planètes",
+    "पृथ्वी और ग्रह विज्ञान",
+    "علوم الأرض والكواكب",
+    "Erd- und Planetenwissenschaften"
+  ],
+  "d-cs": [
+    "计算机科学",
+    "コンピュータ科学",
+    "Informática",
+    "Informatique",
+    "कंप्यूटर विज्ञान",
+    "علوم الحاسوب",
+    "Informatik"
+  ],
+  "d-ai": [
+    "人工智能",
+    "人工知能",
+    "Inteligencia artificial",
+    "Intelligence artificielle",
+    "कृत्रिम बुद्धिमत्ता",
+    "الذكاء الاصطناعي",
+    "Künstliche Intelligenz"
+  ],
+  "d-data": [
+    "数据科学",
+    "データ科学",
+    "Ciencia de datos",
+    "Science des données",
+    "डेटा विज्ञान",
+    "علم البيانات",
+    "Datenwissenschaft"
+  ],
+  "d-crypto": [
+    "密码学与网络安全",
+    "暗号学・サイバーセキュリティ",
+    "Criptografía y ciberseguridad",
+    "Cryptographie et cybersécurité",
+    "क्रिप्टोग्राफी और साइबर सुरक्षा",
+    "التشفير والأمن السيبراني",
+    "Kryptographie und Cybersicherheit"
+  ],
+  "d-graphics": [
+    "图形与可视化",
+    "グラフィックス・可視化",
+    "Gráficos y visualización",
+    "Graphisme et visualisation",
+    "ग्राफ़िक्स और दृश्यांकन",
+    "الرسوميات والتصور",
+    "Grafik und Visualisierung"
+  ],
+  "d-mechanical": [
+    "机械工程",
+    "機械工学",
+    "Ingeniería mecánica",
+    "Génie mécanique",
+    "यांत्रिक इंजीनियरिंग",
+    "الهندسة الميكانيكية",
+    "Maschinenbau"
+  ],
+  "d-chemical": [
+    "化学工程",
+    "化学工学",
+    "Ingeniería química",
+    "Génie chimique",
+    "रासायनिक इंजीनियरिंग",
+    "الهندسة الكيميائية",
+    "Chemieingenieurwesen"
+  ],
+  "d-electrical": [
+    "电气工程",
+    "電気工学",
+    "Ingeniería eléctrica",
+    "Génie électrique",
+    "विद्युत इंजीनियरिंग",
+    "الهندسة الكهربائية",
+    "Elektrotechnik"
+  ],
+  "d-materials": [
+    "材料科学",
+    "材料科学",
+    "Ciencia de materiales",
+    "Science des matériaux",
+    "पदार्थ विज्ञान",
+    "علوم المواد",
+    "Materialwissenschaft"
+  ],
+  "d-semiconductor": [
+    "半导体工程",
+    "半導体工学",
+    "Ingeniería de semiconductores",
+    "Ingénierie des semi-conducteurs",
+    "अर्धचालक इंजीनियरिंग",
+    "هندسة أشباه الموصلات",
+    "Halbleitertechnik"
+  ],
+  "d-civil": [
+    "土木与建筑工程",
+    "土木・建築工学",
+    "Ingeniería civil y arquitectónica",
+    "Génie civil et architectural",
+    "सिविल और वास्तुकला इंजीनियरिंग",
+    "الهندسة المدنية والمعمارية",
+    "Bauingenieurwesen und Architektur"
+  ],
+  "d-aerospace": [
+    "航空航天工程",
+    "航空宇宙工学",
+    "Ingeniería aeroespacial",
+    "Génie aéronautique et spatial",
+    "एयरोस्पेस इंजीनियरिंग",
+    "هندسة الطيران والفضاء",
+    "Luft- und Raumfahrttechnik"
+  ],
+  "d-industrial": [
+    "工业工程与机器人",
+    "生産工学・ロボティクス",
+    "Ingeniería industrial y robótica",
+    "Génie industriel et robotique",
+    "औद्योगिक इंजीनियरिंग और रोबोटिक्स",
+    "الهندسة الصناعية والروبوتات",
+    "Wirtschaftsingenieurwesen und Robotik"
+  ],
+  "d-energy-sys": [
+    "能源系统",
+    "エネルギーシステム",
+    "Sistemas energéticos",
+    "Systèmes énergétiques",
+    "ऊर्जा प्रणालियाँ",
+    "أنظمة الطاقة",
+    "Energiesysteme"
+  ],
+  "d-battery": [
+    "电化学储能",
+    "電気化学的エネルギー貯蔵",
+    "Almacenamiento electroquímico",
+    "Stockage électrochimique",
+    "विद्युत रासायनिक ऊर्जा भंडारण",
+    "تخزين الطاقة الكهروكيميائي",
+    "Elektrochemische Energiespeicherung"
+  ],
+  "d-hydrogen": [
+    "氢能与燃料电池",
+    "水素・燃料電池",
+    "Hidrógeno y pilas de combustible",
+    "Hydrogène et piles à combustible",
+    "हाइड्रोजन और ईंधन सेल",
+    "الهيدروجين وخلايا الوقود",
+    "Wasserstoff und Brennstoffzellen"
+  ],
+  "d-nuclear": [
+    "核能工程",
+    "原子力工学",
+    "Ingeniería nuclear",
+    "Génie nucléaire",
+    "परमाणु ऊर्जा इंजीनियरिंग",
+    "هندسة الطاقة النووية",
+    "Kernenergietechnik"
+  ],
+  "d-environment": [
+    "环境与气候科学",
+    "環境・気候科学",
+    "Ciencia ambiental y climática",
+    "Sciences de l’environnement et du climat",
+    "पर्यावरण और जलवायु विज्ञान",
+    "علوم البيئة والمناخ",
+    "Umwelt- und Klimawissenschaft"
+  ],
+  "d-biology": [
+    "生物学",
+    "生物学",
+    "Biología",
+    "Biologie",
+    "जीव विज्ञान",
+    "علم الأحياء",
+    "Biologie"
+  ],
+  "d-biotech": [
+    "生物技术",
+    "バイオテクノロジー",
+    "Biotecnología",
+    "Biotechnologie",
+    "जैव प्रौद्योगिकी",
+    "التقنية الحيوية",
+    "Biotechnologie"
+  ],
+  "d-medicine": [
+    "医学与公共卫生",
+    "医学・公衆衛生",
+    "Medicina y salud pública",
+    "Médecine et santé publique",
+    "चिकित्सा और सार्वजनिक स्वास्थ्य",
+    "الطب والصحة العامة",
+    "Medizin und öffentliche Gesundheit"
+  ],
+  "d-biomed": [
+    "生物医学工程",
+    "医工学",
+    "Ingeniería biomédica",
+    "Génie biomédical",
+    "जैव चिकित्सा इंजीनियरिंग",
+    "الهندسة الطبية الحيوية",
+    "Biomedizintechnik"
+  ],
+  "d-neuro": [
+    "神经科学",
+    "神経科学",
+    "Neurociencia",
+    "Neurosciences",
+    "तंत्रिका विज्ञान",
+    "علوم الأعصاب",
+    "Neurowissenschaften"
+  ],
+  "d-pharma": [
+    "药学与药理学",
+    "薬学・薬理学",
+    "Farmacia y farmacología",
+    "Pharmacie et pharmacologie",
+    "औषधि विज्ञान और औषध विज्ञान",
+    "الصيدلة وعلم الأدوية",
+    "Pharmazie und Pharmakologie"
+  ],
+  "d-economics": [
+    "经济学",
+    "経済学",
+    "Economía",
+    "Économie",
+    "अर्थशास्त्र",
+    "الاقتصاد",
+    "Wirtschaftswissenschaften"
+  ],
+  "d-finance": [
+    "金融与精算",
+    "金融・保険数理",
+    "Finanzas y ciencias actuariales",
+    "Finance et actuariat",
+    "वित्त और बीमांकिक विज्ञान",
+    "التمويل والعلوم الاكتوارية",
+    "Finanzen und Versicherungsmathematik"
+  ],
+  "d-psych": [
+    "心理学",
+    "心理学",
+    "Psicología",
+    "Psychologie",
+    "मनोविज्ञान",
+    "علم النفس",
+    "Psychologie"
+  ],
+  "d-sociology": [
+    "社会学与政治学",
+    "社会学・政治学",
+    "Sociología y ciencias políticas",
+    "Sociologie et sciences politiques",
+    "समाजशास्त्र और राजनीति विज्ञान",
+    "علم الاجتماع والعلوم السياسية",
+    "Soziologie und Politikwissenschaft"
+  ],
+  "d-education-studies": [
+    "教育与学习科学",
+    "教育・学習科学",
+    "Educación y ciencias del aprendizaje",
+    "Éducation et sciences de l’apprentissage",
+    "शिक्षा और अधिगम विज्ञान",
+    "التربية وعلوم التعلم",
+    "Bildung und Lernwissenschaften"
+  ],
+  "d-linguistics": [
+    "语言学",
+    "言語学",
+    "Lingüística",
+    "Linguistique",
+    "भाषाविज्ञान",
+    "اللسانيات",
+    "Linguistik"
+  ],
+  "d-philosophy": [
+    "哲学与逻辑",
+    "哲学・論理",
+    "Filosofía y lógica",
+    "Philosophie et logique",
+    "दर्शन और तर्क",
+    "الفلسفة والمنطق",
+    "Philosophie und Logik"
+  ],
+  "d-arts": [
+    "艺术、音乐与设计",
+    "芸術・音楽・デザイン",
+    "Arte, música y diseño",
+    "Arts, musique et design",
+    "कला, संगीत और डिज़ाइन",
+    "الفنون والموسيقى والتصميم",
+    "Kunst, Musik und Gestaltung"
+  ],
+  "d-history": [
+    "历史与数字人文",
+    "歴史・デジタル人文学",
+    "Historia y humanidades digitales",
+    "Histoire et humanités numériques",
+    "इतिहास और डिजिटल मानविकी",
+    "التاريخ والعلوم الإنسانية الرقمية",
+    "Geschichte und digitale Geisteswissenschaften"
+  ],
+  "d-law": [
+    "法律与公共政策",
+    "法学・公共政策",
+    "Derecho y políticas públicas",
+    "Droit et politiques publiques",
+    "कानून और सार्वजनिक नीति",
+    "القانون والسياسة العامة",
+    "Recht und öffentliche Politik"
+  ],
+  "d-agriculture": [
+    "农业与食品科学",
+    "農学・食品科学",
+    "Agricultura y ciencia de alimentos",
+    "Agriculture et sciences alimentaires",
+    "कृषि और खाद्य विज्ञान",
+    "الزراعة وعلوم الأغذية",
+    "Agrar- und Lebensmittelwissenschaft"
+  ],
+  "msc-00": [
+    "一般数学",
+    "一般数学",
+    "Matemáticas generales",
+    "Mathématiques générales",
+    "सामान्य गणित",
+    "الرياضيات العامة",
+    "Allgemeine Mathematik"
+  ],
+  "msc-01": [
+    "数学史",
+    "数学史",
+    "Historia de las matemáticas",
+    "Histoire des mathématiques",
+    "गणित का इतिहास",
+    "تاريخ الرياضيات",
+    "Geschichte der Mathematik"
+  ],
+  "msc-03": [
+    "逻辑与基础",
+    "論理・基礎",
+    "Lógica y fundamentos",
+    "Logique et fondements",
+    "तर्क और नींव",
+    "المنطق والأسس",
+    "Logik und Grundlagen"
+  ],
+  "msc-05": [
+    "组合数学",
+    "組合せ論",
+    "Combinatoria",
+    "Combinatoire",
+    "संयोजनशास्त्र",
+    "التوافقيات",
+    "Kombinatorik"
+  ],
+  "msc-06": [
+    "序与格",
+    "順序・束",
+    "Orden y retículos",
+    "Ordre et treillis",
+    "क्रम और जालक",
+    "الترتيب والشبكات",
+    "Ordnungen und Verbände"
+  ],
+  "msc-08": [
+    "代数系统",
+    "代数系",
+    "Sistemas algebraicos",
+    "Systèmes algébriques",
+    "बीजगणितीय प्रणालियाँ",
+    "الأنظمة الجبرية",
+    "Algebraische Systeme"
+  ],
+  "msc-11": [
+    "数论",
+    "数論",
+    "Teoría de números",
+    "Théorie des nombres",
+    "संख्या सिद्धांत",
+    "نظرية الأعداد",
+    "Zahlentheorie"
+  ],
+  "msc-12": [
+    "域与多项式",
+    "体・多項式",
+    "Cuerpos y polinomios",
+    "Corps et polynômes",
+    "क्षेत्र और बहुपद",
+    "الحقول ومتعددات الحدود",
+    "Körper und Polynome"
+  ],
+  "msc-13": [
+    "交换代数",
+    "可換代数",
+    "Álgebra conmutativa",
+    "Algèbre commutative",
+    "क्रमविनिमेय बीजगणित",
+    "الجبر التبادلي",
+    "Kommutative Algebra"
+  ],
+  "msc-14": [
+    "代数几何",
+    "代数幾何学",
+    "Geometría algebraica",
+    "Géométrie algébrique",
+    "बीजगणितीय ज्यामिति",
+    "الهندسة الجبرية",
+    "Algebraische Geometrie"
+  ],
+  "msc-15": [
+    "矩阵与多重线性理论",
+    "行列・多重線形理論",
+    "Matrices y teoría multilineal",
+    "Matrices et théorie multilinéaire",
+    "मैट्रिक्स और बहुरैखिक सिद्धांत",
+    "المصفوفات والنظرية متعددة الخطية",
+    "Matrizen und multilineare Theorie"
+  ],
+  "msc-16": [
+    "结合代数",
+    "結合代数",
+    "Álgebras asociativas",
+    "Algèbres associatives",
+    "साहचर्य बीजगणित",
+    "الجبر التجميعي",
+    "Assoziative Algebren"
+  ],
+  "msc-17": [
+    "非结合代数",
+    "非結合代数",
+    "Álgebras no asociativas",
+    "Algèbres non associatives",
+    "असाहचर्य बीजगणित",
+    "الجبر غير التجميعي",
+    "Nichtassoziative Algebren"
+  ],
+  "msc-18": [
+    "范畴与同调",
+    "圏・ホモロジー",
+    "Categorías y homología",
+    "Catégories et homologie",
+    "श्रेणियाँ और होमोलॉजी",
+    "الفئات والهومولوجيا",
+    "Kategorien und Homologie"
+  ],
+  "msc-19": [
+    "K 理论",
+    "K理論",
+    "Teoría K",
+    "K-théorie",
+    "K-सिद्धांत",
+    "نظرية K",
+    "K-Theorie"
+  ],
+  "msc-20": [
+    "群论",
+    "群論",
+    "Grupos",
+    "Groupes",
+    "समूह",
+    "الزمر",
+    "Gruppen"
+  ],
+  "msc-22": [
+    "李群与拓扑群",
+    "リー群・位相群",
+    "Grupos de Lie y topológicos",
+    "Groupes de Lie et topologiques",
+    "ली और टोपोलॉजिकल समूह",
+    "زمر لي والزمر الطوبولوجية",
+    "Lie- und topologische Gruppen"
+  ],
+  "msc-26": [
+    "实分析",
+    "実解析",
+    "Análisis real",
+    "Analyse réelle",
+    "वास्तविक विश्लेषण",
+    "التحليل الحقيقي",
+    "Reelle Analysis"
+  ],
+  "msc-28": [
+    "测度论",
+    "測度論",
+    "Teoría de la medida",
+    "Théorie de la mesure",
+    "माप सिद्धांत",
+    "نظرية القياس",
+    "Maßtheorie"
+  ],
+  "msc-30": [
+    "复分析",
+    "複素解析",
+    "Análisis complejo",
+    "Analyse complexe",
+    "सम्मिश्र विश्लेषण",
+    "التحليل العقدي",
+    "Komplexe Analysis"
+  ],
+  "msc-31": [
+    "位势论",
+    "ポテンシャル論",
+    "Teoría del potencial",
+    "Théorie du potentiel",
+    "विभव सिद्धांत",
+    "نظرية الجهد",
+    "Potentialtheorie"
+  ],
+  "msc-32": [
+    "多复变量",
+    "多変数複素解析",
+    "Varias variables complejas",
+    "Plusieurs variables complexes",
+    "अनेक सम्मिश्र चर",
+    "متغيرات عقدية متعددة",
+    "Mehrere komplexe Variablen"
+  ],
+  "msc-33": [
+    "特殊函数",
+    "特殊関数",
+    "Funciones especiales",
+    "Fonctions spéciales",
+    "विशेष फलन",
+    "الدوال الخاصة",
+    "Spezielle Funktionen"
+  ],
+  "msc-34": [
+    "常微分方程",
+    "常微分方程式",
+    "EDO",
+    "EDO",
+    "साधारण अवकल समीकरण",
+    "المعادلات التفاضلية العادية",
+    "Gewöhnliche Differentialgleichungen"
+  ],
+  "msc-35": [
+    "偏微分方程",
+    "偏微分方程式",
+    "EDP",
+    "EDP",
+    "आंशिक अवकल समीकरण",
+    "المعادلات التفاضلية الجزئية",
+    "Partielle Differentialgleichungen"
+  ],
+  "msc-37": [
+    "动力系统",
+    "力学系",
+    "Sistemas dinámicos",
+    "Systèmes dynamiques",
+    "गतिशील प्रणालियाँ",
+    "الأنظمة الديناميكية",
+    "Dynamische Systeme"
+  ],
+  "msc-39": [
+    "差分方程",
+    "差分方程式",
+    "Ecuaciones en diferencias",
+    "Équations aux différences",
+    "अंतर समीकरण",
+    "معادلات الفروق",
+    "Differenzengleichungen"
+  ],
+  "msc-40": [
+    "级数与求和",
+    "級数・総和",
+    "Series y sumación",
+    "Séries et sommation",
+    "श्रेणियाँ और योग",
+    "المتسلسلات والجمع",
+    "Reihen und Summation"
+  ],
+  "msc-41": [
+    "逼近论",
+    "近似理論",
+    "Teoría de aproximación",
+    "Théorie de l’approximation",
+    "सन्निकटन सिद्धांत",
+    "نظرية التقريب",
+    "Approximationstheorie"
+  ],
+  "msc-42": [
+    "傅里叶分析",
+    "フーリエ解析",
+    "Análisis de Fourier",
+    "Analyse de Fourier",
+    "फूरिये विश्लेषण",
+    "تحليل فورييه",
+    "Fourieranalysis"
+  ],
+  "msc-43": [
+    "抽象调和分析",
+    "抽象調和解析",
+    "Análisis armónico abstracto",
+    "Analyse harmonique abstraite",
+    "अमूर्त हार्मोनिक विश्लेषण",
+    "التحليل التوافقي المجرد",
+    "Abstrakte harmonische Analysis"
+  ],
+  "msc-44": [
+    "积分变换",
+    "積分変換",
+    "Transformadas integrales",
+    "Transformations intégrales",
+    "समाकल रूपांतरण",
+    "التحويلات التكاملية",
+    "Integraltransformationen"
+  ],
+  "msc-45": [
+    "积分方程",
+    "積分方程式",
+    "Ecuaciones integrales",
+    "Équations intégrales",
+    "समाकल समीकरण",
+    "المعادلات التكاملية",
+    "Integralgleichungen"
+  ],
+  "msc-46": [
+    "泛函分析",
+    "関数解析",
+    "Análisis funcional",
+    "Analyse fonctionnelle",
+    "फलनीय विश्लेषण",
+    "التحليل الدالي",
+    "Funktionalanalysis"
+  ],
+  "msc-47": [
+    "算子",
+    "作用素",
+    "Operadores",
+    "Opérateurs",
+    "संकारक",
+    "المؤثرات",
+    "Operatoren"
+  ],
+  "msc-49": [
+    "变分法与最优控制",
+    "変分・最適制御",
+    "Cálculo variacional y control óptimo",
+    "Calcul variationnel et contrôle optimal",
+    "विविधता कलन और इष्टतम नियंत्रण",
+    "حساب التغيرات والتحكم الأمثل",
+    "Variationsrechnung und optimale Steuerung"
+  ],
+  "msc-51": [
+    "几何学",
+    "幾何学",
+    "Geometría",
+    "Géométrie",
+    "ज्यामिति",
+    "الهندسة",
+    "Geometrie"
+  ],
+  "msc-52": [
+    "凸与离散几何",
+    "凸・離散幾何",
+    "Geometría convexa y discreta",
+    "Géométrie convexe et discrète",
+    "उत्तल और विविक्त ज्यामिति",
+    "الهندسة المحدبة والمتقطعة",
+    "Konvexe und diskrete Geometrie"
+  ],
+  "msc-53": [
+    "微分几何",
+    "微分幾何学",
+    "Geometría diferencial",
+    "Géométrie différentielle",
+    "अवकल ज्यामिति",
+    "الهندسة التفاضلية",
+    "Differentialgeometrie"
+  ],
+  "msc-54": [
+    "一般拓扑",
+    "一般位相",
+    "Topología general",
+    "Topologie générale",
+    "सामान्य टोपोलॉजी",
+    "الطوبولوجيا العامة",
+    "Allgemeine Topologie"
+  ],
+  "msc-55": [
+    "代数拓扑",
+    "代数的位相幾何学",
+    "Topología algebraica",
+    "Topologie algébrique",
+    "बीजगणितीय टोपोलॉजी",
+    "الطوبولوجيا الجبرية",
+    "Algebraische Topologie"
+  ],
+  "msc-57": [
+    "流形与复形",
+    "多様体・複体",
+    "Variedades y complejos",
+    "Variétés et complexes",
+    "मैनिफोल्ड और कॉम्प्लेक्स",
+    "المتشعبات والمعقدات",
+    "Mannigfaltigkeiten und Komplexe"
+  ],
+  "msc-58": [
+    "流形上的分析",
+    "多様体上の解析",
+    "Análisis en variedades",
+    "Analyse sur les variétés",
+    "मैनिफोल्ड पर विश्लेषण",
+    "التحليل على المتشعبات",
+    "Analysis auf Mannigfaltigkeiten"
+  ],
+  "msc-60": [
+    "随机数学",
+    "確率論",
+    "Estocástica",
+    "Stochastique",
+    "प्रसंभाव्यता",
+    "الرياضيات العشوائية",
+    "Stochastik"
+  ],
+  "msc-62": [
+    "统计学",
+    "統計学",
+    "Estadística",
+    "Statistique",
+    "सांख्यिकी",
+    "الإحصاء",
+    "Statistik"
+  ],
+  "msc-65": [
+    "数值分析",
+    "数値解析",
+    "Análisis numérico",
+    "Analyse numérique",
+    "संख्यात्मक विश्लेषण",
+    "التحليل العددي",
+    "Numerische Analysis"
+  ],
+  "msc-68": [
+    "数学计算机科学",
+    "数理情報科学",
+    "Informática matemática",
+    "Informatique mathématique",
+    "गणितीय कंप्यूटर विज्ञान",
+    "علوم الحاسوب الرياضية",
+    "Mathematische Informatik"
+  ],
+  "msc-70": [
+    "粒子与系统力学",
+    "粒子・系の力学",
+    "Mecánica de partículas y sistemas",
+    "Mécanique des particules et systèmes",
+    "कण और प्रणाली यांत्रिकी",
+    "ميكانيكا الجسيمات والأنظمة",
+    "Teilchen- und Systemmechanik"
+  ],
+  "msc-74": [
+    "固体力学",
+    "固体力学",
+    "Mecánica de sólidos",
+    "Mécanique des solides",
+    "ठोस यांत्रिकी",
+    "ميكانيكا المواد الصلبة",
+    "Festkörpermechanik"
+  ],
+  "msc-76": [
+    "流体力学",
+    "流体力学",
+    "Mecánica de fluidos",
+    "Mécanique des fluides",
+    "द्रव यांत्रिकी",
+    "ميكانيكا الموائع",
+    "Strömungsmechanik"
+  ],
+  "msc-78": [
+    "光学与电磁学",
+    "光学・電磁気学",
+    "Óptica y electromagnetismo",
+    "Optique et électromagnétisme",
+    "प्रकाशिकी और विद्युतचुंबकत्व",
+    "البصريات والكهرومغناطيسية",
+    "Optik und Elektromagnetismus"
+  ],
+  "msc-80": [
+    "热力学与输运",
+    "熱力学・輸送",
+    "Termodinámica y transporte",
+    "Thermodynamique et transport",
+    "ऊष्मागतिकी और परिवहन",
+    "الديناميكا الحرارية والنقل",
+    "Thermodynamik und Transport"
+  ],
+  "msc-81": [
+    "量子数学",
+    "量子数学",
+    "Matemáticas cuánticas",
+    "Mathématiques quantiques",
+    "क्वांटम गणित",
+    "الرياضيات الكمومية",
+    "Quantenmathematik"
+  ],
+  "msc-82": [
+    "统计物理",
+    "統計物理学",
+    "Física estadística",
+    "Physique statistique",
+    "सांख्यिकीय भौतिकी",
+    "الفيزياء الإحصائية",
+    "Statistische Physik"
+  ],
+  "msc-83": [
+    "引力",
+    "重力",
+    "Gravitación",
+    "Gravitation",
+    "गुरुत्वाकर्षण",
+    "الجاذبية",
+    "Gravitation"
+  ],
+  "msc-85": [
+    "数学天文学",
+    "数理天文学",
+    "Astronomía matemática",
+    "Astronomie mathématique",
+    "गणितीय खगोल विज्ञान",
+    "الفلك الرياضي",
+    "Mathematische Astronomie"
+  ],
+  "msc-86": [
+    "数学地球物理",
+    "数理地球物理学",
+    "Geofísica matemática",
+    "Géophysique mathématique",
+    "गणितीय भूभौतिकी",
+    "الجيوفيزياء الرياضية",
+    "Mathematische Geophysik"
+  ],
+  "msc-90": [
+    "运筹学",
+    "オペレーションズ・リサーチ",
+    "Investigación operativa",
+    "Recherche opérationnelle",
+    "संक्रिया अनुसंधान",
+    "بحوث العمليات",
+    "Operations Research"
+  ],
+  "msc-91": [
+    "博弈论与社会科学",
+    "ゲーム理論・社会科学",
+    "Teoría de juegos y ciencias sociales",
+    "Théorie des jeux et sciences sociales",
+    "खेल सिद्धांत और सामाजिक विज्ञान",
+    "نظرية الألعاب والعلوم الاجتماعية",
+    "Spieltheorie und Sozialwissenschaften"
+  ],
+  "msc-92": [
+    "数学生命科学",
+    "数理生命科学",
+    "Ciencias matemáticas de la vida",
+    "Sciences mathématiques du vivant",
+    "गणितीय जीवन विज्ञान",
+    "علوم الحياة الرياضية",
+    "Mathematische Lebenswissenschaften"
+  ],
+  "msc-93": [
+    "系统与控制",
+    "システム・制御",
+    "Sistemas y control",
+    "Systèmes et contrôle",
+    "प्रणाली और नियंत्रण",
+    "الأنظمة والتحكم",
+    "Systeme und Regelung"
+  ],
+  "msc-94": [
+    "信息与电路",
+    "情報・回路",
+    "Información y circuitos",
+    "Information et circuits",
+    "सूचना और परिपथ",
+    "المعلومات والدوائر",
+    "Information und Schaltungen"
+  ],
+  "msc-97": [
+    "数学教育",
+    "数学教育",
+    "Educación matemática",
+    "Didactique des mathématiques",
+    "गणित शिक्षा",
+    "تعليم الرياضيات",
+    "Mathematikdidaktik"
+  ],
+  "math-course-0": [
+    "微积分 I",
+    "微積分 I",
+    "Cálculo I",
+    "Calcul I",
+    "कलन I",
+    "التفاضل والتكامل I",
+    "Analysis I"
+  ],
+  "math-course-1": [
+    "微积分 II",
+    "微積分 II",
+    "Cálculo II",
+    "Calcul II",
+    "कलन II",
+    "التفاضل والتكامل II",
+    "Analysis II"
+  ],
+  "math-course-2": [
+    "多元微积分",
+    "多変数微積分",
+    "Cálculo multivariable",
+    "Calcul à plusieurs variables",
+    "बहुचर कलन",
+    "التفاضل والتكامل متعدد المتغيرات",
+    "Mehrdimensionale Analysis"
+  ],
+  "math-course-3": [
+    "向量微积分",
+    "ベクトル解析",
+    "Cálculo vectorial",
+    "Calcul vectoriel",
+    "सदिश कलन",
+    "حساب المتجهات",
+    "Vektoranalysis"
+  ],
+  "math-course-4": [
+    "线性代数",
+    "線形代数",
+    "Álgebra lineal",
+    "Algèbre linéaire",
+    "रैखिक बीजगणित",
+    "الجبر الخطي",
+    "Lineare Algebra"
+  ],
+  "math-course-5": [
+    "抽象代数",
+    "抽象代数学",
+    "Álgebra abstracta",
+    "Algèbre abstraite",
+    "अमूर्त बीजगणित",
+    "الجبر المجرد",
+    "Abstrakte Algebra"
+  ],
+  "math-course-6": [
+    "数论",
+    "数論",
+    "Teoría de números",
+    "Théorie des nombres",
+    "संख्या सिद्धांत",
+    "نظرية الأعداد",
+    "Zahlentheorie"
+  ],
+  "math-course-7": [
+    "实分析",
+    "実解析",
+    "Análisis real",
+    "Analyse réelle",
+    "वास्तविक विश्लेषण",
+    "التحليل الحقيقي",
+    "Reelle Analysis"
+  ],
+  "math-course-8": [
+    "复变函数",
+    "複素関数",
+    "Variables complejas",
+    "Variables complexes",
+    "सम्मिश्र चर",
+    "المتغيرات العقدية",
+    "Komplexe Variablen"
+  ],
+  "math-course-9": [
+    "微分几何",
+    "微分幾何学",
+    "Geometría diferencial",
+    "Géométrie différentielle",
+    "अवकल ज्यामिति",
+    "الهندسة التفاضلية",
+    "Differentialgeometrie"
+  ],
+  "math-course-10": [
+    "拓扑学",
+    "位相幾何学",
+    "Topología",
+    "Topologie",
+    "टोपोलॉजी",
+    "الطوبولوجيا",
+    "Topologie"
+  ],
+  "math-course-11": [
+    "离散数学",
+    "離散数学",
+    "Matemática discreta",
+    "Mathématiques discrètes",
+    "विविक्त गणित",
+    "الرياضيات المتقطعة",
+    "Diskrete Mathematik"
+  ],
+  "math-course-12": [
+    "图论",
+    "グラフ理論",
+    "Teoría de grafos",
+    "Théorie des graphes",
+    "ग्राफ़ सिद्धांत",
+    "نظرية الرسوم البيانية",
+    "Graphentheorie"
+  ],
+  "math-course-13": [
+    "概率论",
+    "確率論",
+    "Teoría de la probabilidad",
+    "Théorie des probabilités",
+    "प्रायिकता सिद्धांत",
+    "نظرية الاحتمالات",
+    "Wahrscheinlichkeitstheorie"
+  ],
+  "math-course-14": [
+    "数理统计",
+    "数理統計学",
+    "Estadística matemática",
+    "Statistique mathématique",
+    "गणितीय सांख्यिकी",
+    "الإحصاء الرياضي",
+    "Mathematische Statistik"
+  ],
+  "math-course-15": [
+    "随机过程",
+    "確率過程",
+    "Procesos estocásticos",
+    "Processus stochastiques",
+    "प्रसंभाव्य प्रक्रियाएँ",
+    "العمليات العشوائية",
+    "Stochastische Prozesse"
+  ],
+  "math-course-16": [
+    "常微分方程",
+    "常微分方程式",
+    "Ecuaciones diferenciales ordinarias",
+    "Équations différentielles ordinaires",
+    "साधारण अवकल समीकरण",
+    "المعادلات التفاضلية العادية",
+    "Gewöhnliche Differentialgleichungen"
+  ],
+  "math-course-17": [
+    "偏微分方程",
+    "偏微分方程式",
+    "Ecuaciones diferenciales parciales",
+    "Équations aux dérivées partielles",
+    "आंशिक अवकल समीकरण",
+    "المعادلات التفاضلية الجزئية",
+    "Partielle Differentialgleichungen"
+  ],
+  "math-course-18": [
+    "傅里叶分析",
+    "フーリエ解析",
+    "Análisis de Fourier",
+    "Analyse de Fourier",
+    "फूरिये विश्लेषण",
+    "تحليل فورييه",
+    "Fourieranalysis"
+  ],
+  "math-course-19": [
+    "数值分析",
+    "数値解析",
+    "Análisis numérico",
+    "Analyse numérique",
+    "संख्यात्मक विश्लेषण",
+    "التحليل العددي",
+    "Numerische Analysis"
+  ],
+  "math-course-20": [
+    "科学计算",
+    "科学計算",
+    "Computación científica",
+    "Calcul scientifique",
+    "वैज्ञानिक संगणना",
+    "الحوسبة العلمية",
+    "Wissenschaftliches Rechnen"
+  ],
+  "math-course-21": [
+    "有限元方法",
+    "有限要素法",
+    "Métodos de elementos finitos",
+    "Méthodes des éléments finis",
+    "परिमित तत्व विधियाँ",
+    "طرق العناصر المحدودة",
+    "Finite-Elemente-Methoden"
+  ],
+  "math-course-22": [
+    "等几何分析",
+    "アイソジオメトリック解析",
+    "Análisis isogeométrico",
+    "Analyse isogéométrique",
+    "आइसोजियोमेट्रिक विश्लेषण",
+    "التحليل متساوي الهندسة",
+    "Isogeometrische Analyse"
+  ],
+  "math-course-23": [
+    "分数阶微积分",
+    "分数階微積分",
+    "Cálculo fraccionario",
+    "Calcul fractionnaire",
+    "भिन्नात्मक कलन",
+    "التفاضل والتكامل الكسري",
+    "Gebrochene Analysis"
+  ],
+  "math-course-24": [
+    "优化",
+    "最適化",
+    "Optimización",
+    "Optimisation",
+    "अनुकूलन",
+    "التحسين",
+    "Optimierung"
+  ],
+  "math-course-25": [
+    "最优控制",
+    "最適制御",
+    "Control óptimo",
+    "Contrôle optimal",
+    "इष्टतम नियंत्रण",
+    "التحكم الأمثل",
+    "Optimale Steuerung"
+  ],
+  "math-course-26": [
+    "数学建模",
+    "数理モデリング",
+    "Modelización matemática",
+    "Modélisation mathématique",
+    "गणितीय मॉडलिंग",
+    "النمذجة الرياضية",
+    "Mathematische Modellierung"
+  ],
+  "math-course-27": [
+    "信息论",
+    "情報理論",
+    "Teoría de la información",
+    "Théorie de l’information",
+    "सूचना सिद्धांत",
+    "نظرية المعلومات",
+    "Informationstheorie"
+  ],
+  "math-course-28": [
+    "数学逻辑",
+    "数理論理学",
+    "Lógica matemática",
+    "Logique mathématique",
+    "गणितीय तर्क",
+    "المنطق الرياضي",
+    "Mathematische Logik"
+  ],
+  "math-course-29": [
+    "张量分析",
+    "テンソル解析",
+    "Análisis tensorial",
+    "Analyse tensorielle",
+    "टेंसर विश्लेषण",
+    "تحليل الموترات",
+    "Tensoranalysis"
+  ],
+  "math-course-30": [
+    "矩阵计算",
+    "行列計算",
+    "Cálculo matricial",
+    "Calcul matriciel",
+    "मैट्रिक्स गणना",
+    "حساب المصفوفات",
+    "Matrizenrechnung"
+  ],
+  "math-course-31": [
+    "反问题",
+    "逆問題",
+    "Problemas inversos",
+    "Problèmes inverses",
+    "प्रतिलोम समस्याएँ",
+    "المسائل العكسية",
+    "Inverse Probleme"
+  ],
+  "math-course-32": [
+    "贝叶斯统计",
+    "ベイズ統計",
+    "Estadística bayesiana",
+    "Statistique bayésienne",
+    "बेयसियन सांख्यिकी",
+    "الإحصاء البايزي",
+    "Bayessche Statistik"
+  ],
+  "math-course-33": [
+    "泛函分析",
+    "関数解析",
+    "Análisis funcional",
+    "Analyse fonctionnelle",
+    "फलनीय विश्लेषण",
+    "التحليل الدالي",
+    "Funktionalanalysis"
+  ],
+  "math-course-34": [
+    "变分法",
+    "変分法",
+    "Cálculo de variaciones",
+    "Calcul des variations",
+    "विविधता कलन",
+    "حساب التغيرات",
+    "Variationsrechnung"
+  ],
+  "math-course-35": [
+    "机器学习数学",
+    "機械学習の数学",
+    "Matemáticas del aprendizaje automático",
+    "Mathématiques de l’apprentissage automatique",
+    "मशीन लर्निंग का गणित",
+    "رياضيات التعلم الآلي",
+    "Mathematik des maschinellen Lernens"
+  ],
+  "math-course-36": [
+    "能源工程中的物理信息机器学习",
+    "エネルギー工学の物理情報機械学習",
+    "Aprendizaje informado por física para ingeniería energética",
+    "Apprentissage informé par la physique en ingénierie énergétique",
+    "ऊर्जा इंजीनियरिंग के लिए भौतिकी-सूचित मशीन लर्निंग",
+    "التعلم الآلي المسترشد بالفيزياء لهندسة الطاقة",
+    "Physik-informiertes ML für Energietechnik"
+  ],
+  "industry-semiconductors": [
+    "半导体与硬件",
+    "半導体・ハードウェア",
+    "Semiconductores y hardware",
+    "Semi-conducteurs et matériel",
+    "अर्धचालक और हार्डवेयर",
+    "أشباه الموصلات والعتاد",
+    "Halbleiter und Hardware"
+  ],
+  "industry-ai-tech": [
+    "人工智能与数字技术",
+    "AI・デジタル技術",
+    "IA y tecnología digital",
+    "IA et technologies numériques",
+    "AI और डिजिटल तकनीक",
+    "الذكاء الاصطناعي والتقنية الرقمية",
+    "KI und Digitaltechnik"
+  ],
+  "industry-energy-industrial": [
+    "能源与电气化",
+    "エネルギー・電化",
+    "Energía y electrificación",
+    "Énergie et électrification",
+    "ऊर्जा और विद्युतीकरण",
+    "الطاقة والكهربة",
+    "Energie und Elektrifizierung"
+  ],
+  "industry-manufacturing": [
+    "工程与制造",
+    "工学・製造",
+    "Ingeniería y fabricación",
+    "Ingénierie et fabrication",
+    "इंजीनियरिंग और विनिर्माण",
+    "الهندسة والتصنيع",
+    "Technik und Fertigung"
+  ],
+  "industry-life-tech": [
+    "健康与生物技术",
+    "健康・バイオ技術",
+    "Salud y biotecnología",
+    "Santé et biotechnologie",
+    "स्वास्थ्य और जैव प्रौद्योगिकी",
+    "الصحة والتقنية الحيوية",
+    "Gesundheit und Biotechnologie"
+  ],
+  "industry-finance": [
+    "金融与分析",
+    "金融・分析",
+    "Finanzas y analítica",
+    "Finance et analytique",
+    "वित्त और विश्लेषिकी",
+    "التمويل والتحليلات",
+    "Finanzen und Analytik"
+  ],
+  "industry-scientific-tools": [
+    "科学与设计软件",
+    "科学・設計ソフトウェア",
+    "Software científico y de diseño",
+    "Logiciels scientifiques et de conception",
+    "वैज्ञानिक और डिज़ाइन सॉफ्टवेयर",
+    "برامج العلوم والتصميم",
+    "Wissenschafts- und Designsoftware"
+  ],
+  "path-math": [
+    "数学科学项目",
+    "数理科学プログラム",
+    "Programas de ciencias matemáticas",
+    "Programmes de sciences mathématiques",
+    "गणितीय विज्ञान कार्यक्रम",
+    "برامج العلوم الرياضية",
+    "Mathematische Studienprogramme"
+  ],
+  "path-stats": [
+    "统计与数据项目",
+    "統計・データ科学プログラム",
+    "Programas de estadística y datos",
+    "Programmes de statistique et données",
+    "सांख्यिकी और डेटा कार्यक्रम",
+    "برامج الإحصاء والبيانات",
+    "Statistik- und Datenstudiengänge"
+  ],
+  "path-eng": [
+    "工程项目",
+    "工学プログラム",
+    "Programas de ingeniería",
+    "Programmes d’ingénierie",
+    "इंजीनियरिंग कार्यक्रम",
+    "برامج الهندسة",
+    "Ingenieurstudiengänge"
+  ],
+  "path-research": [
+    "跨学科研究机构",
+    "学際研究機関",
+    "Institutos de investigación interdisciplinaria",
+    "Instituts de recherche interdisciplinaires",
+    "अंतर्विषयी शोध संस्थान",
+    "معاهد البحوث متعددة التخصصات",
+    "Interdisziplinäre Forschungsinstitute"
+  ],
+  "dept-mit-math": [
+    "MIT 数学系",
+    "MIT 数学科",
+    "Matemáticas de MIT",
+    "Mathématiques au MIT",
+    "MIT गणित",
+    "رياضيات MIT",
+    "MIT Mathematik"
+  ],
+  "dept-stanford-stats": [
+    "斯坦福大学统计学",
+    "スタンフォード大学統計学",
+    "Estadística de Stanford",
+    "Statistique à Stanford",
+    "स्टैनफोर्ड सांख्यिकी",
+    "إحصاء ستانفورد",
+    "Stanford Statistik"
+  ],
+  "dept-kaist-math": [
+    "KAIST 数学科学",
+    "KAIST 数理科学",
+    "Ciencias matemáticas de KAIST",
+    "Sciences mathématiques au KAIST",
+    "KAIST गणितीय विज्ञान",
+    "علوم الرياضيات في KAIST",
+    "KAIST Mathematische Wissenschaften"
+  ],
+  "dept-kentech-education": [
+    "KENTECH / Deep-Math 教学",
+    "KENTECH / Deep-Math 教育",
+    "Docencia de KENTECH / Deep-Math",
+    "Enseignement KENTECH / Deep-Math",
+    "KENTECH / Deep-Math शिक्षण",
+    "تعليم KENTECH / Deep-Math",
+    "KENTECH / Deep-Math Lehre"
+  ]
+}

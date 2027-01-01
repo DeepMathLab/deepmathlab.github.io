@@ -1,0 +1,2693 @@
+{
+  "course-physics-0": [
+    "经典力学",
+    "古典力学",
+    "Mecánica clásica",
+    "Mécanique classique",
+    "शास्त्रीय यांत्रिकी",
+    "الميكانيكا الكلاسيكية",
+    "Klassische Mechanik"
+  ],
+  "course-physics-1": [
+    "量子力学",
+    "量子力学",
+    "Mecánica cuántica",
+    "Mécanique quantique",
+    "क्वांटम यांत्रिकी",
+    "ميكانيكا الكم",
+    "Quantenmechanik"
+  ],
+  "course-physics-2": [
+    "电磁学",
+    "電磁気学",
+    "Electromagnetismo",
+    "Électromagnétisme",
+    "विद्युतचुंबकत्व",
+    "الكهرومغناطيسية",
+    "Elektromagnetismus"
+  ],
+  "course-physics-3": [
+    "统计力学",
+    "統計力学",
+    "Mecánica estadística",
+    "Mécanique statistique",
+    "सांख्यिकीय यांत्रिकी",
+    "الميكانيكا الإحصائية",
+    "Statistische Mechanik"
+  ],
+  "course-physics-4": [
+    "相对论",
+    "相対性理論",
+    "Relatividad",
+    "Relativité",
+    "सापेक्षता",
+    "النسبية",
+    "Relativitätstheorie"
+  ],
+  "research-physics-0": [
+    "量子多体系统",
+    "量子多体系",
+    "Sistemas cuánticos de muchos cuerpos",
+    "Systèmes quantiques à plusieurs corps",
+    "क्वांटम बहु-कण प्रणालियाँ",
+    "أنظمة الكم عديدة الأجسام",
+    "Quanten-Vielteilchensysteme"
+  ],
+  "research-physics-1": [
+    "非线性波",
+    "非線形波動",
+    "Ondas no lineales",
+    "Ondes non linéaires",
+    "अरैखिक तरंगें",
+    "الموجات غير الخطية",
+    "Nichtlineare Wellen"
+  ],
+  "research-physics-2": [
+    "复杂流体",
+    "複雑流体",
+    "Fluidos complejos",
+    "Fluides complexes",
+    "जटिल तरल",
+    "الموائع المعقدة",
+    "Komplexe Fluide"
+  ],
+  "research-physics-3": [
+    "量子信息",
+    "量子情報",
+    "Información cuántica",
+    "Information quantique",
+    "क्वांटम सूचना",
+    "المعلومات الكمومية",
+    "Quanteninformation"
+  ],
+  "course-chemistry-0": [
+    "物理化学",
+    "物理化学",
+    "Fisicoquímica",
+    "Physico-chimie",
+    "भौतिक रसायन विज्ञान",
+    "الكيمياء الفيزيائية",
+    "Physikalische Chemie"
+  ],
+  "course-chemistry-1": [
+    "有机化学",
+    "有機化学",
+    "Química orgánica",
+    "Chimie organique",
+    "कार्बनिक रसायन विज्ञान",
+    "الكيمياء العضوية",
+    "Organische Chemie"
+  ],
+  "course-chemistry-2": [
+    "无机化学",
+    "無機化学",
+    "Química inorgánica",
+    "Chimie inorganique",
+    "अकार्बनिक रसायन विज्ञान",
+    "الكيمياء غير العضوية",
+    "Anorganische Chemie"
+  ],
+  "course-chemistry-3": [
+    "分析化学",
+    "分析化学",
+    "Química analítica",
+    "Chimie analytique",
+    "विश्लेषणात्मक रसायन विज्ञान",
+    "الكيمياء التحليلية",
+    "Analytische Chemie"
+  ],
+  "course-chemistry-4": [
+    "计算化学",
+    "計算化学",
+    "Química computacional",
+    "Chimie computationnelle",
+    "अभिकलनात्मक रसायन विज्ञान",
+    "الكيمياء الحاسوبية",
+    "Computerchemie"
+  ],
+  "research-chemistry-0": [
+    "分子动力学",
+    "分子動力学",
+    "Dinámica molecular",
+    "Dynamique moléculaire",
+    "आणविक गतिकी",
+    "الديناميكا الجزيئية",
+    "Molekulardynamik"
+  ],
+  "research-chemistry-1": [
+    "反应动力学",
+    "反応速度論",
+    "Cinética de reacción",
+    "Cinétique réactionnelle",
+    "अभिक्रिया गतिकी",
+    "حركية التفاعلات",
+    "Reaktionskinetik"
+  ],
+  "research-chemistry-2": [
+    "量子化学",
+    "量子化学",
+    "Química cuántica",
+    "Chimie quantique",
+    "क्वांटम रसायन विज्ञान",
+    "كيمياء الكم",
+    "Quantenchemie"
+  ],
+  "research-chemistry-3": [
+    "催化",
+    "触媒作用",
+    "Catálisis",
+    "Catalyse",
+    "उत्प्रेरण",
+    "التحفيز الكيميائي",
+    "Katalyse"
+  ],
+  "course-astronomy-0": [
+    "天体力学",
+    "天体力学",
+    "Mecánica celeste",
+    "Mécanique céleste",
+    "खगोलीय यांत्रिकी",
+    "الميكانيكا السماوية",
+    "Himmelsmechanik"
+  ],
+  "course-astronomy-1": [
+    "天文光谱学",
+    "天体分光学",
+    "Espectroscopia astronómica",
+    "Spectroscopie astronomique",
+    "खगोलीय स्पेक्ट्रोस्कोपी",
+    "التحليل الطيفي الفلكي",
+    "Astronomische Spektroskopie"
+  ],
+  "course-astronomy-2": [
+    "宇宙学",
+    "宇宙論",
+    "Cosmología",
+    "Cosmologie",
+    "ब्रह्मांड विज्ञान",
+    "علم الكونيات",
+    "Kosmologie"
+  ],
+  "research-astronomy-0": [
+    "星系形成",
+    "銀河形成",
+    "Formación de galaxias",
+    "Formation des galaxies",
+    "आकाशगंगा निर्माण",
+    "تكوّن المجرات",
+    "Galaxienentstehung"
+  ],
+  "research-astronomy-1": [
+    "引力波",
+    "重力波",
+    "Ondas gravitacionales",
+    "Ondes gravitationnelles",
+    "गुरुत्वीय तरंगें",
+    "موجات الجاذبية",
+    "Gravitationswellen"
+  ],
+  "research-astronomy-2": [
+    "系外行星统计推断",
+    "太陽系外惑星の統計的推論",
+    "Inferencia sobre exoplanetas",
+    "Inférence sur les exoplanètes",
+    "बहिर्ग्रहों का सांख्यिकीय अनुमान",
+    "الاستدلال على الكواكب خارج المجموعة الشمسية",
+    "Statistische Inferenz zu Exoplaneten"
+  ],
+  "course-earth-0": [
+    "地球物理学",
+    "地球物理学",
+    "Geofísica",
+    "Géophysique",
+    "भूभौतिकी",
+    "الجيوفيزياء",
+    "Geophysik"
+  ],
+  "course-earth-1": [
+    "气象学",
+    "気象学",
+    "Meteorología",
+    "Météorologie",
+    "मौसम विज्ञान",
+    "علم الأرصاد الجوية",
+    "Meteorologie"
+  ],
+  "course-earth-2": [
+    "海洋学",
+    "海洋学",
+    "Oceanografía",
+    "Océanographie",
+    "समुद्र विज्ञान",
+    "علم المحيطات",
+    "Ozeanographie"
+  ],
+  "course-earth-3": [
+    "地质学",
+    "地質学",
+    "Geología",
+    "Géologie",
+    "भूविज्ञान",
+    "علم الجيولوجيا",
+    "Geologie"
+  ],
+  "research-earth-0": [
+    "地震反演",
+    "地震波インバージョン",
+    "Inversión sísmica",
+    "Inversion sismique",
+    "भूकंपीय व्युत्क्रमण",
+    "الاستدلال العكسي الزلزالي",
+    "Seismische Inversion"
+  ],
+  "research-earth-1": [
+    "海洋环流",
+    "海洋循環",
+    "Circulación oceánica",
+    "Circulation océanique",
+    "महासागरीय परिसंचरण",
+    "دوران المحيطات",
+    "Ozeanzirkulation"
+  ],
+  "research-earth-2": [
+    "大气动力学",
+    "大気力学",
+    "Dinámica atmosférica",
+    "Dynamique atmosphérique",
+    "वायुमंडलीय गतिकी",
+    "ديناميكا الغلاف الجوي",
+    "Atmosphärendynamik"
+  ],
+  "research-earth-3": [
+    "遥感",
+    "リモートセンシング",
+    "Teledetección",
+    "Télédétection",
+    "सुदूर संवेदन",
+    "الاستشعار عن بعد",
+    "Fernerkundung"
+  ],
+  "course-cs-0": [
+    "算法",
+    "アルゴリズム",
+    "Algoritmos",
+    "Algorithmes",
+    "कलनविधियाँ",
+    "الخوارزميات",
+    "Algorithmen"
+  ],
+  "course-cs-1": [
+    "数据结构",
+    "データ構造",
+    "Estructuras de datos",
+    "Structures de données",
+    "डेटा संरचनाएँ",
+    "هياكل البيانات",
+    "Datenstrukturen"
+  ],
+  "course-cs-2": [
+    "操作系统",
+    "オペレーティングシステム",
+    "Sistemas operativos",
+    "Systèmes d’exploitation",
+    "ऑपरेटिंग सिस्टम",
+    "أنظمة التشغيل",
+    "Betriebssysteme"
+  ],
+  "course-cs-3": [
+    "数据库",
+    "データベース",
+    "Bases de datos",
+    "Bases de données",
+    "डेटाबेस",
+    "قواعد البيانات",
+    "Datenbanken"
+  ],
+  "course-cs-4": [
+    "计算理论",
+    "計算理論",
+    "Teoría de la computación",
+    "Théorie du calcul",
+    "अभिकलन सिद्धांत",
+    "نظرية الحوسبة",
+    "Berechnungstheorie"
+  ],
+  "research-cs-0": [
+    "分布式计算",
+    "分散コンピューティング",
+    "Computación distribuida",
+    "Calcul distribué",
+    "वितरित अभिकलन",
+    "الحوسبة الموزعة",
+    "Verteiltes Rechnen"
+  ],
+  "research-cs-1": [
+    "图算法",
+    "グラフアルゴリズム",
+    "Algoritmos de grafos",
+    "Algorithmes de graphes",
+    "ग्राफ कलनविधियाँ",
+    "خوارزميات الرسوم البيانية",
+    "Graphalgorithmen"
+  ],
+  "research-cs-2": [
+    "复杂性理论",
+    "計算複雑性理論",
+    "Teoría de la complejidad",
+    "Théorie de la complexité",
+    "जटिलता सिद्धांत",
+    "نظرية التعقيد",
+    "Komplexitätstheorie"
+  ],
+  "research-cs-3": [
+    "形式化验证",
+    "形式検証",
+    "Verificación formal",
+    "Vérification formelle",
+    "औपचारिक सत्यापन",
+    "التحقق الشكلي",
+    "Formale Verifikation"
+  ],
+  "course-ai-0": [
+    "机器学习",
+    "機械学習",
+    "Aprendizaje automático",
+    "Apprentissage automatique",
+    "मशीन लर्निंग",
+    "التعلم الآلي",
+    "Maschinelles Lernen"
+  ],
+  "course-ai-1": [
+    "深度学习",
+    "深層学習",
+    "Aprendizaje profundo",
+    "Apprentissage profond",
+    "डीप लर्निंग",
+    "التعلم العميق",
+    "Deep Learning"
+  ],
+  "course-ai-2": [
+    "强化学习",
+    "強化学習",
+    "Aprendizaje por refuerzo",
+    "Apprentissage par renforcement",
+    "सुदृढ़ीकरण अधिगम",
+    "التعلم المعزز",
+    "Bestärkendes Lernen"
+  ],
+  "course-ai-3": [
+    "计算机视觉",
+    "コンピュータビジョン",
+    "Visión por computador",
+    "Vision par ordinateur",
+    "कंप्यूटर विज़न",
+    "الرؤية الحاسوبية",
+    "Computer Vision"
+  ],
+  "course-ai-4": [
+    "科学机器学习",
+    "科学的機械学習",
+    "Aprendizaje automático científico",
+    "Apprentissage automatique scientifique",
+    "वैज्ञानिक मशीन लर्निंग",
+    "التعلم الآلي العلمي",
+    "Wissenschaftliches maschinelles Lernen"
+  ],
+  "research-ai-0": [
+    "基础模型",
+    "基盤モデル",
+    "Modelos fundacionales",
+    "Modèles de fondation",
+    "आधारभूत मॉडल",
+    "النماذج التأسيسية",
+    "Basismodelle"
+  ],
+  "research-ai-1": [
+    "物理信息人工智能",
+    "物理法則を組み込んだAI",
+    "IA informada por la física",
+    "IA informée par la physique",
+    "भौतिकी-सूचित एआई",
+    "الذكاء الاصطناعي المستند إلى الفيزياء",
+    "Physikalisch informierte KI"
+  ],
+  "research-ai-2": [
+    "神经算子",
+    "ニューラル作用素",
+    "Operadores neuronales",
+    "Opérateurs neuronaux",
+    "तंत्रिकीय ऑपरेटर",
+    "المؤثرات العصبية",
+    "Neuronale Operatoren"
+  ],
+  "research-ai-3": [
+    "生成式建模",
+    "生成モデル",
+    "Modelado generativo",
+    "Modélisation générative",
+    "जनरेटिव मॉडलिंग",
+    "النمذجة التوليدية",
+    "Generative Modellierung"
+  ],
+  "research-ai-4": [
+    "人工智能评估",
+    "AI評価",
+    "Evaluación de la IA",
+    "Évaluation de l’IA",
+    "एआई मूल्यांकन",
+    "تقييم الذكاء الاصطناعي",
+    "KI-Evaluierung"
+  ],
+  "course-data-0": [
+    "统计学习",
+    "統計的学習",
+    "Aprendizaje estadístico",
+    "Apprentissage statistique",
+    "सांख्यिकीय अधिगम",
+    "التعلم الإحصائي",
+    "Statistisches Lernen"
+  ],
+  "course-data-1": [
+    "贝叶斯推断",
+    "ベイズ推論",
+    "Inferencia bayesiana",
+    "Inférence bayésienne",
+    "बेयज़ीय अनुमान",
+    "الاستدلال البايزي",
+    "Bayes-Inferenz"
+  ],
+  "course-data-2": [
+    "时间序列",
+    "時系列",
+    "Series temporales",
+    "Séries temporelles",
+    "समय श्रेणियाँ",
+    "السلاسل الزمنية",
+    "Zeitreihen"
+  ],
+  "course-data-3": [
+    "数据可视化",
+    "データ可視化",
+    "Visualización de datos",
+    "Visualisation de données",
+    "डेटा दृश्यांकन",
+    "تصور البيانات",
+    "Datenvisualisierung"
+  ],
+  "research-data-0": [
+    "不确定性量化",
+    "不確かさの定量化",
+    "Cuantificación de incertidumbre",
+    "Quantification des incertitudes",
+    "अनिश्चितता परिमाणीकरण",
+    "قياس عدم اليقين",
+    "Unsicherheitsquantifizierung"
+  ],
+  "research-data-1": [
+    "因果推断",
+    "因果推論",
+    "Inferencia causal",
+    "Inférence causale",
+    "कारणात्मक अनुमान",
+    "الاستدلال السببي",
+    "Kausale Inferenz"
+  ],
+  "research-data-2": [
+    "异常检测",
+    "異常検知",
+    "Detección de anomalías",
+    "Détection d’anomalies",
+    "विसंगति का पता लगाना",
+    "كشف الشذوذ",
+    "Anomalieerkennung"
+  ],
+  "research-data-3": [
+    "高维统计学",
+    "高次元統計学",
+    "Estadística de alta dimensión",
+    "Statistique en grande dimension",
+    "उच्च-आयामी सांख्यिकी",
+    "الإحصاء عالي الأبعاد",
+    "Hochdimensionale Statistik"
+  ],
+  "course-crypto-0": [
+    "密码学数论",
+    "暗号のための数論",
+    "Teoría de números para criptografía",
+    "Théorie des nombres pour la cryptographie",
+    "क्रिप्टोग्राफी के लिए संख्या सिद्धांत",
+    "نظرية الأعداد للتشفير",
+    "Zahlentheorie für Kryptographie"
+  ],
+  "course-crypto-1": [
+    "计算安全",
+    "計算機セキュリティ",
+    "Seguridad informática",
+    "Sécurité informatique",
+    "संगणकीय सुरक्षा",
+    "الأمن الحاسوبي",
+    "Computersicherheit"
+  ],
+  "course-crypto-2": [
+    "编码理论",
+    "符号理論",
+    "Teoría de códigos",
+    "Théorie des codes",
+    "कोडन सिद्धांत",
+    "نظرية الترميز",
+    "Codierungstheorie"
+  ],
+  "course-crypto-3": [
+    "隐私工程",
+    "プライバシー工学",
+    "Ingeniería de privacidad",
+    "Ingénierie de la confidentialité",
+    "गोपनीयता अभियांत्रिकी",
+    "هندسة الخصوصية",
+    "Privacy Engineering"
+  ],
+  "research-crypto-0": [
+    "后量子密码学",
+    "耐量子計算機暗号",
+    "Criptografía poscuántica",
+    "Cryptographie post-quantique",
+    "उत्तर-क्वांटम क्रिप्टोग्राफी",
+    "التشفير ما بعد الكم",
+    "Post-Quanten-Kryptographie"
+  ],
+  "research-crypto-1": [
+    "安全计算",
+    "安全な計算",
+    "Computación segura",
+    "Calcul sécurisé",
+    "सुरक्षित अभिकलन",
+    "الحوسبة الآمنة",
+    "Sicheres Rechnen"
+  ],
+  "research-crypto-2": [
+    "差分隐私",
+    "差分プライバシー",
+    "Privacidad diferencial",
+    "Confidentialité différentielle",
+    "विभेदक गोपनीयता",
+    "الخصوصية التفاضلية",
+    "Differenzielle Privatsphäre"
+  ],
+  "research-crypto-3": [
+    "协议验证",
+    "プロトコル検証",
+    "Verificación de protocolos",
+    "Vérification des protocoles",
+    "प्रोटोकॉल सत्यापन",
+    "التحقق من البروتوكولات",
+    "Protokollverifikation"
+  ],
+  "course-graphics-0": [
+    "计算机图形学",
+    "コンピュータグラフィックス",
+    "Gráficos por computador",
+    "Infographie",
+    "कंप्यूटर ग्राफिक्स",
+    "الرسوميات الحاسوبية",
+    "Computergrafik"
+  ],
+  "course-graphics-1": [
+    "几何建模",
+    "幾何モデリング",
+    "Modelado geométrico",
+    "Modélisation géométrique",
+    "ज्यामितीय मॉडलिंग",
+    "النمذجة الهندسية",
+    "Geometrische Modellierung"
+  ],
+  "course-graphics-2": [
+    "图像处理",
+    "画像処理",
+    "Procesamiento de imágenes",
+    "Traitement d’images",
+    "छवि प्रसंस्करण",
+    "معالجة الصور",
+    "Bildverarbeitung"
+  ],
+  "research-graphics-0": [
+    "渲染",
+    "レンダリング",
+    "Renderizado",
+    "Rendu",
+    "रेंडरिंग",
+    "التصيير",
+    "Rendering"
+  ],
+  "research-graphics-1": [
+    "几何处理",
+    "幾何処理",
+    "Procesamiento geométrico",
+    "Traitement de la géométrie",
+    "ज्यामितीय प्रसंस्करण",
+    "معالجة الأشكال الهندسية",
+    "Geometrieverarbeitung"
+  ],
+  "research-graphics-2": [
+    "科学可视化",
+    "科学可視化",
+    "Visualización científica",
+    "Visualisation scientifique",
+    "वैज्ञानिक दृश्यांकन",
+    "التصور العلمي",
+    "Wissenschaftliche Visualisierung"
+  ],
+  "research-graphics-3": [
+    "三维重建",
+    "3D再構成",
+    "Reconstrucción 3D",
+    "Reconstruction 3D",
+    "त्रिविमीय पुनर्निर्माण",
+    "إعادة البناء ثلاثي الأبعاد",
+    "3D-Rekonstruktion"
+  ],
+  "course-mechanical-0": [
+    "静力学与动力学",
+    "静力学と動力学",
+    "Estática y dinámica",
+    "Statique et dynamique",
+    "स्थैतिकी और गतिकी",
+    "الاستاتيكا والديناميكا",
+    "Statik und Dynamik"
+  ],
+  "course-mechanical-1": [
+    "流体力学",
+    "流体力学",
+    "Mecánica de fluidos",
+    "Mécanique des fluides",
+    "द्रव यांत्रिकी",
+    "ميكانيكا الموائع",
+    "Strömungsmechanik"
+  ],
+  "course-mechanical-2": [
+    "热力学",
+    "熱力学",
+    "Termodinámica",
+    "Thermodynamique",
+    "ऊष्मागतिकी",
+    "الديناميكا الحرارية",
+    "Thermodynamik"
+  ],
+  "course-mechanical-3": [
+    "传热学",
+    "伝熱工学",
+    "Transferencia de calor",
+    "Transfert thermique",
+    "ऊष्मा संचरण",
+    "انتقال الحرارة",
+    "Wärmeübertragung"
+  ],
+  "course-mechanical-4": [
+    "材料力学",
+    "材料力学",
+    "Mecánica de materiales",
+    "Mécanique des matériaux",
+    "पदार्थों की यांत्रिकी",
+    "ميكانيكا المواد",
+    "Werkstoffmechanik"
+  ],
+  "research-mechanical-0": [
+    "计算流体力学",
+    "数値流体力学",
+    "Dinámica de fluidos computacional",
+    "Mécanique des fluides numérique",
+    "संगणकीय द्रव गतिकी",
+    "ديناميكا الموائع الحاسوبية",
+    "Numerische Strömungsmechanik"
+  ],
+  "research-mechanical-1": [
+    "结构仿真",
+    "構造シミュレーション",
+    "Simulación estructural",
+    "Simulation structurale",
+    "संरचनात्मक अनुकरण",
+    "المحاكاة الإنشائية",
+    "Struktursimulation"
+  ],
+  "research-mechanical-2": [
+    "多物理场仿真",
+    "マルチフィジックスシミュレーション",
+    "Simulación multifísica",
+    "Simulation multiphysique",
+    "बहु-भौतिकी अनुकरण",
+    "المحاكاة متعددة الفيزياء",
+    "Multiphysik-Simulation"
+  ],
+  "research-mechanical-3": [
+    "增材制造",
+    "積層造形",
+    "Fabricación aditiva",
+    "Fabrication additive",
+    "योगात्मक विनिर्माण",
+    "التصنيع بالإضافة",
+    "Additive Fertigung"
+  ],
+  "course-chemical-0": [
+    "传递现象",
+    "移動現象論",
+    "Fenómenos de transporte",
+    "Phénomènes de transport",
+    "परिवहन परिघटनाएँ",
+    "ظواهر النقل",
+    "Transportphänomene"
+  ],
+  "course-chemical-1": [
+    "化学反应工程",
+    "化学反応工学",
+    "Ingeniería de reacciones químicas",
+    "Génie de la réaction chimique",
+    "रासायनिक अभिक्रिया अभियांत्रिकी",
+    "هندسة التفاعلات الكيميائية",
+    "Chemische Reaktionstechnik"
+  ],
+  "course-chemical-2": [
+    "过程控制",
+    "プロセス制御",
+    "Control de procesos",
+    "Commande des procédés",
+    "प्रक्रिया नियंत्रण",
+    "التحكم في العمليات",
+    "Prozessregelung"
+  ],
+  "course-chemical-3": [
+    "分离过程",
+    "分離プロセス",
+    "Procesos de separación",
+    "Procédés de séparation",
+    "पृथक्करण प्रक्रियाएँ",
+    "عمليات الفصل",
+    "Trennverfahren"
+  ],
+  "research-chemical-0": [
+    "多相传输",
+    "多相輸送",
+    "Transporte multifásico",
+    "Transport multiphasique",
+    "बहु-प्रावस्था परिवहन",
+    "النقل متعدد الأطوار",
+    "Mehrphasentransport"
+  ],
+  "research-chemical-1": [
+    "电化学反应器",
+    "電気化学反応器",
+    "Reactores electroquímicos",
+    "Réacteurs électrochimiques",
+    "विद्युतरासायनिक रिएक्टर",
+    "المفاعلات الكهروكيميائية",
+    "Elektrochemische Reaktoren"
+  ],
+  "research-chemical-2": [
+    "过程优化",
+    "プロセス最適化",
+    "Optimización de procesos",
+    "Optimisation des procédés",
+    "प्रक्रिया इष्टतमीकरण",
+    "تحسين العمليات",
+    "Prozessoptimierung"
+  ],
+  "research-chemical-3": [
+    "碳捕集系统",
+    "炭素回収システム",
+    "Sistemas de captura de carbono",
+    "Systèmes de captage du carbone",
+    "कार्बन कैप्चर प्रणालियाँ",
+    "أنظمة احتجاز الكربون",
+    "Kohlenstoffabscheidungssysteme"
+  ],
+  "course-electrical-0": [
+    "电路分析",
+    "回路解析",
+    "Análisis de circuitos",
+    "Analyse des circuits",
+    "परिपथ विश्लेषण",
+    "تحليل الدوائر",
+    "Schaltungsanalyse"
+  ],
+  "course-electrical-1": [
+    "信号与系统",
+    "信号とシステム",
+    "Señales y sistemas",
+    "Signaux et systèmes",
+    "संकेत और प्रणालियाँ",
+    "الإشارات والأنظمة",
+    "Signale und Systeme"
+  ],
+  "course-electrical-2": [
+    "控制工程",
+    "制御工学",
+    "Ingeniería de control",
+    "Automatique",
+    "नियंत्रण अभियांत्रिकी",
+    "هندسة التحكم",
+    "Regelungstechnik"
+  ],
+  "course-electrical-3": [
+    "电力电子学",
+    "パワーエレクトロニクス",
+    "Electrónica de potencia",
+    "Électronique de puissance",
+    "शक्ति इलेक्ट्रॉनिकी",
+    "إلكترونيات القدرة",
+    "Leistungselektronik"
+  ],
+  "course-electrical-4": [
+    "通信理论",
+    "通信理論",
+    "Teoría de comunicaciones",
+    "Théorie des communications",
+    "संचार सिद्धांत",
+    "نظرية الاتصالات",
+    "Nachrichtentheorie"
+  ],
+  "research-electrical-0": [
+    "功率变换器建模",
+    "電力変換器モデリング",
+    "Modelado de convertidores de potencia",
+    "Modélisation des convertisseurs de puissance",
+    "शक्ति परिवर्तक मॉडलिंग",
+    "نمذجة محولات القدرة",
+    "Modellierung von Leistungswandlern"
+  ],
+  "research-electrical-1": [
+    "信号重建",
+    "信号再構成",
+    "Reconstrucción de señales",
+    "Reconstruction de signaux",
+    "संकेत पुनर्निर्माण",
+    "إعادة بناء الإشارات",
+    "Signalrekonstruktion"
+  ],
+  "research-electrical-2": [
+    "嵌入式智能",
+    "組み込み知能",
+    "Inteligencia integrada",
+    "Intelligence embarquée",
+    "अंतर्निहित बुद्धिमत्ता",
+    "الذكاء المدمج",
+    "Eingebettete Intelligenz"
+  ],
+  "research-electrical-3": [
+    "无线通信",
+    "無線通信",
+    "Comunicaciones inalámbricas",
+    "Communications sans fil",
+    "वायरलेस संचार",
+    "الاتصالات اللاسلكية",
+    "Drahtlose Kommunikation"
+  ],
+  "course-materials-0": [
+    "晶体学",
+    "結晶学",
+    "Cristalografía",
+    "Cristallographie",
+    "क्रिस्टल विज्ञान",
+    "علم البلورات",
+    "Kristallographie"
+  ],
+  "course-materials-1": [
+    "材料热力学",
+    "材料熱力学",
+    "Termodinámica de materiales",
+    "Thermodynamique des matériaux",
+    "सामग्री ऊष्मागतिकी",
+    "الديناميكا الحرارية للمواد",
+    "Werkstoffthermodynamik"
+  ],
+  "course-materials-2": [
+    "固体物理学",
+    "固体物理学",
+    "Física del estado sólido",
+    "Physique de l’état solide",
+    "ठोस अवस्था भौतिकी",
+    "فيزياء الحالة الصلبة",
+    "Festkörperphysik"
+  ],
+  "course-materials-3": [
+    "材料力学",
+    "材料力学",
+    "Mecánica de materiales",
+    "Mécanique des matériaux",
+    "पदार्थों की यांत्रिकी",
+    "ميكانيكا المواد",
+    "Werkstoffmechanik"
+  ],
+  "research-materials-0": [
+    "相场建模",
+    "フェーズフィールドモデリング",
+    "Modelado de campo de fase",
+    "Modélisation par champ de phase",
+    "प्रावस्था-क्षेत्र मॉडलिंग",
+    "نمذجة مجال الطور",
+    "Phasenfeldmodellierung"
+  ],
+  "research-materials-1": [
+    "微观结构设计",
+    "微細組織設計",
+    "Diseño microestructural",
+    "Conception de microstructures",
+    "सूक्ष्मसंरचना डिज़ाइन",
+    "تصميم البنية المجهرية",
+    "Mikrostrukturdesign"
+  ],
+  "research-materials-2": [
+    "材料信息学",
+    "マテリアルズ・インフォマティクス",
+    "Informática de materiales",
+    "Informatique des matériaux",
+    "पदार्थ सूचना विज्ञान",
+    "معلوماتية المواد",
+    "Materialinformatik"
+  ],
+  "research-materials-3": [
+    "计算材料科学",
+    "計算材料科学",
+    "Ciencia computacional de materiales",
+    "Science computationnelle des matériaux",
+    "संगणकीय पदार्थ विज्ञान",
+    "علم المواد الحاسوبي",
+    "Computergestützte Materialwissenschaft"
+  ],
+  "course-semiconductor-0": [
+    "半导体物理学",
+    "半導体物理学",
+    "Física de semiconductores",
+    "Physique des semi-conducteurs",
+    "अर्धचालक भौतिकी",
+    "فيزياء أشباه الموصلات",
+    "Halbleiterphysik"
+  ],
+  "course-semiconductor-1": [
+    "器件建模",
+    "デバイスモデリング",
+    "Modelado de dispositivos",
+    "Modélisation des composants",
+    "उपकरण मॉडलिंग",
+    "نمذجة الأجهزة",
+    "Bauelementmodellierung"
+  ],
+  "course-semiconductor-2": [
+    "集成电路设计",
+    "集積回路設計",
+    "Diseño de circuitos integrados",
+    "Conception de circuits intégrés",
+    "एकीकृत परिपथ डिज़ाइन",
+    "تصميم الدوائر المتكاملة",
+    "Entwurf integrierter Schaltungen"
+  ],
+  "course-semiconductor-3": [
+    "微细加工",
+    "微細加工",
+    "Microfabricación",
+    "Microfabrication",
+    "सूक्ष्म निर्माण",
+    "التصنيع الدقيق",
+    "Mikrofabrikation"
+  ],
+  "research-semiconductor-0": [
+    "技术计算机辅助设计 (TCAD)",
+    "技術CAD (TCAD)",
+    "TCAD",
+    "TCAD",
+    "TCAD",
+    "التصميم بمساعدة الحاسوب (TCAD)",
+    "Technologie-CAD (TCAD)"
+  ],
+  "research-semiconductor-1": [
+    "氮化镓与碳化硅器件",
+    "GaN・SiCデバイス",
+    "Dispositivos de GaN y SiC",
+    "Composants GaN et SiC",
+    "GaN और SiC उपकरण",
+    "أجهزة نيتريد الغاليوم وكربيد السيليكون",
+    "GaN- und SiC-Bauelemente"
+  ],
+  "research-semiconductor-2": [
+    "高带宽存储器",
+    "高帯域幅メモリ",
+    "Memoria de gran ancho de banda",
+    "Mémoire à large bande passante",
+    "उच्च-बैंडविड्थ मेमोरी",
+    "ذاكرة عالية النطاق الترددي",
+    "Speicher mit hoher Bandbreite"
+  ],
+  "research-semiconductor-3": [
+    "热管理",
+    "熱管理",
+    "Gestión térmica",
+    "Gestion thermique",
+    "तापीय प्रबंधन",
+    "الإدارة الحرارية",
+    "Wärmemanagement"
+  ],
+  "research-semiconductor-4": [
+    "良率与可靠性",
+    "歩留まりと信頼性",
+    "Rendimiento de fabricación y fiabilidad",
+    "Rendement de fabrication et fiabilité",
+    "उत्पादन उपज और विश्वसनीयता",
+    "مردود التصنيع والموثوقية",
+    "Fertigungsausbeute und Zuverlässigkeit"
+  ],
+  "course-civil-0": [
+    "结构分析",
+    "構造解析",
+    "Análisis estructural",
+    "Analyse structurale",
+    "संरचनात्मक विश्लेषण",
+    "التحليل الإنشائي",
+    "Strukturanalyse"
+  ],
+  "course-civil-1": [
+    "岩土工程",
+    "地盤工学",
+    "Ingeniería geotécnica",
+    "Géotechnique",
+    "भूतकनीकी अभियांत्रिकी",
+    "الهندسة الجيوتقنية",
+    "Geotechnik"
+  ],
+  "course-civil-2": [
+    "水力学",
+    "水理学",
+    "Hidráulica",
+    "Hydraulique",
+    "द्रवचालिकी",
+    "الهيدروليكا",
+    "Hydraulik"
+  ],
+  "course-civil-3": [
+    "交通运输工程",
+    "交通工学",
+    "Ingeniería de transporte",
+    "Génie des transports",
+    "परिवहन अभियांत्रिकी",
+    "هندسة النقل",
+    "Verkehrstechnik"
+  ],
+  "research-civil-0": [
+    "抗震设计",
+    "耐震設計",
+    "Diseño sismorresistente",
+    "Conception parasismique",
+    "भूकंपरोधी डिज़ाइन",
+    "التصميم المقاوم للزلازل",
+    "Erdbebengerechtes Bauen"
+  ],
+  "research-civil-1": [
+    "基础设施监测",
+    "インフラ監視",
+    "Monitorización de infraestructuras",
+    "Surveillance des infrastructures",
+    "बुनियादी ढाँचे की निगरानी",
+    "مراقبة البنية التحتية",
+    "Infrastrukturüberwachung"
+  ],
+  "research-civil-2": [
+    "建筑模拟",
+    "建築シミュレーション",
+    "Simulación de edificios",
+    "Simulation des bâtiments",
+    "भवन अनुकरण",
+    "محاكاة المباني",
+    "Gebäudesimulation"
+  ],
+  "research-civil-3": [
+    "交通网络",
+    "交通ネットワーク",
+    "Redes de tráfico",
+    "Réseaux de circulation",
+    "यातायात नेटवर्क",
+    "شبكات المرور",
+    "Verkehrsnetze"
+  ],
+  "course-aerospace-0": [
+    "空气动力学",
+    "空気力学",
+    "Aerodinámica",
+    "Aérodynamique",
+    "वायुगतिकी",
+    "الديناميكا الهوائية",
+    "Aerodynamik"
+  ],
+  "course-aerospace-1": [
+    "飞行动力学",
+    "飛行力学",
+    "Dinámica de vuelo",
+    "Dynamique du vol",
+    "उड़ान गतिकी",
+    "ديناميكا الطيران",
+    "Flugdynamik"
+  ],
+  "course-aerospace-2": [
+    "航天动力学",
+    "宇宙飛行力学",
+    "Dinámica espacial",
+    "Dynamique spatiale",
+    "अंतरिक्ष गतिकी",
+    "ديناميكا الفضاء",
+    "Raumflugmechanik"
+  ],
+  "course-aerospace-3": [
+    "复合材料结构",
+    "複合材料構造",
+    "Estructuras compuestas",
+    "Structures composites",
+    "संयुक्त पदार्थ संरचनाएँ",
+    "الهياكل المركبة",
+    "Verbundstrukturen"
+  ],
+  "research-aerospace-0": [
+    "气动弹性力学",
+    "空力弾性",
+    "Aeroelasticidad",
+    "Aéroélasticité",
+    "वायुप्रत्यास्थता",
+    "المرونة الهوائية",
+    "Aeroelastik"
+  ],
+  "research-aerospace-1": [
+    "卫星动力学",
+    "衛星力学",
+    "Dinámica de satélites",
+    "Dynamique des satellites",
+    "उपग्रह गतिकी",
+    "ديناميكا الأقمار الصناعية",
+    "Satellitendynamik"
+  ],
+  "research-aerospace-2": [
+    "湍流建模",
+    "乱流モデリング",
+    "Modelado de turbulencia",
+    "Modélisation de la turbulence",
+    "प्रक्षोभ मॉडलिंग",
+    "نمذجة الاضطراب",
+    "Turbulenzmodellierung"
+  ],
+  "research-aerospace-3": [
+    "航天器热分析",
+    "宇宙機の熱解析",
+    "Análisis térmico de naves espaciales",
+    "Analyse thermique des engins spatiaux",
+    "अंतरिक्ष यान का तापीय विश्लेषण",
+    "التحليل الحراري للمركبات الفضائية",
+    "Thermische Analyse von Raumfahrzeugen"
+  ],
+  "course-industrial-0": [
+    "运筹学",
+    "オペレーションズ・リサーチ",
+    "Investigación de operaciones",
+    "Recherche opérationnelle",
+    "संक्रिया अनुसंधान",
+    "بحوث العمليات",
+    "Operations Research"
+  ],
+  "course-industrial-1": [
+    "仿真",
+    "シミュレーション",
+    "Simulación",
+    "Simulation",
+    "अनुकरण",
+    "المحاكاة",
+    "Simulation"
+  ],
+  "course-industrial-2": [
+    "质量工程",
+    "品質工学",
+    "Ingeniería de calidad",
+    "Ingénierie de la qualité",
+    "गुणवत्ता अभियांत्रिकी",
+    "هندسة الجودة",
+    "Qualitätsingenieurwesen"
+  ],
+  "course-industrial-3": [
+    "机器人学",
+    "ロボット工学",
+    "Robótica",
+    "Robotique",
+    "रोबोटिक्स",
+    "علم الروبوتات",
+    "Robotik"
+  ],
+  "course-industrial-4": [
+    "人因工程",
+    "人間工学",
+    "Factores humanos",
+    "Facteurs humains",
+    "मानवीय कारक",
+    "العوامل البشرية",
+    "Human Factors"
+  ],
+  "research-industrial-0": [
+    "供应链优化",
+    "サプライチェーン最適化",
+    "Optimización de la cadena de suministro",
+    "Optimisation de la chaîne logistique",
+    "आपूर्ति शृंखला इष्टतमीकरण",
+    "تحسين سلاسل الإمداد",
+    "Lieferkettenoptimierung"
+  ],
+  "research-industrial-1": [
+    "机器人感知",
+    "ロボット知覚",
+    "Percepción robótica",
+    "Perception robotique",
+    "रोबोट की संवेदन क्षमता",
+    "إدراك الروبوتات",
+    "Roboterwahrnehmung"
+  ],
+  "research-industrial-2": [
+    "自主导航",
+    "自律航法",
+    "Navegación autónoma",
+    "Navigation autonome",
+    "स्वायत्त नेविगेशन",
+    "الملاحة الذاتية",
+    "Autonome Navigation"
+  ],
+  "research-industrial-3": [
+    "数字孪生",
+    "デジタルツイン",
+    "Gemelos digitales",
+    "Jumeaux numériques",
+    "डिजिटल ट्विन",
+    "التوائم الرقمية",
+    "Digitale Zwillinge"
+  ],
+  "course-energy-sys-0": [
+    "能量转换",
+    "エネルギー変換",
+    "Conversión de energía",
+    "Conversion d’énergie",
+    "ऊर्जा रूपांतरण",
+    "تحويل الطاقة",
+    "Energieumwandlung"
+  ],
+  "course-energy-sys-1": [
+    "可再生能源",
+    "再生可能エネルギー",
+    "Energías renovables",
+    "Énergies renouvelables",
+    "नवीकरणीय ऊर्जा",
+    "الطاقة المتجددة",
+    "Erneuerbare Energien"
+  ],
+  "course-energy-sys-2": [
+    "能源系统建模",
+    "エネルギーシステムモデリング",
+    "Modelado de sistemas energéticos",
+    "Modélisation des systèmes énergétiques",
+    "ऊर्जा प्रणाली मॉडलिंग",
+    "نمذجة أنظمة الطاقة",
+    "Modellierung von Energiesystemen"
+  ],
+  "course-energy-sys-3": [
+    "电力系统分析",
+    "電力系統解析",
+    "Análisis de sistemas eléctricos de potencia",
+    "Analyse des réseaux électriques",
+    "विद्युत शक्ति प्रणाली विश्लेषण",
+    "تحليل أنظمة القدرة الكهربائية",
+    "Elektrische Energiesystemanalyse"
+  ],
+  "research-energy-sys-0": [
+    "智能电网",
+    "スマートグリッド",
+    "Redes eléctricas inteligentes",
+    "Réseaux électriques intelligents",
+    "स्मार्ट ग्रिड",
+    "الشبكات الكهربائية الذكية",
+    "Intelligente Stromnetze"
+  ],
+  "research-energy-sys-1": [
+    "可再生能源发电预测",
+    "再生可能エネルギー発電予測",
+    "Predicción de generación renovable",
+    "Prévision de production renouvelable",
+    "नवीकरणीय ऊर्जा उत्पादन का पूर्वानुमान",
+    "التنبؤ بإنتاج الطاقة المتجددة",
+    "Prognose erneuerbarer Stromerzeugung"
+  ],
+  "research-energy-sys-2": [
+    "电网稳定性",
+    "電力系統安定性",
+    "Estabilidad de la red eléctrica",
+    "Stabilité des réseaux électriques",
+    "विद्युत ग्रिड की स्थिरता",
+    "استقرار الشبكة الكهربائية",
+    "Netzstabilität"
+  ],
+  "research-energy-sys-3": [
+    "储能控制",
+    "エネルギー貯蔵制御",
+    "Control del almacenamiento energético",
+    "Commande du stockage d’énergie",
+    "ऊर्जा भंडारण नियंत्रण",
+    "التحكم في تخزين الطاقة",
+    "Regelung von Energiespeichern"
+  ],
+  "course-battery-0": [
+    "电化学",
+    "電気化学",
+    "Electroquímica",
+    "Électrochimie",
+    "विद्युत रसायन विज्ञान",
+    "الكيمياء الكهربائية",
+    "Elektrochemie"
+  ],
+  "course-battery-1": [
+    "电池工程",
+    "電池工学",
+    "Ingeniería de baterías",
+    "Ingénierie des batteries",
+    "बैटरी अभियांत्रिकी",
+    "هندسة البطاريات",
+    "Batterietechnik"
+  ],
+  "course-battery-2": [
+    "传递现象",
+    "移動現象論",
+    "Fenómenos de transporte",
+    "Phénomènes de transport",
+    "परिवहन परिघटनाएँ",
+    "ظواهر النقل",
+    "Transportphänomene"
+  ],
+  "research-battery-0": [
+    "电池老化",
+    "電池劣化",
+    "Degradación de baterías",
+    "Dégradation des batteries",
+    "बैटरी क्षरण",
+    "تدهور البطاريات",
+    "Batteriealterung"
+  ],
+  "research-battery-1": [
+    "状态估计",
+    "状態推定",
+    "Estimación de estados",
+    "Estimation d’état",
+    "अवस्था आकलन",
+    "تقدير الحالة",
+    "Zustandsschätzung"
+  ],
+  "research-battery-2": [
+    "热安全建模",
+    "熱安全性モデリング",
+    "Modelado de seguridad térmica",
+    "Modélisation de la sécurité thermique",
+    "तापीय सुरक्षा मॉडलिंग",
+    "نمذجة السلامة الحرارية",
+    "Modellierung der thermischen Sicherheit"
+  ],
+  "research-battery-3": [
+    "电极设计",
+    "電極設計",
+    "Diseño de electrodos",
+    "Conception d’électrodes",
+    "इलेक्ट्रोड डिज़ाइन",
+    "تصميم الأقطاب الكهربائية",
+    "Elektrodenentwurf"
+  ],
+  "course-hydrogen-0": [
+    "燃料电池科学",
+    "燃料電池科学",
+    "Ciencia de las pilas de combustible",
+    "Science des piles à combustible",
+    "ईंधन सेल विज्ञान",
+    "علم خلايا الوقود",
+    "Brennstoffzellenwissenschaft"
+  ],
+  "course-hydrogen-1": [
+    "制氢",
+    "水素製造",
+    "Producción de hidrógeno",
+    "Production d’hydrogène",
+    "हाइड्रोजन उत्पादन",
+    "إنتاج الهيدروجين",
+    "Wasserstofferzeugung"
+  ],
+  "course-hydrogen-2": [
+    "电化学工程",
+    "電気化学工学",
+    "Ingeniería electroquímica",
+    "Génie électrochimique",
+    "विद्युतरासायनिक अभियांत्रिकी",
+    "الهندسة الكهروكيميائية",
+    "Elektrochemische Verfahrenstechnik"
+  ],
+  "research-hydrogen-0": [
+    "固体氧化物燃料电池建模",
+    "SOFCモデリング",
+    "Modelado de SOFC",
+    "Modélisation des SOFC",
+    "SOFC मॉडलिंग",
+    "نمذجة خلايا الوقود بالأكسيد الصلب",
+    "SOFC-Modellierung"
+  ],
+  "research-hydrogen-1": [
+    "氨转化",
+    "アンモニア変換",
+    "Conversión de amoníaco",
+    "Conversion de l’ammoniac",
+    "अमोनिया रूपांतरण",
+    "تحويل الأمونيا",
+    "Ammoniakumwandlung"
+  ],
+  "research-hydrogen-2": [
+    "电解槽建模",
+    "電解装置モデリング",
+    "Modelado de electrolizadores",
+    "Modélisation des électrolyseurs",
+    "इलेक्ट्रोलाइज़र मॉडलिंग",
+    "نمذجة المحللات الكهربائية",
+    "Elektrolyseurmodellierung"
+  ],
+  "research-hydrogen-3": [
+    "反应与传输耦合",
+    "反応・輸送連成",
+    "Acoplamiento reacción-transporte",
+    "Couplage réaction-transport",
+    "अभिक्रिया-परिवहन युग्मन",
+    "اقتران التفاعل والنقل",
+    "Reaktions-Transport-Kopplung"
+  ],
+  "course-nuclear-0": [
+    "反应堆物理学",
+    "原子炉物理学",
+    "Física de reactores",
+    "Physique des réacteurs",
+    "रिएक्टर भौतिकी",
+    "فيزياء المفاعلات",
+    "Reaktorphysik"
+  ],
+  "course-nuclear-1": [
+    "热工水力学",
+    "熱流動工学",
+    "Termohidráulica",
+    "Thermohydraulique",
+    "ताप-द्रवचालिकी",
+    "الهيدروليكا الحرارية",
+    "Thermohydraulik"
+  ],
+  "course-nuclear-2": [
+    "辐射工程",
+    "放射線工学",
+    "Ingeniería de radiaciones",
+    "Ingénierie des rayonnements",
+    "विकिरण अभियांत्रिकी",
+    "هندسة الإشعاع",
+    "Strahlungstechnik"
+  ],
+  "research-nuclear-0": [
+    "反应堆热分析",
+    "原子炉の熱解析",
+    "Análisis térmico de reactores",
+    "Analyse thermique des réacteurs",
+    "रिएक्टर तापीय विश्लेषण",
+    "التحليل الحراري للمفاعلات",
+    "Thermische Reaktoranalyse"
+  ],
+  "research-nuclear-1": [
+    "多尺度热传输",
+    "マルチスケール熱輸送",
+    "Transporte de calor multiescala",
+    "Transport thermique multi-échelle",
+    "बहु-पैमाना ऊष्मा परिवहन",
+    "نقل الحرارة متعدد المقاييس",
+    "Mehrskaliger Wärmetransport"
+  ],
+  "research-nuclear-2": [
+    "不确定性分析",
+    "不確かさ解析",
+    "Análisis de incertidumbre",
+    "Analyse des incertitudes",
+    "अनिश्चितता विश्लेषण",
+    "تحليل عدم اليقين",
+    "Unsicherheitsanalyse"
+  ],
+  "research-nuclear-3": [
+    "安全性导向建模",
+    "安全性を考慮したモデリング",
+    "Modelado orientado a la seguridad",
+    "Modélisation tenant compte de la sûreté",
+    "सुरक्षा-सूचित मॉडलिंग",
+    "النمذجة المراعية للسلامة",
+    "Sicherheitsorientierte Modellierung"
+  ],
+  "course-environment-0": [
+    "环境系统",
+    "環境システム",
+    "Sistemas ambientales",
+    "Systèmes environnementaux",
+    "पर्यावरणीय प्रणालियाँ",
+    "الأنظمة البيئية",
+    "Umweltsysteme"
+  ],
+  "course-environment-1": [
+    "气候建模",
+    "気候モデリング",
+    "Modelado climático",
+    "Modélisation climatique",
+    "जलवायु मॉडलिंग",
+    "نمذجة المناخ",
+    "Klimamodellierung"
+  ],
+  "course-environment-2": [
+    "水文学",
+    "水文学",
+    "Hidrología",
+    "Hydrologie",
+    "जलविज्ञान",
+    "علم المياه",
+    "Hydrologie"
+  ],
+  "course-environment-3": [
+    "生态建模",
+    "生態系モデリング",
+    "Modelado ecológico",
+    "Modélisation écologique",
+    "पारिस्थितिक मॉडलिंग",
+    "النمذجة الإيكولوجية",
+    "Ökologische Modellierung"
+  ],
+  "research-environment-0": [
+    "气候风险",
+    "気候リスク",
+    "Riesgo climático",
+    "Risque climatique",
+    "जलवायु जोखिम",
+    "المخاطر المناخية",
+    "Klimarisiken"
+  ],
+  "research-environment-1": [
+    "水资源",
+    "水資源",
+    "Recursos hídricos",
+    "Ressources en eau",
+    "जल संसाधन",
+    "الموارد المائية",
+    "Wasserressourcen"
+  ],
+  "research-environment-2": [
+    "空气质量建模",
+    "大気質モデリング",
+    "Modelado de la calidad del aire",
+    "Modélisation de la qualité de l’air",
+    "वायु गुणवत्ता मॉडलिंग",
+    "نمذجة جودة الهواء",
+    "Luftqualitätsmodellierung"
+  ],
+  "research-environment-3": [
+    "可持续资源规划",
+    "持続可能な資源計画",
+    "Planificación sostenible de recursos",
+    "Planification durable des ressources",
+    "सतत संसाधन योजना",
+    "التخطيط المستدام للموارد",
+    "Nachhaltige Ressourcenplanung"
+  ],
+  "course-biology-0": [
+    "遗传学",
+    "遺伝学",
+    "Genética",
+    "Génétique",
+    "आनुवंशिकी",
+    "علم الوراثة",
+    "Genetik"
+  ],
+  "course-biology-1": [
+    "细胞生物学",
+    "細胞生物学",
+    "Biología celular",
+    "Biologie cellulaire",
+    "कोशिका जीवविज्ञान",
+    "علم الأحياء الخلوي",
+    "Zellbiologie"
+  ],
+  "course-biology-2": [
+    "生态学",
+    "生態学",
+    "Ecología",
+    "Écologie",
+    "पारिस्थितिकी",
+    "علم البيئة",
+    "Ökologie"
+  ],
+  "course-biology-3": [
+    "进化",
+    "進化",
+    "Evolución",
+    "Évolution",
+    "विकासवाद",
+    "التطور",
+    "Evolution"
+  ],
+  "research-biology-0": [
+    "种群动力学",
+    "個体群動態",
+    "Dinámica de poblaciones",
+    "Dynamique des populations",
+    "समष्टि गतिकी",
+    "ديناميكا الجماعات الحيوية",
+    "Populationsdynamik"
+  ],
+  "research-biology-1": [
+    "系统生物学",
+    "システム生物学",
+    "Biología de sistemas",
+    "Biologie des systèmes",
+    "प्रणाली जीवविज्ञान",
+    "علم أحياء الأنظمة",
+    "Systembiologie"
+  ],
+  "research-biology-2": [
+    "基因调控",
+    "遺伝子発現調節",
+    "Regulación génica",
+    "Régulation génique",
+    "जीन विनियमन",
+    "تنظيم الجينات",
+    "Genregulation"
+  ],
+  "research-biology-3": [
+    "进化建模",
+    "進化モデリング",
+    "Modelado evolutivo",
+    "Modélisation évolutive",
+    "विकासवादी मॉडलिंग",
+    "نمذجة التطور",
+    "Evolutionsmodellierung"
+  ],
+  "course-biotech-0": [
+    "分子生物学",
+    "分子生物学",
+    "Biología molecular",
+    "Biologie moléculaire",
+    "आणविक जीवविज्ञान",
+    "علم الأحياء الجزيئي",
+    "Molekularbiologie"
+  ],
+  "course-biotech-1": [
+    "生物信息学",
+    "バイオインフォマティクス",
+    "Bioinformática",
+    "Bio-informatique",
+    "जैव सूचना विज्ञान",
+    "المعلوماتية الحيوية",
+    "Bioinformatik"
+  ],
+  "course-biotech-2": [
+    "生物过程工程",
+    "バイオプロセス工学",
+    "Ingeniería de bioprocesos",
+    "Génie des bioprocédés",
+    "जैवप्रक्रिया अभियांत्रिकी",
+    "هندسة العمليات الحيوية",
+    "Bioverfahrenstechnik"
+  ],
+  "course-biotech-3": [
+    "基因组学",
+    "ゲノム科学",
+    "Genómica",
+    "Génomique",
+    "जीनोमिक्स",
+    "علم الجينوم",
+    "Genomik"
+  ],
+  "research-biotech-0": [
+    "蛋白质结构预测",
+    "タンパク質構造予測",
+    "Predicción de estructuras proteicas",
+    "Prédiction de structures protéiques",
+    "प्रोटीन संरचना पूर्वानुमान",
+    "التنبؤ ببنية البروتين",
+    "Proteinstrukturvorhersage"
+  ],
+  "research-biotech-1": [
+    "单细胞分析",
+    "単一細胞解析",
+    "Análisis unicelular",
+    "Analyse unicellulaire",
+    "एकल-कोशिका विश्लेषण",
+    "تحليل الخلية المفردة",
+    "Einzelzellanalyse"
+  ],
+  "research-biotech-2": [
+    "生物过程建模",
+    "バイオプロセスモデリング",
+    "Modelado de bioprocesos",
+    "Modélisation des bioprocédés",
+    "जैवप्रक्रिया मॉडलिंग",
+    "نمذجة العمليات الحيوية",
+    "Bioverfahrensmodellierung"
+  ],
+  "research-biotech-3": [
+    "精准发酵",
+    "精密発酵",
+    "Fermentación de precisión",
+    "Fermentation de précision",
+    "परिशुद्ध किण्वन",
+    "التخمير الدقيق",
+    "Präzisionsfermentation"
+  ],
+  "course-medicine-0": [
+    "生物统计学",
+    "生物統計学",
+    "Bioestadística",
+    "Biostatistique",
+    "जैवसांख्यिकी",
+    "الإحصاء الحيوي",
+    "Biostatistik"
+  ],
+  "course-medicine-1": [
+    "流行病学",
+    "疫学",
+    "Epidemiología",
+    "Épidémiologie",
+    "महामारी विज्ञान",
+    "علم الوبائيات",
+    "Epidemiologie"
+  ],
+  "course-medicine-2": [
+    "临床研究方法",
+    "臨床研究法",
+    "Métodos de investigación clínica",
+    "Méthodes de recherche clinique",
+    "नैदानिक अनुसंधान विधियाँ",
+    "مناهج البحث السريري",
+    "Klinische Forschungsmethoden"
+  ],
+  "course-medicine-3": [
+    "医学影像",
+    "医用画像",
+    "Imagen médica",
+    "Imagerie médicale",
+    "चिकित्सा इमेजिंग",
+    "التصوير الطبي",
+    "Medizinische Bildgebung"
+  ],
+  "research-medicine-0": [
+    "疾病预测",
+    "疾患予測",
+    "Predicción de enfermedades",
+    "Prévision des maladies",
+    "रोग पूर्वानुमान",
+    "التنبؤ بالأمراض",
+    "Krankheitsprognosen"
+  ],
+  "research-medicine-1": [
+    "临床风险建模",
+    "臨床リスクモデリング",
+    "Modelado del riesgo clínico",
+    "Modélisation du risque clinique",
+    "नैदानिक जोखिम मॉडलिंग",
+    "نمذجة المخاطر السريرية",
+    "Klinische Risikomodellierung"
+  ],
+  "research-medicine-2": [
+    "治疗结局分析",
+    "治療アウトカム分析",
+    "Análisis de resultados terapéuticos",
+    "Analyse des résultats thérapeutiques",
+    "उपचार परिणाम विश्लेषण",
+    "تحليل نتائج العلاج",
+    "Analyse von Behandlungsergebnissen"
+  ],
+  "research-medicine-3": [
+    "人群健康",
+    "集団の健康",
+    "Salud poblacional",
+    "Santé des populations",
+    "जनसंख्या स्वास्थ्य",
+    "صحة السكان",
+    "Bevölkerungsgesundheit"
+  ],
+  "course-biomed-0": [
+    "生物力学",
+    "生体力学",
+    "Biomecánica",
+    "Biomécanique",
+    "जैवयांत्रिकी",
+    "الميكانيكا الحيوية",
+    "Biomechanik"
+  ],
+  "course-biomed-1": [
+    "生物医学信号",
+    "生体医用信号",
+    "Señales biomédicas",
+    "Signaux biomédicaux",
+    "जैवचिकित्सीय संकेत",
+    "الإشارات الطبية الحيوية",
+    "Biomedizinische Signale"
+  ],
+  "course-biomed-2": [
+    "医疗仪器",
+    "医療計測機器",
+    "Instrumentación médica",
+    "Instrumentation médicale",
+    "चिकित्सा उपकरण विज्ञान",
+    "الأجهزة الطبية",
+    "Medizintechnische Instrumentierung"
+  ],
+  "course-biomed-3": [
+    "生物系统建模",
+    "生体システムモデリング",
+    "Modelado de biosistemas",
+    "Modélisation des biosystèmes",
+    "जैवप्रणाली मॉडलिंग",
+    "نمذجة الأنظمة الحيوية",
+    "Biosystemmodellierung"
+  ],
+  "research-biomed-0": [
+    "磁共振成像重建",
+    "MRI画像再構成",
+    "Reconstrucción de RM",
+    "Reconstruction IRM",
+    "एमआरआई पुनर्निर्माण",
+    "إعادة بناء صور الرنين المغناطيسي",
+    "MRT-Rekonstruktion"
+  ],
+  "research-biomed-1": [
+    "心血管建模",
+    "心血管系モデリング",
+    "Modelado cardiovascular",
+    "Modélisation cardiovasculaire",
+    "हृदय-संवहनी मॉडलिंग",
+    "نمذجة القلب والأوعية الدموية",
+    "Kardiovaskuläre Modellierung"
+  ],
+  "research-biomed-2": [
+    "可穿戴传感",
+    "ウェアラブルセンシング",
+    "Sensores corporales",
+    "Capteurs portés",
+    "पहनने योग्य संवेदन",
+    "الاستشعار بالأجهزة القابلة للارتداء",
+    "Wearable Sensorik"
+  ],
+  "research-biomed-3": [
+    "组织力学",
+    "組織力学",
+    "Mecánica de tejidos",
+    "Mécanique des tissus",
+    "ऊतक यांत्रिकी",
+    "ميكانيكا الأنسجة",
+    "Gewebemechanik"
+  ],
+  "course-neuro-0": [
+    "认知神经科学",
+    "認知神経科学",
+    "Neurociencia cognitiva",
+    "Neurosciences cognitives",
+    "संज्ञानात्मक तंत्रिका विज्ञान",
+    "علم الأعصاب المعرفي",
+    "Kognitive Neurowissenschaft"
+  ],
+  "course-neuro-1": [
+    "计算神经科学",
+    "計算論的神経科学",
+    "Neurociencia computacional",
+    "Neurosciences computationnelles",
+    "संगणकीय तंत्रिका विज्ञान",
+    "علم الأعصاب الحاسوبي",
+    "Computational Neuroscience"
+  ],
+  "course-neuro-2": [
+    "神经信号",
+    "神経信号",
+    "Señales neuronales",
+    "Signaux neuronaux",
+    "तंत्रिका संकेत",
+    "الإشارات العصبية",
+    "Neuronale Signale"
+  ],
+  "research-neuro-0": [
+    "神经动力学",
+    "神経ダイナミクス",
+    "Dinámica neuronal",
+    "Dynamique neuronale",
+    "तंत्रिका गतिकी",
+    "الديناميكا العصبية",
+    "Neuronale Dynamik"
+  ],
+  "research-neuro-1": [
+    "脑网络分析",
+    "脳ネットワーク解析",
+    "Análisis de redes cerebrales",
+    "Analyse des réseaux cérébraux",
+    "मस्तिष्क नेटवर्क विश्लेषण",
+    "تحليل شبكات الدماغ",
+    "Hirnnetzwerkanalyse"
+  ],
+  "research-neuro-2": [
+    "脑机接口",
+    "ブレイン・コンピュータ・インタフェース",
+    "Interfaces cerebro-ordenador",
+    "Interfaces cerveau-ordinateur",
+    "मस्तिष्क-कंप्यूटर इंटरफेस",
+    "واجهات الدماغ والحاسوب",
+    "Gehirn-Computer-Schnittstellen"
+  ],
+  "research-neuro-3": [
+    "神经编码",
+    "神経符号化",
+    "Codificación neuronal",
+    "Codage neuronal",
+    "तंत्रिका कोडन",
+    "الترميز العصبي",
+    "Neuronale Codierung"
+  ],
+  "course-pharma-0": [
+    "药代动力学",
+    "薬物動態学",
+    "Farmacocinética",
+    "Pharmacocinétique",
+    "औषधगतिकी",
+    "الحرائك الدوائية",
+    "Pharmakokinetik"
+  ],
+  "course-pharma-1": [
+    "药效动力学",
+    "薬力学",
+    "Farmacodinámica",
+    "Pharmacodynamie",
+    "औषधक्रियाविज्ञान",
+    "الديناميكا الدوائية",
+    "Pharmakodynamik"
+  ],
+  "course-pharma-2": [
+    "药物化学",
+    "医薬品化学",
+    "Química medicinal",
+    "Chimie médicinale",
+    "औषधीय रसायन विज्ञान",
+    "الكيمياء الدوائية",
+    "Medizinische Chemie"
+  ],
+  "research-pharma-0": [
+    "剂量-反应建模",
+    "用量反応モデリング",
+    "Modelado dosis-respuesta",
+    "Modélisation dose-réponse",
+    "खुराक-प्रतिक्रिया मॉडलिंग",
+    "نمذجة الجرعة والاستجابة",
+    "Dosis-Wirkungs-Modellierung"
+  ],
+  "research-pharma-1": [
+    "药物发现分析",
+    "創薬データ解析",
+    "Análisis para el descubrimiento de fármacos",
+    "Analyse pour la découverte de médicaments",
+    "औषधि खोज विश्लेषण",
+    "تحليلات اكتشاف الأدوية",
+    "Analytik der Wirkstoffforschung"
+  ],
+  "research-pharma-2": [
+    "临床试验设计",
+    "臨床試験設計",
+    "Diseño de ensayos clínicos",
+    "Conception d’essais cliniques",
+    "नैदानिक परीक्षण डिज़ाइन",
+    "تصميم التجارب السريرية",
+    "Design klinischer Studien"
+  ],
+  "course-economics-0": [
+    "微观经济学",
+    "ミクロ経済学",
+    "Microeconomía",
+    "Microéconomie",
+    "सूक्ष्म अर्थशास्त्र",
+    "الاقتصاد الجزئي",
+    "Mikroökonomie"
+  ],
+  "course-economics-1": [
+    "宏观经济学",
+    "マクロ経済学",
+    "Macroeconomía",
+    "Macroéconomie",
+    "समष्टि अर्थशास्त्र",
+    "الاقتصاد الكلي",
+    "Makroökonomie"
+  ],
+  "course-economics-2": [
+    "计量经济学",
+    "計量経済学",
+    "Econometría",
+    "Économétrie",
+    "अर्थमिति",
+    "الاقتصاد القياسي",
+    "Ökonometrie"
+  ],
+  "course-economics-3": [
+    "博弈论",
+    "ゲーム理論",
+    "Teoría de juegos",
+    "Théorie des jeux",
+    "खेल सिद्धांत",
+    "نظرية الألعاب",
+    "Spieltheorie"
+  ],
+  "research-economics-0": [
+    "市场设计",
+    "マーケットデザイン",
+    "Diseño de mercados",
+    "Conception des marchés",
+    "बाज़ार डिज़ाइन",
+    "تصميم الأسواق",
+    "Marktdesign"
+  ],
+  "research-economics-1": [
+    "经济预测",
+    "経済予測",
+    "Pronósticos económicos",
+    "Prévisions économiques",
+    "आर्थिक पूर्वानुमान",
+    "التنبؤ الاقتصادي",
+    "Wirtschaftsprognosen"
+  ],
+  "research-economics-2": [
+    "政策因果效果评估",
+    "政策の因果効果評価",
+    "Evaluación causal de políticas",
+    "Évaluation causale des politiques",
+    "नीतियों का कारणात्मक मूल्यांकन",
+    "التقييم السببي للسياسات",
+    "Kausale Politikevaluation"
+  ],
+  "research-economics-3": [
+    "机制设计",
+    "メカニズムデザイン",
+    "Diseño de mecanismos",
+    "Conception de mécanismes",
+    "तंत्र डिज़ाइन",
+    "تصميم الآليات",
+    "Mechanism Design"
+  ],
+  "course-finance-0": [
+    "金融数学",
+    "金融数学",
+    "Matemática financiera",
+    "Mathématiques financières",
+    "वित्तीय गणित",
+    "الرياضيات المالية",
+    "Finanzmathematik"
+  ],
+  "course-finance-1": [
+    "风险管理",
+    "リスク管理",
+    "Gestión de riesgos",
+    "Gestion des risques",
+    "जोखिम प्रबंधन",
+    "إدارة المخاطر",
+    "Risikomanagement"
+  ],
+  "course-finance-2": [
+    "随机微积分",
+    "確率微積分",
+    "Cálculo estocástico",
+    "Calcul stochastique",
+    "प्रसंभाव्य कलन",
+    "حساب التفاضل والتكامل العشوائي",
+    "Stochastische Analysis"
+  ],
+  "course-finance-3": [
+    "精算模型",
+    "保険数理モデル",
+    "Modelos actuariales",
+    "Modèles actuariels",
+    "बीमांकिक मॉडल",
+    "النماذج الاكتوارية",
+    "Versicherungsmathematische Modelle"
+  ],
+  "research-finance-0": [
+    "投资组合优化",
+    "ポートフォリオ最適化",
+    "Optimización de carteras",
+    "Optimisation de portefeuilles",
+    "पोर्टफोलियो इष्टतमीकरण",
+    "تحسين المحافظ الاستثمارية",
+    "Portfoliooptimierung"
+  ],
+  "research-finance-1": [
+    "衍生品定价",
+    "デリバティブ価格評価",
+    "Valoración de derivados",
+    "Évaluation des produits dérivés",
+    "डेरिवेटिव मूल्य निर्धारण",
+    "تسعير المشتقات المالية",
+    "Derivatebewertung"
+  ],
+  "research-finance-2": [
+    "信用风险",
+    "信用リスク",
+    "Riesgo de crédito",
+    "Risque de crédit",
+    "ऋण जोखिम",
+    "مخاطر الائتمان",
+    "Kreditrisiko"
+  ],
+  "research-finance-3": [
+    "保险数据分析",
+    "保険データ分析",
+    "Análisis de datos de seguros",
+    "Analyse des données d’assurance",
+    "बीमा डेटा विश्लेषण",
+    "تحليلات التأمين",
+    "Versicherungsanalytik"
+  ],
+  "course-psych-0": [
+    "心理测量学",
+    "心理測定学",
+    "Psicometría",
+    "Psychométrie",
+    "मनोमिति",
+    "القياس النفسي",
+    "Psychometrie"
+  ],
+  "course-psych-1": [
+    "认知心理学",
+    "認知心理学",
+    "Psicología cognitiva",
+    "Psychologie cognitive",
+    "संज्ञानात्मक मनोविज्ञान",
+    "علم النفس المعرفي",
+    "Kognitive Psychologie"
+  ],
+  "course-psych-2": [
+    "实验心理学",
+    "実験心理学",
+    "Psicología experimental",
+    "Psychologie expérimentale",
+    "प्रायोगिक मनोविज्ञान",
+    "علم النفس التجريبي",
+    "Experimentelle Psychologie"
+  ],
+  "research-psych-0": [
+    "决策建模",
+    "意思決定モデリング",
+    "Modelado de decisiones",
+    "Modélisation des décisions",
+    "निर्णय मॉडलिंग",
+    "نمذجة اتخاذ القرار",
+    "Entscheidungsmodellierung"
+  ],
+  "research-psych-1": [
+    "行为数据分析",
+    "行動データ分析",
+    "Análisis de datos conductuales",
+    "Analyse de données comportementales",
+    "व्यवहार डेटा विश्लेषण",
+    "تحليل البيانات السلوكية",
+    "Verhaltensdatenanalyse"
+  ],
+  "research-psych-2": [
+    "潜变量模型",
+    "潜在変数モデル",
+    "Modelos de variables latentes",
+    "Modèles à variables latentes",
+    "अव्यक्त चर मॉडल",
+    "نماذج المتغيرات الكامنة",
+    "Latente Variablenmodelle"
+  ],
+  "research-psych-3": [
+    "学习动力学",
+    "学習ダイナミクス",
+    "Dinámica del aprendizaje",
+    "Dynamique de l’apprentissage",
+    "अधिगम गतिकी",
+    "ديناميكا التعلم",
+    "Lerndynamik"
+  ],
+  "course-sociology-0": [
+    "社会统计学",
+    "社会統計学",
+    "Estadística social",
+    "Statistique sociale",
+    "सामाजिक सांख्यिकी",
+    "الإحصاء الاجتماعي",
+    "Sozialstatistik"
+  ],
+  "course-sociology-1": [
+    "网络科学",
+    "ネットワーク科学",
+    "Ciencia de redes",
+    "Science des réseaux",
+    "नेटवर्क विज्ञान",
+    "علم الشبكات",
+    "Netzwerkwissenschaft"
+  ],
+  "course-sociology-2": [
+    "政策分析",
+    "政策分析",
+    "Análisis de políticas",
+    "Analyse des politiques publiques",
+    "नीति विश्लेषण",
+    "تحليل السياسات",
+    "Politikanalyse"
+  ],
+  "research-sociology-0": [
+    "社会网络分析",
+    "社会ネットワーク分析",
+    "Análisis de redes sociales",
+    "Analyse des réseaux sociaux",
+    "सामाजिक नेटवर्क विश्लेषण",
+    "تحليل الشبكات الاجتماعية",
+    "Soziale Netzwerkanalyse"
+  ],
+  "research-sociology-1": [
+    "投票理论",
+    "投票理論",
+    "Teoría de votación",
+    "Théorie du vote",
+    "मतदान सिद्धांत",
+    "نظرية التصويت",
+    "Abstimmungstheorie"
+  ],
+  "research-sociology-2": [
+    "基于智能体的建模",
+    "エージェントベースモデリング",
+    "Modelado basado en agentes",
+    "Modélisation à base d’agents",
+    "एजेंट-आधारित मॉडलिंग",
+    "النمذجة القائمة على الوكلاء",
+    "Agentenbasierte Modellierung"
+  ],
+  "research-sociology-3": [
+    "城市动力学",
+    "都市ダイナミクス",
+    "Dinámica urbana",
+    "Dynamique urbaine",
+    "शहरी गतिकी",
+    "ديناميكا المدن",
+    "Stadtdynamik"
+  ],
+  "course-education-studies-0": [
+    "教育测量",
+    "教育測定",
+    "Medición educativa",
+    "Mesure en éducation",
+    "शैक्षिक मापन",
+    "القياس التربوي",
+    "Bildungsmessung"
+  ],
+  "course-education-studies-1": [
+    "学习分析",
+    "学習分析",
+    "Analítica del aprendizaje",
+    "Analyse de l’apprentissage",
+    "अधिगम विश्लेषिकी",
+    "تحليلات التعلم",
+    "Learning Analytics"
+  ],
+  "course-education-studies-2": [
+    "数学教育",
+    "数学教育",
+    "Educación matemática",
+    "Didactique des mathématiques",
+    "गणित शिक्षा",
+    "تعليم الرياضيات",
+    "Mathematikdidaktik"
+  ],
+  "research-education-studies-0": [
+    "自适应学习",
+    "適応学習",
+    "Aprendizaje adaptativo",
+    "Apprentissage adaptatif",
+    "अनुकूली अधिगम",
+    "التعلم التكيفي",
+    "Adaptives Lernen"
+  ],
+  "research-education-studies-1": [
+    "评估建模",
+    "評価モデリング",
+    "Modelado de la evaluación",
+    "Modélisation de l’évaluation",
+    "आकलन मॉडलिंग",
+    "نمذجة التقييم",
+    "Bewertungsmodellierung"
+  ],
+  "research-education-studies-2": [
+    "课程设计",
+    "カリキュラム設計",
+    "Diseño curricular",
+    "Conception des programmes d’enseignement",
+    "पाठ्यक्रम डिज़ाइन",
+    "تصميم المناهج التعليمية",
+    "Curriculumentwicklung"
+  ],
+  "course-linguistics-0": [
+    "句法学",
+    "統語論",
+    "Sintaxis",
+    "Syntaxe",
+    "वाक्यविन्यास",
+    "علم النحو",
+    "Syntax"
+  ],
+  "course-linguistics-1": [
+    "语音学",
+    "音声学",
+    "Fonética",
+    "Phonétique",
+    "स्वनविज्ञान",
+    "علم الأصوات",
+    "Phonetik"
+  ],
+  "course-linguistics-2": [
+    "语义学",
+    "意味論",
+    "Semántica",
+    "Sémantique",
+    "अर्थविज्ञान",
+    "علم الدلالة",
+    "Semantik"
+  ],
+  "course-linguistics-3": [
+    "计算语言学",
+    "計算言語学",
+    "Lingüística computacional",
+    "Linguistique computationnelle",
+    "संगणकीय भाषाविज्ञान",
+    "اللسانيات الحاسوبية",
+    "Computerlinguistik"
+  ],
+  "research-linguistics-0": [
+    "自然语言处理",
+    "自然言語処理",
+    "Procesamiento del lenguaje natural",
+    "Traitement automatique des langues",
+    "प्राकृतिक भाषा प्रसंस्करण",
+    "معالجة اللغات الطبيعية",
+    "Verarbeitung natürlicher Sprache"
+  ],
+  "research-linguistics-1": [
+    "语音识别",
+    "音声認識",
+    "Reconocimiento del habla",
+    "Reconnaissance vocale",
+    "वाक् पहचान",
+    "التعرف على الكلام",
+    "Spracherkennung"
+  ],
+  "research-linguistics-2": [
+    "语言结构建模",
+    "言語構造モデリング",
+    "Modelado de estructuras lingüísticas",
+    "Modélisation de la structure linguistique",
+    "भाषा संरचना मॉडलिंग",
+    "نمذجة البنية اللغوية",
+    "Modellierung von Sprachstrukturen"
+  ],
+  "research-linguistics-3": [
+    "语料库语言学",
+    "コーパス言語学",
+    "Lingüística de corpus",
+    "Linguistique de corpus",
+    "कॉर्पस भाषाविज्ञान",
+    "لسانيات المدونات اللغوية",
+    "Korpuslinguistik"
+  ],
+  "course-philosophy-0": [
+    "形式逻辑",
+    "形式論理学",
+    "Lógica formal",
+    "Logique formelle",
+    "औपचारिक तर्कशास्त्र",
+    "المنطق الشكلي",
+    "Formale Logik"
+  ],
+  "course-philosophy-1": [
+    "科学哲学",
+    "科学哲学",
+    "Filosofía de la ciencia",
+    "Philosophie des sciences",
+    "विज्ञान का दर्शन",
+    "فلسفة العلم",
+    "Wissenschaftsphilosophie"
+  ],
+  "course-philosophy-2": [
+    "认识论",
+    "認識論",
+    "Epistemología",
+    "Épistémologie",
+    "ज्ञानमीमांसा",
+    "نظرية المعرفة",
+    "Erkenntnistheorie"
+  ],
+  "research-philosophy-0": [
+    "推理系统",
+    "推論システム",
+    "Sistemas de razonamiento",
+    "Systèmes de raisonnement",
+    "तर्क प्रणालियाँ",
+    "أنظمة الاستدلال",
+    "Schlussfolgerungssysteme"
+  ],
+  "research-philosophy-1": [
+    "形式认识论",
+    "形式認識論",
+    "Epistemología formal",
+    "Épistémologie formelle",
+    "औपचारिक ज्ञानमीमांसा",
+    "نظرية المعرفة الشكلية",
+    "Formale Erkenntnistheorie"
+  ],
+  "research-philosophy-2": [
+    "算法伦理",
+    "アルゴリズム倫理",
+    "Ética de los algoritmos",
+    "Éthique des algorithmes",
+    "कलनविधियों की नैतिकता",
+    "أخلاقيات الخوارزميات",
+    "Algorithmenethik"
+  ],
+  "course-arts-0": [
+    "设计几何学",
+    "デザイン幾何学",
+    "Geometría del diseño",
+    "Géométrie de la conception",
+    "डिज़ाइन ज्यामिति",
+    "هندسة التصميم",
+    "Designgeometrie"
+  ],
+  "course-arts-1": [
+    "数字媒体",
+    "デジタルメディア",
+    "Medios digitales",
+    "Médias numériques",
+    "डिजिटल मीडिया",
+    "الوسائط الرقمية",
+    "Digitale Medien"
+  ],
+  "course-arts-2": [
+    "音乐声学",
+    "音楽音響学",
+    "Acústica musical",
+    "Acoustique musicale",
+    "संगीत ध्वनिकी",
+    "الصوتيات الموسيقية",
+    "Musikalische Akustik"
+  ],
+  "research-arts-0": [
+    "生成式设计",
+    "ジェネレーティブデザイン",
+    "Diseño generativo",
+    "Conception générative",
+    "जनरेटिव डिज़ाइन",
+    "التصميم التوليدي",
+    "Generatives Design"
+  ],
+  "research-arts-1": [
+    "计算艺术",
+    "コンピュテーショナルアート",
+    "Arte computacional",
+    "Art computationnel",
+    "संगणकीय कला",
+    "الفن الحاسوبي",
+    "Computerkunst"
+  ],
+  "research-arts-2": [
+    "音频信号分析",
+    "音響信号解析",
+    "Análisis de señales de audio",
+    "Analyse de signaux audio",
+    "ऑडियो संकेत विश्लेषण",
+    "تحليل الإشارات الصوتية",
+    "Audiosignalanalyse"
+  ],
+  "research-arts-3": [
+    "参数化建筑",
+    "パラメトリック建築",
+    "Arquitectura paramétrica",
+    "Architecture paramétrique",
+    "पैरामीट्रिक वास्तुकला",
+    "العمارة البارامترية",
+    "Parametrische Architektur"
+  ],
+  "course-history-0": [
+    "数字人文",
+    "デジタル人文学",
+    "Humanidades digitales",
+    "Humanités numériques",
+    "डिजिटल मानविकी",
+    "العلوم الإنسانية الرقمية",
+    "Digital Humanities"
+  ],
+  "course-history-1": [
+    "历史数据方法",
+    "歴史データ分析手法",
+    "Métodos para datos históricos",
+    "Méthodes d’analyse de données historiques",
+    "ऐतिहासिक डेटा विधियाँ",
+    "مناهج البيانات التاريخية",
+    "Methoden für historische Daten"
+  ],
+  "course-history-2": [
+    "文本分析",
+    "テキスト分析",
+    "Análisis de textos",
+    "Analyse de textes",
+    "पाठ विश्लेषण",
+    "تحليل النصوص",
+    "Textanalyse"
+  ],
+  "research-history-0": [
+    "历史网络",
+    "歴史ネットワーク",
+    "Redes históricas",
+    "Réseaux historiques",
+    "ऐतिहासिक नेटवर्क",
+    "الشبكات التاريخية",
+    "Historische Netzwerke"
+  ],
+  "research-history-1": [
+    "文化数据分析",
+    "文化データ分析",
+    "Analítica cultural",
+    "Analyse des données culturelles",
+    "सांस्कृतिक डेटा विश्लेषण",
+    "تحليلات الثقافة",
+    "Kulturanalytik"
+  ],
+  "research-history-2": [
+    "空间史",
+    "空間史",
+    "Historia espacial",
+    "Histoire spatiale",
+    "स्थानिक इतिहास",
+    "التاريخ المكاني",
+    "Raumgeschichte"
+  ],
+  "course-law-0": [
+    "定量政策分析",
+    "定量的政策分析",
+    "Análisis cuantitativo de políticas",
+    "Analyse quantitative des politiques",
+    "मात्रात्मक नीति विश्लेषण",
+    "التحليل الكمي للسياسات",
+    "Quantitative Politikanalyse"
+  ],
+  "course-law-1": [
+    "法律信息学",
+    "法情報学",
+    "Informática jurídica",
+    "Informatique juridique",
+    "विधिक सूचना विज्ञान",
+    "المعلوماتية القانونية",
+    "Rechtsinformatik"
+  ],
+  "course-law-2": [
+    "证据评估",
+    "証拠評価",
+    "Evaluación de pruebas",
+    "Évaluation des preuves",
+    "साक्ष्य मूल्यांकन",
+    "تقييم الأدلة",
+    "Beweisbewertung"
+  ],
+  "research-law-0": [
+    "算法问责",
+    "アルゴリズムの説明責任",
+    "Rendición de cuentas algorítmica",
+    "Responsabilité algorithmique",
+    "कलनविधि की जवाबदेही",
+    "المساءلة الخوارزمية",
+    "Algorithmische Rechenschaftspflicht"
+  ],
+  "research-law-1": [
+    "监管影响分析",
+    "規制影響分析",
+    "Análisis del impacto normativo",
+    "Analyse d’impact de la réglementation",
+    "विनियामक प्रभाव विश्लेषण",
+    "تحليل الأثر التنظيمي",
+    "Regulierungsfolgenabschätzung"
+  ],
+  "research-law-2": [
+    "法律文本分析",
+    "法律テキスト分析",
+    "Análisis de textos jurídicos",
+    "Analyse de textes juridiques",
+    "विधिक पाठ विश्लेषण",
+    "تحليل النصوص القانونية",
+    "Rechtstextanalyse"
+  ],
+  "course-agriculture-0": [
+    "农学",
+    "農学",
+    "Agronomía",
+    "Agronomie",
+    "कृषिविज्ञान",
+    "علم الزراعة",
+    "Agronomie"
+  ],
+  "course-agriculture-1": [
+    "食品工程",
+    "食品工学",
+    "Ingeniería de alimentos",
+    "Génie alimentaire",
+    "खाद्य अभियांत्रिकी",
+    "هندسة الأغذية",
+    "Lebensmitteltechnik"
+  ],
+  "course-agriculture-2": [
+    "农业统计学",
+    "農業統計学",
+    "Estadística agrícola",
+    "Statistique agricole",
+    "कृषि सांख्यिकी",
+    "الإحصاء الزراعي",
+    "Agrarstatistik"
+  ],
+  "research-agriculture-0": [
+    "精准农业",
+    "精密農業",
+    "Agricultura de precisión",
+    "Agriculture de précision",
+    "परिशुद्ध कृषि",
+    "الزراعة الدقيقة",
+    "Präzisionslandwirtschaft"
+  ],
+  "research-agriculture-1": [
+    "作物建模",
+    "作物モデリング",
+    "Modelado de cultivos",
+    "Modélisation des cultures",
+    "फसल मॉडलिंग",
+    "نمذجة المحاصيل",
+    "Pflanzenbestandsmodellierung"
+  ],
+  "research-agriculture-2": [
+    "食品过程控制",
+    "食品プロセス制御",
+    "Control de procesos alimentarios",
+    "Commande des procédés alimentaires",
+    "खाद्य प्रक्रिया नियंत्रण",
+    "التحكم في عمليات تصنيع الأغذية",
+    "Lebensmittelprozessregelung"
+  ]
+}

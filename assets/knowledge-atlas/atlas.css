@@ -47,3 +47,20 @@
 @media(max-width:1050px){.atlas-main{grid-template-columns:minmax(0,1fr) 280px}.atlas-intro{gap:20px}.atlas-stage canvas{height:600px}.atlas-stage{min-height:600px}.atlas-panel{max-height:600px}}
 @media(max-width:800px){.atlas-intro,.atlas-main{grid-template-columns:minmax(0,1fr)}.atlas-hero{padding:35px 0}.atlas-tally{border-left:0;border-top:1px solid #7d92ab55;padding:16px 0 0;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.atlas-tally strong{font-size:1.5rem}.atlas-tally span{font-size:.62rem}.atlas-topbar{grid-template-columns:1fr 1fr;padding:12px;gap:9px}.atlas-search-wrap{grid-column:1/-1}.atlas-stage,.atlas-stage canvas{min-height:0;height:520px}.atlas-panel{border-left:0;border-top:1px solid #ced9e7;max-height:430px}.atlas-note{display:block}.atlas-ror-form{grid-template-columns:1fr}.atlas-ror-form label{grid-column:auto}.atlas-ror-form button{min-height:43px}.atlas-hero h1{letter-spacing:-.04em}}
 @media(max-width:480px){.atlas-section>.wrap,.atlas-app.wrap{width:calc(100% - 18px)}.atlas-stage,.atlas-stage canvas{height:420px}.atlas-stage-top{left:10px;right:10px;font-size:.57rem}.atlas-stage-bottom{left:10px;right:10px;font-size:.57rem;gap:8px}.atlas-hud{right:8px;top:40px;gap:5px}.atlas-hud button{width:35px;height:35px}.atlas-legend{padding:10px 12px;gap:5px 10px}.atlas-note{padding:0 12px 12px}.atlas-panel{padding:18px 13px}.atlas-hero h1{font-size:2.65rem}.atlas-topbar select{font-size:.76rem}}
+
+.atlas-language-note{margin:0;padding:0 20px 12px;color:#526c83;font-size:.73rem;line-height:1.5}
+.atlas-topbar,.atlas-ror-form,.atlas-ror-result{min-width:0}
+.atlas-results button>span,.atlas-panel-list button>span{overflow-wrap:anywhere;min-width:0}.atlas-results small{white-space:normal;max-width:45%;text-align:end}
+.atlas-stage-bottom span:last-child{text-align:end;overflow-wrap:anywhere}
+html[dir=rtl] .atlas-tally{border-left:0;border-inline-start:1px solid #7d92ab55;padding-left:0;padding-inline-start:26px}
+html[dir=rtl] .atlas-panel{border-left:0;border-inline-start:1px solid #c5d4e2}
+html[dir=rtl] .atlas-panel-list{padding-right:0;padding-inline-end:5px}
+html[dir=rtl] .atlas-panel-list button,html[dir=rtl] .atlas-results button{text-align:start}
+html[dir=rtl] .atlas-panel-list button small{margin-left:0;margin-inline-start:auto}
+html[dir=rtl] #atlas-visible-count{margin-left:0;margin-inline-start:auto}
+html[dir=rtl] .atlas-hero h1,html[lang=hi] .atlas-hero h1{letter-spacing:normal}
+html[dir=rtl] .atlas-note strong{max-width:40%}
+html[dir=rtl] .atlas-hud{right:auto;left:14px}
+html[dir=rtl] .atlas-sources a{margin-right:0;margin-inline-end:18px}
+@media(max-width:800px){html[dir=rtl] .atlas-panel{border-inline-start:0}html[dir=rtl] .atlas-tally{border-inline-start:0;padding-inline-start:0}}
+@media(max-width:480px){html[dir=rtl] .atlas-hud{left:8px}.atlas-language-note{padding:0 12px 10px}}

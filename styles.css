@@ -310,3 +310,33 @@ html[lang="ko"] .frontier-subtitle{font-family:Manrope,"Apple SD Gothic Neo","No
 .map-mobile-node,.map-mobile-node[class*="topic-"]{border:0;border-bottom:1px solid #6b7a83;border-radius:0;background:transparent;color:#d5e1e8}
 .map-mobile-node.is-active{background:transparent;color:#f3dba5;border-color:#f3dba5}
 @media(max-width:920px){.map-canvas{min-width:1100px}}
+
+/* Nine-language navigation: genuine links, keyboard-visible, no JS dependency. */
+.locale-picker{position:relative;flex:none;margin-inline-start:auto;z-index:35}
+.locale-picker summary{list-style:none;display:flex;align-items:center;gap:5px;white-space:nowrap;cursor:pointer;color:#334d70;font-size:.75rem;padding:8px 9px;border:1px solid #dbe3ed;border-radius:8px;font-weight:650;background:white}
+.locale-picker summary::-webkit-details-marker{display:none}.locale-picker summary:focus-visible,.locale-options a:focus-visible{outline:2px solid #4869d8;outline-offset:2px}
+.locale-caret{font-size:.65rem;color:#71849d}.locale-options{position:absolute;inset-inline-end:0;top:calc(100% + 8px);min-width:156px;padding:5px;display:grid;border:1px solid #d7e1ec;background:white;border-radius:10px;box-shadow:0 12px 30px #13284c2b;max-height:min(55vh,420px);overflow:auto}
+.locale-options a{display:block;border-radius:6px;padding:8px 10px;color:#34485f;font-size:.83rem;text-align:start;white-space:nowrap}.locale-options a:hover,.locale-options a[aria-current=true]{background:#eaf0fc;color:#2347ad;font-weight:700;text-decoration:none}
+.translation-note{font-size:.84rem;color:#586b83;padding:14px 18px;background:#f1f4f9;border:1px solid #dbe2ea;border-radius:10px;margin-bottom:24px;line-height:1.6}
+html[lang=hi],html[lang=ar]{font-family:system-ui,-apple-system,'Noto Sans Devanagari','Noto Sans Arabic',sans-serif}
+html[lang=hi] :is(h1,h2,h3),html[lang=ar] :is(h1,h2,h3){font-family:system-ui,-apple-system,'Noto Sans Devanagari','Noto Sans Arabic',sans-serif;letter-spacing:normal}
+html[dir=rtl] :is(.wordmark,.paper,.profile,.footer-top,.section-heading,.catalog-head){text-align:start}
+html[dir=rtl] .wordmark strong,html[dir=rtl] .wordmark small{direction:ltr;text-align:right}
+html[dir=rtl] :is(.wordmark,.kicker,.atlas-stage-top){letter-spacing:normal}
+html[dir=rtl] .menu-toggle{margin-left:0;margin-inline-start:auto}
+html[dir=rtl] .steps{padding-left:0;padding-inline-start:1.2em}
+html[dir=rtl] .map-scroll{direction:ltr}html[dir=rtl] .map-information{direction:rtl}
+html:not([lang=en]):not([lang=ko]) .map-canvas .map-node text{font-size:85%}
+html[lang=de] :is(#navigation a,.locale-picker summary),html[lang=fr] :is(#navigation a,.locale-picker summary){font-size:.73rem}
+@media(max-width:1180px){.locale-picker{margin-inline-start:0}}
+@media(max-width:650px){.locale-picker summary{font-size:.68rem;padding:7px 6px;gap:3px}.locale-options{min-width:135px}.wordmark strong{font-size:13px}.wordmark{gap:5px}.nav-inner{gap:6px}}
+@media(max-width:360px){.locale-picker summary>span:first-child{display:none}.locale-picker summary{padding:7px 5px}.wordmark img.lab-logo{width:31px;height:31px}.menu-toggle{padding:7px 6px}}
+
+/* Prevent long localized compound terms from enlarging narrow viewports. */
+html:not([lang=en]):not([lang=ko]) :is(h1,h2,h3,h4,p,li,a,span,small,button,summary,figcaption){overflow-wrap:anywhere}
+html:is([lang=de],[lang=es],[lang=fr]) :is(h1,h2,h3,h4,p,li){hyphens:auto}
+html[lang=zh] .hero h1,html[lang=ja] .hero h1{font-size:clamp(2.6rem,5.2vw,4.9rem);letter-spacing:-.035em;line-height:1.13;word-break:keep-all}
+html[lang=de] .hero h1,html[lang=es] .hero h1,html[lang=fr] .hero h1,html[lang=ar] .hero h1{font-size:clamp(2.7rem,5vw,4.8rem);letter-spacing:-.035em;line-height:1.08}
+html[lang=ar] .hero h1{letter-spacing:normal}
+html:is([lang=ar],[lang=hi]) :is(.kicker,.art-top,.art-bottom,.wordmark small,.paper-year){font-family:system-ui,-apple-system,sans-serif;letter-spacing:normal}
+@media(max-width:650px){html[lang=zh] .hero h1,html[lang=ja] .hero h1{font-size:clamp(2.4rem,9vw,3.6rem)}html[lang=de] .hero h1,html[lang=es] .hero h1,html[lang=fr] .hero h1,html[lang=ar] .hero h1{font-size:clamp(2.35rem,9vw,3.2rem)}}

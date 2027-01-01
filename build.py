@@ -8,7 +8,7 @@ from urllib.parse import quote
 ROOT=Path(__file__).resolve().parent
 D=json.loads((ROOT/'site.json').read_text(encoding='utf-8'))
 ORIGIN='https://deepmathlab.github.io/'
-VERSION='3.0.0'
+VERSION='3.1.0'
 sys.dont_write_bytecode=True
 from localize import bilingual_page
 from research_map import render_map
@@ -227,9 +227,11 @@ markup=render('home','home.html')
 (ROOT/'home.html').write_text(bilingual_page(markup,'home.html','en'),encoding='utf-8')
 (ROOT/'ko'/'home.html').write_text(bilingual_page(markup,'home.html','ko'),encoding='utf-8')
 (ROOT/'publications.bib').write_text('\n\n'.join(bibtex(i) for i in PUBS)+'\n',encoding='utf-8')
-(ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+prefix+("" if p=="home" else route(p))}</loc></url>\n' for prefix in ('','ko/') for p in pages if p not in ('not-found','resources'))+'</urlset>\n',encoding='utf-8')
+from multilingual import build_multilingual, LANGS
+build_multilingual(ROOT,ORIGIN,[route(p) for p in pages]+['home.html'])
+(ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+prefix+("" if p=="home" else route(p))}</loc></url>\n' for prefix in ('' if lang=='en' else lang+'/' for lang in LANGS) for p in pages if p not in ('not-found','resources'))+'</urlset>\n',encoding='utf-8')
 # Preserve earlier project-site HTML URLs as same-origin aliases after migration.
 from legacy_redirects import build_legacy
 build_legacy(ROOT, ORIGIN)
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+ORIGIN+'sitemap.xml\n',encoding='utf-8')
-print(f'Built {2*(len(pages)+1)} English/Korean HTML pages, {len(PUBS)} publications; section counts: '+str({k:len(v) for k,v in SECTIONS.items()}))
+print(f'Built {2*(len(pages)+1)} base English/Korean HTML pages, {len(PUBS)} publications; section counts: '+str({k:len(v) for k,v in SECTIONS.items()}))
