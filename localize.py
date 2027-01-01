@@ -10,7 +10,7 @@ from urllib.parse import urlsplit, urlunsplit
 
 ROOT=Path(__file__).resolve().parent
 ORIGIN='https://deepmathlab.github.io/'
-PAGES={'index.html','home.html','research.html','publications.html','education.html','people.html','talks.html','news.html','outreach.html','join.html','contact.html','resources.html','404.html'}
+PAGES={'index.html','home.html','research.html','publications.html','education.html','atlas.html','people.html','talks.html','news.html','outreach.html','join.html','contact.html','resources.html','404.html'}
 VOID={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
 MAP={}
 for path in sorted((ROOT/'localization').glob('ko-*.json')):
@@ -108,6 +108,7 @@ def bilingual_page(markup,filename,lang):
     if lang=='ko':
         markup=markup.replace('Mathematics<br>for a <span>computable</span><br>energy future.','수학으로 여는<br><span>에너지의 미래.</span>')
         parser=KoreanHTML();parser.feed(markup);markup=''.join(parser.out)
+        if filename=='atlas.html':markup=markup.replace('<h1>수학 <span>으로 세계를 연결하다.</span></h1>','<h1>수학으로 <span>세계를 연결하다.</span></h1>')
     canonical=ORIGIN+('ko/' if lang=='ko' else '')+('' if filename in ('index.html','home.html') else filename)
     alternates='<link rel="alternate" hreflang="en" href="'+ORIGIN+('' if filename in ('index.html','home.html') else filename)+'"><link rel="alternate" hreflang="ko" href="'+ORIGIN+'ko/'+('' if filename in ('index.html','home.html') else filename)+'"><link rel="alternate" hreflang="x-default" href="'+ORIGIN+('' if filename in ('index.html','home.html') else filename)+'"><meta property="og:locale" content="'+('ko_KR' if lang=='ko' else 'en_US')+'">'
     markup=markup.replace('</head>',alternates+'</head>',1)

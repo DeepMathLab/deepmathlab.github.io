@@ -8,10 +8,11 @@ from urllib.parse import quote
 ROOT=Path(__file__).resolve().parent
 D=json.loads((ROOT/'site.json').read_text(encoding='utf-8'))
 ORIGIN='https://deepmathlab.github.io/'
-VERSION='2.7.1'
+VERSION='3.0.0'
 sys.dont_write_bytecode=True
 from localize import bilingual_page
 from research_map import render_map
+from knowledge_atlas import render_atlas
 C=D['copy']
 SECTIONS={k:[] for k in ['teaching','student_projects','talks','outreach','news','active_research']}
 PUBS=[]
@@ -32,8 +33,8 @@ def unique(items, key):
     return output
 PUBS=sorted(unique(PUBS,lambda i:i.get('doi','').lower() or i['title'].lower()),key=lambda i:-int(i['year']))
 for key in SECTIONS: SECTIONS[key]=unique(SECTIONS[key],lambda i:(i['title'],i.get('eyebrow','')))
-NAV={'research':'Research','publications':'Publications','education':'Education','people':'People','talks':'Talks','news':'News','outreach':'Outreach','join':'Join'}
-TITLES={'home':'Mathematical intelligence for energy','research':'Research','publications':'Publications','education':'Education','people':'People','talks':'Talks','news':'News','outreach':'Outreach','join':'Join the lab','contact':'Contact','not-found':'Page not found','resources':'Resources'}
+NAV={'research':'Research','publications':'Publications','education':'Education','atlas':'Knowledge Atlas','people':'People','talks':'Talks','news':'News','outreach':'Outreach','join':'Join'}
+TITLES={'home':'Mathematical intelligence for energy','research':'Research','publications':'Publications','education':'Education','atlas':'Knowledge Atlas','people':'People','talks':'Talks','news':'News','outreach':'Outreach','join':'Join the lab','contact':'Contact','not-found':'Page not found','resources':'Resources'}
 def e(x): return html.escape(str(x or ''),quote=True)
 def plain(x): return e(x).replace('\n','<br>')
 def href(x):
@@ -146,6 +147,7 @@ def leader(show_photo=True):
     group='leader' if show_photo else 'leader leader-compact'
     return f'<div class="{group}" id="hyunju-kim">{portrait}<div><p class="kicker">Principal investigator</p><h2>Hyunju Kim, Ph.D.</h2><p class="leader-role">{e(C["pi_role"])} · KENTECH</p><p>{plain(C["pi_department"])}</p><ul class="pi-affiliations">{"".join("<li>"+e(i)+"</li>" for i in C.get("pi_affiliations",[]))}</ul><p>{e(C["pi_description"])}</p><p>{e(C["pi_education"])}</p><div class="card-links">{a("Official faculty profile",D["profile_url"])}{a("Research profile",D["research_url"])}</div>{social_profiles()}</div></div>'
 def render_content(page):
+    if page=='atlas':return render_atlas()
     if page=='home':
         hero='''<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="kicker">KOREA INSTITUTE OF ENERGY TECHNOLOGY / DEEP-MATH LAB</p><h1>Mathematics<br>for a <span>computable</span><br>energy future.</h1><p class="hero-dek">From rigorous mathematical analysis to scientific AI and energy-system simulation, we explore how computation can make complex physics more understandable.</p><div class="hero-actions">'''+a("Explore our research","research.html#research-map","button-primary")+a("Discover our publications","publications.html","button-ghost")+'''</div></div><div class="hero-art"><div class="art-top"><span>SCULPTURAL MATHEMATICS</span></div><img src="assets/editorial/hero.webp" width="1448" height="1086" alt="Precision-machined mathematical surface with optical grid projections" fetchpriority="high" decoding="async"></div></div><div class="wrap hero-fields">'''+''.join(f'<span>{e(i)}</span>' for i in D['application_areas'])+'''<span>Power semiconductors</span></div></section>'''
         themes=section('01 / Research','Three converging research directions',research_cards(),'Mathematics grounds the algorithms; scientific AI expands the tools; physical systems provide the questions.',('All research','research.html#research-map'),ident='research')
@@ -215,7 +217,7 @@ def render(page,alias=None):
 <body id="top" class="page-{page}"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap nav-inner"><a class="wordmark" href="index.html" aria-label="Deep-Math Lab homepage"><img class="lab-logo" src="assets/brand/deep-math-symbol.png" width="240" height="240" alt="" aria-hidden="true"><span><strong>DEEP-MATH<span class="brand-lab"> LAB</span></strong><small>KENTECH / COMPUTATIONAL MATHEMATICS</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button><nav id="navigation" aria-label="Primary navigation">{nav}</nav></div></header>
 <main id="main">{content}</main>
 <footer class="site-footer"><div class="wrap"><div class="footer-top"><div><p class="kicker">KENTECH · NAJU, REPUBLIC OF KOREA</p><h2>DEEP-MATH Lab</h2><p>{e(D["brand_full_name"])}</p></div><div>{a("Contact the lab","contact.html")}{a("Back to top","#top")}</div></div><nav aria-label="Footer navigation">{footer}</nav><div class="footer-bottom"><small>© 2026 Deep-Math Lab · Korea Institute of Energy Technology · <a href="https://github.com/DeepMathLab/deepmathlab.github.io/blob/main/ASSET_LICENSES.md">Asset licenses</a></small><small>Visual media: scientific visualizations, editorial illustrations and archival photographs.</small></div></div></footer></body></html>'''
-pages=['home','research','publications','education','people','talks','news','outreach','join','contact','resources','not-found']
+pages=['home','research','publications','education','atlas','people','talks','news','outreach','join','contact','resources','not-found']
 (ROOT/'ko').mkdir(exist_ok=True)
 for p in pages:
     name=route(p);markup=render(p)

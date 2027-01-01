@@ -1,3 +1,8 @@
+## 3.0.0 — 2027-01-01
+
+- Added bilingual Global Knowledge Atlas between Education and People: interactive perspective knowledge sphere, rotation, zoom, search and filters.
+- Curated 657 nodes and 1,421 relationships spanning 39 disciplines, 185 course topics, 214 research topics including all 63 MSC2020 areas, 80 universities and 70 companies; global ROR search adds temporary institution nodes. Connections explain educational/application pathways, not affiliation.
+
 # Changelog
 
 ## 2.7.0 — 2026-12-31
