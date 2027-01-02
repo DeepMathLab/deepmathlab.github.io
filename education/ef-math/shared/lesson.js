@@ -31,9 +31,14 @@ const tabs=block(active).map((u,j)=>{
 const proof=current.derive?`<details class="proof" ${query.has('proof')?'open':''}><summary>${t('식이 나오는 과정과 한계','Derivation and limits')}</summary>
  <div><div><h3>${t('직접 계산해 보기','Work it out')}</h3><p>${current.derive}</p></div><div><h3>${t('어디까지 성립할까?','When does this hold?')}</h3><p>${current.limit}</p></div></div>
 </details>`:'';
-const videos=`<nav class="playlist" aria-label="${t('영상 목차','Video list')}">
- ${chapters.map(([start,label],i)=>`<details ${i===active?'open':''}><summary>${label} · ${block(i).length}</summary>
- ${block(i).map((u,j)=>`<a href="${pathFor(start+j,'film'+(start+j))}" ${start+j===unit?'aria-current="true"':''}>${icon('play',14)} ${digits(start+j+1)} · ${u.title}</a>`).join('')}</details>`).join('')}
+const selectedTrack=query.get('track')==='applied'?1:0;
+const videos=`<nav class="playlist" aria-label="${t('강의 목차','Lecture list')}">
+ ${chapters.map(([start,label],i)=>`<details ${i===active?'open':''}><summary>${label} · ${block(i).length*2}${t('강',' lessons')}</summary>
+ ${block(i).map((u,j)=>{
+  const k=start+j;
+  return channelLessons[lang][k].map((film,part)=>`<a href="?unit=${k+1}${catalogFilter?'&group='+groupNumber:''}&track=${part?'applied':'foundation'}#film${k}" ${k===unit?'data-part="'+part+'"':''}>
+   ${icon('play',14)}<span><b>${digits(k+1)} · ${part?t('심화 응용','Applications'):t('기초 원리','Foundations')}</b><br>${channelText(film.title)}</span></a>`).join('');
+ }).join('')}</details>`).join('')}
 </nav>`;
 heading();
 document.documentElement.style.setProperty('--ink',course[7]);
@@ -49,6 +54,7 @@ get('main').innerHTML=`
    </nav>
   </div><img alt="" src="assets/cover.jpg">
  </div></section>
+ <div class="wrap">${channelBanner(lang,units.length)}</div>
  <section class="wrap" id="study">
   ${jump}
   <nav class="tabs ${block(active).length===6?'six':''}" aria-label="${t('실험 선택','Select a lesson')}">${tabs}</nav>
@@ -113,9 +119,15 @@ get('main').innerHTML=`
  </section>
  ${id===20?'<section id="training" class="wrap"></section>':''}
  <section class="tint" id="videos"><div class="wrap pad">
-  <h2>${t('강의 영상','Video lessons')}</h2>
-  <p class="lead">${t('한국어판에는 한국어, 영어판에는 영어 AI 합성 음성과 자막이 들어 있습니다. MP4를 내려받아도 들을 수 있어요.','Each MP4 includes AI-generated narration and captions in the selected language, even offline.')}</p>
-  <div class="films">${videos}</div>
+  <h2>${t('강의 영상과 대본','Lessons and transcripts')}</h2>
+  <p class="lead">${t(`한국어와 영어로 각각 기초 ${units.length}강과 심화 응용 ${units.length}강을 제공합니다.`,`Each language includes ${units.length} foundations lessons and ${units.length} applications lessons.`)}</p>
+  <div class="films">
+   <article class="film current" id="film${unit}">
+    <div class="filmHead"><h3>${digits(unit+1)} · ${current.title}</h3><a class="link" href="#study">${t('실험','Lab')} ${icon('go',17)}</a></div>
+    <div id="channelPlayer"></div>
+   </article>
+   ${videos}
+  </div>
  </div></section>
  <section class="wrap pad" id="library">
   <h2>${t('학습 자료','Resources')}</h2>
@@ -210,62 +222,14 @@ if(query.has('choice')){
  answers[choice]?.click();
 }
 
-function addFilm(key,i){
- const cues=clips[lang][i],base='assets/'+key+'-'+lang;
- const box=document.createElement('article');
- box.className=i===unit?'film current':'film';box.id='film'+i;
- box.innerHTML=`<div class="filmHead"><h3>${digits(i+1)} · ${units[i].title}</h3><a class="link" href="${i===unit?'':'?unit='+(i+1)}#study">${t('실험','Lab')} ${icon('go',17)}</a></div>
-  ${scriptPassage(i,lang,'intro')}
-  <video controls playsinline preload="metadata" aria-label="${units[i].title}" poster="${base}.jpg" src="${base}.mp4"></video>
-  <div class="playingLine" hidden></div>
-  <div class="filmTools"><label><input type="checkbox"> ${t('AI 합성 음성','AI narration')}</label>
-   <a href="${base}.mp4" download>${icon('download',16)} MP4</a>
-   <a href="${base}.vtt" download>${icon('download',16)} VTT</a></div>
-  <details><summary>${t('해설 대본과 단계별 풀이','Annotated transcript and worked example')}</summary>
-   ${scriptPassage(i,lang,'before')}
-   ${cues.map(([s,,text])=>`<button data-time="${s}"><span>${Math.floor(s/60)}:${digits(s%60)}</span>${text}</button>`).join('')}
-   ${scriptPassage(i,lang,'after')}
-  </details>`;
- document.querySelector('.films').prepend(box);
- const video=box.querySelector('video'),voice=box.querySelector('input');
- // Sidecar VTT files are restricted on file URLs, so load the same cues locally.
- const track=video.addTextTrack('captions',t('한국어','English'),lang);
- cues.forEach(([s,e,text])=>track.addCue(new VTTCue(s,e,text)));
- track.mode='hidden';
- const resume=query.get('film')===box.id?Number(query.get('at')):0;
- voice.checked=!query.has('muted');
- if(query.get('film')===box.id){
-  get('videos').dataset.current=box.id;
-  box.querySelector('details').open=query.has('transcript');
- }
- video.addEventListener('loadedmetadata',()=>{
-  if(resume>0 && resume<video.duration)video.currentTime=resume;
- });
- video.addEventListener('loadedmetadata',async()=>{
-  if(location.protocol==='file:' || !video.seekable.length || video.seekable.end(0)>0)return;
-  const data=await fetch(video.src).then(r=>r.ok?r.blob():null).catch(()=>null);
-  if(!data)return;
-  const playing=!video.paused,at=video.currentTime;
-  video.src=URL.createObjectURL(data);video.currentTime=at;
-  if(playing)video.play();
- },{once:true});
- const cueButtons=box.querySelectorAll('[data-time]');
- video.onplay=()=>{
-  get('videos').dataset.current=box.id;
-  document.querySelectorAll('video').forEach(v=>{if(v!==video)v.pause()});
-  animation(false);
- };
- connectNarration(video,voice,cues,cueButtons);
- cueButtons.forEach(b=>b.onclick=()=>{
-  video.currentTime=Number(b.dataset.time)+.01;
-  video.scrollIntoView({block:'center'});
-  video.focus({preventScroll:true});
-  video.play();
- });
+mountChannel(get('channelPlayer'),lang,unit,selectedTrack);
+if(query.has('scenes')){
+ const scenes=query.get('scenes').split(',');
+ get('channelPlayer').querySelectorAll('details').forEach((node,i)=>node.open=scenes.includes(String(i)));
 }
-addFilm(['concept','motion','extension','application'][unit]||'topic'+digits(unit+1),unit);
 document.querySelector('header nav a[href="#videos"]').href='#film'+unit;
 
+bindOpening(unit);
 mountDeepen(get('deepen'),unit,query.getAll('problem'));
 if(id===20){
  const host=get('architectureLab');

@@ -1,6 +1,6 @@
 const lessons = [
   {
-    id:'euler', duration:'1:12',
+    id:'euler',
     title:['기울기와 오일러법','Slopes and Euler’s method'],
     intro:['지금의 기울기로 다음 점을 예측해 봅니다.','Use the current slope to predict the next point.'],
     body:[
@@ -16,7 +16,7 @@ const lessons = [
     why:['1.25 + 0.25 × 1.25 = 1.5625입니다. 기울기를 중간에 한 번 더 바꾼 덕분에 정확해에 가까워졌어요.','1.25 + 0.25 × 1.25 = 1.5625. Updating the slope halfway brings us closer to the exact answer.']
   },
   {
-    id:'rk4',duration:'1:20',
+    id:'rk4',
     title:['네 기울기로 푸는 RK4','Four slopes with RK4'],
     intro:['룽게–쿠타법으로 한 걸음의 오차를 줄여 봅니다.','Try a Runge–Kutta step and measure the error.'],
     body:[
@@ -32,7 +32,7 @@ const lessons = [
     why:['정확한 높이는 약 1.64872입니다. 오일러법은 약 1.60181, RK4는 약 1.64844이므로 RK4가 더 가깝습니다.','The exact height is about 1.64872. Euler gives about 1.60181 and RK4 about 1.64844, so RK4 is closer.']
   },
   {
-    id:'pendulum',duration:'1:06',
+    id:'pendulum',
     title:['진자의 움직임과 오차','Pendulums and error'],
     intro:['진폭이 커지는 이유를 3D 진자로 알아봅니다.','See why a simulated pendulum swings farther.'],
     body:[

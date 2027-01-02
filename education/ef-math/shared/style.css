@@ -23,6 +23,7 @@ svg{flex:none;vertical-align:middle}
 .bar{min-height:74px}
 .brand,.link,.languages,.bar nav,.actions,.button,.breadcrumb,.sectionLabel,.kicker,.filmTools a,.filmTools label{display:inline-flex;align-items:center;gap:9px}
 .brand{font-size:24px;line-height:1;font-weight:800;letter-spacing:-.045em}
+.brand img{mix-blend-mode:multiply}
 .bar nav{gap:clamp(20px,2.9vw,44px);font-weight:600;color:#354c68}
 .bar nav a,.languages button,.link{padding:9px 0}
 .bar nav a:hover,.languages button[aria-pressed=true],.link:hover,.topics a:hover{color:var(--blue)}

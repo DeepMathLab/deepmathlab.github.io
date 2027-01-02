@@ -31,11 +31,8 @@ function page() {
     </section>
     <section id="lessons" class="wrap section">
       <div class="title-row"><h2>${nav.lessons}</h2><a class="link" href="assets/slides-${lang}.pdf" target="_blank" rel="noopener">${icon('slides',19)}${tr('강의 슬라이드','Lecture slides')}${icon('arrow',17)}</a></div>
-      <div class="lessons">${lessons.map((l,i)=>`
-        <button class="lesson item-${i}" data-lesson="${i}">
-          <span class="cover"><span class="tag">${tr('강의','Lesson')} 0${i+1}</span>${cover(i)}<span class="duration">${icon('play',12)} ${l.duration}</span></span>
-          <strong>${local(l.title)}</strong><span class="intro">${local(l.intro)}</span>
-        </button>`).join('')}</div>
+      ${channelBanner(lang,lessons.length)}
+      <div class="lessons">${lessons.map(odeLessonCard).join('')}</div>
     </section>
     <section id="lab" class="section tint">
       <div class="wrap"><div class="title-row"><h2>${tr('수치해석 실험실','Numerical methods lab')}</h2>
@@ -79,7 +76,7 @@ function page() {
     window.scrollBy(0,$(current).getBoundingClientRect().top-delta);
     document.querySelector('[data-lang="'+lang+'"]').focus({preventScroll:true});
   });
-  document.querySelectorAll('[data-lesson]').forEach(b=>b.onclick=()=>showLesson(+b.dataset.lesson));
+  document.querySelectorAll('[data-lesson]').forEach(b=>b.onclick=()=>showLesson(+b.dataset.lesson,Number(b.dataset.part||0)));
   document.querySelectorAll('[data-model]').forEach(b=>b.onclick=()=>openLab(b.dataset.model));
   setupLab();refreshCase();
   markSection();
@@ -132,23 +129,12 @@ function startCase(i){
 
 const dialog = $('classroom');
 const problemStates=[];
-function showLesson(index) {
+function showLesson(index,part=0) {
   pauseLab();
-  const l=lessons[index], key=l.id+'-'+lang;
-  const cues=transcripts[key];
-
+  const l=lessons[index];
   dialog.innerHTML=`<div class="modal-head"><span>${tr('강의','Lesson')} 0${index+1}</span><h2 id="lessonTitle">${local(l.title)}</h2><button id="dismiss" aria-label="${tr('닫기','Close')}">${icon('close',24)}</button></div>
     <div class="video-grid">
-    <div class="watch">
-      ${scriptPassage(index,lang,'intro')}
-      <video id="video" controls playsinline preload="metadata" poster="assets/${l.id}.jpg" src="assets/${key}.mp4" aria-label="${local(l.title)}"></video>
-      <div class="playingLine" hidden></div>
-      <div class="controls"><label><input type="checkbox" id="voice" checked> ${tr('AI 합성 음성','AI narration')}</label>
-      <a href="assets/${key}.mp4" download class="link">${icon('download',16)}MP4</a>
-      <a href="assets/${key}.vtt" download class="link">VTT</a></div>
-      <div class="caption" id="voiceNote">${tr('한국어판에는 한국어, 영어판에는 영어 AI 합성 음성과 자막이 들어 있습니다. MP4를 내려받아도 들을 수 있어요.','Each MP4 includes AI-generated narration and captions in the selected language, even offline.')}</div>
-      <details><summary>${tr('해설 대본과 단계별 풀이','Annotated transcript and worked example')}</summary>${scriptPassage(index,lang,'before')}<div class="transcript">${cues.map(([s,,text])=>`<button data-time="${s}"><b>${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}</b>${text}</button>`).join('')}</div>${scriptPassage(index,lang,'after')}</details>
-    </div>
+    <div class="watch" id="channelPlayer"></div>
     <div class="reading">
     ${lessonOpening(index,lang,true)}
     <h3>${tr('개념 읽기','Key ideas')}</h3>${l.body.map(b=>Array.isArray(b)?`<p>${local(b)}</p>`:`<div class="math">${b}</div>`).join('')}
@@ -157,35 +143,12 @@ function showLesson(index) {
       <p id="feedback" role="status"></p></div>
     ${casePanel(index)}
     <section id="deepen"></section>
-    <div class="lesson-end"><button id="practice" class="btn primary">${icon('lab')}${index===2?tr('영상 따라 하기 · 0.2 rad','Video example · 0.2 rad'):tr('지수 성장 기본 실험','Exponential growth lab')}</button>
+    <div class="lesson-end"><button id="practice" class="btn primary">${icon('lab')}${index===2?tr('진자 실험 · 0.2 rad','Pendulum lab · 0.2 rad'):tr('지수 성장 기본 실험','Exponential growth lab')}</button>
     ${index<2?`<button class="link" id="next-lesson">${tr('다음 강의','Next lesson')} ${icon('arrow',17)}</button>`:''}</div>
     </div></div>`;
+  bindOpening(index);
   mountDeepen($('deepen'),index,problemStates[index]);
-  const video = $('video'), voice = $('voice');
-  // Populate cues directly. Browsers restrict external VTT on file://.
-  const track = video.addTextTrack('captions',tr('한국어','English'),lang);
-  cues.forEach(([s,e,text])=>track.addCue(new VTTCue(s,e,text)));
-  track.mode='hidden';
-  // Some static servers deliver the whole MP4 without supporting seek requests.
-  let objectURL;
-  video.addEventListener('loadedmetadata',async()=>{
-    if (location.protocol==='file:' || !video.seekable.length || video.seekable.end(0)>0) return;
-    const file=await fetch(video.src).then(r=>r.ok?r.blob():null).catch(()=>null);
-    if(!file || !dialog.open || !video.isConnected) return;
-    const playing=!video.paused;
-    video.src=objectURL=URL.createObjectURL(file);
-    if(playing) video.play();
-  },{once:true});
-  const release=connectNarration(video,voice,cues,dialog.querySelectorAll('[data-time]'));
-  $('energyPreset').onclick=()=>startCase(index);
-  dialog.querySelectorAll('[data-time]').forEach(b=>b.onclick=()=>{
-    // Seek within the first frame to avoid activating two cues at their shared boundary.
-    video.currentTime=Number(b.dataset.time)+0.01;
-    dialog.scrollTop=0;
-    video.parentElement.scrollTop=0;
-    video.focus({preventScroll:true});
-    video.play();
-  });
+  mountChannel($('channelPlayer'),lang,index,part);
   dialog.querySelectorAll('[data-answer]').forEach(b=>b.onclick=()=>{
     dialog.querySelectorAll('[data-answer]').forEach(a=>a.removeAttribute('class'));
     const correct=+b.dataset.answer===l.correct;
@@ -199,8 +162,7 @@ function showLesson(index) {
   };
   const stop = ()=>{
     problemStates[index]=exerciseState($('deepen'));
-    video.pause();release();voice.checked=false;
-    if(objectURL) URL.revokeObjectURL(objectURL);
+    $('channelPlayer').replaceChildren();
   };
   dialog.onclose=stop;
   $('practice').onclick=()=>{dialog.close();openLab(index===2?'pendulum':'growth',['euler','rk4','both'][index],1)};
@@ -216,7 +178,7 @@ if(location.hash==='#compare'&&Object.hasOwn(models,modelParam)){
 page();
 const params=new URLSearchParams(location.search);
 const lessonNumber=Number(params.get('lesson'))-1, caseNumber=Number(params.get('unit'))-1;
-if(lessons[lessonNumber] && location.hash==='#lessons')showLesson(lessonNumber);
+if(lessons[lessonNumber] && location.hash==='#lessons')showLesson(lessonNumber,params.get('track')==='applied'?1:0);
 if(lessons[caseNumber] && location.hash==='#lab')startCase(caseNumber);
 window.addEventListener('scroll',markSection,{passive:true});
 window.addEventListener('hashchange',markSection);

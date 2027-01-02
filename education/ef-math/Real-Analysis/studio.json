@@ -401,7 +401,7 @@
     "Squaring point eight gives a maximum error of point six four."
    ],
    [
-    "다섯 번 곱하면 구간 전체에서 오차가 더 작아져요.",
+    "지수를 이에서 오로 높이면 이 구간의 최대 오차가 줄어들어요.",
     "Taking the fifth power reduces the worst error over the interval."
    ],
    [

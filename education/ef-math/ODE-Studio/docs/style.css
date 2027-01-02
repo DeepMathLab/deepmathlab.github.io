@@ -129,7 +129,7 @@ code{padding:2px 4px;color:#173f79;background:#eff4fa;border-radius:4px}
 footer{background:#f4f8fd}
 footer .bar{height:100px;font-size:14px;color:var(--muted);gap:20px}
 footer .brand{font-size:19px;color:var(--ink)}
-footer .brand img{width:28px;height:28px}
+footer .brand img{width:28px;height:28px;mix-blend-mode:multiply}
 footer .link{margin-left:auto}
 body:has(dialog[open]){overflow:hidden}
 dialog{scroll-padding-top:80px;width:min(1150px,94vw);max-width:none;max-height:90dvh;overflow:auto;padding:0;color:inherit;border:0;border-radius:18px;overscroll-behavior:contain}

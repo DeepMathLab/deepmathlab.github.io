@@ -14,3 +14,23 @@
 .reading .opening{grid-template-columns:1fr;padding:16px}
 .watch .filmIntro{padding:6px 0 14px}
 @media(max-width:760px){.opening{grid-template-columns:1fr;padding:16px;gap:14px}.notesLine{padding:14px}}
+.opening>*{min-width:0;overflow-wrap:anywhere}
+.opening .walk{grid-column:1/-1;background:white;border-radius:10px;padding:16px}
+.opening .walkTrack,.opening .walkNav{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.opening .walkTrack i{flex:1;height:4px;border-radius:4px;background:#e2ebf4}
+.opening .walkTrack i.done{background:#08776e}
+.opening .walk ol{padding:4px 0 4px 22px}
+.opening .walk li strong,.opening .quick label{display:block;font-weight:700}
+.opening .walkNav{font-size:14px;gap:10px}
+.opening .walkNav button,.opening .walkNav input{padding:8px 12px;border:1px solid #b6cbdf;background:white;color:#154884;border-radius:8px;font-weight:650}
+.opening .walkNav input{width:106px;font-size:16px}
+.opening .walkNav button:is([data-move="1"],[type=submit]){color:white;background:#1758ac;border-color:#1758ac}
+.opening .walkNav button:disabled{opacity:.5;cursor:default}
+.opening .walkNav button:enabled:hover{box-shadow:0 0 0 2px #b2cfe9}
+.opening .quick form,.opening .caseStudy>p{padding:0 16px 14px}
+.opening .quick label{margin:8px 0;font-size:17px}
+.opening .quick small{display:block;margin:8px 0;color:#425e79}
+.opening .quickMath{background:#e9f8f4;padding:12px;border-radius:8px}
+.opening .walk [hidden],.opening .quick [hidden]{display:none}
+@media print{.opening .walk li[hidden]{display:list-item}.opening .walkNav{display:none}}
+.videoSteps{display:block;width:calc(100% - 28px);margin:12px 14px 0;font:inherit;font-size:15px;font-weight:600;color:#164d87;background:white;border:1px solid #b6cbdf;border-radius:8px;padding:10px;cursor:pointer}

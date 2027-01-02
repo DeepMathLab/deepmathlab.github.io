@@ -1,0 +1,40 @@
+.channelBanner{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:18px 22px;margin:20px 0;border:1px solid #cfdeee;border-radius:15px;color:#133354;background:#f3f8fe}
+.channelBanner strong{font-size:18px}
+.channelBanner p{margin:3px 0 0;font-size:15px;color:#365875}
+.channelLinks,.channelTabs,.channelTools{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.channelLinks a,.channelOpen{display:inline-block;padding:9px 14px;background:#174f9c;color:white;font-size:15px;font-weight:660;border-radius:9px;text-decoration:none}
+.channelLinks a[lang=en]{background:#086862}
+.channelLinks a:hover,.channelOpen:hover{text-decoration:underline}
+.channel{min-width:0;color:#142f50;overflow-wrap:anywhere}
+.film .channel{padding:0 22px 18px}
+.channelTabs{background:#f0f5fb;border-radius:12px;padding:5px;gap:4px;align-items:stretch}
+.channelTabs button{flex:1;min-width:0;padding:10px 5px;font-size:15px;line-height:1.45;color:#32577a;font-weight:700;border-radius:9px}
+.channelTabs button[aria-selected=true]{background:#163e79;color:white}
+.channelTabs small{white-space:nowrap;margin-left:3px;font-weight:500;font-size:13px;font-variant-numeric:tabular-nums}
+.channel h3{font-size:21px;line-height:1.4;margin:18px 0 12px}
+.channel iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;margin-bottom:12px}
+.channelNote{margin:0 0 12px;font-size:15px;color:#435b74}
+.channelTools{margin:22px 0 10px;justify-content:space-between}
+.channelTools button{color:#174f9c;font-size:14px;padding:5px 9px;border:1px solid #b3cbe4;border-radius:7px;background:white}
+.channel details{border-top:1px solid #d8e3ef}
+.channel summary{cursor:pointer;color:#183f69;line-height:1.5;font-size:16px;padding:13px 4px;font-weight:650}
+.channel time{display:inline-block;font-variant-numeric:tabular-nums;color:#176765;margin:0 10px 0 3px}
+.channel details[open] summary{color:#104c96}
+.sceneBody{padding:0 6px 16px}
+.sceneBody p{white-space:pre-line;font-size:16px;line-height:1.7;margin:0;color:#253f5c}
+.sceneBody .sceneTag{margin-top:9px;padding:9px 12px;background:#eff7f6;color:#155753;border-radius:8px}
+.sceneBody a{display:inline-block;margin-top:9px;color:#15519d;font-weight:650;font-size:14px}
+.playlist a{overflow-wrap:anywhere}
+.lessons .lesson{width:100%}
+.odeTracks{display:grid;gap:6px;margin-top:10px}
+.odeTracks button{color:#164d88;background:#f0f6fc;padding:10px 14px;text-align:left;line-height:1.45;border-radius:8px;font-size:15px}
+.odeTracks button:hover,.channelTools button:hover{background:#e1effd}
+.odeTracks b{display:block;color:#146462;font-size:13px}
+@media(max-width:650px){
+ .channelBanner{padding:14px 16px}
+ .channelLinks a{padding:9px 10px;font-size:14px}
+ .channelBanner strong{font-size:16px}
+ .channelTabs small{display:block;margin:2px 0 0}
+ .film .channel{padding:0 14px 12px}
+ .channel h3{font-size:18px}
+}

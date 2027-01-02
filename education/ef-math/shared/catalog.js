@@ -76,7 +76,6 @@ function heading(){
       dest.searchParams.set('choice',answer.dataset.choice);
       dest.searchParams.set('attempts',attempts);
     }
-    if(document.querySelector('.film video')?.muted)dest.searchParams.set('muted','1');
     if(document.querySelector('#study .proof[open]'))dest.searchParams.set('proof','1');
     if(get('architectureLab')?.dataset.trace)dest.searchParams.set('trace',get('architectureLab').dataset.trace);
     if(get('compare').firstChild.open)dest.searchParams.set('cmp',get('compare').dataset.state||'');
@@ -100,10 +99,9 @@ function heading(){
     }
     const film=document.querySelector('.film.current');
     if(film){
-      const video=film.querySelector('video');
-      dest.searchParams.set('film',film.id);
-      dest.searchParams.set('at',video.currentTime.toFixed(2));
-      if(film.querySelector('details').open)dest.searchParams.set('transcript','1');
+      if(film.querySelector('.channel').dataset.track==='1')dest.searchParams.set('track','applied');
+      const expanded=[...film.querySelectorAll('details')].flatMap((node,i)=>node.open?[i]:[]);
+      dest.searchParams.set('scenes',expanded.join(','));
       const rect=film.getBoundingClientRect();
       if(rect.bottom>100 && rect.top<innerHeight)dest.hash=film.id;
     }

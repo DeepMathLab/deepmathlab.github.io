@@ -16,16 +16,17 @@ get('main').innerHTML=`
   <p class="tagline">${t('태양광 발전부터 로봇 팔의 회전까지, <br>그래프를 움직이며 수학이 쓰이는 순간을 만나 보세요.','Track solar power or rotate a robot arm. <br>Change the numbers and watch the graphs respond.')}</p>
   <div class="actions"><a class="button solid" href="#courses">${t('과목 둘러보기','Browse courses')} ${icon('go')}</a><a class="button" href="#simulations">${icon('lab')} ${t('실험으로 시작','Explore the labs')}</a></div>
 </div></section>
+<div class="wrap">${channelBanner(ko?'ko':'en',167,true)}</div>
 <section id="simulations"></section>
 <section class="wrap pad" id="courses">
  <div class="hgroup"><h2>${t('전체 과목','All courses')}</h2><span>${t('20개 과목 · 167개 주제','20 courses · 167 topics')}</span></div>
- <p class="lead">${t('주제마다 AI와 에너지 문제를 하나씩 풀고, 과목별 최신 연구를 읽어 보세요. 강의 영상은 내려받아도 AI 합성 음성이 나옵니다.','Try one AI problem and one energy problem per topic, then explore recent research in each course. Video downloads include AI narration.')}</p>
+ <p class="lead">${t('주제마다 AI와 에너지 문제를 하나씩 풀고, 과목별 최신 연구를 읽어 보세요. 기초 원리와 심화 응용의 장면별 대본은 각 주제에서 볼 수 있습니다.','Try an AI problem and an energy problem per topic, then explore recent research. Each topic includes scene transcripts for the foundations and applications lessons.')}</p>
  <nav class="filters" aria-label="${t('과목 분류','Filter courses')}">
   ${[t('모두','All'),t('기초 수학','Core mathematics'),t('AI와 통계','AI and statistics'),t('수학의 구조','Mathematical structures'),t('공학과 계산','Engineering and computation')].map((label,i)=>`<button type="button" aria-pressed="${!i}">${label}</button>`).join('')}
  </nav>
  <div class="tiles">${courseList.map((c,i)=>`<a class="tile" style="--ink:${c[7]}" href="${linkTo(i)}">
     <div class="art"><img alt="" src="${c[0]}/assets/${i===6?'coast':'cover'}.jpg"><b>${digits(i+1)}</b></div>
-    <div class="tileTitle"><h3>${nameOf(c)}</h3>${icon('go',21)}</div><p>${t(c[5],c[6])}</p><small>${topicCount(i)}${t("개 주제"," topics")}</small>
+    <div class="tileTitle"><h3>${nameOf(c)}</h3>${icon('go',21)}</div><p>${t(c[5],c[6])}</p><small>${topicCount(i)}${t("개 주제"," topics")} · ${t("언어별 ","")}${2*topicCount(i)}${t("강"," lessons per language")}</small>
  </a>`).join('')}</div>
 </section>
 <section class="tint" id="experiments"><div class="wrap pad">
