@@ -30,50 +30,53 @@ Two kilowatts remain for lights. Divide by half a kilowatt per zone to get four 
 00:01:40.000 --> 00:01:44.415
 Keep the lights fixed and switch on the pump to read its weight from the increase in power.
 
-00:01:46.000 --> 00:01:54.001
-Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+00:01:46.000 --> 00:01:57.849
+Let x count the lit zones. Let y be one when the pump is on, and zero otherwise. Start with one kilowatt, add half a kilowatt per zone and two kilowatts if the pump runs.
 
-00:01:57.000 --> 00:02:05.421
-Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+00:01:59.000 --> 00:02:11.412
+The inputs are the number of lit zones and the pump status. The model predicts power. In machine learning, a linear model adjusts its weights and bias to reduce prediction errors across many meter readings.
 
-00:02:07.000 --> 00:02:14.660
-Four zones draw exactly 5 kilowatts and five draw 5.5 kilowatts, so four is the maximum.
+00:02:12.000 --> 00:02:23.267
+With the pump off, the meter reads one kilowatt in the dark and two kilowatts with two zones lit. Divide the one kilowatt increase by two zones. We get half a kilowatt per zone.
 
-00:02:20.000 --> 00:02:28.900
-Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+00:02:24.000 --> 00:02:33.418
+The pump and controller draw three kilowatts. Two zones bring the total to four. Six zones bring it to six kilowatts, one above our limit.
 
-00:02:30.000 --> 00:02:33.309
+00:02:34.000 --> 00:02:45.685
+With a five kilowatt limit, running the pump leaves two kilowatts for four zones. Turn the pump off and four kilowatts remain. At half a kilowatt per zone, that allows eight zones.
+
+00:02:47.000 --> 00:02:55.491
+For this new exercise, raise the limit from five to six kilowatts and switch the pump back on. How many zones can we light now?
+
+00:02:57.000 --> 00:03:00.309
 Reserve the base and pump loads before counting zones.
 
-00:02:36.000 --> 00:02:40.878
-Divide the remaining 3 by 0.5 per zone to get six zones.
+00:03:03.000 --> 00:03:12.166
+Subtract three kilowatts for the pump and controller from six. Divide the remaining three kilowatts by half a kilowatt per zone to get six zones.
 
-00:02:43.000 --> 00:02:47.278
-The result is 6. Compare the intermediate values with your own work.
+00:03:13.000 --> 00:03:22.572
+Six zones draw exactly six kilowatts. Seven would need six and a half kilowatts, above the limit. That confirms six is the maximum.
 
-00:02:47.508 --> 00:02:54.828
-Six zones draw exactly six kilowatts. Seven would draw 6.5 kilowatts and exceed the cap.
-
-00:02:56.000 --> 00:03:04.595
+00:03:24.000 --> 00:03:32.595
 Assume a constant base load of 1 kilowatt, 0.5 kilowatts per lit zone and 2 kilowatts for a pump that stays on.
 
-00:03:06.000 --> 00:03:12.982
-Can you increase lighting from two to six zones within a 5 kilowatts budget? Find the most zones you can light.
+00:03:34.000 --> 00:03:43.524
+For the experiment we return to the original limit of five kilowatts. Can we go from two to six lit zones? Find the largest possible number.
 
-00:03:14.000 --> 00:03:21.373
+00:03:45.000 --> 00:03:52.373
 Reserve power for the controller and pump first, then divide the remaining capacity by the power required for each lighting zone.
 
-00:03:22.000 --> 00:03:28.120
-Start with the given values. Identify which conditions enter this first calculation.
+00:03:53.000 --> 00:04:01.051
+Set y to one for the running pump. The controller and pump draw three kilowatts. Add half a kilowatt for each lit zone.
 
-00:03:29.000 --> 00:03:36.115
+00:04:02.000 --> 00:04:09.115
 Two zones draw 4 kilowatts and six draw 6 kilowatts. Six exceeds the limit by 1 kilowatt.
 
-00:03:37.000 --> 00:03:43.858
+00:04:10.000 --> 00:04:16.858
 Divide the remaining 2 kilowatts by 0.5 kilowatts per zone. You can light four zones.
 
-00:03:45.000 --> 00:03:53.754
+00:04:18.000 --> 00:04:26.754
 Two hours without the pump save 4 kilowatt hours, enough for four zones for two more hours. Check the power budget at each instant too.
 
-00:03:55.000 --> 00:04:00.852
+00:04:28.000 --> 00:04:33.852
 Keeping the pump on leaves less power for lighting. Check for startup surges in real equipment.
