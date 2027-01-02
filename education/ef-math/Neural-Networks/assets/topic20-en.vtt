@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.173
+Curved cooling pipes rarely align with camera grids. Estimating values between measurements helps trace their thermal boundaries.
+
+00:00:14.000 --> 00:00:25.074
+A curved pipe boundary falls between two pixels in a thermal image. If the camera records temperature only at their centres, how could we estimate the rise at a point between them?
+
+00:00:26.000 --> 00:00:37.850
+Deformable convolution in InternImage can move a sampling location. Here we explore one row and estimate intermediate values by linear interpolation, giving more weight to the nearer reading.
+
+00:00:39.000 --> 00:00:47.000
 Let’s move one sampling point along a row in InternImage.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 As we move right we give the right reading more weight.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 Moving one quarter of a pixel gives a reading of four kelvins.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 Halfway across, the average reaches six kelvins. That already counts as warm.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 Three quarters across we read eight kelvins and mark the spot warm.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 Could interpolation find a point warmer than both of our endpoints?
+
+00:01:27.000 --> 00:01:32.831
+Shifting sampling positions along a curved pipe boundary can capture features missed by a fixed grid.
+
+00:01:34.000 --> 00:01:41.983
+The temperature rises are 2 kelvin on the left and 10 kelvin on the right. Mark interpolated rises of at least 6 kelvin.
+
+00:01:45.000 --> 00:01:50.769
+Halfway gives 6 kelvin and already qualifies. Three quarters gives 8 kelvin.
+
+00:01:54.000 --> 00:02:06.401
+Moving the sample changes the decision even with fixed endpoints. But a weighted average between these endpoints cannot exceed 10 kelvin, so it would miss a narrow 15 kelvin peak hidden between them.
+
+00:02:07.000 --> 00:02:12.179
+Estimate the value a quarter of the way along the straight line joining two grid points.
+
+00:02:14.000 --> 00:02:16.661
+Interpolate the shifted sample linearly.
+
+00:02:20.000 --> 00:02:26.486
+Weight the left value 6 by 0.75 and the right value 10 by 0.25.
+
+00:02:27.000 --> 00:02:31.255
+The result is 7. Compare the intermediate values with your own work.
+
+00:02:31.485 --> 00:02:35.087
+Adding this to the starting value 6 confirms 7.
+
+00:02:36.000 --> 00:02:44.989
+Adjacent pixels on a cooling tube have rises of 2 kelvin and 10 kelvin. Label interpolated rises of at least 6 kelvin as warm.
+
+00:02:46.000 --> 00:02:54.202
+How do the sample and label change as offset increases from 0.25 pixels to 0.75 pixels?
+
+00:02:55.000 --> 00:03:01.201
+Increase the hotter sample’s weight as the sampling point approaches it and check whether the boundary decision changes.
+
+00:03:03.000 --> 00:03:09.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:10.000 --> 00:03:16.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:18.000 --> 00:03:24.909
+The original readings stay fixed. Moving 0.5 pixels raises the sample by 4 kelvin.
+
+00:03:26.000 --> 00:03:34.653
+What if a narrow 15 kelvin peak lies between the pixels? The weighted average cannot exceed 10 kelvin, so it misses that peak.
+
+00:03:36.000 --> 00:03:44.104
+A sampling shift alone can change the boundary decision. Distinguish changes in temperature from changes in sampling location.

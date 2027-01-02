@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.853
+Transfer a thermal image location onto a plan. The order of image adjustments matters.
+
+00:00:12.000 --> 00:00:22.200
+A thermal image reveals a hot spot that we need to mark on a map. Does rotating left and then flipping vertically give the same result as flipping first and then rotating?
+
+00:00:23.000 --> 00:00:35.882
+Applying two operations in sequence is composition. If reversing their order preserves every result, the operations commute. A single point with two different destinations proves that order matters.
+
+00:00:37.000 --> 00:00:45.000
 When we rotate a point and reflect it, does the order of operations matter?
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 The blue point comes from turning a quarter turn first, then reflecting across the horizontal axis.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 Orange shows reflection first. The two mapped points are more than four meters apart.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 For a half turn, both orders place the point in exactly the same spot.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 Three quarter turns separate the points again. Order can change where we locate a hot spot.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 A full turn brings both results together. Would that work for another starting point?
+
+00:01:25.000 --> 00:01:31.583
+Rotating a photograph before reflecting it can move a marked point somewhere different from reflecting it before rotating it.
+
+00:01:33.000 --> 00:01:41.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:44.000 --> 00:02:00.686
+Rotate to (negative 1, 2), then reflect to reach the blue point (negative 1, negative 2). Reversing the order, reflect to (2, negative 1) and rotate 90 degrees to reach the orange point (1, 2).
+
+00:02:02.000 --> 00:02:09.433
+A 180 degrees rotation flips both signs, giving (negative 2, 1) in either order.
+
+00:02:11.000 --> 00:02:15.062
+In a composition, one output becomes the next input.
+
+00:02:18.000 --> 00:02:19.906
+Apply the inner map first.
+
+00:02:24.000 --> 00:02:32.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:33.000 --> 00:02:37.510
+The result is 14. Compare the intermediate values with your own work.
+
+00:02:37.740 --> 00:02:40.959
+The same two rules can produce different answers.
+
+00:02:42.000 --> 00:02:52.652
+A solar array survey maps a hot spot from a thermal image. Coordinates have been converted to meters. The intended operations are rotation followed by reflection.
+
+00:02:54.000 --> 00:02:56.257
+Reverse the two operations.
+
+00:03:01.000 --> 00:03:07.398
+Record the final coordinates for each order of operations and measure the straight distance between them as the position error.
+
+00:03:09.000 --> 00:03:16.859
+With one turn the correct point is (negative 1, negative 2). Reversing the order gives (1, 2).
+
+00:03:18.000 --> 00:03:20.132
+This exceeds the tolerance.
+
+00:03:24.000 --> 00:03:30.296
+With two turns both orders give (negative 2, 1), so the error is 0 meters.
+
+00:03:31.000 --> 00:03:38.637
+A half turn reverses both signs. It therefore commutes with reflection across the horizontal axis for every point.
+
+00:03:40.000 --> 00:03:45.485
+Some rotations commute with reflection. Assuming all do can misplace a defect.

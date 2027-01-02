@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.269
+A test platform rotates by fixed steps. Check whether it revisits only part of the array.
+
+00:00:12.000 --> 00:00:22.969
+A circular test stand holds twelve solar cells. Start at slot zero and test each slot only on its first visit. Will repeated jumps of four slots reach every cell?
+
+00:00:24.000 --> 00:00:36.503
+The order of a rotation is the smallest positive number of repetitions that returns us to the start. The resulting rotations form a subgroup because composition and reversal keep us within that collection.
+
+00:00:38.000 --> 00:00:46.000
 Start at slot zero and use equal steps around twelve slots.
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Steps of two visit only even slots before we return.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 Steps of four return after three moves, giving order three.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 Six slots make half a turn, so two moves restore the start.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 Steps of five test all twelve cells. At two joules each, that takes twenty four joules.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 What is the order of a rotation that moves no slots?
+
+00:01:26.000 --> 00:01:32.390
+Count equal moves around a circular testing table until the first return to the starting position to find the order.
+
+00:01:33.000 --> 00:01:41.704
+A return requires a multiple of twelve. Include the starting slot and count 2 joules per test, ignoring energy for rotation.
+
+00:01:43.000 --> 00:01:48.132
+Rotations by four and eight are inverses since together they cover twelve slots.
+
+00:01:53.000 --> 00:02:01.616
+Five and twelve have no common divisor except one. Testing every slot costs 24 joules, an increase of 18 joules.
+
+00:02:03.000 --> 00:02:11.039
+Add 4 repeatedly and record remainders modulo 12. The order is the first positive number of additions returning to zero.
+
+00:02:12.000 --> 00:02:15.337
+Count additions until the first positive return to zero.
+
+00:02:18.000 --> 00:02:25.609
+One addition gives 4 and two give 8. Three additions give 12, with remainder zero, so the order is 3.
+
+00:02:27.000 --> 00:02:31.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:31.461 --> 00:02:38.274
+The greatest common divisor of 4 and 12 is 4. Dividing 12 by 4 confirms an order of 3.
+
+00:02:39.000 --> 00:02:49.422
+A twelve slot tester checks a solar cell once at each distinct slot reached, including the start. Each check uses 2 joules, excluding rotation energy.
+
+00:02:50.000 --> 00:02:56.100
+Compare cells tested and energy used before the first return for moves of four and five slots.
+
+00:02:57.000 --> 00:03:04.184
+No position repeats before the first return, so the order of the rotation determines the cell count and inspection energy.
+
+00:03:05.000 --> 00:03:11.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:12.000 --> 00:03:17.947
+With steps of five, coprime 5 and 12 imply the first return takes 12 moves.
+
+00:03:19.000 --> 00:03:24.410
+Testing all twelve slots takes 24 joules, an increase of 18 joules.
+
+00:03:25.000 --> 00:03:33.431
+What about steps of two on four square corners? Two half turns compose to the identity, so the subgroup has two elements.
+
+00:03:34.000 --> 00:03:40.247
+Travel beyond a full turn can still miss cells. Compare energy used with distinct cells visited.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.106
+Continuous sunlight records can be difficult to obtain. Explore what spaced readings reveal about energy.
+
+00:00:13.000 --> 00:00:22.460
+We have intermittent readings of steadily rising solar power. How tightly can we bracket the energy, and how often should we measure to narrow that bracket?
+
+00:00:23.000 --> 00:00:31.938
+For increasing power each left endpoint is the minimum and each right endpoint is the maximum. Rectangles using these heights bracket the true area.
+
+00:00:33.000 --> 00:00:41.000
 Suppose power increases at a constant rate over two hours.
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 Measure each area using heights at the left and right endpoints.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 With four pieces the two sums differ by two kilowatt hours.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 Using eight pieces reduces that gap to one kilowatt hour.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 With ten pieces the gap is point eight kilowatt hours, below our limit of one kilowatt hour.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 If the ramp rate doubles, will the same partition still suffice?
+
+00:01:21.000 --> 00:01:26.852
+Rectangles using the lowest and highest power in each time interval bracket the actual energy produced.
+
+00:01:28.000 --> 00:01:38.465
+Power rises linearly from 0 to 4 kilowatts over two hours. Four equal intervals have width 0.5 hours and an endpoint difference of 1 kilowatt.
+
+00:01:39.000 --> 00:01:47.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:48.000 --> 00:01:50.373
+The gap is 2 kilowatt hours.
+
+00:01:56.000 --> 00:02:03.925
+Split the interval in half and compare the upper and lower rectangle sums using the highest and lowest function values on each piece.
+
+00:02:06.000 --> 00:02:09.051
+Multiply the range on each interval by its width.
+
+00:02:12.000 --> 00:02:20.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:21.000 --> 00:02:25.951
+The result is 0.5. Compare the intermediate values with your own work.
+
+00:02:26.181 --> 00:02:31.129
+Each interval adds a gap of 0.25, confirming the total.
+
+00:02:32.000 --> 00:02:43.989
+A solar simulator starts at 0 kilowatts and increases by 2 kilowatts per hour for two hours. We want the energy interval obtained from endpoints to be at most 1 kilowatt hour wide.
+
+00:02:45.000 --> 00:02:49.305
+Which partition meets the target, four or ten subintervals?
+
+00:02:51.000 --> 00:02:58.285
+The gap between upper and lower sums measures the remaining uncertainty in generated energy, so compare it with the permitted width.
+
+00:02:59.000 --> 00:03:05.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:06.000 --> 00:03:11.986
+The upper sum is 5 kilowatt hours, so the 2 kilowatt hours width exceeds the target.
+
+00:03:13.000 --> 00:03:20.674
+Ten pieces give bounds of 3.6 and 4.4 kilowatt hours, a width of 0.8 kilowatt hours.
+
+00:03:22.000 --> 00:03:26.555
+How few pieces suffice? Eight suffice and seven fall short.
+
+00:03:28.000 --> 00:03:34.680
+Finer intervals tighten energy bounds for rising power. Cloud driven dips can defeat endpoint bounds.

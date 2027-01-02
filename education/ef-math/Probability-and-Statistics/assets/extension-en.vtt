@@ -1,22 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.733
+An alarm prompts an operator to decide what to inspect. How often does an alarm indicate a real fault?
+
+00:00:13.000 --> 00:00:22.204
+A sensor detects nine out of ten faults. It just sounded an alarm. Does that mean there is a 90 percent chance that this machine is faulty?
+
+00:00:23.000 --> 00:00:34.557
+Detection rate starts with faulty units and counts alarms. Here we start with alarms and count faults. Restricting attention to a specified group gives a conditional probability.
+
+00:00:36.000 --> 00:00:44.000
 Inspect ten thousand generators. At a one percent fault rate, expect a hundred faulty units.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Expect nine thousand nine hundred healthy units. How many alarms come from each group?
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 The sensor detects nine faults in ten. That gives ninety true alarms on average.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Five percent of healthy units trigger alarms. Expect four hundred and ninety-five false alarms.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 Focus on units that triggered an alarm. Together we expect five hundred and eighty-five alarms.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 Divide true alarms by all alarms. About fifteen point four percent of alarms indicate a fault.
 
-00:00:48.000 --> 00:00:56.000
+00:01:24.000 --> 00:01:32.000
 Reduce the false alarm rate to one percent. Now nearly half the alarms are genuine.
+
+00:01:32.000 --> 00:01:38.306
+After an alarm, restrict the group to machines that sounded alarms and count the fraction with actual faults.
+
+00:01:39.000 --> 00:01:52.938
+At a fault rate of 1 percent, expect 100 faulty units and 9900 healthy ones in 10000. The alarm probability is 90 percent for a faulty unit and 5 percent for a healthy one.
+
+00:01:54.000 --> 00:02:02.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:03.000 --> 00:02:12.534
+With so many healthy units, even a small false alarm rate matters. Keep detection at 90 percent and lower false alarms to 1 percent.
+
+00:02:14.000 --> 00:02:22.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:24.000 --> 00:02:26.439
+Restrict the denominator to event B.
+
+00:02:30.000 --> 00:02:38.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:39.000 --> 00:02:43.916
+The result is 0.3. Compare the intermediate values with your own work.
+
+00:02:46.000 --> 00:02:57.138
+Assume a 2 percent fault rate among 10000 solar inverters. An alarm detects 90 percent of faults. Only the false alarm rate among healthy inverters changes.
+
+00:02:58.000 --> 00:03:10.563
+Keep the fault rate at 2 percent. Use the second slider to lower only the false alarm rate from 4 percent to 1 percent. Will more than half of all alarms be true? Check the expected counts.
+
+00:03:12.000 --> 00:03:18.546
+Multiply the false alarm rate by the healthy equipment count and add true alarms to estimate the total alarm count.
+
+00:03:20.000 --> 00:03:24.745
+There are 200 faulty units and 9800 healthy ones.
+
+00:03:27.000 --> 00:03:33.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:35.000 --> 00:03:40.019
+Keep the fault rate at 2 percent and lower the false alarm rate to 1 percent.
+
+00:03:44.000 --> 00:03:54.558
+A majority of true alarms requires fewer than 180 expected false alarms. Changing a real sensor threshold can also change its detection rate.
+
+00:03:56.000 --> 00:04:03.411
+Fewer false alarms can improve trust at unchanged fault prevalence. Check missed faults when adjusting the threshold.

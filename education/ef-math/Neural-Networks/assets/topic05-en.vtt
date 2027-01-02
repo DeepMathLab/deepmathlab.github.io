@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.372
+A steady pump load can still be hard to predict initially. Remembering previous corrections can guide the next update.
+
+00:00:13.000 --> 00:00:22.512
+We adjust a weight to predict a pump load of 4 kilowatts. How would remembering part of the previous adjustment change the prediction after two updates?
+
+00:00:24.000 --> 00:00:34.547
+Gradient descent moves a weight against the loss gradient to reduce error. Momentum adds a fraction of the accumulated past gradient to the current one before choosing the move.
+
+00:00:36.000 --> 00:00:44.000
 Let’s update the weight twice to move toward our target.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Momentum adds part of the earlier gradient to the current one.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 Without memory the second prediction comes to three kilowatts here.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Keeping some of the previous gradient moves us farther toward the target.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 Keeping half gives us the pump load of four kilowatts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 Without memory will a very large step still reduce the loss?
+
+00:01:24.000 --> 00:01:31.927
+Momentum accumulates gradients pointing consistently in one direction while partially canceling gradients that alternate from side to side.
+
+00:01:33.000 --> 00:01:40.481
+Start the weight and accumulated gradient at zero, use learning rate 0.5 and first retain no history.
+
+00:01:43.000 --> 00:01:51.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:53.000 --> 00:01:56.360
+Two updates alone cannot establish convergence.
+
+00:02:03.000 --> 00:02:09.570
+Apply the memory factor to the previous velocity and include the new gradient to find the next velocity.
+
+00:02:11.000 --> 00:02:13.520
+Here only the old velocity is damped.
+
+00:02:17.000 --> 00:02:24.722
+Retaining ninety percent of 2 gives 1.8. Adding the opposing gradient of negative 1 leaves 0.8.
+
+00:02:26.000 --> 00:02:30.847
+The result is 0.8. Compare the intermediate values with your own work.
+
+00:02:31.077 --> 00:02:37.414
+The positive result shows that the new gradient slowed the previous motion without reversing its direction.
+
+00:02:38.000 --> 00:02:41.998
+At one operating condition the pump uses 4 kilowatts.
+
+00:02:45.000 --> 00:02:52.944
+At learning rate 0.5, how does the second prediction change when memory rises from 0 to 0.5?
+
+00:02:54.000 --> 00:03:01.155
+Keep the initial prediction fixed and vary only the retained gradient to isolate how momentum affects the pump load forecast.
+
+00:03:02.000 --> 00:03:05.640
+The first prediction is 2 kilowatts in both cases.
+
+00:03:08.000 --> 00:03:14.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:16.000 --> 00:03:22.148
+Retaining half gives 4 kilowatts and reduces the second loss from 0.5 to 0.
+
+00:03:23.000 --> 00:03:26.247
+The prediction overshoots to 5 kilowatts.
+
+00:03:30.000 --> 00:03:38.325
+Remembering past gradients hit the target on the second update but overshot on the third. Check later predictions even at a steady load.

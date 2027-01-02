@@ -1,28 +1,85 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.889
+Some devices reveal only how the present state sets its rate of change. Predict the next state without knowing the full curve.
+
+00:00:14.000 --> 00:00:23.749
+Imagine sketching a hill with only a starting height and a rule for its slope. How can we estimate the height half a horizontal unit away before drawing the whole curve?
+
+00:00:25.000 --> 00:00:36.563
+On a straight line, horizontal distance times slope gives the rise. Euler's method follows the starting tangent for a short step, then calculates a fresh slope at the new point.
+
+00:00:38.000 --> 00:00:46.000
 We start at height one. How high will we be half a unit later?
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Our equation says the slope at each point equals its height.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 Euler’s method uses the starting slope to estimate the rise over one step.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 Move right by one half. With a slope of one, the rise is also one half.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 Add the rise to the starting height. Euler’s estimate is one point five.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 The exact curve steepens as it rises. Our straight path ends below it.
 
-00:00:48.000 --> 00:00:56.000
+00:01:26.000 --> 00:01:34.000
 The vertical gap at the same time is the absolute error, about zero point one four nine.
 
-00:00:56.000 --> 00:01:04.000
+00:01:34.000 --> 00:01:42.000
 Split the step in two. The first half step takes us to one point two five.
 
-00:01:04.000 --> 00:01:12.000
+00:01:42.000 --> 00:01:50.000
 Use one point two five as the new slope. How much did the error shrink?
+
+00:01:50.000 --> 00:01:55.717
+Trace a curve by following the local slope for a short step and reading the slope again at the new position.
+
+00:01:57.000 --> 00:02:05.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:02:07.000 --> 00:02:10.777
+Halving the step gives a first height of 1.25.
+
+00:02:16.000 --> 00:02:29.247
+Updating the slope midway along this steepening path cuts the absolute error from about 0.14872 to 0.08622, a reduction of 0.0625.
+
+00:02:32.000 --> 00:02:39.052
+The rate of change is twice the current height. Starting at height 3, estimate the height after one Euler step.
+
+00:02:40.000 --> 00:02:42.260
+Slope times step gives the change.
+
+00:02:46.000 --> 00:02:54.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:55.000 --> 00:02:59.835
+The result is 3.6. Compare the intermediate values with your own work.
+
+00:03:01.000 --> 00:03:10.533
+Connect an initially uncharged capacitor to a steady 5 volts source through a resistor. A sensor waits for 4 volts without drawing current during charging.
+
+00:03:12.000 --> 00:03:26.485
+Predict whether Euler says the voltage has reached 4 volts after 1 second when the step changes from 1 second to 0.5 seconds. Read the voltages at 1 second just below the graph and compare them with the exact solution.
+
+00:03:27.000 --> 00:03:34.129
+Rising capacitor voltage slows charging, so recompute the slope midway and check the threshold at the same final time.
+
+00:03:35.000 --> 00:03:41.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:43.000 --> 00:03:49.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:51.000 --> 00:04:00.494
+Set the step to 0.5 seconds and check step 2 at 1 second. The finer calculation agrees that charging has yet to reach 4 volts.
+
+00:04:02.000 --> 00:04:07.260
+Near a threshold, even a small voltage error can change a switch decision.
+
+00:04:11.000 --> 00:04:18.359
+Holding the initial charging slope can predict an early threshold crossing. Recalculate the slope during charging.

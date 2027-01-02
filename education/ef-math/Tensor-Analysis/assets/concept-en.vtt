@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.413
+Blade supports carry loads from several directions. The force transmitted across a cut depends on its orientation.
+
+00:00:13.000 --> 00:00:20.979
+Two joints inside a turbine can have the same area but carry different forces. How much can tilting the joint change the load?
+
+00:00:22.000 --> 00:00:32.055
+Describe a face by a unit normal, an arrow of length one perpendicular to it. The stress tensor maps that direction to the traction, or force per area.
+
+00:00:33.000 --> 00:00:41.000
 Can the direction of a cut through a solid change the force across it?
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 The green dashed line points across the face at right angles. This is the normal.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 With the normal pointing right, traction is four kilopascals horizontally and two vertically.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 Turn the normal forty-five degrees. Both components match and the magnitude reaches six kilopascals.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 Multiply this traction by the area of a turbine joint to get the force.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 Compare the force at ninety degrees with the starting force. What has changed?
+
+00:01:21.000 --> 00:01:27.643
+Inside the same solid, changing the orientation of an imaginary cut changes the force transmitted across it.
+
+00:01:29.000 --> 00:01:40.364
+For the rightward normal (1, 0), read the first matrix column (4, 2) kPa. The second column is (2, 4) kPa.
+
+00:01:41.000 --> 00:01:45.359
+Their squares sum to 36, giving 6 kilopascals.
+
+00:01:48.000 --> 00:01:52.726
+Assume uniform traction over 0.02 square meters.
+
+00:01:55.000 --> 00:01:59.041
+Find the second component when the normal points horizontally.
+
+00:02:04.000 --> 00:02:07.012
+The first coordinate normal selects column one.
+
+00:02:10.000 --> 00:02:16.464
+Take the dot product of the second row (2,5) with the normal (1,0).
+
+00:02:17.000 --> 00:02:21.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:21.415 --> 00:02:29.214
+The whole vector is the first column (4,2). The normal component is 4 while the tangential component is 2.
+
+00:02:30.000 --> 00:02:41.150
+Compare two small cuts of equal area in a model turbine part. The stress matrix from the lesson is uniform. Each face has area 0.02 square meters.
+
+00:02:42.000 --> 00:02:58.317
+Multiply the traction magnitude in kPa by 1000 and by the area of 0.02 square meters to get newtons. Turn the normal from 0 degrees to 45 degrees. By how many newtons does the magnitude of the resultant force increase?
+
+00:02:59.000 --> 00:03:06.205
+For each orientation, find the magnitude from both traction components and multiply by area to compare total forces.
+
+00:03:07.000 --> 00:03:11.758
+At 0 degrees the traction is (4, 2) kPa.
+
+00:03:13.000 --> 00:03:19.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:21.000 --> 00:03:29.312
+The magnitude is 6 kilopascals, giving 120 newtons, an increase of about 30.56 newtons.
+
+00:03:30.000 --> 00:03:39.160
+Turn the normal to 90 degrees. The components trade places. The force has the same magnitude as at 0 degrees but a different direction.
+
+00:03:40.000 --> 00:03:49.637
+Equal joint areas can transmit different forces depending on orientation. Uneven loading requires adding contributions across smaller patches.

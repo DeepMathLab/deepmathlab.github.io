@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.548
+An earlier attempt tells us something about the same heater. Predict outcomes across successive starts.
+
+00:00:13.000 --> 00:00:22.306
+There are two chances to start the heating pump on a cold morning. One successful start is enough. How does that differ from needing two successes?
+
+00:00:23.000 --> 00:00:32.996
+Counting successful cases directly requires tracking their order. Only two failures in a row miss the target, so subtract that probability from one.
+
+00:00:34.000 --> 00:00:42.000
 Try starting a heat pump twice. How likely is at least one success?
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 Start with the opposite event. The first start has an even chance of failing.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 Given that first failure, the next chance of failure rises to six elevenths.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 Change the earlier successes to four. Two future failures become less likely.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 Subtract the gray bar from the total. The remaining probability exceeds eighty percent.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Add another earlier success. Which of the three bars is tallest now?
+
+00:01:22.000 --> 00:01:27.853
+A successful start gives us evidence that the same heater may have a higher underlying startup probability.
+
+00:01:29.000 --> 00:01:37.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:39.000 --> 00:01:41.596
+Suppose the first attempt fails.
+
+00:01:48.000 --> 00:01:54.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:01:57.000 --> 00:02:05.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:07.000 --> 00:02:09.846
+After one success update the chance of another.
+
+00:02:13.000 --> 00:02:21.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:22.000 --> 00:02:26.916
+The result is 0.3. Compare the intermediate values with your own work.
+
+00:02:27.146 --> 00:02:37.139
+Squaring the mean would give 0.25. The first success provides evidence for a higher shared probability, raising the next predictive probability.
+
+00:02:38.000 --> 00:02:47.586
+Six past and two upcoming tests share one unknown success probability. Assume conditional independence and a Beta(2, 2) prior.
+
+00:02:49.000 --> 00:02:56.897
+For three and four earlier successes, does the probability of at least one future success in two tests exceed 80 percent?
+
+00:02:58.000 --> 00:03:05.279
+Update the failure probability after the first failure, calculate the chance of two failures, then subtract from one.
+
+00:03:06.000 --> 00:03:12.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:13.000 --> 00:03:19.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:21.000 --> 00:03:23.509
+Only this case clears the target.
+
+00:03:27.000 --> 00:03:33.596
+Accounting for uncertainty in the shared probability raises this to about 18.18 percent.
+
+00:03:35.000 --> 00:03:43.480
+With an uncertain shared success rate, a failure changes the next forecast. The equipment need not have physically deteriorated.

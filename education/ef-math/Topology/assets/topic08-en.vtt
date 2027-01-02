@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.536
+An edge heater must run back to its starting point. Explore how joining the strip changes that distance.
+
+00:00:13.000 --> 00:00:23.060
+Join the short ends of an insulating strip and lay a heater wire along one boundary. Why would giving the strip a half twist before joining change the required wire length?
+
+00:00:24.000 --> 00:00:36.157
+Trace an edge until you first return to your starting point. That circuit is one boundary component. On a Möbius strip a half twist joins each long edge to the opposite one, forming one circuit.
+
+00:00:37.000 --> 00:00:45.000
 First join the ends of a three meter strip without twisting.
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Two half turns join each long edge back to itself.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 One half turn gives a six meter circuit along both edges.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Three is also odd, so we still have one boundary component.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 Four half twists give two edges. Heating one at four watts per meter takes twelve watts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 With five meter edges, how much power would heat both boundaries?
+
+00:01:25.000 --> 00:01:30.188
+Join a strip with a half twist and your finger can reach the opposite edge without leaving the boundary.
+
+00:01:32.000 --> 00:01:42.498
+Each long edge measures 3 meters and the strip does not stretch. The heater draws 4 watts per metre. Compare the power for one boundary after three and four half twists.
+
+00:01:44.000 --> 00:01:52.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:53.000 --> 00:01:59.110
+An even number of half twists leaves two boundaries. Heating both takes 24 watts again.
+
+00:02:02.000 --> 00:02:06.543
+Count separate boundary curves after joining a strip with a half twist.
+
+00:02:08.000 --> 00:02:13.219
+Find the number N of boundary curves. Trace the edge after gluing with one half twist.
+
+00:02:14.000 --> 00:02:22.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:23.000 --> 00:02:27.231
+The result is 1. Compare the intermediate values with your own work.
+
+00:02:27.461 --> 00:02:35.436
+One continuous trip covers both edges, giving one boundary component. Without a twist the two edges would close separately.
+
+00:02:36.000 --> 00:02:45.338
+Fit a heater rated at 4 watts per meter along one complete boundary component of an unstretched insulating strip. Ignore seam length and overlaps.
+
+00:02:46.000 --> 00:02:52.394
+For a strip with 3 meters long edges, how does heater power change from one to four half turns?
+
+00:02:53.000 --> 00:02:59.182
+The heater follows one boundary component, so measure the full return path again after changing the twist.
+
+00:03:00.000 --> 00:03:04.081
+One half turn gives a single boundary of length 6 meters.
+
+00:03:06.000 --> 00:03:12.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:14.000 --> 00:03:19.739
+Four half turns need just 3 meters per circuit, reducing power to 12 watts.
+
+00:03:21.000 --> 00:03:27.324
+What if every boundary is heated? Both cases total 6 meters and require 24 watts.
+
+00:03:28.000 --> 00:03:34.989
+An even number of half twists lets one edge close on itself. Real wiring also needs length for connections.

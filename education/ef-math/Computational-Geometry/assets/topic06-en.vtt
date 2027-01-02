@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-Draw a ray to the right from outside the notched cover.
+00:00:05.000 --> 00:00:10.572
+An equipment outline may contain a notch. Determine where a sensor actually fits.
 
-00:00:08.000 --> 00:00:16.000
-First check whether the point sits on an edge or a corner.
+00:00:12.000 --> 00:00:21.127
+A heat exchanger cover has a notch. A sensor inside the outer rectangle might land in the opening. How can coordinates settle the question?
 
-00:00:16.000 --> 00:00:24.000
-At one meter, three crossings to the right place us inside.
-
-00:00:24.000 --> 00:00:32.000
-At two meters we land on the boundary of the notch.
+00:00:22.000 --> 00:00:31.416
+Trace a ray to the right past the entire polygon. Each crossing toggles inside and outside, so an odd count puts the starting point inside.
 
 00:00:32.000 --> 00:00:40.000
-At three meters only two crossings remain, ruling out sensor placement.
+Draw a ray to the right from outside the notched cover.
 
 00:00:40.000 --> 00:00:48.000
+First check whether the point sits on an edge or a corner.
+
+00:00:48.000 --> 00:00:56.000
+At one meter, three crossings to the right place us inside.
+
+00:00:56.000 --> 00:01:04.000
+At two meters we land on the boundary of the notch.
+
+00:01:04.000 --> 00:01:12.000
+At three meters only two crossings remain, ruling out sensor placement.
+
+00:01:12.000 --> 00:01:20.000
 What happens if we lower the height there to one meter?
+
+00:01:20.000 --> 00:01:27.665
+Each genuine crossing of a simple cover boundary switches sides, so an odd count along an outward ray indicates an interior start.
+
+00:01:29.000 --> 00:01:33.246
+First label points on edges or vertices as boundary points.
+
+00:01:38.000 --> 00:01:51.238
+From (1, 4) the ray crosses at 2, 4 and 6, an odd count. From (3, 4) only 4 and 6 remain, so the point lies in the opening outside the cover.
+
+00:01:52.000 --> 00:02:01.211
+Ignore horizontal edges and include each lower endpoint but exclude the upper one. A ray that merely grazes a corner then leaves parity unchanged.
+
+00:02:02.000 --> 00:02:09.981
+The square spans 0 to 3 on each axis. Count boundary crossings by a ray pointing right from (1,1).
+
+00:02:11.000 --> 00:02:13.756
+Count square edges struck by the rightward ray.
+
+00:02:17.000 --> 00:02:25.717
+At height 1 the ray misses the top and bottom. The left side lies behind it, so only (3,1) on the right is crossed.
+
+00:02:27.000 --> 00:02:31.231
+The result is 1. Compare the intermediate values with your own work.
+
+00:02:31.461 --> 00:02:38.596
+One crossing is odd, confirming the point is inside as both coordinates lie strictly between 0 and 3.
+
+00:02:40.000 --> 00:02:50.671
+The lower left corner of a heat exchanger cover is the origin. A notch forms an access aisle. Place the sensor center strictly inside the cover and ignore its size.
+
+00:02:52.000 --> 00:03:00.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:03:01.000 --> 00:03:08.134
+The notch lies inside the bounding rectangle, so count boundary crossings to the right to test the actual installation point.
+
+00:03:09.000 --> 00:03:12.483
+Neither candidate lies on an edge at height 4 meters.
+
+00:03:15.000 --> 00:03:21.757
+From 1 meter the ray crosses sides at 2, 4 and 6 meters. Three crossings mean inside.
+
+00:03:23.000 --> 00:03:30.149
+From 3 meters only the sides at 4 and 6 meters remain, so the point is in the aisle and cannot be used.
+
+00:03:31.000 --> 00:03:35.743
+Only the 6 meters side lies to the right, so the point is inside.
+
+00:03:37.000 --> 00:03:45.397
+Test boundary points separately first. For other points, an odd crossing count puts the point inside and an even count outside.

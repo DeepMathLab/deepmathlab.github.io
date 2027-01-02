@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.606
+Testing every battery may be impractical. How confident can a sample make us that the true pass rate exceeds a target?
+
+00:00:14.000 --> 00:00:22.824
+Every sampled cell passed inspection. Do four passes and thirteen passes give equal support to a true pass rate of at least 80 percent?
+
+00:00:24.000 --> 00:00:31.051
+Why does this relationship arise? Ask what changes when you vary just one condition and hold the others fixed.
+
+00:00:34.000 --> 00:00:42.000
 If every sampled cell passes, is the true pass rate one hundred percent?
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 Read how much probability remains above the chosen lower bound.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 After four passes, the chance that the pass rate reaches eighty percent is about sixty seven percent.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 More passing cells from the same process increase this probability.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 Thirteen passes push the interval probability above ninety five percent.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Raise the required pass rate. How much probability remains now?
+
+00:01:22.000 --> 00:01:27.737
+Even if every sampled cell passes inspection, the untested cells are not guaranteed to pass.
+
+00:01:29.000 --> 00:01:33.669
+The factor 5 makes the total area from zero to one equal to one.
+
+00:01:36.000 --> 00:01:44.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:45.000 --> 00:01:54.364
+The graph height already gives that remaining area. Verify that a lower bound of zero gives 100 percent and a bound of one gives 0 percent.
+
+00:01:55.000 --> 00:02:05.094
+A beta distribution with both parameters equal to one is uniform from zero to one. Find the probability between 0.1 and 0.9.
+
+00:02:06.000 --> 00:02:10.130
+Uniform density on the unit interval makes length equal probability.
+
+00:02:12.000 --> 00:02:15.238
+The density is a horizontal line at height 1.
+
+00:02:21.000 --> 00:02:25.847
+The result is 0.8. Compare the intermediate values with your own work.
+
+00:02:26.077 --> 00:02:33.706
+Each outer tail carries probability 0.1. Subtracting both tails from one also gives 0.8.
+
+00:02:35.000 --> 00:02:44.752
+All cells randomly sampled from the same process passed inspection. Estimate the posterior probability that its true pass rate is at least 80 percent.
+
+00:02:46.000 --> 00:02:54.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:55.000 --> 00:03:02.634
+For each sample size, subtract the posterior probability below the required pass rate from one to evaluate the target interval.
+
+00:03:04.000 --> 00:03:10.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:11.000 --> 00:03:17.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:19.000 --> 00:03:24.149
+Only thirteen meet the target. Posterior mean and interval mass are distinct.
+
+00:03:25.000 --> 00:03:31.715
+Test the model under the changed conditions on screen. Which part of the original conclusion still holds?
+
+00:03:33.000 --> 00:03:41.564
+Longer records of perfect results provide stronger evidence for high pass rates. Sampling only better batches introduces bias.

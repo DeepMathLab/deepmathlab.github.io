@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.628
+A warming transformer changes color in a thermal image. Compare nearby temperatures to locate concentrated heating.
+
+00:00:14.000 --> 00:00:24.583
+Look for a sudden temperature rise between neighbouring pixels in a thermal image. Can changing just the middle pixel alter whether we see an edge even when the two ends stay fixed?
+
+00:00:26.000 --> 00:00:36.979
+A convolutional network slides the same filter from place to place. Its responses form a feature map. Max pooling keeps only the largest response in each region.
+
+00:00:38.000 --> 00:00:46.000
 A convolutional network reuses the same filter at the next position.
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Subtract left from right in each pair and keep the larger response.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 A jump of six kelvins in the second interval marks a clear edge.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 Raise the middle slightly and the largest change becomes five kelvins.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 Two jumps of three kelvins each fall below our five kelvin threshold.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Can we locate the jump if we keep only the largest response?
+
+00:01:26.000 --> 00:01:32.057
+Slide the same filter across the transformer image to detect sharp rises from one pixel to the next.
+
+00:01:33.000 --> 00:01:42.645
+Subtract the left value from the right in each adjacent pair and replace negative results with zero. Mark an edge if the largest response reaches 5 kelvin.
+
+00:01:44.000 --> 00:01:52.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:53.000 --> 00:02:00.973
+The jump has switched sides. Both this case and the first leave 6 kelvin after max pooling, losing the jump's location.
+
+00:02:02.000 --> 00:02:09.582
+The filter (negative 1,1) subtracts each reading from the next. Find the largest upward change.
+
+00:02:11.000 --> 00:02:13.255
+Pool the largest forward difference.
+
+00:02:17.000 --> 00:02:25.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:26.000 --> 00:02:30.278
+The result is 6. Compare the intermediate values with your own work.
+
+00:02:30.508 --> 00:02:34.078
+The requested maximum concerns just one interval.
+
+00:02:35.000 --> 00:02:46.397
+Sample three equally spaced pixels. The left rise is 2 kelvin and the right rise is 8 kelvin. Mark an edge if the rise increases by at least 5 kelvin to the right in one step.
+
+00:02:47.000 --> 00:02:53.738
+As the middle rise goes from 2 kelvin to 5 kelvin, compare the endpoint difference and peak response.
+
+00:02:55.000 --> 00:03:02.234
+Even with identical endpoint differences, compare adjacent pixels to distinguish an abrupt rise from a gradual change.
+
+00:03:03.000 --> 00:03:09.219
+Initially the changes are 0 kelvin and 6 kelvin. The peak of 6 kelvin marks an edge.
+
+00:03:10.000 --> 00:03:16.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:18.000 --> 00:03:24.067
+The endpoint difference stays at 6 kelvin. Sharing it across two intervals halves the peak.
+
+00:03:25.000 --> 00:03:27.919
+The maximum alone cannot locate the edge.
+
+00:03:32.000 --> 00:03:39.520
+Gradual transitions can hide an edge despite unchanged endpoints. Edge detection alone cannot measure overall heating.

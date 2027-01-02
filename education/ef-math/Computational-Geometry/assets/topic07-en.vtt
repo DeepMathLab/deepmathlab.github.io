@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.096
+Equal strips on a sloping roof may cover different areas. Break the clipped region into pieces.
+
+00:00:12.000 --> 00:00:20.694
+We are insulating a roof with a sloping edge. How much more heat loss can we prevent by extending the covered width from 4 to 6 meters?
+
+00:00:22.000 --> 00:00:31.755
+Area is not proportional to width because the top edge descends to the right. Divide the covered region along a diagonal and add the areas of two triangles.
+
+00:00:33.000 --> 00:00:41.000
 Cut the roof plan with a vertical line through its sloping edge.
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 Moving right reduces the height by half the distance traveled.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 Cutting at four meters gives two triangles totaling twenty square meters.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 Move farther right and the width grows while the intersection drops.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 Going from four meters to six adds seven square meters, saving an extra thirty five watts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 Does twice the area at two meters equal the area at four?
+
+00:01:21.000 --> 00:01:27.677
+Divide the clipped roof into triangles with disjoint interiors to add their areas and estimate the insulation required.
+
+00:01:29.000 --> 00:01:34.586
+The left height is 6 meters and the top drops 0.5 meters per meter to the right.
+
+00:01:36.000 --> 00:01:44.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:45.000 --> 00:01:51.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:01:53.000 --> 00:02:00.568
+Triangulate a simple nine sided polygon without adding vertices. Find the number of triangular pieces.
+
+00:02:02.000 --> 00:02:05.651
+Triangulate a simple polygon without adding vertices.
+
+00:02:08.000 --> 00:02:16.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:17.000 --> 00:02:21.255
+The result is 7. Compare the intermediate values with your own work.
+
+00:02:21.485 --> 00:02:28.263
+For a regular nonagon, six diagonals from a single vertex give seven triangles as a check.
+
+00:02:29.000 --> 00:02:37.574
+Insulate the full clipped region of a flat roof. Assume heat loss drops uniformly by 5 watts per square meter and ignore seams.
+
+00:02:39.000 --> 00:02:44.774
+How much extra heat loss can be avoided by moving the cut from 4 meters to 6 meters?
+
+00:02:46.000 --> 00:02:53.268
+As roof height varies along the added strip, calculate the extra area before multiplying by heat savings per unit area.
+
+00:02:54.000 --> 00:03:00.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:01.000 --> 00:03:07.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:09.000 --> 00:03:14.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:16.000 --> 00:03:24.885
+Does doubling width from 2 meters to 4 meters double the area? The slope limits the increase from 11 square meters to 20 square meters.
+
+00:03:26.000 --> 00:03:32.451
+More insulation can reduce heat loss further. Savings per area depend on material and temperature.

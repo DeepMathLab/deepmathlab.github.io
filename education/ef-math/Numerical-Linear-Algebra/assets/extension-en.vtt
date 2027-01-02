@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.625
+As workloads change, different components generate heat. Cooling plate designers need to compare many operating conditions quickly.
+
+00:00:15.000 --> 00:00:24.107
+Two components on a cooling plate change their heat output. If the connections stay the same, must we redo the entire elimination each time?
+
+00:00:25.000 --> 00:00:35.809
+Store the coefficients as lower and upper triangular factors to reuse elimination when only the heat sources change. Begin where one equation contains only one unknown.
+
+00:00:37.000 --> 00:00:45.000
 Factor the equations for two thermally linked components just once.
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Solve the lower triangle first and work backward through the upper triangle.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 Six watts at the first component raise its temperature by four kelvins.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Both temperatures rise when the second component starts generating heat.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 Raising the second load from zero to three watts warms the first component by one kelvin.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 Will equal loads give equal temperatures for these two components?
+
+00:01:25.000 --> 00:01:32.704
+When heat transfer between components stays fixed, changing the heat source does not require finding a fresh elimination sequence.
+
+00:01:34.000 --> 00:01:42.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:44.000 --> 00:01:52.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:53.000 --> 00:01:57.901
+Changing the second heat input to 3 watts leaves the same half-row operation.
+
+00:02:00.000 --> 00:02:03.175
+Start at the top to find the second component.
+
+00:02:08.000 --> 00:02:10.735
+Forward substitution starts at the top.
+
+00:02:14.000 --> 00:02:22.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:23.000 --> 00:02:27.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:29.000 --> 00:02:33.135
+Two components connect to one another and each to a reference plate.
+
+00:02:39.000 --> 00:02:47.104
+At a first load of 6 watts, how do both temperature rises change when the second load increases from 0 to 3 watts?
+
+00:02:48.000 --> 00:02:55.350
+Reuse the triangular factors with the new heat input because changing heat generation leaves the transfer coefficients unchanged.
+
+00:02:56.000 --> 00:03:02.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:03.000 --> 00:03:09.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:11.000 --> 00:03:15.409
+The first warms by another 1 kelvin and the second by 2 kelvin.
+
+00:03:17.000 --> 00:03:26.158
+What if conductance between components changes? Both diagonal and off-diagonal entries of A change, requiring a new factorization.
+
+00:03:27.000 --> 00:03:36.608
+If the connections and conductances stay fixed, reuse the factors when heat inputs change. Recompute them if contact changes alter conductance.

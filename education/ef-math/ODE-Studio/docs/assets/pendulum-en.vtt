@@ -1,34 +1,94 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
+00:00:05.000 --> 00:00:12.989
+Test an unloaded frictionless pendulum before designing a generator. It offers a clear check for artificial energy creation.
+
+00:00:14.000 --> 00:00:25.800
+Release a clock pendulum from a small angle. Nobody pushes it, yet the orange pendulum on the screen swings farther each time. Where does that extra energy appear in the calculation?
+
+00:00:27.000 --> 00:00:35.645
+For small swings without friction, the restoring torque is proportional to the angle, and the exact motion in this model conserves energy.
+
+00:00:39.000 --> 00:00:45.000
 Why do two identical pendulums move differently in this simulation?
 
-00:00:06.000 --> 00:00:12.000
+00:00:45.000 --> 00:00:51.000
 We ignore friction. Theta is the angle and omega is the angular velocity.
 
-00:00:12.000 --> 00:00:18.000
+00:00:51.000 --> 00:00:57.000
 For small swings, the restoring torque is proportional to the angle.
 
-00:00:18.000 --> 00:00:24.000
+00:00:57.000 --> 00:01:03.000
 The bob starts at rest, so Euler keeps the angle unchanged on the first step.
 
-00:00:24.000 --> 00:00:30.000
+00:01:03.000 --> 00:01:09.000
 Fourth-order Runge-Kutta samples four slopes. This gives a more accurate first step.
 
-00:00:30.000 --> 00:00:36.000
+00:01:09.000 --> 00:01:15.000
 We take a step every tenth of a second. Watch the orange peaks.
 
-00:00:36.000 --> 00:00:42.000
+00:01:15.000 --> 00:01:21.000
 The orange swings grow wider. The mint dots stay close to the dashed white curve.
 
-00:00:42.000 --> 00:00:48.000
+00:01:21.000 --> 00:01:27.000
 After six seconds, Euler is off by about zero point three two radians.
 
-00:00:48.000 --> 00:00:54.000
+00:01:27.000 --> 00:01:33.000
 At this step size, Euler adds four percent to the computed energy each step.
 
-00:00:54.000 --> 00:01:00.000
+00:01:33.000 --> 00:01:39.000
 What happens to the angle error if we take twice as many steps in six seconds?
 
-00:01:00.000 --> 00:01:06.000
+00:01:39.000 --> 00:01:45.000
 Euler’s error drops to about zero point one three radians. Try a smaller step.
+
+00:01:45.000 --> 00:01:51.386
+As a frictionless pendulum swings downward, stored gravitational energy turns into the energy of motion.
+
+00:01:52.000 --> 00:01:58.449
+Start at rest at 0.2 rad. Euler updates both quantities using the previous slopes.
+
+00:02:02.000 --> 00:02:10.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:11.000 --> 00:02:21.395
+At 0.05 seconds it adds 1 percent, and the angle error after six seconds drops from about 0.32 to 0.13 rad.
+
+00:02:22.000 --> 00:02:26.275
+Find the angular velocity one step after release from rest.
+
+00:02:32.000 --> 00:02:35.016
+Use the old angle for angular acceleration.
+
+00:02:38.000 --> 00:02:46.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:47.000 --> 00:02:52.567
+The result is negative 0.12. Compare the intermediate values with your own work.
+
+00:02:52.797 --> 00:03:01.564
+Negative angular velocity points toward decreasing the positive angle. The initial velocity is zero, but the acceleration is not.
+
+00:03:03.000 --> 00:03:13.724
+Disconnect the electrical load of a pendulum harvester. Halve the 0.2 rad starting angle from the video. Release the pendulum from rest at 0.1 rad.
+
+00:03:20.000 --> 00:03:30.309
+Predict the energy factor after 60 Euler steps of 0.1 seconds. Then compare the angle at 6 seconds with RK4 and the exact solution.
+
+00:03:31.000 --> 00:03:39.180
+When numerical energy grows by a constant fraction per step, multiply the factors repeatedly instead of adding a fixed energy increment.
+
+00:03:40.000 --> 00:03:43.934
+Rewind, take one step and open the calculation.
+
+00:03:48.000 --> 00:03:54.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:04:00.000 --> 00:04:14.350
+Open the calculation at step 60. The Euler angle exceeds the release amplitude. RK4 gives about 0.08437 rad and the exact angle is about 0.08439 rad.
+
+00:04:19.000 --> 00:04:29.151
+Exact energy stays at 0.02 joules. The artificial energy gain cannot be harvested. Reset the initial angle to 0.2 rad.
+
+00:04:35.000 --> 00:04:43.382
+Accumulated errors can inflate the apparent energy available for generation. Test the calculation against energy conservation.

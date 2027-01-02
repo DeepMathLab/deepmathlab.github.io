@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:15.142
+An inverter inspection camera must finish before the next image arrives. Compare the two designs using multiplication counts and assumed processing rates.
+
+00:00:16.000 --> 00:00:29.602
+Fusing two image processing operations reduces intermediate transfers. Could the combined operation finish sooner even if it requires more multiplications? Compare times using assumed processing rates.
+
+00:00:31.000 --> 00:00:45.066
+EfficientNetV2's fused block expands channels while reading neighbours. The separate design does those jobs in sequence. Divide the multiplication count per site by the number processed each microsecond to estimate time.
+
+00:00:46.000 --> 00:00:54.000
 EfficientNet version two combines two operations in its early blocks.
 
-00:00:08.000 --> 00:00:16.000
+00:00:54.000 --> 00:01:02.000
 The fused filter reads neighbors while expanding the number of channels.
 
-00:00:16.000 --> 00:00:24.000
+00:01:02.000 --> 00:01:10.000
 At two channels the fused design uses eighty multiplications per site.
 
-00:00:24.000 --> 00:00:32.000
+00:01:10.000 --> 00:01:18.000
 At three channels, fused uses double the work. Rates are eight fused or four separate multiplies per microsecond.
 
-00:00:32.000 --> 00:00:40.000
+00:01:18.000 --> 00:01:26.000
 At four channels separate operations finish six microseconds sooner here.
 
-00:00:40.000 --> 00:00:48.000
+00:01:26.000 --> 00:01:34.000
 If only expansion doubles, will the faster design change too?
+
+00:01:34.000 --> 00:01:41.899
+Combining operations can reduce intermediate memory traffic, making a computation faster even when it performs more arithmetic.
+
+00:01:43.000 --> 00:01:47.014
+Assume rates of eight and four per microsecond respectively.
+
+00:01:53.000 --> 00:02:01.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:03.000 --> 00:02:08.140
+These assumed rates give a prediction. Real device speeds require measurement.
+
+00:02:13.000 --> 00:02:19.932
+Count weights without biases in the first dense convolution that expands channels while reading nearby positions.
+
+00:02:22.000 --> 00:02:26.358
+Count only weights of the first fused dense convolution, without bias.
+
+00:02:28.000 --> 00:02:34.654
+Each intermediate channel reads nine positions across four inputs, requiring 36 weights.
+
+00:02:36.000 --> 00:02:40.905
+The result is 288. Compare the intermediate values with your own work.
+
+00:02:41.135 --> 00:02:45.267
+Giving nine weights to each pair also yields 288.
+
+00:02:46.000 --> 00:02:54.255
+A hypothetical device sustains eight fused or four separate multiplications per microsecond. Assume no additional delay.
+
+00:02:55.000 --> 00:03:02.212
+At expansion 2, which design processes one site faster as the channel count increases from two to four?
+
+00:03:03.000 --> 00:03:09.804
+Divide each method’s multiplication count per location by its assumed throughput to estimate the time for one location.
+
+00:03:11.000 --> 00:03:17.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:18.000 --> 00:03:24.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:26.000 --> 00:03:33.478
+Fusion goes from 3 µs faster to 6 µs slower as the count ratio crosses the throughput ratio of 2.
+
+00:03:34.000 --> 00:03:41.070
+Does doubling expansion change the ranking? Both counts double, preserving the ranking at these fixed rates.
+
+00:03:42.000 --> 00:03:49.501
+Increasing channels can reverse which implementation runs faster. Measure timing with the intended images and device.

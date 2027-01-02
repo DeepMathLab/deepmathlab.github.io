@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-Two coils give equal voltage magnitudes. Can their sum change in size?
+00:00:05.000 --> 00:00:11.728
+Alternating voltages reverse direction over time. Find when connected coils reinforce each other.
 
-00:00:08.000 --> 00:00:16.000
-Multiplication by a complex number of magnitude one rotates an arrow without changing its length.
+00:00:13.000 --> 00:00:24.082
+Two generator coils each produce a voltage of 4 volts root mean square at the same frequency. If their peaks occur at different times, must the sum still measure 8 volts?
 
-00:00:16.000 --> 00:00:24.000
-Turn the second arrow through a right angle. The sum is the hypotenuse.
-
-00:00:24.000 --> 00:00:32.000
-At one hundred twenty degrees, the sum is four volts, half the starting eight volts.
-
-00:00:32.000 --> 00:00:40.000
-At one hundred eighty degrees the two voltages cancel and their sum is zero.
+00:00:25.000 --> 00:00:38.693
+Treat one cycle as 360 degrees. The offset between the waves is their phase difference. Draw the voltages as arrows and place the second tail at the first tip to see the magnitude and direction of their sum.
 
 00:00:40.000 --> 00:00:48.000
+Two coils give equal voltage magnitudes. Can their sum change in size?
+
+00:00:48.000 --> 00:00:56.000
+Multiplication by a complex number of magnitude one rotates an arrow without changing its length.
+
+00:00:56.000 --> 00:01:04.000
+Turn the second arrow through a right angle. The sum is the hypotenuse.
+
+00:01:04.000 --> 00:01:12.000
+At one hundred twenty degrees, the sum is four volts, half the starting eight volts.
+
+00:01:12.000 --> 00:01:20.000
+At one hundred eighty degrees the two voltages cancel and their sum is zero.
+
+00:01:20.000 --> 00:01:28.000
 Set the angle to sixty degrees. Can you find the length from the components?
+
+00:01:28.000 --> 00:01:36.151
+Represent alternating voltages at the same frequency by arrows whose lengths show magnitude and whose angles show phase relative to a reference.
+
+00:01:37.000 --> 00:01:39.861
+Point the first 4 volts arrow to the right.
+
+00:01:46.000 --> 00:01:54.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:55.000 --> 00:02:01.742
+That is half the 8 volts from aligned arrows. At 180 degrees equal lengths cancel completely.
+
+00:02:05.000 --> 00:02:12.880
+After multiplying by the imaginary unit i, identify its real coefficient, called the imaginary part.
+
+00:02:14.000 --> 00:02:16.796
+Multiplying by i rotates a quarter turn.
+
+00:02:20.000 --> 00:02:28.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:29.000 --> 00:02:33.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:33.415 --> 00:02:43.264
+A counterclockwise quarter turn sends (2,negative 3) to (3,2). Its vertical coordinate confirms the answer.
+
+00:02:44.000 --> 00:02:54.530
+Two coils in a generator model each produce 4 volts effective voltage at the same frequency. Apply their series sum across 4 ohms and ignore internal losses.
+
+00:02:56.000 --> 00:03:04.328
+As phase separation grows from 0 degrees to 120 degrees, what fraction of the initial resistor power remains?
+
+00:03:05.000 --> 00:03:13.110
+Phase differences cause partial cancellation, so find the combined voltage magnitude and square the voltage ratio for the same resistance.
+
+00:03:14.000 --> 00:03:20.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:21.000 --> 00:03:27.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:29.000 --> 00:03:32.815
+Halving voltage magnitude leaves one quarter of the power.
+
+00:03:35.000 --> 00:03:38.201
+At 90 degrees the arrows are perpendicular.
+
+00:03:41.000 --> 00:03:47.595
+Partial voltage cancellation lowers power in the resistor. This comparison holds resistance fixed.

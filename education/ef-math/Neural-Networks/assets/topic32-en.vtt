@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.732
+Repeated thermal images can differ slightly in brightness. Understanding noise mixing helps estimate the underlying signal.
+
+00:00:14.000 --> 00:00:24.667
+We want to recover the original brightness of a noisy thermal image pixel. If a network underestimates the added noise, will the restored pixel be too bright or too dark?
+
+00:00:26.000 --> 00:00:39.810
+A diffusion model learns to reverse a process that mixes noise into clean signals. To estimate the original signal at one step, subtract the predicted noise contribution and divide by the original signal coefficient.
+
+00:00:41.000 --> 00:00:49.000
 How can we recover brightness from a noisy thermal image?
 
-00:00:08.000 --> 00:00:16.000
+00:00:49.000 --> 00:00:57.000
 Subtract the predicted noise component from the observation, then divide by the signal coefficient.
 
-00:00:16.000 --> 00:00:24.000
+00:00:57.000 --> 00:01:05.000
 Underestimating noise makes the restored pixel brighter than the original.
 
-00:00:24.000 --> 00:00:32.000
+00:01:05.000 --> 00:01:13.000
 Improve the noise prediction gradually and watch the restoration error fall.
 
-00:00:32.000 --> 00:00:40.000
+00:01:13.000 --> 00:01:21.000
 Predicting the exact noise restores the original brightness of two.
 
-00:00:40.000 --> 00:00:48.000
+00:01:21.000 --> 00:01:29.000
 Weaken the signal. How much can a small noise error grow?
+
+00:01:29.000 --> 00:01:35.678
+If adding noise also weakens the original signal, subtracting the noise alone cannot restore its original amplitude.
+
+00:01:37.000 --> 00:01:40.763
+The original brightness is two and the actual noise is one.
+
+00:01:47.000 --> 00:01:55.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:56.000 --> 00:02:02.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:06.000 --> 00:02:12.480
+Recover the original clean signal from a noisy measurement with different scale factors on signal and noise.
+
+00:02:14.000 --> 00:02:16.868
+Remove noise before undoing signal scaling.
+
+00:02:20.000 --> 00:02:28.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:29.000 --> 00:02:33.231
+The result is 5. Compare the intermediate values with your own work.
+
+00:02:33.461 --> 00:02:37.577
+The intermediate value 4 still represents a scaled signal.
+
+00:02:39.000 --> 00:02:48.681
+A thermal pixel has normalized brightness two. Use signal coefficient 0.6 and noise coefficient 0.8 with a noise sample of one.
+
+00:02:50.000 --> 00:02:55.067
+Compare restoration errors for noise predictions of 0.7 and 1.
+
+00:02:56.000 --> 00:03:03.322
+Subtract the weighted noise estimate, then divide by the signal coefficient to estimate the pixel’s original normalized brightness.
+
+00:03:04.000 --> 00:03:10.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:11.000 --> 00:03:17.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:19.000 --> 00:03:24.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:26.000 --> 00:03:28.648
+The formula is undefined at zero.
+
+00:03:32.000 --> 00:03:41.526
+Recover brightness using both the noise and signal coefficients. Underestimating the positive noise in this example makes the restored pixel too bright.

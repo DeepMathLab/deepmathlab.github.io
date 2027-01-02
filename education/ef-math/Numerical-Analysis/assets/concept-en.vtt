@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.169
+Setting heater current requires bracketing the desired power. Narrow the gap between an undershoot and an overshoot.
+
+00:00:13.000 --> 00:00:23.179
+Increasing the current in a test heater takes its power past the 2 watts target. Can we halve the range of possible currents even before finding the exact answer?
+
+00:00:24.000 --> 00:00:34.970
+A continuous curve that starts below the target and ends above it must reach the target somewhere between. Bisection tests the midpoint and keeps a half that still brackets the target.
+
+00:00:36.000 --> 00:00:44.000
 What positive current gives two watts in a one-ohm resistor? Subtract the target power and look for a zero.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 One ampere gives too little power and two give too much. A continuous curve must cross zero in between.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 Test the midpoint, one and a half amperes. Power is too high, so keep the left half.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 The next midpoint is one and a quarter amperes. This gives too little power, so keep the right half.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 The third midpoint still gives a negative difference. Move the left endpoint up. One eighth of the width remains.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 The fourth midpoint gives a positive difference. Move the right endpoint down to halve the width again.
 
-00:00:48.000 --> 00:00:56.000
+00:01:24.000 --> 00:01:32.000
 Take the center of the remaining interval as the estimate. Its error is at most half the width of that interval.
+
+00:01:32.000 --> 00:01:37.531
+Test the midpoint between currents producing too little and too much power to narrow the search interval.
+
+00:01:39.000 --> 00:01:44.151
+At 1 ampere and 2 amperes the differences are negative 1 watt and 2 watts.
+
+00:01:48.000 --> 00:01:55.358
+Opposite signs bracket the solution between 1.375 and 1.4375 amperes.
+
+00:02:02.000 --> 00:02:11.107
+Wherever the solution lies inside, it is at most half the width, or 0.03125 amperes, from this estimate.
+
+00:02:13.000 --> 00:02:19.626
+Bisection narrows a bracket by halving it. Evaluate the function at the midpoint between 2 and 3.
+
+00:02:21.000 --> 00:02:24.125
+A positive midpoint value keeps the left half here.
+
+00:02:27.000 --> 00:02:32.393
+Squaring gives 6.25 and subtracting 5 leaves 1.25.
+
+00:02:33.000 --> 00:02:37.998
+The result is 1.25. Compare the intermediate values with your own work.
+
+00:02:38.228 --> 00:02:43.171
+Continuity therefore lets us retain the interval from 2 to 2.5.
+
+00:02:44.000 --> 00:02:56.656
+A test heater has a fixed resistance of 1 ohm. Find the positive current that produces 2 watts. Start with the interval from 1 to 2 amperes and use the midpoint of the remaining interval as the estimate.
+
+00:02:58.000 --> 00:03:03.473
+Separately, when does the interval width first guarantee an error of at most 5 mA?
+
+00:03:07.000 --> 00:03:12.164
+Measure from the final midpoint to an endpoint to bound the error without knowing the exact root.
+
+00:03:13.000 --> 00:03:15.238
+The starting width is 1 ampere.
+
+00:03:22.000 --> 00:03:28.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:30.000 --> 00:03:34.131
+Advance to 7 halvings. This is the first guarantee.
+
+00:03:40.000 --> 00:03:52.443
+Actual error grows from about 0.15 mA at 6 halvings to 3.76 mA at 7. Even as the interval shrinks, its midpoint can temporarily move farther from the root.
+
+00:03:53.000 --> 00:03:59.642
+Shrinking the bracket improves the guaranteed error bound. Each new midpoint need not be closer to the root.

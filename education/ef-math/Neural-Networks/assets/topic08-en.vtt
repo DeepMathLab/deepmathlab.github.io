@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.907
+Inspectors divide long turbine blades into image regions. Overlap helps capture cracks crossing regional boundaries.
+
+00:00:14.000 --> 00:00:24.289
+Two possible crack locations are marked on a turbine blade image. Before treating them as separate defects, could one strong response have triggered both marks?
+
+00:00:25.000 --> 00:00:36.454
+Look at a single row to model AlexNet's overlapping max pooling. Moving a three-cell window by two cells leaves one shared cell. Its value can be the maximum in both windows.
+
+00:00:37.000 --> 00:00:45.000
 Let’s explore overlapping windows from AlexNet on a single row.
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Slide a three cell window by two and one cell overlaps.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 With three in the middle, the outputs are three and four.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Raise the middle to four and both windows share the same maximum.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 Mark windows scoring five or more. One peak of six triggers two marks.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 If the right peak reaches six too, can these outputs tell us?
+
+00:01:25.000 --> 00:01:30.725
+A bright point in the shared region of two overlapping windows can supply the maximum for both windows.
+
+00:01:32.000 --> 00:01:35.266
+Mark each window whose maximum reaches five.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:50.000 --> 00:01:59.321
+Raise the fourth input from four to six as well. Neither their sum of twelve nor the two marks reveals how many original locations crossed the threshold.
+
+00:02:01.000 --> 00:02:07.834
+The window spans three entries and moves two places at a time. Find the maximum in its second position.
+
+00:02:09.000 --> 00:02:12.339
+With no padding the second window starts at entry three.
+
+00:02:15.000 --> 00:02:23.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:24.000 --> 00:02:28.255
+The result is 7. Compare the intermediate values with your own work.
+
+00:02:28.485 --> 00:02:35.863
+Both windows read the third input, 2. The overlap occurs because the stride is one smaller than the window width.
+
+00:02:37.000 --> 00:02:44.380
+Use hypothetical dimensionless crack responses from a blade image. Mark each window whose output reaches 5.
+
+00:02:45.000 --> 00:02:53.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:54.000 --> 00:03:00.191
+Check whether overlapping windows selected the same peak before counting two detections as separate blade cracks.
+
+00:03:01.000 --> 00:03:03.271
+Both values fall below 5.
+
+00:03:07.000 --> 00:03:13.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:15.000 --> 00:03:19.285
+The mark count rises from zero to two, both from one point.
+
+00:03:21.000 --> 00:03:23.605
+Inspect the original locations.
+
+00:03:28.000 --> 00:03:35.379
+Multiple alerts may trace back to the same location. Compare original coordinates before scheduling repairs.

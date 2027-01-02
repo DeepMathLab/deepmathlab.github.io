@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.024
+Tiny pipe leaks and broad insulation damage leave different patterns. Design an inspection model that reads several scales together.
+
+00:00:14.000 --> 00:00:24.983
+A pipe image may show tiny leaks and broad insulation damage. Can we examine the image in parallel at several scales while reducing the space used to store one branch's weights?
+
+00:00:26.000 --> 00:00:32.731
+GoogLeNet's Inception module processes one input in parallel and joins the resulting feature channels.
+
+00:00:39.000 --> 00:00:47.000
 In GoogLeNet, the Inception module examines one image through several parallel branches.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 One branch mixes channels at each point before looking at neighbors.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 Six intermediate channels here require two hundred and sixty four weights.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 Narrowing the middle to four still leaves ten channels after merging.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 At two bytes per weight, going from six channels to two saves three hundred and fifty two bytes.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 Why might keeping all eight channels actually cost extra weights?
+
+00:01:27.000 --> 00:01:32.319
+Parallel paths can examine tiny cracks and broad stains at different scales in the same image.
+
+00:01:33.000 --> 00:01:35.093
+Each weight takes two bytes.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:50.000 --> 00:01:54.849
+The earlier 352 bytes used a different baseline and unit.
+
+00:02:00.000 --> 00:02:06.856
+Join three feature maps of equal spatial size along the channel axis and count the values at one position.
+
+00:02:08.000 --> 00:02:11.279
+Concatenate equal-size feature maps along channels.
+
+00:02:14.000 --> 00:02:17.352
+Appending four more brings the total to 24.
+
+00:02:20.000 --> 00:02:24.510
+The result is 24. Compare the intermediate values with your own work.
+
+00:02:24.740 --> 00:02:31.332
+Concatenation keeps 24 separate values per location without changing the image height or width.
+
+00:02:32.000 --> 00:02:40.032
+Inspect pipe images for localized leaks and broad insulation damage. Each weight in the selected branch occupies two bytes.
+
+00:02:41.000 --> 00:02:45.481
+How many bytes are saved and how many channels remain after merging?
+
+00:02:48.000 --> 00:02:54.004
+Add the weights saved across both operations and multiply by storage per weight to measure the memory savings.
+
+00:02:55.000 --> 00:03:01.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:02.000 --> 00:03:11.757
+Two channels need 88 weights, saving 176 versus six channels or 200 versus the 288 in a direct connection.
+
+00:03:13.000 --> 00:03:15.752
+Both merged outputs have ten channels.
+
+00:03:19.000 --> 00:03:25.277
+Adding the projection makes 352, an overhead of 64 without narrowing.
+
+00:03:27.000 --> 00:03:34.156
+Fewer intermediate channels reduce weight storage. Check real examples to ensure faint leak signals survive.

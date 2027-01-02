@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.581
+Part of a solar array can fall into shade without changing total output. We need individual readings to choose which circuit to inspect.
+
+00:00:15.000 --> 00:00:24.346
+Two circuits generate power. Our meters show only a total and a weighted total. Can these readings tell us how many kilowatts came from each circuit?
+
+00:00:25.000 --> 00:00:35.939
+We need values satisfying both equations. Subtract a multiple of one equation from the other to eliminate an unknown. This reversible operation preserves the solution.
+
+00:00:37.000 --> 00:00:45.000
 Imagine two meters that combine two powers with different weights.
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Subtract twice the first equation from the second to eliminate one power.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 The second source supplies two kilowatts and the first supplies three.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 The total stays fixed while the second meter reading rises.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 The second circuit now produces more power at four kilowatts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 Can a negative first power agree with our generation assumption?
+
+00:01:25.000 --> 00:01:31.604
+Match the coefficient of the first circuit’s output in both equations, then subtract to isolate the second output.
+
+00:01:33.000 --> 00:01:41.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:42.000 --> 00:01:44.207
+Subtract this from the second.
+
+00:01:50.000 --> 00:01:56.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:01:58.000 --> 00:02:06.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:08.000 --> 00:02:10.725
+Subtract twice the first row from the second.
+
+00:02:14.000 --> 00:02:22.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:23.000 --> 00:02:27.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:29.000 --> 00:02:38.113
+One meter reads total power. A second weights the circuits by two and three. Assume both circuits only generate and measurements are noiseless.
+
+00:02:39.000 --> 00:02:46.573
+With the first meter fixed at 5 kilowatts, what changes when the second rises from 12 to 14 kilowatts?
+
+00:02:48.000 --> 00:02:54.672
+Subtract twice the first reading from the second to isolate one circuit and track how power shifts between circuits.
+
+00:02:56.000 --> 00:03:02.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:03.000 --> 00:03:09.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:11.000 --> 00:03:14.843
+The powers shift by 2 kilowatts in opposite directions.
+
+00:03:17.000 --> 00:03:20.483
+What if the second meter reads 16 kilowatts?
+
+00:03:23.000 --> 00:03:31.347
+A constant total can hide a drop in one circuit and a rise in another. Negative generation calls for checking the meters and assumptions.

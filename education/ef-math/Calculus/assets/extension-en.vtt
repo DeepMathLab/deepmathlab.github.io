@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.239
+Sunlight changes during charging. To estimate the energy added to the battery, consider the entire interval when it was connected.
+
+00:00:14.000 --> 00:00:23.674
+A cloud can change solar power in seconds. Once the panels stop producing power, how can the energy meter still tell us how much they generated?
+
+00:00:25.000 --> 00:00:37.701
+A steady 1 kilowatt for one hour delivers 1 kilowatt hour. When power varies, split the time into intervals. Multiply a representative power by each interval's duration and add the results.
+
+00:00:39.000 --> 00:00:47.000
 Solar power peaks after two hours. How much energy do we collect in four hours?
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Use the power halfway through the first hour. The rectangle's area estimates that hour's energy.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 Repeat this for the next three hours. The four areas add up to eleven kilowatt-hours.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 Keep halving the width. The tops of the rectangles follow the curve more closely.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 The limit of these sums is the integral. Shade the area up to two hours first.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 The next two hours add the same area. The total is about ten point six seven kilowatt-hours.
 
-00:00:48.000 --> 00:00:56.000
+00:01:27.000 --> 00:01:35.000
 The derivative of energy is power. At four hours power reaches zero. The shaded energy remains.
+
+00:01:35.000 --> 00:01:40.986
+Split a power graph into short intervals and multiply each average height by its width to get energy used.
+
+00:01:42.000 --> 00:01:52.347
+Start with one-hour intervals and sample the power halfway through each one, at 0.5, 1.5, 2.5 and 3.5 hours.
+
+00:01:53.000 --> 00:02:01.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:02.000 --> 00:02:05.505
+As widths shrink, the sum approaches the integral.
+
+00:02:12.000 --> 00:02:19.173
+Power is the rate of energy use. Find the kilowatt hours used at a steady three kilowatts over forty minutes.
+
+00:02:20.000 --> 00:02:21.746
+Convert minutes to hours.
+
+00:02:26.000 --> 00:02:34.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:35.000 --> 00:02:39.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:39.415 --> 00:02:45.106
+Twenty minutes would use one kilowatt hour. Twice that time uses two kilowatt hours.
+
+00:02:46.000 --> 00:03:04.693
+Connect a battery at hour 1 of solar generation and disconnect it at hour 3. In the video you saw rectangles get narrower. Here the slider sets the time of a cumulative energy reading. Assume 90 percent of the energy generated in this interval is stored, with ample charging power and capacity.
+
+00:03:06.000 --> 00:03:17.380
+Will the battery gain at least 6.5 kilowatt hours? Decide how to treat energy generated before connection, then check the cumulative readings at 1 hour and 3 hours.
+
+00:03:18.000 --> 00:03:25.519
+Subtract energy generated before connecting the battery so that charging efficiency applies only to energy supplied during charging.
+
+00:03:27.000 --> 00:03:30.135
+This energy was generated before connection.
+
+00:03:33.000 --> 00:03:36.219
+Move elapsed time from 1 hour to 3 hours.
+
+00:03:40.000 --> 00:03:45.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:47.000 --> 00:03:52.022
+The higher output in between makes the endpoint average underestimate the charge.
+
+00:03:56.000 --> 00:04:03.343
+Generation before connection cannot charge the battery. Heat losses during charging can also reduce the amount stored.

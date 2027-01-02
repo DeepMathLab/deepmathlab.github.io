@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.793
+Electric vehicles can recover energy while slowing down. Follow how much motion becomes stored energy.
+
+00:00:13.000 --> 00:00:21.495
+A moving carrier charges a battery as it brakes. When speed falls by half, what percentage of the original energy remains?
+
+00:00:23.000 --> 00:00:32.945
+Kinetic energy scales with speed squared. Braking acts against motion and does negative work. Subtract the amount removed by braking from the starting energy.
+
+00:00:34.000 --> 00:00:42.000
 When a moving carrier brakes to a stop, where does its kinetic energy go?
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 A braking force of thirty newtons removes thirty joules for every metre travelled.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 At three metres, half the energy remains but speed is still above half.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 When only a quarter of the original energy remains, speed drops to half.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 The carrier stops after six metres. Suppose the battery recovers eighty percent of the energy.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Add the energy stored and the heat released. Compare their sum with the starting energy.
+
+00:01:22.000 --> 00:01:27.812
+When a cart slows on level ground, the drop in kinetic energy limits what braking alone can recover.
+
+00:01:29.000 --> 00:01:33.578
+A constant 30 newtons braking force removes 30 joules per meter.
+
+00:01:36.000 --> 00:01:42.007
+Divide the 135 joules removed by 30 newtons to get 4.5 meters.
+
+00:01:43.000 --> 00:01:52.157
+At 80 percent recovery the battery stores 144 joules and 36 joules becomes heat. Their sum matches the original energy.
+
+00:01:53.000 --> 00:01:59.489
+A mass of 2 kilograms speeds up from 3 to 5 meters per second. Find the net work done.
+
+00:02:00.000 --> 00:02:02.856
+Net work equals the change in kinetic energy.
+
+00:02:06.000 --> 00:02:09.609
+Kinetic energy is half the mass times speed squared.
+
+00:02:13.000 --> 00:02:17.510
+The result is 16. Compare the intermediate values with your own work.
+
+00:02:17.740 --> 00:02:21.684
+Squaring only the speed change ignores the initial motion.
+
+00:02:23.000 --> 00:02:34.102
+Assume the battery stores 80 percent of the kinetic energy removed from the carrier. The rest becomes heat. This model uses constant braking force and conversion efficiency.
+
+00:02:35.000 --> 00:02:44.502
+How much additional energy is stored between 3 meters and 6 meters of braking? Also find the total heat released by the time the carrier stops.
+
+00:02:46.000 --> 00:02:52.399
+Apply the recovery efficiency to the lost kinetic energy and count the remainder as heat to check the energy balance.
+
+00:02:53.000 --> 00:02:57.411
+At 3 meters the carrier has lost 90 joules of kinetic energy.
+
+00:02:59.000 --> 00:03:01.545
+At 6 meters the speed is zero.
+
+00:03:05.000 --> 00:03:10.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:12.000 --> 00:03:25.434
+One watt hour equals 3600 joules. Repeating this stop 25 times at 144 joules per stop would store 1 watt hour. Accelerating again requires a separate energy input.
+
+00:03:26.000 --> 00:03:31.543
+Some braking energy becomes heat. A full battery can change the recovery fraction.

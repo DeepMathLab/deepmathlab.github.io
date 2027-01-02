@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.025
+Compressing battery temperatures saves storage. Examine which differences disappear when the records are restored.
+
+00:00:13.000 --> 00:00:24.231
+Suppose we compress two temperature readings into one stored number. When we reconstruct both readings, which differences create a large error and which changes might escape notice?
+
+00:00:25.000 --> 00:00:36.799
+An autoencoder compresses data into fewer values and reconstructs them. The narrow stage is the bottleneck. Here we keep just the mean of two readings and copy it back into both positions.
+
+00:00:38.000 --> 00:00:46.000
 Can one number preserve two different temperature readings?
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Take the mean and copy it into both reconstructed cells.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 A gap of four kelvins gives a mean squared error of four square kelvins.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 A larger temperature gap increases the mean squared reconstruction error.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 Doubling the gap from four to eight kelvins quadruples the mean squared error.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Can this error alone detect two cells heating up together?
+
+00:01:26.000 --> 00:01:31.740
+Compressing two temperatures into their average retains the overall level but loses which side was hotter.
+
+00:01:33.000 --> 00:01:47.313
+Square each difference between the original and reconstructed temperatures, then average the squares. Flag an imbalance only when this mean squared error exceeds 9 kelvin squared. Hold the second reading at 20 degrees Celsius.
+
+00:01:48.000 --> 00:01:56.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:58.000 --> 00:02:14.008
+Doubling the gap from 4 to 8 kelvin quadruples the error. A pair of 26 and 20 degrees Celsius gives exactly 9 kelvin squared, leaving the flag off. Two readings of 40 degrees Celsius give zero error, hiding their common rise.
+
+00:02:15.000 --> 00:02:21.537
+Compress two temperatures to one mean, reconstruct both with that value and find the mean squared error.
+
+00:02:23.000 --> 00:02:25.269
+The single mean loses the difference.
+
+00:02:29.000 --> 00:02:37.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:38.000 --> 00:02:42.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:42.415 --> 00:02:49.567
+Signed errors average to zero even though both temperatures miss by 2. Squaring prevents this cancellation.
+
+00:02:51.000 --> 00:02:55.812
+Flag imbalances when reconstruction error exceeds 9 kelvin squared.
+
+00:02:57.000 --> 00:03:05.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:03:06.000 --> 00:03:11.824
+Square each deviation from the reconstructed mean so opposite temperature errors cannot cancel each other.
+
+00:03:13.000 --> 00:03:18.954
+The first mean is 22 degrees Celsius. Both differences have magnitude 2 kelvin.
+
+00:03:20.000 --> 00:03:24.365
+The first mean square is 4 kelvin squared, below threshold.
+
+00:03:26.000 --> 00:03:31.518
+The new mean is 24 degrees Celsius and 16 kelvin squared triggers the flag.
+
+00:03:33.000 --> 00:03:42.328
+At 26 and 20 degrees Celsius the error equals 9 kelvin squared and the flag stays off. Raising both equally preserves their difference.
+
+00:03:43.000 --> 00:03:51.023
+A wider temperature gap raises reconstruction error when only the mean survives. This signal alone cannot identify a fault.

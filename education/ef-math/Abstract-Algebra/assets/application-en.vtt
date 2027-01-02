@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.386
+Electrical tasks can involve delays. Decide how to distribute energy across time slots.
+
+00:00:12.000 --> 00:00:23.494
+A two-stage scheduler distributes 12 kilowatt hours of work among three start times, now, one hour later and two hours later. Why does the middle slot get so much work?
+
+00:00:25.000 --> 00:00:35.811
+Multiply stage polynomials to combine delays, then add terms for matching times. Real polynomials form a ring under their usual addition and multiplication.
+
+00:00:37.000 --> 00:00:45.000
 We schedule a task in two stages. Which hour gets the most work?
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 A delay of one hour at each stage adds up to two hours altogether.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 There are two ways to delay once. Both colors contribute to the middle bar.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Change the second weight to two. The three bars now measure one, three and two.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 The last hour gets two sixths of twelve kilowatt hours. That gives four kilowatt hours.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 Try another weight. Does the middle bar still account for half the total?
+
+00:01:25.000 --> 00:01:32.405
+Using exponents for time lets multiplication of polynomial terms represent the combined delay of two successive stages.
+
+00:01:33.000 --> 00:01:41.252
+To allocate energy to a slot, divide its coefficient by the sum of all coefficients and multiply by 12 kilowatt hours.
+
+00:01:43.000 --> 00:01:50.618
+Combining both single delays gives weights 1, 3 and 2, allocating 2, 6 and 4 kilowatt hours.
+
+00:01:52.000 --> 00:01:58.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:02.000 --> 00:02:10.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:12.000 --> 00:02:13.676
+Collect the cross terms.
+
+00:02:18.000 --> 00:02:26.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:27.000 --> 00:02:31.162
+The result is 8. Compare the intermediate values with your own work.
+
+00:02:33.000 --> 00:02:44.751
+Schedule a 12 kilowatt hours task across three one hour periods. Multiply the two weighting polynomials and divide the resulting coefficients by their sum to preserve total energy.
+
+00:02:46.000 --> 00:02:54.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:55.000 --> 00:03:01.853
+The energy budget stays fixed, so divide the final coefficient by the sum of all coefficients to obtain its share.
+
+00:03:03.000 --> 00:03:09.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:10.000 --> 00:03:16.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:18.000 --> 00:03:24.730
+The last hour gains 1 kilowatt hour while the first drops from 3 kilowatt hours to 2 kilowatt hours.
+
+00:03:26.000 --> 00:03:29.455
+The middle hour always receives 6 kilowatt hours.
+
+00:03:32.000 --> 00:03:37.990
+Allocating more at the end leaves less elsewhere. Verify the total against the energy budget.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.771
+Similar forecasts can hide different cloud paths and power outputs. Exploring possible generation requires a range of scenarios.
+
+00:00:15.000 --> 00:00:24.436
+We want several simulated solar power readings for the same weather summary. Can we spread the possible readings farther apart without moving their average?
+
+00:00:25.000 --> 00:00:37.796
+A variational autoencoder, or VAE, describes an input using a mean and standard deviation. A sample from this distribution is a latent code. The decoder turns it into an output such as power.
+
+00:00:39.000 --> 00:00:47.000
 How can the same weather produce different simulated power readings?
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Add noise times the spread to the mean to make a code.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 This sample gives an output of twenty three kilowatts.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 Keep the noise fixed and change only the spread.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 The sample rises to twenty five kilowatts but the mean stays fixed.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 With negative noise, which way does the sample move from the mean?
+
+00:01:27.000 --> 00:01:34.264
+Sampling slightly different values near the mean allows repeated reconstructions of one input to produce related but distinct signals.
+
+00:01:35.000 --> 00:01:43.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:45.000 --> 00:01:53.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:54.000 --> 00:02:00.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:04.000 --> 00:02:10.331
+Find the sampled latent value using the noise as the signed number of standard deviations from the mean.
+
+00:02:12.000 --> 00:02:16.082
+Scale standard noise by the standard deviation, then add the mean.
+
+00:02:18.000 --> 00:02:24.729
+Multiplying the standard deviation 2 by noise negative 0.5 gives a shift of negative 1.
+
+00:02:26.000 --> 00:02:30.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:30.415 --> 00:02:32.780
+The shift alone is not the sample.
+
+00:02:34.000 --> 00:02:37.527
+Generate possible outputs for one weather summary.
+
+00:02:40.000 --> 00:02:45.103
+Compare samples and mean power at spreads of 0.5 and 1.5.
+
+00:02:46.000 --> 00:02:53.548
+Hold the sampled standard noise fixed and vary the spread to see why individual forecasts change despite the same expected generation.
+
+00:02:55.000 --> 00:02:59.557
+The first code is 1.5 and output is 23 kilowatts.
+
+00:03:01.000 --> 00:03:05.712
+The second code is 2.5 and output is 25 kilowatts.
+
+00:03:07.000 --> 00:03:12.406
+The sample rises by 2 kilowatts. Both means are 22 kilowatts.
+
+00:03:13.000 --> 00:03:21.899
+At noise negative 1 the samples are 21 and 19 kilowatts. Uniform slider positions do not follow a normal distribution.
+
+00:03:23.000 --> 00:03:31.388
+Sampled generation varies even with a fixed expected output. Differences among samples do not establish a change in the mean.

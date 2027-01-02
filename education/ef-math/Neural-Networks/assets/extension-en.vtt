@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.701
+Two indicators report whether an inverter is running or stopped. Look for times when their reports disagree.
+
+00:00:13.000 --> 00:00:22.265
+We want a log entry when exactly one of two machine indicators lights up. How can two threshold tests exclude the case where both lights are on?
+
+00:00:23.000 --> 00:00:34.803
+Exclusive OR, or XOR, returns one when exactly one input is on. A multilayer perceptron uses its hidden layer to check separately whether at least one and whether both are on.
+
+00:00:36.000 --> 00:00:44.000
 Let’s pick out cases where exactly one signal is on.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 The hidden layer checks a lower and a higher threshold separately.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 Only the first signal is on, so just the lower test fires.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Swapping the two signals preserves their sum and the decision.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 With both indicators on they agree and the mismatch log stops.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 What happens if the test sum reaches the upper threshold exactly?
+
+00:01:24.000 --> 00:01:29.882
+Start with cases where either switch is on and remove cases where both are on to isolate exactly one.
+
+00:01:31.000 --> 00:01:42.079
+Code off as zero and on as one. The first test returns one at or above 0.5 and the second at or above 1.5. Each returns zero below its threshold.
+
+00:01:43.000 --> 00:01:51.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:52.000 --> 00:01:56.941
+The slider's 0.5 is a test value between binary states.
+
+00:02:02.000 --> 00:02:08.349
+Exclusive OR outputs 1 when exactly one switch is on. Test the case where both are on.
+
+00:02:09.000 --> 00:02:11.231
+Exactly one input must be on.
+
+00:02:15.000 --> 00:02:20.535
+Both the test for at least one active input and the test for both active inputs return 1.
+
+00:02:23.000 --> 00:02:27.324
+The result is 0. Compare the intermediate values with your own work.
+
+00:02:27.554 --> 00:02:32.944
+Equal inputs have no disagreement. Switching both off would also produce 0.
+
+00:02:34.000 --> 00:02:41.116
+Two indicators report 1 for running and 0 for stopped. Intermediate inputs only probe the thresholds.
+
+00:02:42.000 --> 00:02:48.657
+With the first indicator at 1, which hidden unit changes the log as the second moves from 0 to 1?
+
+00:02:50.000 --> 00:02:56.943
+Record when the sum of the inverter signals crosses only the lower threshold to capture exactly when the signals disagree.
+
+00:02:58.000 --> 00:03:01.840
+The initial sum of 1 crosses only the lower threshold.
+
+00:03:04.000 --> 00:03:10.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:12.000 --> 00:03:15.107
+At sum 2 the upper test also fires.
+
+00:03:18.000 --> 00:03:27.348
+What if both indicators are wrong together? Equal values escape detection. Independent observations are needed to identify the correct state.
+
+00:03:28.000 --> 00:03:33.615
+Mismatch logging stops when the signals agree. Both signals could still be wrong together.

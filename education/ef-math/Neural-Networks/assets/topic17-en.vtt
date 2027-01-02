@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-U Net can assign a separate label to each image pixel.
+00:00:05.000 --> 00:00:13.081
+Partial soiling may call for targeted panel cleaning. Inspectors need precise locations as well as a detection decision.
 
-00:00:08.000 --> 00:00:16.000
-Enlarge the coarse map and append features from an earlier layer.
+00:00:14.000 --> 00:00:25.605
+In a four-pixel strip of a solar panel image, pixels two and four are dirty. A detector marks two pixels too. Is that enough to call it correct? Compare their locations.
 
-00:00:16.000 --> 00:00:24.000
-Pixels two and four are dirty, but without corrections we mark pixels three and four.
-
-00:00:24.000 --> 00:00:32.000
-The third pixel still counts because it reaches our threshold of two.
-
-00:00:32.000 --> 00:00:40.000
-Lowering the third score one more point locates both dirty pixels correctly.
+00:00:27.000 --> 00:00:38.738
+Segmentation assigns a label to each pixel. When U-Net enlarges a coarse map, a skip connection brings in fine features from an earlier layer to help recover location information.
 
 00:00:40.000 --> 00:00:48.000
+U Net can assign a separate label to each image pixel.
+
+00:00:48.000 --> 00:00:56.000
+Enlarge the coarse map and append features from an earlier layer.
+
+00:00:56.000 --> 00:01:04.000
+Pixels two and four are dirty, but without corrections we mark pixels three and four.
+
+00:01:04.000 --> 00:01:12.000
+The third pixel still counts because it reaches our threshold of two.
+
+00:01:12.000 --> 00:01:20.000
+Lowering the third score one more point locates both dirty pixels correctly.
+
+00:01:20.000 --> 00:01:28.000
 Can the same middle score gap lead to different marked pixels?
+
+00:01:28.000 --> 00:01:35.084
+A reduced image may reveal a defect but blur its boundary, making precise location cues from earlier layers valuable.
+
+00:01:36.000 --> 00:01:41.378
+Mark scores of at least two. The graph controls represent score adjustments.
+
+00:01:46.000 --> 00:01:48.876
+Initially pixels three and four are marked.
+
+00:01:55.000 --> 00:02:01.601
+Choosing pixel two in place of three keeps the count at two and reduces the number of errors from two to zero.
+
+00:02:06.000 --> 00:02:12.538
+After matching spatial sizes, count channels from the encoder skip and decoder output together.
+
+00:02:14.000 --> 00:02:17.411
+Match spatial shapes before channel concatenation.
+
+00:02:20.000 --> 00:02:28.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:29.000 --> 00:02:33.440
+The result is 48. Compare the intermediate values with your own work.
+
+00:02:33.670 --> 00:02:41.742
+The two channel counts may differ because the groups are concatenated. Direct elementwise addition would require matching shapes.
+
+00:02:43.000 --> 00:02:51.848
+Only the second and fourth of four equal-area pixels are dirty. Positive means dirty. Count segmentation errors against these labels.
+
+00:02:53.000 --> 00:02:59.712
+Raise both boost and reduction from 0 to 2. What happens to the positive count and pixel errors?
+
+00:03:01.000 --> 00:03:08.598
+Compare predicted and true locations pixel by pixel because identical counts can hide missed contamination and false detections.
+
+00:03:10.000 --> 00:03:16.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:17.000 --> 00:03:21.814
+Missing pixel two and wrongly marking pixel three gives two errors in four.
+
+00:03:23.000 --> 00:03:26.556
+Two positives remain, now with zero errors.
+
+00:03:29.000 --> 00:03:33.479
+Is a positive gap enough? Compare each score with the threshold.
+
+00:03:38.000 --> 00:03:45.164
+Equal marked areas can lie in different places. Overlay predicted and observed soiling maps to check alignment.

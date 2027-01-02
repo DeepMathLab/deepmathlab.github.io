@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-Pull a cart from both sides. Which way will it accelerate and how quickly?
+00:00:05.000 --> 00:00:11.240
+Several forces act on moving machinery. Find how much force remains to change velocity.
 
-00:00:08.000 --> 00:00:16.000
-Twelve newtons to the right minus four to the left leaves eight newtons.
+00:00:12.000 --> 00:00:19.542
+A motor pulls a cart while the cable resists its motion. Does all the work done by the motor go into speeding up the cart?
 
-00:00:16.000 --> 00:00:24.000
-With four kilograms of mass, speed reaches four metres per second after two seconds.
-
-00:00:24.000 --> 00:00:32.000
-Double the time. Distance, the area of the triangle, increases by a factor of four.
+00:00:21.000 --> 00:00:31.258
+Use net force to find the change in motion. Use motor force to calculate the work supplied. Multiply each by the same displacement to track the difference.
 
 00:00:32.000 --> 00:00:40.000
-Multiply the distance travelled by twelve newtons to find the work done by the motor.
+Pull a cart from both sides. Which way will it accelerate and how quickly?
 
 00:00:40.000 --> 00:00:48.000
+Twelve newtons to the right minus four to the left leaves eight newtons.
+
+00:00:48.000 --> 00:00:56.000
+With four kilograms of mass, speed reaches four metres per second after two seconds.
+
+00:00:56.000 --> 00:01:04.000
+Double the time. Distance, the area of the triangle, increases by a factor of four.
+
+00:01:04.000 --> 00:01:12.000
+Multiply the distance travelled by twelve newtons to find the work done by the motor.
+
+00:01:12.000 --> 00:01:20.000
 At five seconds the cart has gone twenty five meters. How much work overcame four newtons of resistance?
+
+00:01:20.000 --> 00:01:25.853
+Add forward and backward forces with opposite signs to predict the direction of the change in cart velocity.
+
+00:01:27.000 --> 00:01:35.736
+A 4 kilograms cart starts from rest. A 12 newtons pull to the right and 4 newtons resistance to the left leave 8 newtons rightward.
+
+00:01:37.000 --> 00:01:42.444
+Average speed is 4 meters per second, so the cart travels 16 meters.
+
+00:01:45.000 --> 00:01:52.236
+At five seconds in the final scene, the 25 meters travel costs 100 joules against resistance.
+
+00:01:56.000 --> 00:02:02.472
+Two forces act along one line on a mass of 4 kilograms. Find its signed acceleration.
+
+00:02:03.000 --> 00:02:05.788
+Add the two signed forces on the same axis.
+
+00:02:09.000 --> 00:02:17.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:18.000 --> 00:02:22.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:22.461 --> 00:02:25.754
+Acceleration points along the stronger force.
+
+00:02:27.000 --> 00:02:37.425
+A motor pulls the cart to the right with 12 newtons. A cable resists with 4 newtons to the left. Both forces stay constant. Ignore losses inside the motor.
+
+00:02:38.000 --> 00:02:47.545
+At 2 seconds and 4 seconds after starting, compare the work done by the motor with the kinetic energy gained by the cart. What accounts for the difference?
+
+00:02:49.000 --> 00:02:56.972
+Some motor work counters the opposing pull, so check the energy difference by multiplying opposing force magnitude by distance traveled.
+
+00:02:58.000 --> 00:03:01.214
+At 2 seconds the cart has moved 4 meters.
+
+00:03:04.000 --> 00:03:13.645
+At 4 seconds the distance is 16 meters. Motor work is 192 joules and the kinetic energy of the cart is 128 joules.
+
+00:03:15.000 --> 00:03:24.495
+The differences are 16 joules and 64 joules. They equal the work done against cable resistance, 4 newtons times the distance travelled.
+
+00:03:26.000 --> 00:03:28.443
+Compare the units of work and power.
+
+00:03:35.000 --> 00:03:40.957
+The opposing force explains the energy gap. Include work by any other resistance present.

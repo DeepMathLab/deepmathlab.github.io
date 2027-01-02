@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.405
+A brief communication failure can leave gaps in meter records. Later readings may already be available during historical repair.
+
+00:00:14.000 --> 00:00:23.711
+Yesterday's power log has one missing reading. How might the estimate change if we use the already recorded values after the gap as well as those before it?
+
+00:00:25.000 --> 00:00:36.700
+A bidirectional recurrent network reads a completed record from both ends. Combining the forward and backward summaries at the same time point lets us examine how each side influences a gap.
+
+00:00:38.000 --> 00:00:46.000
 Can we read a gap in a completed record from both sides?
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Calculate one state from the past and one from the future.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 Equal magnitudes with opposite signs give an average of zero.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 Changing only the future leaves the forward state untouched.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 Both incoming states are zero point eight. The updated values and their mean are about zero point three eight.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Which side of the record is missing in a live forecast?
+
+00:01:26.000 --> 00:01:32.100
+To restore a missing power reading, examine trends on both sides of the gap to infer where a change began.
+
+00:01:33.000 --> 00:01:46.659
+Set the middle input of three to zero. Fix the past endpoint state at 0.8 and vary only the future endpoint state. Halve each state, apply the hyperbolic tangent tanh, then average the results.
+
+00:01:48.000 --> 00:01:53.603
+With both endpoint states at 0.8, the mean is about 0.38.
+
+00:01:58.000 --> 00:02:04.406
+A live prediction can use a forecast already published, but future measurements are unavailable.
+
+00:02:09.000 --> 00:02:15.730
+Find the dimension, or entry count, of the vector formed by joining the forward and backward states.
+
+00:02:17.000 --> 00:02:19.594
+Concatenate the two directions end to end.
+
+00:02:23.000 --> 00:02:31.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:32.000 --> 00:02:36.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:36.415 --> 00:02:44.088
+We count entries rather than summing their values. Changing the entries without changing their count preserves dimension 4.
+
+00:02:45.000 --> 00:02:53.373
+One reading is missing from a completed power log. Compare the signs and sizes of dimensionless outputs using both contexts.
+
+00:02:54.000 --> 00:03:00.404
+With past state 0.8 compare future states negative 0.8 and 0.8.
+
+00:03:01.000 --> 00:03:08.445
+Keep earlier readings fixed and change only later ones to measure how much the reconstructed reading depends on future observations.
+
+00:03:09.000 --> 00:03:12.601
+Both forward values are about 0.38.
+
+00:03:15.000 --> 00:03:18.987
+With future state negative 0.8 the mean is zero.
+
+00:03:21.000 --> 00:03:26.100
+At 0.8 the two values agree and average about 0.38.
+
+00:03:27.000 --> 00:03:35.067
+Zero future state halves the forward value. Removing the backward branch entirely would instead keep the full forward output.
+
+00:03:36.000 --> 00:03:44.754
+Changing later clues changes reconstruction despite identical history. Live forecasts cannot use observations that have yet to occur.

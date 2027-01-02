@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.291
+A frame restricts how a solar module can contract. Explore the forces created by blocking that deformation.
+
+00:00:13.000 --> 00:00:20.729
+Stretch a thin sheet while a frame prevents it from narrowing. Does zero width change mean that the frame exerts zero force?
+
+00:00:22.000 --> 00:00:33.413
+A sheet that would narrow freely needs a sideways pull to maintain width. Mapping each strain component to each stress component requires two indices for the input and two for the output.
+
+00:00:34.000 --> 00:00:42.000
 Stretch a thin sheet lengthwise while keeping its width fixed.
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 How can strain along one direction produce stress along two directions?
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 Without a tendency to narrow the sheet needs no transverse stress.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 As the frame resists narrowing it pulls on the sides.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 The sheet now has a transverse stress of twenty megapascals.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 What changes if the sheet tends to contract even more?
+
+00:01:22.000 --> 00:01:27.564
+Preventing a stretched plate from narrowing can produce a transverse force that maintains the constraint.
+
+00:01:29.000 --> 00:01:45.239
+Assume zero thickness stress and shear. Convert the modulus of 15 gigapascals to 15000 megapascals and the longitudinal strain of 0.5 percent to 0.005. Use a Poisson ratio of 0.25.
+
+00:01:46.000 --> 00:01:52.866
+Zero width strain requires transverse stress equal to 0.25 times the axial stress.
+
+00:01:55.000 --> 00:02:01.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:03.000 --> 00:02:12.119
+The elastic law adds a contribution common to all axes and a directional strain contribution. Find normal stress along the first axis.
+
+00:02:13.000 --> 00:02:15.645
+Use the full strain trace in the first term.
+
+00:02:19.000 --> 00:02:27.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:28.000 --> 00:02:32.278
+The result is 12. Compare the intermediate values with your own work.
+
+00:02:32.508 --> 00:02:39.671
+Using only the first strain would omit the second axis. Its strain of 2 contributes 4 through the trace term.
+
+00:02:41.000 --> 00:02:45.853
+A model backsheet stretches by 0.5 percent at fixed width.
+
+00:02:49.000 --> 00:02:57.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:58.000 --> 00:03:05.722
+A width constraint must counter lateral contraction, so set the transverse strain to zero before solving for the required stress.
+
+00:03:07.000 --> 00:03:13.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:14.000 --> 00:03:20.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:22.000 --> 00:03:27.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:29.000 --> 00:03:31.648
+What if the second sheet is free to narrow?
+
+00:03:35.000 --> 00:03:43.051
+Width can remain fixed under nonzero transverse stress. Actual stresses depend on how firmly the frame grips the module.

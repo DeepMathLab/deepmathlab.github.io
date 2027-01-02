@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.555
+Motors starting together place extra demand on a supply. Use their schedules to predict overlap.
+
+00:00:13.000 --> 00:00:23.051
+Two pumps start together and then switch on at regular intervals of their own. If the second interval grows longer, must their next simultaneous start happen later?
+
+00:00:24.000 --> 00:00:35.730
+Each pump restarts at positive multiples of its period. The first positive time that appears on both schedules is their least common multiple. It tells us when the next joint start occurs.
+
+00:00:37.000 --> 00:00:45.000
 Two pumps start at the same moment. When will they next start together?
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 The first positive time with aligned dots gives the least common multiple of both periods.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 For periods of four and six minutes, the next simultaneous start comes at twelve minutes.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Lengthen the second period to seven minutes. The next match comes at twenty-eight minutes.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 The two pumps draw two kilowatts each. Their next joint start comes later.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 Increase the second period again to eight minutes. Why do the starts now coincide sooner?
+
+00:01:25.000 --> 00:01:31.186
+Mark both pump schedules from a shared start and find the first later overlap to see the least common multiple.
+
+00:01:32.000 --> 00:01:36.683
+The first pump starts every four minutes and the second initially every six.
+
+00:01:43.000 --> 00:01:48.265
+The first starts at minutes 4, 8 and 12, the second at 6 and 12.
+
+00:01:53.000 --> 00:02:02.490
+Lengthen the second period to eight minutes. Of these three settings, only six and eight minutes require another 4 kilowatts start within fifteen minutes.
+
+00:02:06.000 --> 00:02:11.132
+Find the smallest positive number appearing among multiples of both 6 and 8.
+
+00:02:12.000 --> 00:02:14.048
+Count the common factor once.
+
+00:02:18.000 --> 00:02:26.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:27.000 --> 00:02:31.510
+The result is 24. Compare the intermediate values with your own work.
+
+00:02:31.740 --> 00:02:38.361
+Neither 8 nor 16 is divisible by 6, but 24 equals four sixes and three eights.
+
+00:02:39.000 --> 00:02:45.280
+Each draws 2 kilowatts for ten seconds at a time. Assume exact timing and no other loads.
+
+00:02:49.000 --> 00:02:54.621
+Will another 4 kilowatts start occur in the first 15 minutes after the initial start?
+
+00:02:56.000 --> 00:03:02.402
+Compare the least common multiple of the pump periods with the observation duration to see whether peak demand recurs.
+
+00:03:03.000 --> 00:03:08.907
+The least common multiple of 4 and 6 is 12. Both pumps start again at minute twelve.
+
+00:03:10.000 --> 00:03:15.586
+Four and seven first coincide at minute 28, beyond the 15 minute window.
+
+00:03:17.000 --> 00:03:24.832
+Only the six minute setting shows a second 4 kilowatts event in the window. Distinct starts are at least one minute apart.
+
+00:03:26.000 --> 00:03:32.724
+Both cases can peak at 4 kilowatts. Extend the window to thirty minutes and count the overlaps.
+
+00:03:34.000 --> 00:03:41.533
+If both pumps start together and the least common multiple exceeds the time window, no second joint start occurs in it.

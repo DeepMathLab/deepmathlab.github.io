@@ -1,25 +1,85 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
+00:00:05.000 --> 00:00:13.127
+Estimating generation requires filling gaps between power readings. Start by joining neighboring samples with straight lines.
+
+00:00:14.000 --> 00:00:24.795
+We wrote down the power when a generator started and once every hour afterwards. With the output changing between readings, how can we estimate two hours of generated energy?
+
+00:00:26.000 --> 00:00:37.463
+Connect neighbouring readings with a straight line. The trapezoid rule gives the area underneath. Multiply the average of the two endpoint powers by the time interval to estimate energy.
+
+00:00:38.000 --> 00:00:44.000
 Power rises with the square of time. How much energy does the generator produce in two hours?
 
-00:00:06.000 --> 00:00:12.000
+00:00:44.000 --> 00:00:50.000
 At hourly intervals we read zero, one and four kilowatts.
 
-00:00:12.000 --> 00:00:18.000
+00:00:50.000 --> 00:00:56.000
 Average the first two powers and multiply by one hour. We get half a kilowatt hour.
 
-00:00:18.000 --> 00:00:24.000
+00:00:56.000 --> 00:01:02.000
 One and four average to two point five. This gives two point five kilowatt hours.
 
-00:00:24.000 --> 00:00:30.000
+00:01:02.000 --> 00:01:08.000
 Adding the two areas gives an estimate of three kilowatt hours.
 
-00:00:30.000 --> 00:00:36.000
+00:01:08.000 --> 00:01:14.000
 The straight segments lie above the curve, so the estimate is too large.
 
-00:00:36.000 --> 00:00:42.000
+00:01:14.000 --> 00:01:20.000
 With half-hour intervals, the four areas add up to two point seven five kilowatt hours.
 
-00:00:42.000 --> 00:00:48.000
+00:01:20.000 --> 00:01:26.000
 In this example, doubling the interval count cuts the error to one quarter.
+
+00:01:26.000 --> 00:01:31.037
+Join successive power readings with straight lines to see a trapezoid beneath each interval.
+
+00:01:32.000 --> 00:01:37.267
+Readings at hours 0, 1 and 2 are 0, 1 and 4 kilowatts.
+
+00:01:40.000 --> 00:01:42.594
+Together they give 3 kilowatt hours.
+
+00:01:48.000 --> 00:01:54.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:01:59.000 --> 00:02:07.125
+Output is 2 kilowatts initially and 6 kilowatts three hours later. Estimate energy by joining the readings with a straight line.
+
+00:02:09.000 --> 00:02:12.225
+Use a single trapezoid joining the two endpoints.
+
+00:02:15.000 --> 00:02:23.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:24.000 --> 00:02:28.278
+The result is 12. Compare the intermediate values with your own work.
+
+00:02:28.508 --> 00:02:31.846
+Their total of 12 is exact for a linear ramp.
+
+00:02:33.000 --> 00:02:40.262
+Assume exact meter readings. Join equally spaced readings by straight lines to estimate generated energy.
+
+00:02:44.000 --> 00:02:53.565
+Predict whether 8 or 9 intervals are needed to keep integration error at or below 0.02 kilowatt hours. Compare the absolute errors.
+
+00:02:55.000 --> 00:03:02.425
+For this parabola each trapezoid error scales with width cubed, so remember to count all intervals when estimating total error.
+
+00:03:03.000 --> 00:03:09.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:11.000 --> 00:03:17.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:19.000 --> 00:03:34.238
+Move from 8 to 9 intervals. Error falls from about 0.020833 to 0.016461 kilowatt hours, meeting the target at 9 intervals. Including both endpoints takes 10 readings.
+
+00:03:35.000 --> 00:03:38.861
+The trapezoid integrates the first two terms exactly.
+
+00:03:45.000 --> 00:03:53.083
+For this curve the line between readings lies above the graph. Shorter intervals reduce the excess area in the trapezoidal estimate.

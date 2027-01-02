@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.086
+Switching off a sensor does not erase its circuit voltage immediately. Follow how the remaining energy decreases over time.
+
+00:00:14.000 --> 00:00:23.915
+After we switch off a sensor, charge on its capacitor drains through a resistor. Does the voltage fall by the same number of volts in each two-second interval?
+
+00:00:25.000 --> 00:00:33.993
+Higher voltage drives more current and falls faster. After each such interval about 37 percent of the preceding voltage remains.
+
+00:00:36.000 --> 00:00:44.000
 Connect a resistor across a capacitor charged to five volts. The voltage starts to fall.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Multiply resistance by capacitance to get the time constant. Here it is two seconds.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 After two seconds, about thirty-seven percent remains. That is about one point eight four volts.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Wait another two seconds. Again, about thirty-seven percent of the previous voltage remains.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 Compare the two arrows. The higher starting voltage gives a larger drop over the same time.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 Double the resistance while keeping capacitance fixed. Reaching the same voltage takes twice as long.
 
-00:00:48.000 --> 00:00:56.000
+00:01:24.000 --> 00:01:32.000
 Stored energy scales with voltage squared. After one time constant, about fourteen percent remains.
+
+00:01:32.000 --> 00:01:38.549
+As a capacitor discharges through a resistor, falling voltage reduces the current and slows the loss of charge.
+
+00:01:40.000 --> 00:01:43.690
+Start at 5 volts with a two-second time constant.
+
+00:01:50.000 --> 00:01:56.169
+The first drop is about 3.16 volts and the second only 1.16 volts.
+
+00:01:58.000 --> 00:02:04.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:09.000 --> 00:02:17.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:19.000 --> 00:02:21.579
+A negative exponent gives the reciprocal.
+
+00:02:25.000 --> 00:02:33.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:34.000 --> 00:02:38.278
+The result is 6. Compare the intermediate values with your own work.
+
+00:02:38.508 --> 00:02:46.089
+Exactly half of the original 12 volts remains. Waiting the same interval again would halve the voltage to 3 volts.
+
+00:02:47.000 --> 00:02:56.887
+It discharges through a single resistor. Stored energy is half the capacitance times voltage squared. Change the resistance to adjust the time constant.
+
+00:03:00.000 --> 00:03:03.605
+Does at least 10 percent of the initial energy remain?
+
+00:03:10.000 --> 00:03:17.321
+Square the remaining voltage fraction to find the energy fraction, which may fall below the target even when voltage exceeds it.
+
+00:03:18.000 --> 00:03:24.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:25.000 --> 00:03:40.395
+The voltage reads about 0.677 volts. Using unrounded values, the voltage is about 13.53 percent of its initial value. Squaring that ratio gives about 1.83 percent of the initial energy.
+
+00:03:41.000 --> 00:03:51.681
+At about 1.839 volts, roughly 36.79 percent of the initial voltage and 13.53 percent of the initial energy remain.
+
+00:03:53.000 --> 00:03:59.715
+Test the model under the changed conditions on screen. Which part of the original conclusion still holds?
+
+00:04:01.000 --> 00:04:08.570
+A larger time constant leaves more energy after the same wait. A different discharge path can change the time constant.

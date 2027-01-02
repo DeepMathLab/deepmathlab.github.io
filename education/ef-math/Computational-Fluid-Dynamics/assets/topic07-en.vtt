@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.633
+Flow predictions face limited computing time. Compare the roles of grid spacing and iteration count.
+
+00:00:13.000 --> 00:00:21.729
+Suppose a computer can afford only 32 iterations. Will using more grid points across a channel always give a better flow estimate?
+
+00:00:23.000 --> 00:00:33.365
+A few points approximate a curve, creating grid error. Stopping before their values converge leaves iteration error. Measure the two contributions separately.
+
+00:00:34.000 --> 00:00:42.000
 Start the channel iteration with zero velocity between the plates.
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 Add the pressure contribution to the average of the previous neighbors.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 Four intervals give about one point two five liters per second after thirty two sweeps.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 More intervals mean neighbor information takes more sweeps to spread.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 With eight intervals just thirty two sweeps leave more total error.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Which error stays fixed when we run many more sweeps?
+
+00:01:22.000 --> 00:01:29.223
+A finer grid captures spatial variation better, but stopping iterations early leaves error in the solution of the grid equations.
+
+00:01:30.000 --> 00:01:33.330
+After convergence, sum the strip flows.
+
+00:01:40.000 --> 00:01:49.913
+At iteration 32 the iteration errors relative to the exact flow are about 0.0014 percent and 7.72 percent.
+
+00:01:51.000 --> 00:02:04.234
+Both errors underestimate flow and add. The finer grid gives about 9.28 percent total error, which is larger. After refining a grid, check whether additional iterations still change the result.
+
+00:02:05.000 --> 00:02:06.938
+Exclude iteration error.
+
+00:02:11.000 --> 00:02:13.420
+Consider only second-order grid error.
+
+00:02:17.000 --> 00:02:25.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:26.000 --> 00:02:31.276
+The result is 0.02. Compare the intermediate values with your own work.
+
+00:02:32.000 --> 00:02:40.926
+Allow 32 sweeps on each of two grids with identical pressure forcing. Wall speeds vanish and flow uses trapezoidal integration.
+
+00:02:42.000 --> 00:02:47.777
+Does refining from four to eight intervals improve flow accuracy at the same iteration count?
+
+00:02:49.000 --> 00:02:56.733
+Refining the grid reduces spatial error but the same iteration count may leave more unresolved error, so compare both contributions.
+
+00:02:58.000 --> 00:03:06.190
+With four intervals about 0.0014 percent iteration error adds to 6.25 percent grid error.
+
+00:03:07.000 --> 00:03:15.446
+With eight intervals grid error falls to 1.5625 percent but iteration error is about 7.72 percent.
+
+00:03:16.000 --> 00:03:29.599
+Both approximations undershoot. Total error grows from about 6.25 percent to 9.28 percent and flow falls from about 1.250 to 1.210 liters per second.
+
+00:03:31.000 --> 00:03:42.578
+What about 96 sweeps with eight intervals? About 0.049 percent iteration error plus grid error gives about 1.61 percent, now more accurate.
+
+00:03:44.000 --> 00:03:50.630
+Insufficient iterations increased error on the finer grid. Check convergence whenever spacing changes.

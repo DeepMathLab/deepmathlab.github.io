@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.110
+Battery forecasts combine several calculations. To reduce final error, trace how an early adjustment travels through them.
+
+00:00:14.000 --> 00:00:21.705
+A battery power predictor has two stages. In which direction should we move an early control to reduce the final error?
+
+00:00:23.000 --> 00:00:33.499
+A change doubles at the first stage and triples at the next. The output change is six times the original. Start at the loss and follow those multipliers backward.
+
+00:00:35.000 --> 00:00:43.000
 How much does changing one weight affect loss through two stages?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Work backward, multiplying the local slope at each stage.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 The prediction is three kilowatts below target, giving a negative gradient.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 Increasing the weight slightly lowers both loss and the gradient magnitude.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 At the nine kilowatt target, both loss and gradient reach zero.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 We overshot the target. Which way should the weight move now?
+
+00:01:23.000 --> 00:01:29.917
+Multiply the sensitivity of the intermediate value to the input by the output's sensitivity to that intermediate value.
+
+00:01:31.000 --> 00:01:39.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:40.000 --> 00:01:42.173
+Loss is half the squared error.
+
+00:01:49.000 --> 00:01:55.973
+At 1.9 the output is 11.4. The loss drops from 4.5 to 2.88.
+
+00:01:57.000 --> 00:02:05.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:07.000 --> 00:02:09.602
+Include the derivative of the inner operation.
+
+00:02:13.000 --> 00:02:21.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:22.000 --> 00:02:26.591
+The result is 36. Compare the intermediate values with your own work.
+
+00:02:28.000 --> 00:02:35.021
+The loss is half the squared difference between prediction and target. The target for this instant is 9 kilowatts.
+
+00:02:36.000 --> 00:02:44.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:45.000 --> 00:02:50.926
+Compute the prediction error after changing the weight to locate where both squared loss and its gradient vanish.
+
+00:02:52.000 --> 00:02:58.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:02:59.000 --> 00:03:05.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:07.000 --> 00:03:12.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:14.000 --> 00:03:17.841
+This value depends on the slope of this particular model.
+
+00:03:22.000 --> 00:03:29.464
+Reaching the target removes the squared loss gradient here. Test new cases before trusting other discharge conditions.

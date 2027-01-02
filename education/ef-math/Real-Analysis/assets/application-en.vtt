@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.631
+Repeated heat recovery brings diminishing returns. Decide when to stop collecting.
+
+00:00:12.000 --> 00:00:23.857
+A recovery unit collects half the remaining heat in each stage. How many stages will recover 95 percent of the initial 8 kilowatt hours, or 7.6 kilowatt hours?
+
+00:00:25.000 --> 00:00:33.837
+The recovered amounts start at 4, 2 and 1. Tracking what remains lets us compare directly with the target without adding a long series.
+
+00:00:35.000 --> 00:00:43.000
 If we keep recovering half the remaining heat, can we collect the entire starting amount?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Blue shows all the heat recovered so far. Orange shows the heat still left.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 Starting with eight kilowatt hours, three stages leave just one kilowatt hour to recover.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 Four stages recover seven point five kilowatt hours. Our target is seven point six.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 By stage five we have recovered more than ninety-five percent of the original heat.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 How much more heat does one extra stage recover? Compare the shrinking orange sections.
+
+00:01:23.000 --> 00:01:30.368
+When each cycle recovers the same fraction of remaining heat, tracking the remainder replaces adding every individual recovery.
+
+00:01:31.000 --> 00:01:39.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:40.000 --> 00:01:46.146
+A fifth reduces this to 0.25 kilowatt hours, which meets the requirement.
+
+00:01:47.000 --> 00:01:51.996
+The remainder shrinks each time, so five is the first stage that works.
+
+00:01:55.000 --> 00:02:00.246
+Sum an infinite sequence starting with the third power of one half and halving each time.
+
+00:02:01.000 --> 00:02:04.136
+Divide the first tail term by one minus the ratio.
+
+00:02:07.000 --> 00:02:15.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:16.000 --> 00:02:21.183
+The result is 0.25. Compare the intermediate values with your own work.
+
+00:02:21.413 --> 00:02:30.722
+Halving the sum drops the first term. Subtracting half of 0.25 leaves 0.125, exactly that first term.
+
+00:02:32.000 --> 00:02:40.525
+Start with 8 kilowatt hours of waste heat. Each stage recovers half the remaining heat. Assume no other losses or new heat input.
+
+00:02:42.000 --> 00:02:47.966
+Does the recovery fraction first reach at least 95 percent in four stages or five?
+
+00:02:49.000 --> 00:02:55.483
+Convert the target recovery fraction into an allowed amount of remaining heat to compare directly with the shrinking remainder.
+
+00:02:57.000 --> 00:03:00.714
+At most 0.4 kilowatt hours may remain.
+
+00:03:03.000 --> 00:03:10.377
+At stage four, 0.5 kilowatt hours remains and 7.5 kilowatt hours has been recovered.
+
+00:03:11.000 --> 00:03:16.190
+At stage five, 7.75 kilowatt hours has been recovered.
+
+00:03:17.000 --> 00:03:25.759
+A sixth stage adds only 0.125 kilowatt hours. Consider both the target fraction and the cost of adding each stage.
+
+00:03:27.000 --> 00:03:34.048
+Tracking residual heat identifies when the target is met. Real equipment also consumes recovery energy.

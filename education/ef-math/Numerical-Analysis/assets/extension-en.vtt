@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.498
+Heater power and current do not rise in fixed proportion. How much current adjustment could reduce the present power error?
+
+00:00:14.000 --> 00:00:23.372
+At 2 amperes a heater produces 2 watts more than we want. Can the sensitivity of power to a small change in current help us choose a better setting?
+
+00:00:24.000 --> 00:00:34.512
+A curve looks nearly straight close to a point. Newton's method draws the tangent on the graph of power difference and uses its horizontal intercept as the next current estimate.
+
+00:00:36.000 --> 00:00:44.000
 We want two watts in a one-ohm resistor. Plot power minus two watts against positive current.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Start at two amperes. Four watts is two watts above our target.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 The slope here is four watts per ampere. Where does the tangent at this point cross the horizontal axis?
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Subtract the power difference divided by the slope. Our next estimate is one and a half amperes.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 Start at one ampere instead. Power is low, so we move right to the same estimate.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 Zoom in around the crossing. Go back up to the curve and draw a new tangent.
 
-00:00:48.000 --> 00:00:56.000
+00:01:24.000 --> 00:01:32.000
 Update once more and calculate the power. It is now very close to two watts.
+
+00:01:32.000 --> 00:01:37.249
+Divide the desired power change by the local slope to estimate how much to adjust the current.
+
+00:01:38.000 --> 00:01:45.084
+Take a 1 ohm resistor and a target of 2 watts. Dividing the difference by this slope gives a current correction.
+
+00:01:48.000 --> 00:01:56.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:58.000 --> 00:02:07.059
+Keeping full precision until we square the current gives about 2.000006 watts, very close to the target.
+
+00:02:08.000 --> 00:02:15.268
+Newton's method takes the horizontal intercept of the tangent as the next estimate. Start at 2 and take one step.
+
+00:02:16.000 --> 00:02:18.874
+Find the tangent intercept at the current point.
+
+00:02:22.000 --> 00:02:30.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:31.000 --> 00:02:36.125
+The result is 1.75. Compare the intermediate values with your own work.
+
+00:02:36.355 --> 00:02:40.915
+This improves on 1, though the estimate is still not an exact root.
+
+00:02:42.000 --> 00:02:53.094
+A 1 ohm heating element targets 2 watts. Assume resistance stays constant with temperature and current can be adjusted continuously. Start at 1.4 amperes.
+
+00:02:54.000 --> 00:03:06.449
+Starting at 1.4 amperes, will one Newton update bring the power error within 1 mW? The display reports current error. Square the current estimate and compare the result with 2 watts.
+
+00:03:07.000 --> 00:03:14.772
+The tangent only estimates the correction, so substitute the updated current into the original power formula to check the remaining error.
+
+00:03:16.000 --> 00:03:22.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:23.000 --> 00:03:27.157
+Keep the starting current fixed and advance to one update to check.
+
+00:03:31.000 --> 00:03:45.914
+Square the estimated current to get about 2.000204 watts. This is roughly 0.204 mW above target, within tolerance. The displayed absolute error is measured in amperes.
+
+00:03:47.000 --> 00:03:49.680
+The tangent accounts for the first term.
+
+00:03:56.000 --> 00:04:02.387
+Test corrected current in the original power law. Rounded current readings can conceal small errors.

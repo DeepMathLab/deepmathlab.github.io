@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-Find the shortest distance among all three pairs of sites.
+00:00:05.000 --> 00:00:10.757
+Nearby ground heat exchangers can interact thermally. Check the closest pair first.
 
-00:00:08.000 --> 00:00:16.000
-Comparing squared distances gives us the same closest pair of sites.
+00:00:12.000 --> 00:00:21.645
+Three ground heat exchangers must be at least 5.5 meters apart. Can moving just one put all three pairs at or above the required distance?
 
-00:00:16.000 --> 00:00:24.000
-Two distances equal five meters, so two pairs tie for closest.
-
-00:00:24.000 --> 00:00:32.000
-Moving right leaves just one closest pair with the rightmost site.
+00:00:23.000 --> 00:00:30.785
+Every pair must meet the target, so find the minimum distance. The three possibilities are AB, AC and BC.
 
 00:00:32.000 --> 00:00:40.000
-Now the six meters between the two fixed sites is shortest.
+Find the shortest distance among all three pairs of sites.
 
 00:00:40.000 --> 00:00:48.000
+Comparing squared distances gives us the same closest pair of sites.
+
+00:00:48.000 --> 00:00:56.000
+Two distances equal five meters, so two pairs tie for closest.
+
+00:00:56.000 --> 00:01:04.000
+Moving right leaves just one closest pair with the rightmost site.
+
+00:01:04.000 --> 00:01:12.000
+Now the six meters between the two fixed sites is shortest.
+
+00:01:12.000 --> 00:01:20.000
 Will this method still work when two sites share a location?
+
+00:01:20.000 --> 00:01:24.833
+Keep the shortest distance found so far and update it whenever a closer pair appears.
+
+00:01:26.000 --> 00:01:30.794
+Fix A(0, 0) and B(6, 0).
+
+00:01:32.000 --> 00:01:35.076
+The unchanged pair AB is now closest.
+
+00:01:38.000 --> 00:01:45.005
+With this exercise's 5.5 meters minimum, two pairs fail at first and all pass after the move.
+
+00:01:48.000 --> 00:01:54.009
+Count distinct unordered pairs attaining the shortest distance among the four points on the number line.
+
+00:01:56.000 --> 00:01:58.094
+Count ties for the smallest gap.
+
+00:02:02.000 --> 00:02:05.621
+Nonadjacent points span several positive gaps.
+
+00:02:09.000 --> 00:02:13.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:13.415 --> 00:02:23.475
+Pairs (0,2) and (2,4) both attain distance 2, giving two pairs. Reversing a pair does not make a new one.
+
+00:02:24.000 --> 00:02:36.373
+Compare the centers of three ground heat exchangers. Set an exercise target of at least 5.5 meters between every pair. Soil conditions and thermal interference are outside this model.
+
+00:02:37.000 --> 00:02:39.025
+Coordinates are in meters.
+
+00:02:43.000 --> 00:02:49.450
+Find the smallest of all three distances, including the unchanged distance between the two stationary sites.
+
+00:02:50.000 --> 00:02:56.010
+Initially AC and BC are 5 meters each, both short by 0.5 meters.
+
+00:02:57.000 --> 00:03:03.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:05.000 --> 00:03:10.038
+AB becomes the shortest at 6 meters, so all pairs meet the target.
+
+00:03:11.000 --> 00:03:17.715
+Test the model under the changed conditions on screen. Which part of the original conclusion still holds?
+
+00:03:19.000 --> 00:03:25.381
+Moving a site can change the closest pair. Soil properties also affect thermal interaction.

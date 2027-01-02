@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.492
+Pipes can meet in different ways on a plan. Distinguish point contact from overlap.
+
+00:00:12.000 --> 00:00:18.779
+Two pipe centerlines appear on a plan. How can we distinguish a single contact from a shared stretch?
+
+00:00:20.000 --> 00:00:30.168
+A sloping segment crosses the horizontal axis at most once. When both segments lie on the same line, compare their endpoints to find the common interval.
+
+00:00:31.000 --> 00:00:39.000
 Draw both pipe centerlines as segments in the same plane.
 
-00:00:08.000 --> 00:00:16.000
+00:00:39.000 --> 00:00:47.000
 Place the midpoint of the sloping segment at the left endpoint for a single contact.
 
-00:00:16.000 --> 00:00:24.000
+00:00:47.000 --> 00:00:55.000
 The right endpoint at six meters also gives a single contact.
 
-00:00:24.000 --> 00:00:32.000
+00:00:55.000 --> 00:01:03.000
 Even with a gentler slope, only the midpoint meets the other segment.
 
-00:00:32.000 --> 00:00:40.000
+00:01:03.000 --> 00:01:11.000
 Once the two pipes line up, they overlap for one meter.
 
-00:00:40.000 --> 00:00:48.000
+00:01:11.000 --> 00:01:19.000
 If the midpoint moves to seven meters, are the pipes completely separate?
+
+00:01:19.000 --> 00:01:26.724
+Check which side of each pipe’s line the other endpoints lie on. For an endpoint on the line, also check whether it lies on the segment.
+
+00:01:28.000 --> 00:01:42.250
+The first pipe runs from 0 to 6 meters along the horizontal axis. A second pipe from (5, negative 1) to (7, 1) touches its endpoint at the midpoint (6, 0).
+
+00:01:43.000 --> 00:01:45.115
+Set both heights to zero.
+
+00:01:50.000 --> 00:01:57.164
+Equal endpoints give one contact but zero length. A zero length therefore needs a separate contact check.
+
+00:01:59.000 --> 00:02:03.116
+Find the length of the portion common to both intervals on a line.
+
+00:02:05.000 --> 00:02:07.146
+Locate both ends of the overlap.
+
+00:02:11.000 --> 00:02:14.296
+The later start is 4 and the earlier end is 6.
+
+00:02:17.000 --> 00:02:21.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:21.415 --> 00:02:27.518
+The integers 4, 5 and 6 give three points but only two unit intervals between them.
+
+00:02:29.000 --> 00:02:37.550
+Represent two straight cooling pipes at the same elevation by their centerlines in plan view. Ignore pipe thickness and fitting lengths.
+
+00:02:39.000 --> 00:02:47.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:48.000 --> 00:02:55.100
+For collinear pipes, compare the later starting position with the earlier ending position to find any length shared by both.
+
+00:02:56.000 --> 00:03:02.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:03.000 --> 00:03:09.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:11.000 --> 00:03:16.766
+The interval from 5 meters to 6 meters overlaps for 1 meter, giving code 3.
+
+00:03:18.000 --> 00:03:25.119
+What if the elevations differ? Overlapping projections can represent centerlines that never meet in space.
+
+00:03:26.000 --> 00:03:32.954
+Collinear pipes need an overlap measurement. Their actual elevations may differ despite apparent overlap.

@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.781
+Insulation surrounds a collector to reduce heat loss. Equal areas can require different border lengths.
+
+00:00:13.000 --> 00:00:23.235
+Arrange square solar collectors in a solid rectangle and insulate only the outside rim. Could adding one more collector actually reduce the length of insulation needed?
+
+00:00:24.000 --> 00:00:37.161
+A row length that divides the total exactly is a divisor. A prime is an integer greater than one with only two positive divisors, one and itself. A prime number of panels permits only a single row.
+
+00:00:38.000 --> 00:00:46.000
 Could adding another square solar collector actually make the outer perimeter shorter?
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Twelve collectors fit into three equal rows, so three divides twelve exactly.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 Thirteen is prime. One row of thirteen unit squares has a perimeter of twenty-eight meters.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 Fourteen collectors fit into two rows, placing seven square collectors in each row.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 The two side lengths add to nine meters. Double that to get eighteen meters.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Build a square from sixteen collectors. How much shorter does the outer perimeter become?
+
+00:01:26.000 --> 00:01:31.939
+For a rectangular array, multiply the panels in each row by the number of rows to recover the total.
+
+00:01:33.000 --> 00:01:44.759
+Compare thirteen and fourteen collectors, each a square with 1 meter sides. Among factor pairs giving the panel count, the smallest sum of side lengths yields the shortest perimeter.
+
+00:01:46.000 --> 00:01:54.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:55.000 --> 00:02:01.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:05.000 --> 00:02:08.525
+Seven equal groups contain 91 objects.
+
+00:02:11.000 --> 00:02:12.847
+Divide by the known factor.
+
+00:02:17.000 --> 00:02:20.670
+Split 91 into convenient multiples of seven.
+
+00:02:23.000 --> 00:02:27.452
+The result is 13. Compare the intermediate values with your own work.
+
+00:02:29.000 --> 00:02:37.694
+Use every square solar collector of side 1 meter to fill a rectangle without gaps. Insulation runs along the outer perimeter only.
+
+00:02:39.000 --> 00:02:44.244
+What is the shortest perimeter using thirteen collectors, and using fourteen?
+
+00:02:45.000 --> 00:02:51.212
+Write each panel count as a product of positive integers and compare perimeters to minimize insulating material.
+
+00:02:52.000 --> 00:02:58.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:02:59.000 --> 00:03:02.244
+Their perimeters are 30 meters and 18 meters.
+
+00:03:05.000 --> 00:03:13.096
+Adding one collector and rearranging reduces the shortest perimeter from 28 meters to 18 meters, saving 10 meters.
+
+00:03:14.000 --> 00:03:17.447
+A smaller side difference gives a shorter perimeter.
+
+00:03:20.000 --> 00:03:26.304
+Adding a panel can shorten the perimeter by allowing a compact layout. Check whether it fits the roof.

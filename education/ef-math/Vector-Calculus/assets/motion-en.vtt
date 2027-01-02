@@ -1,25 +1,85 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
+00:00:05.000 --> 00:00:12.784
+Water may pass obliquely across a turbine entrance. Measuring what actually enters requires knowing the flow direction.
+
+00:00:14.000 --> 00:00:22.868
+Hold an open rectangular frame in a stream. If the current stays steady but we tilt the frame, how much water passes through it each second?
+
+00:00:24.000 --> 00:00:34.347
+The normal points straight out of the frame. Motion along the surface carries no water across it. Projecting the velocity onto the normal picks out the part that crosses.
+
+00:00:35.000 --> 00:00:41.000
 Water flows at a fixed speed. What changes when we tilt the surface?
 
-00:00:06.000 --> 00:00:12.000
+00:00:41.000 --> 00:00:47.000
 The orange normal points straight out of the surface. Measure its angle to the flow.
 
-00:00:12.000 --> 00:00:18.000
+00:00:47.000 --> 00:00:53.000
 Water travels at three meters per second through a face of two square meters.
 
-00:00:18.000 --> 00:00:24.000
+00:00:53.000 --> 00:00:59.000
 Only motion along the normal crosses the face. Multiply speed by the cosine.
 
-00:00:24.000 --> 00:00:30.000
+00:00:59.000 --> 00:01:05.000
 The cosine of sixty degrees is one half, so the volume flow rate halves too.
 
-00:00:30.000 --> 00:00:36.000
+00:01:05.000 --> 00:01:11.000
 Flow along the face has no motion along the normal. What is the flux?
 
-00:00:36.000 --> 00:00:42.000
+00:01:11.000 --> 00:01:17.000
 At a right angle to the normal, the water moves but none crosses the face.
 
-00:00:42.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:23.000
 Return to thirty degrees. About five point two cubic meters cross each second.
+
+00:01:23.000 --> 00:01:28.705
+To measure water passing through a frame, ignore the velocity component that slides along its surface.
+
+00:01:30.000 --> 00:01:35.496
+Water moves at 3 meters per second through a region containing a 2 square meters frame.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:50.000 --> 00:01:54.603
+At 90 degrees the water flows along the frame and the flow through it is zero.
+
+00:01:59.000 --> 00:02:07.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:09.000 --> 00:02:12.129
+For uniform flow count only the normal component.
+
+00:02:15.000 --> 00:02:19.300
+Multiplying by area 4 gives 8 cubic meters per second.
+
+00:02:23.000 --> 00:02:27.162
+The result is 8. Compare the intermediate values with your own work.
+
+00:02:27.392 --> 00:02:34.251
+A slab two meters thick crosses in one second. Motion parallel to the surface adds no volume through it.
+
+00:02:35.000 --> 00:02:46.530
+Place an imaginary measuring surface upstream of a river turbine without disturbing the flow. The video uses 2 square meters. Here, keep the area at 3 square meters.
+
+00:02:48.000 --> 00:03:01.454
+How much less kinetic energy crosses each second as the angle to the normal rises from 0 degrees to 60 degrees? Check the flow rate. Which speed belongs in the energy formula for 1 cubic meter of water?
+
+00:03:02.000 --> 00:03:08.174
+Use the full speed for kinetic energy, but use only normal velocity for the volume crossing the surface.
+
+00:03:09.000 --> 00:03:12.347
+Turning the surface leaves the water speed unchanged.
+
+00:03:17.000 --> 00:03:23.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:25.000 --> 00:03:31.943
+Normal speed falls to 1.5 meters per second and flow to 4.5 cubic meters per second.
+
+00:03:33.000 --> 00:03:46.237
+Normal speed determines mass crossing the surface. Full speed determines kinetic energy per unit mass. Electrical output also depends on the fraction the turbine extracts and on generator efficiency.
+
+00:03:47.000 --> 00:03:54.188
+Tilting the surface changes the water and energy crossing it. The water itself has not necessarily slowed down.

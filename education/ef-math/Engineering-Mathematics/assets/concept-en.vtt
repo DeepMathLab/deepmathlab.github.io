@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.710
+Power suppliers need both daily energy use and peak demand. Explore how equal daily energy can hide different peaks.
+
+00:00:14.000 --> 00:00:24.327
+A building uses the same amount of energy today as yesterday, yet it draws more power at noon. How can peak demand change when daily consumption stays the same?
+
+00:00:25.000 --> 00:00:36.390
+Draw a repeating wave to describe departures above or below the mean. Adding waves with different periods at each instant to represent a complex pattern is the idea behind Fourier series.
+
+00:00:37.000 --> 00:00:45.000
 Build a daily demand curve by adding waves. Start with a flat average load of four kilowatts.
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Try a wave that peaks at noon and dips at midnight. It varies by two kilowatts on either side of zero.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 Shift the wave up by four kilowatts to get the demand. A negative wave value represents a dip below the mean.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 At noon, adding two gives six kilowatts. At midnight, subtracting two gives two kilowatts.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 Now try a wave that repeats every twelve hours. It adds one kilowatt at midnight and at noon.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 Add the two values at each hour. Demand reaches seven kilowatts at noon and three at six in the morning.
 
-00:00:48.000 --> 00:00:56.000
+00:01:25.000 --> 00:01:33.000
 Each wave averages to zero over a day. The peaks differ, yet both daily totals are 96 kilowatt-hours.
+
+00:01:33.000 --> 00:01:38.964
+Subtract the daily mean from the demand curve to reveal when electricity use rises above its usual level.
+
+00:01:40.000 --> 00:01:52.777
+Start with a mean of 4 kilowatts. A daily wave peaks at noon with amplitude 2 kilowatts. A second wave repeats every 12 hours, peaking at midnight and noon with amplitude 1 kilowatt.
+
+00:01:54.000 --> 00:02:02.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:04.000 --> 00:02:10.498
+Removing the second wave preserves that total while reducing peak demand from 7 to 6 kilowatts.
+
+00:02:14.000 --> 00:02:21.419
+Power demand repeats every 24 hours around a mean of 10 kilowatts. Find the demand after 12 hours.
+
+00:02:22.000 --> 00:02:24.708
+Cosine flips sign after half a period.
+
+00:02:28.000 --> 00:02:36.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:37.000 --> 00:02:41.255
+The result is 7. Compare the intermediate values with your own work.
+
+00:02:41.485 --> 00:02:49.493
+At the start demand is 13, three above average. Half a cycle later it must be three below average, or 7.
+
+00:02:51.000 --> 00:03:03.764
+A building averages 4 kilowatts with a once-daily demand wave of amplitude 2 kilowatts. Assume the grid can supply up to 7.5 kilowatts at any instant. A battery covers any excess.
+
+00:03:05.000 --> 00:03:18.235
+How will the required peak battery output change? Keep time at noon (12 hours) and raise only the second amplitude a from 0.5 to 1.8 kilowatts. Compare the demand readings.
+
+00:03:19.000 --> 00:03:25.639
+Only demand above the grid limit requires battery discharge. Otherwise the required battery output is zero.
+
+00:03:27.000 --> 00:03:30.960
+Both cosines are at most 1 and reach 1 together at noon.
+
+00:03:34.000 --> 00:03:38.052
+Keep time at 12 hours. The grid can cover the full day.
+
+00:03:40.000 --> 00:03:45.813
+Increase a to 1.8 kilowatts. Demand reaches 7.8 kilowatts.
+
+00:03:47.000 --> 00:04:01.416
+Each wave integrates to zero over a day, so energy demand is 96 kilowatt hours in both cases. With no recharging, required discharge energy is the area of the demand curve above 7.5 kilowatts.
+
+00:04:02.000 --> 00:04:10.157
+Larger fluctuations can raise demand above the contracted limit. How long that excess lasts also matters when choosing a battery.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.588
+Missing words can obscure battery operating history. Combine clues on both sides of a gap to infer missing content.
+
+00:00:14.000 --> 00:00:25.326
+One word is missing from yesterday's battery log, either charging or discharging. How might the preceding solar surplus and the stored energy recorded afterwards help us reconstruct it?
+
+00:00:26.000 --> 00:00:38.203
+A token is a word or word fragment read by the model. BERT learns to infer a masked token from context on both sides. Here we consider just the final comparison between two candidates.
+
+00:00:39.000 --> 00:00:47.000
 How can we infer a hidden word in an operating log?
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Use clues from both sides of the missing word.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 When clues cancel, charging and discharging are equally likely.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 The right clue is zero. The left clue is one, so charging is more likely.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 Both clues now favor charging so its probability rises.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 When clues disagree, which one has the stronger influence?
+
+00:01:27.000 --> 00:01:32.898
+Reading both sides of a missing word can narrow the choices that seemed possible from the preceding text alone.
+
+00:01:34.000 --> 00:01:36.412
+Positive scores favour charging.
+
+00:01:43.000 --> 00:01:51.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:52.000 --> 00:01:58.584
+A live forecast cannot use this same calculation because the subsequent storage reading is still unknown.
+
+00:02:04.000 --> 00:02:10.844
+There are exactly three candidates for the blank. Use the first two probabilities to find the remaining share.
+
+00:02:12.000 --> 00:02:15.010
+These three candidates exhaust the masked position.
+
+00:02:18.000 --> 00:02:22.583
+Subtract from 1 to obtain the last probability of 0.1.
+
+00:02:25.000 --> 00:02:29.940
+The result is 0.1. Compare the intermediate values with your own work.
+
+00:02:30.170 --> 00:02:39.064
+Sixty, thirty and ten percent add to one hundred percent. If other candidates existed, the remaining share could be split among them.
+
+00:02:40.000 --> 00:02:45.856
+Infer an action after a solar surplus. Later stored energy supplies the right clue.
+
+00:02:47.000 --> 00:02:55.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:56.000 --> 00:03:01.786
+Combine clues on both sides of the blank to see whether they cancel or jointly favor the same candidate.
+
+00:03:03.000 --> 00:03:05.355
+Opposing clues sum to zero.
+
+00:03:09.000 --> 00:03:11.753
+Initially charge gets 50 percent.
+
+00:03:15.000 --> 00:03:22.204
+A sum of two gives about 88.08 percent, up 38.08 percentage points.
+
+00:03:23.000 --> 00:03:30.793
+Future energy is unavailable at prediction time. Filling gaps with right context does not measure live performance.
+
+00:03:32.000 --> 00:03:40.312
+Agreement between context clues raises a candidate’s probability. Distinguish reconstructed text from verified records.

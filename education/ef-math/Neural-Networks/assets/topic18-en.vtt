@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.147
+Loading a power converter can raise several readings together. Distinguish shared warming from an isolated increase.
+
+00:00:13.000 --> 00:00:24.771
+Three signals at a single thermal image location increase by the same amount. Will a score comparing the first with its companions change? Compare this with increasing only the first signal.
+
+00:00:26.000 --> 00:00:33.995
+Layer normalisation in ConvNeXt subtracts the mean across channels at one location and divides by a measure of spread.
+
+00:00:37.000 --> 00:00:45.000
 In ConvNeXt, compare three channels at the same location.
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Subtract the mean from each value and divide by the spread.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 Our baseline is six, two and four. Six minus the mean of four gives two.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Increase every value by one and the mean also increases by one.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 Raise all three baseline values by two kelvins. The first normalized value stays fixed.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 Return to the baseline. What if only the first channel rises by two kelvins?
+
+00:01:25.000 --> 00:01:31.405
+Subtracting the mean across channels at one location reveals which channels respond more strongly than their peers.
+
+00:01:32.000 --> 00:01:38.695
+Compare the first normalised output after a 2 kelvin increase across all channels or in the first alone.
+
+00:01:44.000 --> 00:01:52.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:54.000 --> 00:02:00.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:06.000 --> 00:02:11.363
+Measure how many standard deviations the first channel lies from the two channel mean.
+
+00:02:13.000 --> 00:02:16.411
+Use the population standard deviation over channels.
+
+00:02:19.000 --> 00:02:27.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:28.000 --> 00:02:32.673
+The result is negative 1. Compare the intermediate values with your own work.
+
+00:02:32.903 --> 00:02:41.094
+The second output is 1, making the normalized mean zero. The specified scale and offset leave these values unchanged.
+
+00:02:42.000 --> 00:02:51.343
+Hypothetical thermal channels encode temperature rises divided by 1 kelvin. Inspect the first normalized output after a common increase.
+
+00:02:52.000 --> 00:02:54.894
+All three readings rise by 2 kelvin.
+
+00:02:59.000 --> 00:03:05.566
+When every channel warms equally, the mean rises just as much and centered readings cannot reveal the shared increase.
+
+00:03:07.000 --> 00:03:13.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:14.000 --> 00:03:20.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:22.000 --> 00:03:24.360
+All deviations stay fixed.
+
+00:03:28.000 --> 00:03:30.707
+This local change is distinguishable.
+
+00:03:36.000 --> 00:03:43.064
+Centering removes evidence of a uniform rise. Retain original temperature records to detect overheating.

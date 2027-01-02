@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.656
+Some sensors have many connections while others have few. Investigate how connectivity changes signal contributions.
+
+00:00:14.000 --> 00:00:23.427
+One sensor connects to many sites. When it sends an overload score to a neighbour, how could we moderate the influence of a sensor with many connections?
+
+00:00:24.000 --> 00:00:38.390
+In a graph convolutional network, or GCN, a node's connection count is its degree. Divide a message by the square root of the product of both endpoint degrees to reduce individual contributions from highly connected nodes.
+
+00:00:39.000 --> 00:00:47.000
 How can we scale a message from a highly connected sensor?
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Use connection counts from both ends of the edge.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 With both degrees equal to four, a score of eight becomes two.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 As the degree grows, the weight on one edge decreases.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 Increasing sender connections from four to sixteen reduces the contribution from two to one.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 Can doubling the signal restore the original contribution?
+
+00:01:27.000 --> 00:01:32.992
+Accounting for neighbor counts at both ends of an edge helps moderate contributions from highly connected nodes.
+
+00:01:34.000 --> 00:01:41.243
+Count each self-connection once. The sender has eight points. Compute the contribution along this single edge.
+
+00:01:46.000 --> 00:01:54.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:57.000 --> 00:02:05.476
+Quadrupling sender degree halves this contribution. Computing the entire layer would also require messages from the other connections.
+
+00:02:09.000 --> 00:02:15.724
+The number of connections at each node is its degree. Compute an edge weight adjusted for both endpoint degrees.
+
+00:02:17.000 --> 00:02:19.946
+Use degrees from the same adjacency matrix.
+
+00:02:23.000 --> 00:02:29.399
+Dividing the edge value 1 by 6 gives approximately 0.166667.
+
+00:02:31.000 --> 00:02:35.707
+The result is one sixth. Compare the intermediate values with your own work.
+
+00:02:35.937 --> 00:02:39.788
+Swapping the endpoints leaves the denominator unchanged.
+
+00:02:41.000 --> 00:02:47.091
+An overload sensor has feature score eight. Compare a single message to a nearby receiver.
+
+00:02:48.000 --> 00:02:52.074
+Compare contributions at sender degrees 4 and 16.
+
+00:02:54.000 --> 00:03:00.856
+Fix the receiving sensor’s degree to isolate how a larger sending degree reduces the contribution of one connection.
+
+00:03:02.000 --> 00:03:04.375
+The receiving degree stays four.
+
+00:03:08.000 --> 00:03:14.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:16.000 --> 00:03:21.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:23.000 --> 00:03:28.528
+Doubling the sender value offsets the smaller coefficient and restores a message of two.
+
+00:03:30.000 --> 00:03:37.414
+More outgoing connections can weaken an individual contribution. The original sensor reading may remain unchanged.

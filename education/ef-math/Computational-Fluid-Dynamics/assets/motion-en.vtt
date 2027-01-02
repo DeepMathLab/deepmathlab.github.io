@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.208
+Divide a hot water pipe into cells. Identify which neighbor supplies incoming information.
+
+00:00:12.000 --> 00:00:21.513
+A hot patch of water moves right through an insulated pipe. The computed peak temperature falls even without heat loss through the wall. Where did the heat go?
+
+00:00:23.000 --> 00:00:32.829
+Trace where each cell's water came from. If half is replaced in one step, half retains the cell's previous temperature and half comes from its left neighbor.
+
+00:00:34.000 --> 00:00:42.000
 After four seconds of flow, which cell should contain the hot water?
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 Moving one cell each step brings all the hot water to cell five.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 For shorter steps, blend the temperature of each cell with its left neighbour’s temperature.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 With eight steps, each update gives equal weight to the two cell temperatures.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 Did heat disappear from the pipe? Check the bars in neighbouring cells too.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Repeated averaging makes the heat appear to spread. We call this numerical diffusion.
+
+00:01:22.000 --> 00:01:28.474
+Water flowing right carries temperature information from the left, so look at the left neighbor to predict the current cell.
+
+00:01:30.000 --> 00:01:37.603
+Only cell one starts at 60 degrees Celsius. All other cells and incoming water are at 20 degrees Celsius.
+
+00:01:39.000 --> 00:01:45.659
+Use these old values together in the next update to obtain 30, 40 and 30 degrees Celsius.
+
+00:01:48.000 --> 00:01:57.033
+Subtract the 20 degrees Celsius baseline and add the differences. Equal cell heat capacities therefore give the same total extra heat.
+
+00:01:59.000 --> 00:02:04.128
+Find the updated cell temperature after one time step using its left neighbor.
+
+00:02:07.000 --> 00:02:10.527
+Use the Courant number as the left weight for first-order upwinding.
+
+00:02:13.000 --> 00:02:16.832
+The Courant number 0.25 weights the left cell.
+
+00:02:21.000 --> 00:02:25.556
+The result is 25. Compare the intermediate values with your own work.
+
+00:02:25.786 --> 00:02:32.975
+The cell warms by one quarter of the difference of 20, adding 5 to reach 25 between the two temperatures.
+
+00:02:34.000 --> 00:02:49.316
+Each cell holds the same mass of water with constant specific heat. At the start, water in the pipe stores 320 kJ of extra thermal energy above 20 degrees Celsius. Compare two estimates for cell 5 at 4 seconds.
+
+00:02:50.000 --> 00:02:57.921
+With four and eight steps, how much extra energy is in cell 5 in kJ? What happens when all cells are included?
+
+00:02:59.000 --> 00:03:04.853
+A cell can lose heat to its neighbors, so sum the energy above the reference temperature over every cell.
+
+00:03:06.000 --> 00:03:11.819
+Cell 5 reaches 60 degrees Celsius and contains all 320 kJ.
+
+00:03:13.000 --> 00:03:17.881
+Cell 5 reaches 30.9375 degrees Celsius.
+
+00:03:20.000 --> 00:03:34.214
+The other 232.5 kJ is spread among neighbouring cells. Each transfer out of one cell enters the next. The warm region has yet to reach the outlet, so the full 320 kJ remains.
+
+00:03:35.000 --> 00:03:43.465
+Shortening the time step alone can increase numerical diffusion. Consider refining cell length too and comparing at the same time.
+
+00:03:46.000 --> 00:03:52.211
+A cooler cell may have shared heat with neighbors. Include boundary transfers when checking the total.

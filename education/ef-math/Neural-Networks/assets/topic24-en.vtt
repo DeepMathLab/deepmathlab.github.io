@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-Let’s overlay a box from YOLO on its matching reference box.
+00:00:05.000 --> 00:00:13.127
+Rechecking insulator damage requires an accurate location. Examine how well the marked region covers the actual defect.
 
-00:00:08.000 --> 00:00:16.000
-Both boxes are six pixels wide and four high. Add their areas and subtract the overlap once.
+00:00:14.000 --> 00:00:25.340
+YOLO identifies the kind of damage in an equipment photo, but its box is shifted right. How much overlap with the actual damaged region should count as a location match?
 
-00:00:16.000 --> 00:00:24.000
-A shift of one pixel leaves twenty square pixels in common.
-
-00:00:24.000 --> 00:00:32.000
-At a two pixel shift, half the union overlaps, exactly meeting our threshold.
-
-00:00:32.000 --> 00:00:40.000
-A three pixel shift fails our test for locating the damage.
+00:00:26.000 --> 00:00:38.562
+Intersection over union, or IoU, divides shared area by the area covered by either box. Adding both areas counts the overlap twice, so subtract it once to obtain the union.
 
 00:00:40.000 --> 00:00:48.000
+Let’s overlay a box from YOLO on its matching reference box.
+
+00:00:48.000 --> 00:00:56.000
+Both boxes are six pixels wide and four high. Add their areas and subtract the overlap once.
+
+00:00:56.000 --> 00:01:04.000
+A shift of one pixel leaves twenty square pixels in common.
+
+00:01:04.000 --> 00:01:12.000
+At a two pixel shift, half the union overlaps, exactly meeting our threshold.
+
+00:01:12.000 --> 00:01:20.000
+A three pixel shift fails our test for locating the damage.
+
+00:01:20.000 --> 00:01:28.000
 How much area overlaps when the boxes only touch along an edge?
+
+00:01:28.000 --> 00:01:33.659
+Compare the area shared by the predicted and true boxes with the total region covered by either box.
+
+00:01:35.000 --> 00:01:47.916
+Keep both boxes six pixels wide and four high, aligned vertically. Shift only horizontally. IoU ranges from zero to one, and this exercise counts a match at 0.5 or above.
+
+00:01:49.000 --> 00:01:57.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:58.000 --> 00:02:06.447
+The largest allowed shift is two pixels. At six pixels only the edges touch, so both shared area and IoU are zero.
+
+00:02:08.000 --> 00:02:12.610
+Measure the common area as a fraction of the area covered by either region.
+
+00:02:15.000 --> 00:02:17.399
+Subtract overlap once in the union.
+
+00:02:21.000 --> 00:02:30.853
+Adding 6 and 9 counts the overlap of 3 twice. Subtract it once to get 12, then divide 3 by 12 to obtain 0.25.
+
+00:02:32.000 --> 00:02:37.183
+The result is 0.25. Compare the intermediate values with your own work.
+
+00:02:37.413 --> 00:02:44.968
+The three disjoint areas are 3, 3 and 6, totaling 12. The shared part occupies one quarter.
+
+00:02:46.000 --> 00:02:58.138
+A predicted box matches the size of a 6 pixels wide damaged region. Assume the class is right and there is one candidate. Count IoU of at least 0.5 as a location match.
+
+00:02:59.000 --> 00:03:05.011
+How does the match decision change as horizontal error grows from 1 pixel to 3 pixels?
+
+00:03:06.000 --> 00:03:13.468
+Shifting the defect box sideways reduces the intersection and expands the union, with both changes lowering the overlap score.
+
+00:03:14.000 --> 00:03:20.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:21.000 --> 00:03:27.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:29.000 --> 00:03:34.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:36.000 --> 00:03:38.328
+What is the largest allowed shift?
+
+00:03:44.000 --> 00:03:51.396
+Correct classification can still fail the location test. The same shift can matter more for smaller defects.

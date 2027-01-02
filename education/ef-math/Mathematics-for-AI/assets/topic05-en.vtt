@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.175
+Plants differ in typical output and variability. We need a common scale to judge where a reading is more unusual.
+
+00:00:13.000 --> 00:00:22.517
+Two solar sites both produce 7 kilowatts today. One varies widely from day to day and the other is steady. Which reading deserves a closer look?
+
+00:00:24.000 --> 00:00:33.754
+Measure each departure from average in units of that site's usual spread. Using the standard deviation as the unit lets us compare how unusual the readings are.
+
+00:00:35.000 --> 00:00:43.000
 How unusual is the same power reading at two different solar sites?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Subtract the mean, then divide by the usual spread, the standard deviation.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 Seven kilowatts puts the first site one standard deviation above the mean.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 The reading stays fixed. A smaller spread makes the score larger.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 At the second site the score reaches two and triggers a review.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Try a reading below the mean. Check both magnitude and sign.
+
+00:01:23.000 --> 00:01:29.549
+Divide each plant's deviation from its usual output by its standard deviation to compare plants of different sizes.
+
+00:01:31.000 --> 00:01:39.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:40.000 --> 00:01:48.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:49.000 --> 00:01:51.832
+The second site is farther from its norm.
+
+00:01:56.000 --> 00:02:04.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:06.000 --> 00:02:08.660
+How many standard deviations from the mean?
+
+00:02:12.000 --> 00:02:20.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:21.000 --> 00:02:25.649
+The result is negative 2. Compare the intermediate values with your own work.
+
+00:02:25.879 --> 00:02:29.137
+The minus sign indicates a value below average.
+
+00:02:30.000 --> 00:02:40.067
+Flag readings at least two standard deviations from the mean at this hour. Two arrays both average 5 kilowatts. Today each produces 7 kilowatts.
+
+00:02:41.000 --> 00:02:44.806
+Which array is flagged if the spreads are 2 and 1 kilowatt?
+
+00:02:47.000 --> 00:02:54.083
+Divide each deviation by the local standard deviation because the same output change may be less typical at a steadier plant.
+
+00:02:55.000 --> 00:02:57.329
+Both gaps are 2 kilowatts.
+
+00:03:01.000 --> 00:03:07.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:09.000 --> 00:03:12.781
+Equality counts, so only this site is flagged.
+
+00:03:15.000 --> 00:03:20.650
+The magnitude also flags decreases. A flag alone does not diagnose a fault.
+
+00:03:22.000 --> 00:03:28.699
+A steadier plant can trigger an alert for the same deviation. Recheck the baseline when seasons change.

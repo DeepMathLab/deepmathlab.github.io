@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.121
+Sunlit and shaded pipes experience different surroundings. Separate environmental effects before comparing pipe conditions.
+
+00:00:14.000 --> 00:00:23.547
+The right side of a pipe is hotter than the left. If the surrounding air is warmer on the right too, how much of that difference remains after adjusting for the air?
+
+00:00:25.000 --> 00:00:38.102
+This Xception example separates combining channels at one site from comparing neighbouring sites. Subtract each site's ambient reading from its surface reading first, then compare the two corrected values.
+
+00:00:39.000 --> 00:00:47.000
 In this Xception example we first mix two signals at each site.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Subtract the ambient reading at each site and then compare the sides.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 One kelvin on the left and three on the right differ by two kelvins.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 Only the air on the right warms by one kelvin. The difference drops to one kelvin.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 A right ambient rise of four kelvins makes the adjusted readings equal.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 Raise both ambient temperatures by one kelvin. Does a difference appear?
+
+00:01:27.000 --> 00:01:34.741
+Mix readings from different sensors at each location, then compare adjacent locations to distinguish the roles of the two operations.
+
+00:01:36.000 --> 00:01:45.777
+Hold the pipe's temperature rises above a common baseline at 2 kelvin on the left and 5 kelvin on the right. Subtract the corrected left value from the right.
+
+00:01:47.000 --> 00:01:52.176
+Warming only the right air by 1 kelvin reduces the gap from 2 to 1 kelvin.
+
+00:01:56.000 --> 00:02:09.533
+At a right ambient rise of 4 kelvin, both corrected readings equal 1 kelvin and the gap vanishes. Warm the air on both sides equally by another 1 kelvin. Both readings become zero and the gap stays zero.
+
+00:02:11.000 --> 00:02:19.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:21.000 --> 00:02:24.179
+Mix channel differences with a pointwise projection.
+
+00:02:27.000 --> 00:02:35.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:36.000 --> 00:02:40.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:40.415 --> 00:02:47.857
+The second signal opposes the first, so the result is below 6. Dropping the sign would incorrectly give 8.
+
+00:02:49.000 --> 00:02:58.951
+Relative to one reference, pipe surface rises are 2 kelvin on the left and 5 kelvin on the right. The second channel records local ambient rises.
+
+00:03:00.000 --> 00:03:08.260
+With a 1 kelvin ambient rise on the left, how does contrast change if the right ambient rise goes from 2 kelvin to 4 kelvin?
+
+00:03:09.000 --> 00:03:15.300
+Subtract ambient temperature at each location first to check whether the apparent difference along the pipe remains.
+
+00:03:16.000 --> 00:03:22.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:23.000 --> 00:03:29.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:31.000 --> 00:03:38.717
+Contrast falls from 2 kelvin to 0 kelvin. Ambient variation can explain the 3 kelvin surface difference.
+
+00:03:40.000 --> 00:03:45.627
+Add 1 kelvin to both ambient readings. A common anomaly could escape detection.
+
+00:03:48.000 --> 00:03:57.183
+Ambient differences can explain a disappearing surface contrast. Check other conditions before concluding that insulation performance matches.

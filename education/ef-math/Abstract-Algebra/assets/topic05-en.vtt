@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.995
+Several users share a charging station. Test whether individually valid requests remain feasible together.
+
+00:00:13.000 --> 00:00:23.200
+A charger can deliver at most 8 kilowatts. If two people each request an amount within that limit, will adding their requests always keep the total within the limit?
+
+00:00:24.000 --> 00:00:35.076
+A set is closed under an operation if every pair of members produces another member. Because the claim covers every pair, a single result outside the set is a counterexample.
+
+00:00:36.000 --> 00:00:44.000
 Choose two charging requests, each at most eight kilowatts in size.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 First add the requests, then trim any excess above the cap.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 Three kilowatts plus four kilowatts still fits under the cap.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Two requests of four kilowatts each reach the cap exactly.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 Demanding ten kilowatts for one hour leaves two kilowatt hours unmet.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 Can the capped output alone tell us the original total request?
+
+00:01:24.000 --> 00:01:29.856
+Testing whether two allowed power requests still give an allowed total is a way to check closure under addition.
+
+00:01:31.000 --> 00:01:37.697
+Allowed power levels are integer values from 0 to 8 kilowatts. Both requests last one hour.
+
+00:01:41.000 --> 00:01:44.703
+The capped sum always stays an integer from zero to eight.
+
+00:01:51.000 --> 00:02:01.280
+For a 10 kilowatts request the charger supplies 8 kilowatts. An 8 kilowatts reading alone cannot distinguish requests totalling 8 from those totalling 10.
+
+00:02:02.000 --> 00:02:08.387
+Find the largest ordinary sum of two elements from the set. You may use the same element twice.
+
+00:02:09.000 --> 00:02:12.653
+Seek a counterexample to closure under ordinary addition.
+
+00:02:15.000 --> 00:02:19.359
+Each entry is at most 3, so their sum cannot exceed 6.
+
+00:02:21.000 --> 00:02:25.278
+The result is 6. Compare the intermediate values with your own work.
+
+00:02:25.508 --> 00:02:31.788
+Since 6 lies outside the original set, this sum disproves closure under ordinary addition.
+
+00:02:33.000 --> 00:02:41.898
+A charger combines two requests and supplies up to 8 kilowatts. Both requests stay constant for one hour. Ignore charging losses.
+
+00:02:43.000 --> 00:02:51.138
+With a second request of 4 kilowatts, how much more energy goes unmet as the first rises from 3 to 6 kilowatts?
+
+00:02:52.000 --> 00:02:58.651
+Only demand above capacity goes unmet, so multiply the excess combined power by the operating time.
+
+00:03:00.000 --> 00:03:05.568
+All 7 kilowatts are initially supplied, leaving 0 kilowatt hours unmet.
+
+00:03:07.000 --> 00:03:12.035
+The later request totals 10 kilowatts but only 8 kilowatts is supplied.
+
+00:03:13.000 --> 00:03:18.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:20.000 --> 00:03:29.378
+A capped reading of 8 kilowatts can result from any total request between 8 and 16 kilowatts. The original total is therefore ambiguous.
+
+00:03:30.000 --> 00:03:36.240
+Supply stops growing at capacity. Unserved energy depends on excess demand and duration.

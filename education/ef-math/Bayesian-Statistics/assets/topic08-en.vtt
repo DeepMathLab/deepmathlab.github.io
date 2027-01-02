@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.142
+Tank operators use both temperature forecasts and measurements. Which deserves more weight when the readings disagree?
+
+00:00:13.000 --> 00:00:23.457
+A model predicts 20 degrees Celsius for a tank. A thermometer reads 25 degrees Celsius. Should we average them equally even if the sensor is noisy?
+
+00:00:24.000 --> 00:00:33.157
+Give more weight to the less variable source. In this normal model, precision is the reciprocal of variance, the squared standard deviation.
+
+00:00:34.000 --> 00:00:42.000
 When a sensor disagrees with a forecast, which should we trust more?
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 A smaller variance gives higher precision and a larger weight.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 With the precise sensor we estimate twenty four degrees Celsius.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 Equal standard deviations put the estimate halfway between the two temperatures.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 More noise pulls the estimate down to twenty one degrees Celsius.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Does the same rule work when the sensor reads below the forecast?
+
+00:01:22.000 --> 00:01:28.009
+When combining independent temperature estimates, give more weight to the estimate with smaller uncertainty.
+
+00:01:29.000 --> 00:01:37.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:38.000 --> 00:01:46.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:47.000 --> 00:01:51.520
+The estimate moves closer to the model at 21 degrees Celsius.
+
+00:01:55.000 --> 00:02:05.221
+The unknown quantity has a normal prior with mean 10 and variance 4. Update the mean after observing 15 with independent centered normal noise of variance 1.
+
+00:02:06.000 --> 00:02:09.571
+Weight the normal prior and Gaussian reading by inverse variance.
+
+00:02:12.000 --> 00:02:20.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:21.000 --> 00:02:25.510
+The result is 14. Compare the intermediate values with your own work.
+
+00:02:25.740 --> 00:02:33.858
+The result is between 10 and 15, just one unit from the more precise measurement. Greater variance deserves less weight.
+
+00:02:35.000 --> 00:02:44.177
+A tank model predicts 20 degrees Celsius. A new reading is 25 degrees Celsius. Consider using either of two sensors alone.
+
+00:02:45.000 --> 00:02:51.346
+How does the estimate change when the noise standard deviation rises from 1 to 4 degrees Celsius?
+
+00:02:52.000 --> 00:02:58.845
+Square the sensor noise standard deviation to compare variances and decide how far to move the prediction toward the measurement.
+
+00:03:00.000 --> 00:03:04.036
+The reading differs from the prediction by 5 degrees Celsius.
+
+00:03:06.000 --> 00:03:12.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:14.000 --> 00:03:17.263
+The estimate falls by 3 degrees Celsius.
+
+00:03:20.000 --> 00:03:30.303
+As noise grows the data weight approaches zero. The estimate approaches 20 degrees Celsius and posterior standard deviation approaches 2 degrees Celsius.
+
+00:03:31.000 --> 00:03:38.508
+Greater sensor noise moves the estimate toward the forecast. A systematic sensor bias requires separate correction.

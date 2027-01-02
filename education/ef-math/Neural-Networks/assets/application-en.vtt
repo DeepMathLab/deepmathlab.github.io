@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.217
+Solar forecast correction needs a direction. Error magnitude alone leaves that direction unknown.
+
+00:00:12.000 --> 00:00:23.243
+A predictor aiming for 6 kilowatts gives 4 kilowatts in one trial and 8 kilowatts in another. Both miss by the same amount. Should we change the first weight in the same direction?
+
+00:00:24.000 --> 00:00:35.128
+Half the squared error gives a loss measuring the size of the mistake. Backpropagation applies the chain rule, multiplying slopes backwards from the loss to find the effect of a weight.
+
+00:00:36.000 --> 00:00:44.000
 Let’s trace how the first weight affects loss using backpropagation.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Start at the end and multiply the slopes backward through each layer.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 At a four kilowatt prediction the loss gradient is minus eight.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 At our target of six kilowatts the loss drops to zero.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 Predicting eight kilowatts now means we should decrease the weight.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 Can you explain why loss stays high despite a zero gradient?
+
+00:01:24.000 --> 00:01:29.253
+Trace how a small weight change moves the prediction, then how that movement changes the loss.
+
+00:01:30.000 --> 00:01:38.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:39.000 --> 00:01:47.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:54.000 --> 00:01:59.381
+The gradient vanishes despite a loss of 18, so check the prediction too.
+
+00:02:05.000 --> 00:02:13.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:15.000 --> 00:02:17.749
+Multiply local derivatives along the path.
+
+00:02:21.000 --> 00:02:29.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:30.000 --> 00:02:34.603
+The result is negative 8. Compare the intermediate values with your own work.
+
+00:02:36.000 --> 00:02:45.681
+The 2 kilowatts baseline supplies input 2. The measured target is 6 kilowatts. Multiply a prediction by 1 kilowatt to recover power.
+
+00:02:47.000 --> 00:02:51.655
+Why do weights 1 and 2 need different corrections despite equal losses?
+
+00:02:53.000 --> 00:03:00.687
+Equal losses above and below actual generation can have opposite gradient signs, requiring weight adjustments in opposite directions.
+
+00:03:02.000 --> 00:03:08.288
+Weight 1 predicts 4 kilowatts. A shortfall of 2 kilowatts gives gradient negative 8.
+
+00:03:09.000 --> 00:03:14.573
+Weight 2 predicts 8 kilowatts. An excess of 2 kilowatts gives gradient 8.
+
+00:03:16.000 --> 00:03:21.459
+A small step against each gradient increases the first weight and decreases the second.
+
+00:03:23.000 --> 00:03:32.834
+At weight negative 1 the prediction is 0 kilowatts and the loss is 18, yet the gradient is zero. Zero gradient alone cannot establish success.
+
+00:03:34.000 --> 00:03:41.884
+Equal losses can produce opposite gradients for underestimates and overestimates. Verify improvement after updating.

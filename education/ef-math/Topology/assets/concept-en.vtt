@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.013
+A village can generate enough power yet leave distant homes dark. Trace where electricity can travel first.
+
+00:00:13.000 --> 00:00:23.322
+Five sites lie along a road with a solar source only at the left end. If cables join neighbours, how far must each cable be able to reach to supply every house?
+
+00:00:24.000 --> 00:00:34.453
+A connected component is a whole group of points reachable from one another along links. In this row of sites, each new link joins two previously separate components.
+
+00:00:35.000 --> 00:00:43.000
 How far must each line reach to share power across all five sites?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Each link between neighbors joins two separate groups into a single connected component.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 With a span of two kilometers, just one load reaches the source on the left.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 Increase the span to three kilometers. Power now reaches the middle site as well.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 Two sites drawing two kilowatts each need four kilowatts from the solar source.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Which gap did we have to bridge to bring all five sites together?
+
+00:01:23.000 --> 00:01:28.620
+Imagine light spreading from the power source along wires to reveal every point reachable from that source.
+
+00:01:30.000 --> 00:01:38.410
+The source can supply 8 kilowatts and each house needs 2 kilowatts. Ignore losses and start with a span limit of 1 kilometer.
+
+00:01:39.000 --> 00:01:49.170
+At 1 kilometer only the last pair connect. At 2 kilometers the source reaches one house. At 3 kilometers it reaches the house at kilometre five too.
+
+00:01:50.000 --> 00:01:53.611
+A span of 4 kilometers connects all four houses.
+
+00:02:00.000 --> 00:02:05.385
+Find how many connected groups remain among seven vertices joined by four edges.
+
+00:02:06.000 --> 00:02:08.754
+Each edge in a forest joins two components.
+
+00:02:12.000 --> 00:02:15.606
+Without cycles, each edge merges two groups.
+
+00:02:18.000 --> 00:02:22.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:22.461 --> 00:02:29.948
+A chain of five vertices and two isolated vertices also gives three groups. Count isolated vertices too.
+
+00:02:31.000 --> 00:02:40.844
+A solar source on the left can supply 8 kilowatts. Each of the four other sites needs 2 kilowatts. Assume ample line capacity and no losses.
+
+00:02:42.000 --> 00:02:48.102
+How much additional demand can be met by raising the span from 2 kilometers to 3 kilometers?
+
+00:02:49.000 --> 00:02:55.007
+Connected homes can still lack power, so count only homes that can actually be reached from the source.
+
+00:02:56.000 --> 00:03:03.576
+At a span of 2 kilometers, only the site at 2 kilometers joins the source. It receives 2 kilowatts.
+
+00:03:05.000 --> 00:03:08.235
+The site at 5 kilometers joins the source.
+
+00:03:11.000 --> 00:03:15.783
+The sites at 9 and 10 kilometers are linked to each other but lack a source.
+
+00:03:18.000 --> 00:03:26.345
+A span of 4 kilometers reaches all four sites. Supplying 8 kilowatts for three hours delivers 24 kilowatt hours.
+
+00:03:27.000 --> 00:03:33.172
+More homes can receive power when paths reach them. Actual wires also have current limits.

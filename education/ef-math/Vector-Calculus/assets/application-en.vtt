@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.227
+Speed at one point cannot tell us how strongly water swirls near a turbine. Trace the flow around a closed path.
+
+00:00:13.000 --> 00:00:22.386
+Cooling water turns as a single body in a tank. If we follow a circle twice as far from the centre, will we measure twice as much circulation?
+
+00:00:23.000 --> 00:00:31.646
+For each tiny arc, multiply the velocity along the chosen path by the arc length. The sum around the closed loop is circulation.
+
+00:00:33.000 --> 00:00:41.000
 Imagine cooling water rotating as one body. Its angular speed is one radian per second.
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 On the right the water moves up. At the top it moves left, always tangent to the circle.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 Follow a circle of radius one meter. The speed stays at one meter per second all the way around.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 Take a short arc counterclockwise. Multiply its length by the velocity component along it.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 Adding all the contributions gives circulation. Here the speed is constant, so multiply by the circumference.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 Increase the radius to two meters. Both the circumference and the speed double.
 
-00:00:48.000 --> 00:00:56.000
+00:01:21.000 --> 00:01:29.000
 Two times two gives four times the circulation. At fixed angular speed, circulation scales with radius squared.
+
+00:01:29.000 --> 00:01:34.578
+Trace a circle in the water and add how much the flow pushes along each segment to measure circulation.
+
+00:01:36.000 --> 00:01:40.906
+Trace a circle counterclockwise with water turning one radian per second.
+
+00:01:46.000 --> 00:01:54.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:55.000 --> 00:02:03.715
+Speed and circumference both double, so circulation quadruples. Keep the current unchanged and trace the outer circle clockwise.
+
+00:02:06.000 --> 00:02:13.779
+The loop on the integral means a closed path. Find counterclockwise circulation on the unit circle divided by pi.
+
+00:02:15.000 --> 00:02:18.193
+Dot with the tangent along the counterclockwise circle.
+
+00:02:21.000 --> 00:02:29.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:31.000 --> 00:02:35.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:35.415 --> 00:02:44.971
+The flow is tangent with unit speed throughout, so circulation equals circumference. Reversing the path would give negative 2 after normalization.
+
+00:02:46.000 --> 00:02:48.660
+Assume purely tangential flow.
+
+00:02:55.000 --> 00:03:06.301
+Predict the factors by which circulation and kinetic energy per unit mass change when the radius grows from 1.2 meters to 1.8 meters. Check the circulation readings.
+
+00:03:07.000 --> 00:03:13.990
+During rigid rotation both speed and circumference scale with radius, so circulation scales with the square of the radius.
+
+00:03:15.000 --> 00:03:19.483
+At 1.2 meters the speed is 1.2 meters per second.
+
+00:03:23.000 --> 00:03:25.885
+Move the radius to 1.8 meters.
+
+00:03:30.000 --> 00:03:42.857
+Both circumference and speed grow by a factor of 1.5, so circulation grows by 2.25. Energy per unit mass scales with speed squared and also grows by 2.25.
+
+00:03:44.000 --> 00:03:49.484
+This is the mean vorticity over the disk, twice the angular speed for this flow.
+
+00:03:54.000 --> 00:04:02.964
+In rigid rotation, outer paths are longer and faster. Check that speed scales with radius before applying this result to real vortices.

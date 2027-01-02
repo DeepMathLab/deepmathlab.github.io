@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.403
+Signal adjustment can take several stages. Find settings for repeated identical devices.
+
+00:00:12.000 --> 00:00:23.831
+Two identical amplifiers are connected in series in a power meter. To quadruple the signal magnitude and shift its phase by 120 degrees, what should each amplifier do?
+
+00:00:25.000 --> 00:00:38.461
+Polar form describes a complex number by magnitude and angle. Multiplication multiplies magnitudes and adds angles. The combined gain of two identical stages is therefore the square of one stage's gain.
+
+00:00:39.000 --> 00:00:47.000
 Keep the complex number at length four and vary its angle.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Squaring doubles the angle, so halve it to find a root.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 For one hundred twenty degrees, the first root lies at sixty degrees.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 When the target reaches half a turn, the roots lie on the imaginary axis.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 Each amplifier shifts the phase by one hundred twenty degrees. Together they give two hundred forty degrees.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 After one full turn of the target, did our chosen root return?
+
+00:01:27.000 --> 00:01:34.679
+Passing a signal through identical amplifiers multiplies their gains and adds their phase shifts, letting us work backward to each stage.
+
+00:01:36.000 --> 00:01:44.660
+Its square must match the target. Twice the angle may equal 120 degrees or the equivalent angle 480 degrees.
+
+00:01:46.000 --> 00:01:50.697
+Halve the two angles to get 60 degrees and 240 degrees.
+
+00:01:54.000 --> 00:02:09.524
+Using the same root for both stages meets the target. The graph follows just the first root. As the target turns from 0 degrees to 360 degrees, that root turns only 180 degrees, moving from 2 to negative 2.
+
+00:02:11.000 --> 00:02:17.320
+Among complex numbers whose square is negative 16, find the greatest imaginary part.
+
+00:02:18.000 --> 00:02:20.153
+Take both complex square roots.
+
+00:02:24.000 --> 00:02:27.081
+The larger of their imaginary parts is 4.
+
+00:02:31.000 --> 00:02:35.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:37.000 --> 00:02:47.061
+Cascade two identical linear amplifiers in a power meter at one fixed frequency. Their complex gains multiply to an overall magnitude of 4.
+
+00:02:48.000 --> 00:02:57.397
+When the target moves from 120 degrees to 240 degrees, how do the phase and real part of each stage change along the first root?
+
+00:02:58.000 --> 00:03:05.422
+The identical stages add equal phase shifts, so halve the target angle on the chosen branch and project using cosine.
+
+00:03:06.000 --> 00:03:12.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:13.000 --> 00:03:19.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:21.000 --> 00:03:26.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:28.000 --> 00:03:37.412
+If only one stage uses the other root, the product gains a factor of negative 1 and the overall phase shifts by 180 degrees from target.
+
+00:03:38.000 --> 00:03:44.492
+The chosen root changes the intermediate signal. Final output alone cannot identify that state.

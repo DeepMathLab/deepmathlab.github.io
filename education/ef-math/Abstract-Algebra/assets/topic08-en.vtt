@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.445
+Parallel loads share a voltage. Explore how redistributing current affects power.
+
+00:00:11.000 --> 00:00:21.028
+Two loads share a voltage. One current falls as the other rises. If each power graph curves, can the graph of their combined power still be a straight line?
+
+00:00:22.000 --> 00:00:24.421
+Power is voltage times current.
+
+00:00:31.000 --> 00:00:39.000
 Compute the powers of two loads sharing the same voltage.
 
-00:00:08.000 --> 00:00:16.000
+00:00:39.000 --> 00:00:47.000
 Factor out the common voltage and add the two currents first.
 
-00:00:16.000 --> 00:00:24.000
+00:00:47.000 --> 00:00:55.000
 At setting one, three volts times four amperes gives twelve watts.
 
-00:00:24.000 --> 00:00:32.000
+00:00:55.000 --> 00:01:03.000
 One current rises as the other falls. Total current stays at four amperes.
 
-00:00:32.000 --> 00:00:40.000
+00:01:03.000 --> 00:01:11.000
 At setting two, the higher voltage brings power to sixteen watts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:11.000 --> 00:01:19.000
 If we double the slope, will the quadratic terms still cancel?
+
+00:01:19.000 --> 00:01:24.893
+When two loads share a voltage, factor it out and add their currents before calculating total power.
+
+00:01:26.000 --> 00:01:34.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:36.000 --> 00:01:44.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:45.000 --> 00:01:51.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:01:54.000 --> 00:02:02.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:04.000 --> 00:02:05.619
+The middle terms cancel.
+
+00:02:10.000 --> 00:02:18.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:19.000 --> 00:02:23.649
+The result is negative 4. Compare the intermediate values with your own work.
+
+00:02:25.000 --> 00:02:33.247
+Two electronic loads share the same DC terminal voltage. Assume their currents obey the model above and ignore wiring losses.
+
+00:02:34.000 --> 00:02:42.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:43.000 --> 00:02:50.207
+Both loads share a voltage, so check whether their total current changes as the individual currents shift in opposite directions.
+
+00:02:51.000 --> 00:02:57.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:02:58.000 --> 00:03:03.426
+Later the currents are 1 ampere and 3 amperes, again totaling 4 amperes.
+
+00:03:04.000 --> 00:03:09.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:11.000 --> 00:03:14.391
+The remaining quadratic term produces curvature.
+
+00:03:18.000 --> 00:03:25.174
+Higher voltage raises power even at equal total current. Current alone cannot establish constant consumption.

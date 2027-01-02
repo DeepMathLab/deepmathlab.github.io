@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.363
+Each inspection records whether a generator runs. How reliable is a rate based on a short record?
+
+00:00:12.000 --> 00:00:23.626
+Two teams each check a generator 25 times under identical conditions. One records 20 successful checks and the other 18. Does that difference mean a team made a mistake?
+
+00:00:25.000 --> 00:00:37.593
+The sample proportion divides successful checks by total checks. It can vary from survey to survey. The standard deviation of these proportions across repeated surveys is called the standard error.
+
+00:00:39.000 --> 00:00:47.000
 A generator is available with probability eighty percent. Imagine twenty-five independent checks.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Team A sees twenty successes. Divide by twenty-five checks to get eighty percent.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 Team B sees eighteen successes, or seventy-two percent. Samples can differ under identical conditions.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 Each bar gives the probability of one sample proportion. Orange marks the true availability.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 The standard deviation of the sample proportion is its standard error. Here it is eight percentage points.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 With a hundred checks, the proportions cluster more tightly. The standard error falls to four percentage points.
 
-00:00:48.000 --> 00:00:56.000
+00:01:27.000 --> 00:01:35.000
 Keep the conditions fixed and quadruple the number of independent checks. The standard error halves.
+
+00:01:35.000 --> 00:01:41.797
+The standard error describes how much the operating proportion varies across repeated samples under the same conditions.
+
+00:01:43.000 --> 00:01:51.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:53.000 --> 00:02:01.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:02.000 --> 00:02:08.867
+Quadrupling the sample size halves the standard error. An individual survey can still miss by more than that.
+
+00:02:13.000 --> 00:02:17.938
+Each of 100 independent trials has a success probability of one half.
+
+00:02:23.000 --> 00:02:25.356
+Distinguish the count from the proportion.
+
+00:02:29.000 --> 00:02:34.909
+Take its square root to get 5 and divide by 100 to obtain 0.05.
+
+00:02:36.000 --> 00:02:41.323
+The result is 0.05. Compare the intermediate values with your own work.
+
+00:02:41.553 --> 00:02:49.936
+A change of five successes in a hundred changes the proportion by five percentage points, equal to 0.05.
+
+00:02:51.000 --> 00:03:06.345
+Assume an EV charger works with probability 80 percent at each inspection. Inspections are independent with the same probability. The target standard error of the observed availability is at most 5 percentage points across repeated studies.
+
+00:03:07.000 --> 00:03:14.073
+Predict the smallest number of inspections that meets the target in steps of five. Check two neighbouring settings.
+
+00:03:15.000 --> 00:03:22.101
+Work backward from the standard error limit, then compare the available sample sizes immediately below and above the requirement.
+
+00:03:23.000 --> 00:03:29.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:30.000 --> 00:03:36.429
+This requires at least 64 observations. The first multiple of five is 65.
+
+00:03:37.000 --> 00:03:49.432
+Advance from 60 to 65. The standard error drops from about 5.16 to 4.96 percentage points, so 65 is the first qualifying setting.
+
+00:03:50.000 --> 00:04:03.161
+Standard error describes the spread of proportions across studies. A single study can still miss by more than 5 percentage points. Repeated checks during one long outage can also violate independence.
+
+00:04:04.000 --> 00:04:11.182
+Larger samples reduce random fluctuation. Sampling only the same time of day can leave bias intact.

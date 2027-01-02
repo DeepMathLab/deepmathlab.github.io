@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-How does a language model choose the next part of a sentence?
+00:00:05.000 --> 00:00:12.821
+Earlier words shape what fits next in an equipment report. Explore why the same records can produce different completions.
 
-00:00:08.000 --> 00:00:16.000
-Use only previous words to score two choices. The first is rise and the second is fall.
+00:00:14.000 --> 00:00:24.691
+Suppose the next word describing a power trend could be rise or fall. If rise has the higher score, must a language model select it every time it continues the sentence?
 
-00:00:16.000 --> 00:00:24.000
-The first probability exceeds our fixed draw of seventy percent, selecting rise.
-
-00:00:24.000 --> 00:00:32.000
-Raise the temperature and the two probabilities move closer.
-
-00:00:32.000 --> 00:00:40.000
-Using the same random draw now selects the word fall.
+00:00:26.000 --> 00:00:39.260
+GPT scores the next token using only the preceding tokens. A token can be a word or part of a word. Convert scores into probabilities, sample one token, append it to the text and repeat.
 
 00:00:40.000 --> 00:00:48.000
+How does a language model choose the next part of a sentence?
+
+00:00:48.000 --> 00:00:56.000
+Use only previous words to score two choices. The first is rise and the second is fall.
+
+00:00:56.000 --> 00:01:04.000
+The first probability exceeds our fixed draw of seventy percent, selecting rise.
+
+00:01:04.000 --> 00:01:12.000
+Raise the temperature and the two probabilities move closer.
+
+00:01:12.000 --> 00:01:20.000
+Using the same random draw now selects the word fall.
+
+00:01:20.000 --> 00:01:28.000
 Must the sampled token always be the one with the highest score?
+
+00:01:28.000 --> 00:01:34.527
+Each selected token becomes part of the next context, so an early choice can change later probabilities.
+
+00:01:36.000 --> 00:01:38.349
+Rise leads by one score unit.
+
+00:01:45.000 --> 00:01:53.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:54.000 --> 00:01:59.868
+Rise remains more probable in both cases, yet the same draw selects different tokens.
+
+00:02:06.000 --> 00:02:14.931
+Scale two scores by temperature 2 and find the probability of selecting the first candidate. The symbol ln denotes the natural logarithm.
+
+00:02:16.000 --> 00:02:18.880
+Divide by temperature before exponentiating.
+
+00:02:22.000 --> 00:02:26.465
+Halving ln 4 gives ln 2, whose exponential is 2.
+
+00:02:31.000 --> 00:02:35.556
+The result is two thirds. Compare the intermediate values with your own work.
+
+00:02:35.786 --> 00:02:40.620
+The higher temperature narrows the probability gap while preserving the ranking.
+
+00:02:42.000 --> 00:02:48.782
+Rise and fall are the two possible continuations. Fix the sample draw at 0.70.
+
+00:02:50.000 --> 00:02:53.397
+Which token is sampled at temperatures one and two?
+
+00:02:56.000 --> 00:03:02.495
+Compare the same random draw with both probabilities to isolate the effect of temperature on the selected completion.
+
+00:03:04.000 --> 00:03:08.437
+At one the first probability is about 0.731.
+
+00:03:10.000 --> 00:03:12.752
+The draw is smaller so we pick rise.
+
+00:03:16.000 --> 00:03:20.858
+At two the probability is about 0.622 so we pick fall.
+
+00:03:22.000 --> 00:03:29.214
+Greedy decoding picks rise in both cases. Temperature changes concentration while preserving the ranking.
+
+00:03:30.000 --> 00:03:37.361
+Changing temperature can select a different word with the same random draw. Verify the stated trend against measurements.

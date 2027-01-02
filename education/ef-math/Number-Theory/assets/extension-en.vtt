@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.417
+Uniform parts simplify assembly. Find a common length that leaves no scrap.
+
+00:00:11.000 --> 00:00:20.961
+Cut two cables into equal pieces for a model power station. How long should each piece be to avoid scraps and minimise the number of connectors fitted to the ends?
+
+00:00:22.000 --> 00:00:32.206
+A common divisor is a positive integer that divides both lengths exactly. Choosing the greatest common divisor as the piece length gives the fewest equal pieces.
+
+00:00:33.000 --> 00:00:41.000
 Can we cut two different cables into equal pieces without leaving any scraps?
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 The largest whole number dividing both lengths exactly is their greatest common divisor.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 Cut eighteen and twelve meters into six meter lengths. That gives five pieces in total.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 Change the second cable to thirteen meters. The longest common piece is now one meter.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 Attach a connector to both ends of each piece. Thirty-one pieces need sixty-two connectors.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 Try a second cable of fifteen meters. How many connectors would we need now?
+
+00:01:21.000 --> 00:01:28.153
+Any length dividing both cables exactly also divides the length left after subtracting the shorter cable from the longer one.
+
+00:01:29.000 --> 00:01:41.388
+Start with cables of 18 meters and 12 meters. Use whole-metre lengths and two connectors per piece. How many extra connectors will we need if the second cable measures 13 meters instead?
+
+00:01:42.000 --> 00:01:50.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:52.000 --> 00:01:58.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:01.000 --> 00:02:06.264
+Find the largest positive integer dividing both 42 and 30 exactly.
+
+00:02:07.000 --> 00:02:09.277
+Divide until the remainder vanishes.
+
+00:02:13.000 --> 00:02:22.261
+Any common divisor also divides their difference, 12. Removing two twelves from 30 leaves 6, which divides 12 exactly.
+
+00:02:23.000 --> 00:02:27.278
+The result is 6. Compare the intermediate values with your own work.
+
+00:02:27.508 --> 00:02:32.616
+Every common divisor divides the remainder 6, so none can exceed it.
+
+00:02:34.000 --> 00:02:42.617
+Cut two cable runs for a model plant into the longest possible equal pieces with no waste. Each piece needs one connector at each end.
+
+00:02:44.000 --> 00:02:52.391
+Keep the first run at 18 meters. How many extra connectors are needed if the second changes from 12 meters to 13 meters?
+
+00:02:53.000 --> 00:03:00.563
+The longest common cut minimizes pieces, so divide both lengths by their greatest common divisor and count both ends per piece.
+
+00:03:02.000 --> 00:03:05.806
+The greatest common divisor of 18 and 12 is 6.
+
+00:03:08.000 --> 00:03:11.864
+The greatest common divisor of 18 and 13 is 1.
+
+00:03:14.000 --> 00:03:19.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:21.000 --> 00:03:29.376
+At 15 meters the greatest common divisor is 3. Eleven pieces use forty fewer connectors than in the 13 meters case.
+
+00:03:30.000 --> 00:03:35.700
+A small length change can require many more cuts. Compare terminal costs as well.

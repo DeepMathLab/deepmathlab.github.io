@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.510
+Moving a mass changes a rotor's motion. Compare different motor control choices.
+
+00:00:12.000 --> 00:00:18.809
+We bring a spinning mass closer to the rotation axis. Does a shorter radius always mean lower tension?
+
+00:00:20.000 --> 00:00:31.839
+A central force produces no torque about the axis. With angular momentum conserved, moving inward raises angular speed. A motor holding the speed fixed gives a different result.
+
+00:00:33.000 --> 00:00:41.000
 Find the force needed for circular motion after moving the mass.
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 A purely central force provides no torque about the axis.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 At one meter both modes require an inward force of sixteen newtons.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 Pull inward and the mass spins faster when torque is absent.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 At half the original radius, the two tensions differ by a factor of sixteen.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 Which mode needs more force when we move the mass outward?
+
+00:01:21.000 --> 00:01:27.927
+With no external torque, drawing mass toward the axis reduces rotational inertia and increases the rotation rate.
+
+00:01:29.000 --> 00:01:38.713
+Initial tension is mass times radius times angular speed squared, or 16 newtons. Compare after settling at 0.5 meters.
+
+00:01:40.000 --> 00:01:44.160
+Zero torque preserves radius squared times angular speed.
+
+00:01:48.000 --> 00:01:51.524
+The two tensions differ by a factor of 16.
+
+00:01:57.000 --> 00:02:05.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:07.000 --> 00:02:11.157
+Zero external torque conserves angular momentum about the axis.
+
+00:02:13.000 --> 00:02:21.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:22.000 --> 00:02:26.278
+The result is 9. Compare the intermediate values with your own work.
+
+00:02:26.508 --> 00:02:30.240
+Inertia drops to one third and angular speed triples.
+
+00:02:31.000 --> 00:02:35.911
+Ignore friction and compare the arm tension in two modes after moving the mass.
+
+00:02:39.000 --> 00:02:45.168
+How does tension change in each mode when radius shrinks from 1 meter to 0.5 meters?
+
+00:02:46.000 --> 00:02:54.759
+Conserving angular momentum and maintaining angular speed give different rotation rates, so calculate tension with the appropriate speed in each case.
+
+00:02:56.000 --> 00:03:02.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:03.000 --> 00:03:09.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:11.000 --> 00:03:15.155
+Tensions at the same radius differ by a factor of 16.
+
+00:03:17.000 --> 00:03:25.685
+Can energy grow with zero torque? The inward pull does work during transfer, raising kinetic energy from 8 joules to 32 joules.
+
+00:03:27.000 --> 00:03:34.492
+Fixed speed and free rotation give different tensions at the same radius. Compare states after radial movement ends.

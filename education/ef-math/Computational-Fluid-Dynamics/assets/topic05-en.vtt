@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.449
+Slimmer pipes save installation space. Explore whether equal flow rates preserve the flow pattern.
+
+00:00:12.000 --> 00:00:21.340
+Send the same water flow through a narrower pipe. How does halving the diameter affect both mean speed and the Reynolds number used to characterize the flow?
+
+00:00:22.000 --> 00:00:33.494
+Volume per second equals area times mean speed. Reynolds number compares inertial and viscous effects, so it uses the pipe diameter as a length scale as well as speed.
+
+00:00:35.000 --> 00:00:43.000
 Change diameter and flow in a long pipe with no leaks.
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Doubling the flow at fixed diameter also doubles the mean speed.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 At eight millimeters the Reynolds number is about twelve hundred seventy.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 A smaller area means water must travel faster through the pipe.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 Reducing the diameter from eight to four millimeters doubles the Reynolds number at fixed flow.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 At half that flow, which reading matches the eight millimeter case?
+
+00:01:23.000 --> 00:01:30.017
+To deliver the same volume in the same time through a narrower pipe, water must travel farther and its average speed increases.
+
+00:01:31.000 --> 00:01:39.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:40.000 --> 00:01:42.393
+The length and time units cancel.
+
+00:01:47.000 --> 00:01:55.790
+Half the diameter gives a quarter of the area and four times the speed. The exact transition point cannot be inferred from this number alone.
+
+00:01:58.000 --> 00:02:07.411
+The Reynolds number compares inertial and viscous effects. Calculate it from density, speed, pipe diameter and dynamic viscosity.
+
+00:02:08.000 --> 00:02:10.993
+Use consistent units so dimensions cancel.
+
+00:02:14.000 --> 00:02:22.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:23.000 --> 00:02:27.545
+The result is 1000. Compare the intermediate values with your own work.
+
+00:02:27.775 --> 00:02:35.513
+The numerator and denominator both have units of pascal seconds. They cancel, leaving 1000 dimensionless.
+
+00:02:37.000 --> 00:02:41.835
+Both candidate pipes are long and the water has the same kinematic viscosity.
+
+00:02:45.000 --> 00:02:51.103
+How do speed and Reynolds number scale when diameter falls from 8 millimeters to 4 millimeters?
+
+00:02:52.000 --> 00:03:00.163
+At fixed flow, speed varies inversely with area, so multiply the speed ratio by the diameter ratio to compare Reynolds numbers.
+
+00:03:01.000 --> 00:03:08.341
+Area drops from about 50.27 to 12.57 square millimeters, a factor of four.
+
+00:03:09.000 --> 00:03:16.863
+At fixed flow the speed quadruples from about 0.159 to 0.637 meters per second.
+
+00:03:18.000 --> 00:03:27.182
+Including diameter makes Re double from about 1273 to 2546. Check for transition in the smaller pipe.
+
+00:03:28.000 --> 00:03:30.090
+What if flow also halves?
+
+00:03:36.000 --> 00:03:42.431
+Higher speed can outweigh the smaller diameter. Reynolds number alone cannot settle every flow regime.

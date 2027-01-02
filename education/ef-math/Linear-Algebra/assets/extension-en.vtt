@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.695
+Heat passes between tanks of water at different temperatures. When will the tanks be close enough in temperature for our purpose?
+
+00:00:14.000 --> 00:00:23.928
+A hot tank exchanges heat with a cold one. Can we predict their temperature difference several rounds ahead without calculating both temperatures at every round?
+
+00:00:25.000 --> 00:00:34.530
+Separate the temperatures into their mean and deviations from it. An eigenvector is a nonzero vector that a matrix transforms into a multiple of itself.
+
+00:00:36.000 --> 00:00:44.000
 Two insulated tanks of equal heat capacity exchange heat. They start at eighty and twenty degrees Celsius.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 The initial gap is sixty degrees. Each temperature moves toward the other by twenty percent of that gap.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 One tank cools by twelve degrees while the other warms by twelve. The gap falls to thirty-six degrees.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 The mean stays at fifty degrees. Split the initial temperatures into this mean and their deviations from it.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 A matrix scales a nonzero eigenvector by a single number. Here the mean vector stays fixed.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 The deviations form another eigenvector. After one round its direction stays the same and its length drops to sixty percent.
 
-00:00:48.000 --> 00:00:56.000
+00:01:24.000 --> 00:01:32.000
 The gap shrinks to sixty percent of its previous value each round. Both temperatures approach fifty degrees.
+
+00:01:32.000 --> 00:01:37.520
+Track the average and the difference separately to see what changes as hot and cold water exchange heat.
+
+00:01:39.000 --> 00:01:52.109
+The tanks have equal heat capacity and lose no heat to their surroundings. They start at 80 degrees Celsius and 20 degrees Celsius. Each temperature moves toward the other by 20 percent of the preceding gap.
+
+00:01:53.000 --> 00:02:05.583
+The initial gap is 60 degrees Celsius. Their mean stays at 50 degrees Celsius while deviations shrink from (30, negative 30) to (18, negative 18).
+
+00:02:07.000 --> 00:02:16.789
+The deviations scale by 0.6, making (30, negative 30) an eigenvector. The gap keeps the same fraction each round.
+
+00:02:18.000 --> 00:02:26.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:28.000 --> 00:02:30.764
+Read the scale factor along the same direction.
+
+00:02:34.000 --> 00:02:42.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:43.000 --> 00:02:47.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:47.415 --> 00:02:55.818
+Dividing both entries by four returns (1,1). Matching only one component would not prove an eigenvector relation.
+
+00:02:57.000 --> 00:03:09.570
+Two thermal stores start at 80 degrees Celsius and 20 degrees Celsius. Assume no heat loss to the surroundings. Each round moves each temperature toward the other by 20 percent of the previous gap.
+
+00:03:11.000 --> 00:03:19.858
+Predict the first round that brings the gap down to 5 degrees Celsius or less. Compare both temperatures just before and after that round.
+
+00:03:21.000 --> 00:03:27.600
+The temperature gap shrinks by a constant factor, so compare the last exchange above the limit with the next one.
+
+00:03:29.000 --> 00:03:49.993
+The mean is 50 degrees Celsius. After one exchange the readings are 68 degrees Celsius and 32 degrees Celsius. Their mean stays fixed while each distance from the mean falls from 30 degrees Celsius to 18 degrees Celsius. Each side removes 20 percent of the gap, leaving 60 percent after each exchange.
+
+00:03:51.000 --> 00:04:04.177
+At round 4 the temperatures are 53.888 degrees Celsius and 46.112 degrees Celsius. The gap of 7.776 degrees Celsius still exceeds the target.
+
+00:04:05.000 --> 00:04:09.600
+It shrinks every round, so this is the first time it meets the target.
+
+00:04:13.000 --> 00:04:20.364
+Eigenvalue 1 preserves the mean, while eigenvalue 0.6 describes the decaying temperature difference.
+
+00:04:24.000 --> 00:04:30.885
+Repeated exchanges shrink the temperature gap. Meeting a tolerance is different from reaching exact equality.

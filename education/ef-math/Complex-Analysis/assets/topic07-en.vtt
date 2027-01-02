@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.074
+Fast meters benefit from shorter calculations. Decide how many terms preserve the required accuracy.
+
+00:00:13.000 --> 00:00:24.311
+We want a short polynomial to predict how a meter filter changes a voltage signal. At half the reference frequency, what degree will keep the relative error within 10 percent?
+
+00:00:25.000 --> 00:00:31.081
+A Taylor polynomial uses a sum of powers to approximate a function near a chosen point.
+
+00:00:37.000 --> 00:00:45.000
 Start with only the constant term at half the reference frequency.
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Multiply the polynomial by the original denominator. The middle terms cancel.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 The linear relative error is one quarter, or twenty five percent.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Keeping the quadratic term cuts the relative error in half again.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 The cubic error is six point two five percent, below our ten percent target.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 At the reference frequency, will increasing the degree still help?
+
+00:01:25.000 --> 00:01:31.317
+Approximate a filter near a chosen point by matching its value and slope before adding terms of higher degree.
+
+00:01:32.000 --> 00:01:40.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:51.000 --> 00:02:04.337
+Cancellation leaves one extra factor of 0.5 in the error per degree. The quadratic gives 12.5 percent and the cubic 6.25 percent, so degree three first qualifies.
+
+00:02:05.000 --> 00:02:10.033
+Find the radius of the disk centered at zero where the power series converges.
+
+00:02:11.000 --> 00:02:13.285
+Measure the distance to the nearest pole.
+
+00:02:17.000 --> 00:02:25.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:27.000 --> 00:02:31.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:31.461 --> 00:02:34.580
+A larger disk would contain this singularity.
+
+00:02:36.000 --> 00:02:47.760
+A filter with a 100 Hz reference operates at 50 Hz. We want relative error in the complex voltage response at or below 10 percent. The input voltage is nonzero.
+
+00:02:49.000 --> 00:02:53.443
+Which meets the requirement, a linear or cubic approximation?
+
+00:02:55.000 --> 00:03:01.611
+The tolerance is relative, so compare the omitted tail with the exact value to test each polynomial degree.
+
+00:03:03.000 --> 00:03:09.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:10.000 --> 00:03:16.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:18.000 --> 00:03:23.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:25.000 --> 00:03:27.562
+Does this help at 100 Hz?
+
+00:03:33.000 --> 00:03:40.084
+The higher degree approximation meets tolerance at this frequency. Reassess accuracy at other frequencies.

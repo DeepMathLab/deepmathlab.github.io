@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.337
+A passing cloud can disrupt a morning solar trend. Decide how to balance past behavior against new evidence.
+
+00:00:13.000 --> 00:00:23.938
+Solar power has been rising when a passing cloud brings a new observation pointing downwards. How much weight must the new information receive before the model changes its trend?
+
+00:00:25.000 --> 00:00:31.911
+A gated recurrent unit, or GRU, combines the previous state and a new candidate into one state.
+
+00:00:36.000 --> 00:00:44.000
 How fast should the model respond to a passing cloud?
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Give the previous state and the new candidate different weights.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 Keeping twenty percent of the old state turns a positive value into a negative one.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Equal weights put the result back above zero.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 With eighty percent retention the model keeps its rising trend.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 If only the old state remains, how much new information enters?
+
+00:01:24.000 --> 00:01:29.568
+Think of the update gate as a dial controlling how much of the old state and new candidate to combine.
+
+00:01:31.000 --> 00:01:35.344
+The new candidate negative 0.4 indicates a decline.
+
+00:01:42.000 --> 00:01:50.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:51.000 --> 00:01:53.613
+Retaining less gives a negative score.
+
+00:02:00.000 --> 00:02:01.879
+Find the blended state.
+
+00:02:07.000 --> 00:02:08.835
+Here z weights the candidate.
+
+00:02:13.000 --> 00:02:19.463
+The candidate receives 0.25, leaving 0.75 for the old state.
+
+00:02:21.000 --> 00:02:25.231
+The result is 5. Compare the intermediate values with your own work.
+
+00:02:25.461 --> 00:02:31.512
+Moving a quarter of the way from 4 to 8 gives 5. Reversing the weights would instead give 7.
+
+00:02:33.000 --> 00:02:42.401
+Interpret positive as a rising solar trend and negative as falling. A new candidate of negative 0.4 follows a state of 0.8.
+
+00:02:43.000 --> 00:02:48.565
+Which old weight changes the trend to falling, 0.2 or 0.8?
+
+00:02:50.000 --> 00:02:57.381
+Here, unlike in the quick check, the gate weights the old state. Give the candidate the remaining weight and add both contributions.
+
+00:02:58.000 --> 00:03:03.401
+The first contributions are 0.16 and negative 0.32.
+
+00:03:04.000 --> 00:03:08.520
+Their sum of negative 0.16 indicates a falling trend.
+
+00:03:10.000 --> 00:03:15.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:17.000 --> 00:03:20.724
+Check the signs at 0.3 and 0.4.
+
+00:03:23.000 --> 00:03:29.472
+Strong retention can delay the response to clouds. Check which state the gate weights in each convention.

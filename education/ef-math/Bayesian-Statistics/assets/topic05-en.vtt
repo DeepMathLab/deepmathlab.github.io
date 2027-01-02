@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.269
+Transformer monitors vary in what an alarm means. Compare how often the same warning appears with and without a fault.
+
+00:00:13.000 --> 00:00:21.068
+An alarm is more informative if it rarely sounds on healthy machines. How much should one piece of evidence change our judgment?
+
+00:00:22.000 --> 00:00:33.854
+Odds compare the probability of a fault to the probability of no fault. Multiply by the likelihood ratio, how many times as common the alarm is with a fault, to get updated odds.
+
+00:00:35.000 --> 00:00:43.000
 How much should one alarm change our belief in a fault?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Multiply the odds of a fault by the likelihood ratio.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 A likelihood ratio of three raises the probability to one quarter.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 Stronger evidence for a fault raises both its odds and its probability.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 At a ratio of nine the two outcomes become equally likely.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 What happens to fault probability when the ratio is below one?
+
+00:01:23.000 --> 00:01:28.737
+An alarm common in faulty equipment but rare in healthy equipment provides strong evidence of a fault.
+
+00:01:30.000 --> 00:01:37.307
+A 10 percent fault chance leaves 90 percent for no fault. The odds are 10 to 90, or 1 to 9.
+
+00:01:38.000 --> 00:01:47.361
+If an alarm is three times as likely with a fault, the odds become 3 to 9. Faults take 3 of 12 shares, or 25 percent.
+
+00:01:48.000 --> 00:01:56.659
+A ratio of one leaves the odds at 1 to 9. Look at how the total number of shares changes to see why tripling 10 percent would be wrong.
+
+00:01:58.000 --> 00:02:05.809
+Odds divide the probability of an event by that of its complement. Update the odds using evidence with likelihood ratio 8.
+
+00:02:07.000 --> 00:02:10.144
+Multiply the prior odds by the likelihood ratio.
+
+00:02:13.000 --> 00:02:16.901
+The evidence is eight times as likely with the event as without it.
+
+00:02:21.000 --> 00:02:25.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:25.415 --> 00:02:28.224
+Odds of 2 mean a ratio of two to one.
+
+00:02:29.000 --> 00:02:37.233
+Use a prior fault probability of 10 percent for similarly loaded transformers. Choose one of two tests for the same device.
+
+00:02:38.000 --> 00:02:43.270
+Compare the posterior after a single alarm with likelihood ratio 3 or 9.
+
+00:02:44.000 --> 00:02:52.364
+Compare the alarms separately by starting from identical prior odds, applying each likelihood ratio alone, and converting back to probability.
+
+00:02:53.000 --> 00:02:59.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:00.000 --> 00:03:06.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:08.000 --> 00:03:11.542
+The second gives odds of one and probability one half.
+
+00:03:14.000 --> 00:03:16.477
+A ratio of one changes nothing.
+
+00:03:20.000 --> 00:03:28.406
+A larger likelihood ratio shifts belief further toward a fault. The same evidence can yield different conclusions from different priors.

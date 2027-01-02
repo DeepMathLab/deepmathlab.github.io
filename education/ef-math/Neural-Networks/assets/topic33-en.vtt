@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.378
+Buildings in a local grid share weather and occupancy patterns. Linked demand records help track neighborhood changes.
+
+00:00:13.000 --> 00:00:23.061
+One building's power demand stays fixed while demand at a neighbouring building rises. Could this put the first building on a list for closer review before forecasting?
+
+00:00:24.000 --> 00:00:38.122
+A graph neural network, or GNN, represents buildings as nodes and their relationships as edges. Average the demand messages arriving from neighbours and combine that average with local demand to create a feature for forecasting.
+
+00:00:39.000 --> 00:00:47.000
 How can connections between buildings help us predict demand?
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Collect demand along each edge and average the neighboring readings.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 The local value and the neighbor mean both equal six kilowatts.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 Changing just one neighbor also changes the feature at the center.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 Review starts at six point five kilowatts. Now the feature is seven kilowatts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 What does the center report if we use only its neighbors?
+
+00:01:27.000 --> 00:01:33.850
+Represent buildings as nodes and collect nearby demand to see whether a change coincides with changes in neighboring buildings.
+
+00:01:35.000 --> 00:01:46.028
+The centre building draws 6 kilowatts. Give equal weight to local demand and the neighbour mean. Review the centre building at a mixed value of 6.5 kilowatts or higher.
+
+00:01:47.000 --> 00:01:55.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:57.000 --> 00:02:05.779
+Using neighbours alone gives eight, while local demand stays six. These features do not measure total demand or physical power flow.
+
+00:02:09.000 --> 00:02:15.112
+Average the messages from three neighboring nodes in the graph. Exclude the receiving node itself.
+
+00:02:16.000 --> 00:02:18.625
+Average the three neighbors without a self-loop.
+
+00:02:22.000 --> 00:02:26.162
+Equal weighting divides this by three, giving a mean of 5.
+
+00:02:28.000 --> 00:02:32.231
+The result is 5. Compare the intermediate values with your own work.
+
+00:02:32.461 --> 00:02:39.698
+The deviations from 5 are negative 3, negative 1 and 4. They sum to zero, confirming the mean.
+
+00:02:41.000 --> 00:02:48.730
+Use a neighbor weight of 0.5. Examine buildings whose updated feature reaches 6.5 kilowatts.
+
+00:02:50.000 --> 00:02:58.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:59.000 --> 00:03:04.478
+Blend neighboring demand with local demand to check whether changes nearby alone can trigger a review.
+
+00:03:05.000 --> 00:03:08.009
+Initially the neighbor mean is 6 kilowatts.
+
+00:03:11.000 --> 00:03:15.694
+The updated feature is also 6 kilowatts, below threshold.
+
+00:03:17.000 --> 00:03:22.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:24.000 --> 00:03:30.138
+With zero neighbor weight the center ignores every neighbor change. Check that the curve becomes flat.
+
+00:03:31.000 --> 00:03:37.569
+Neighbor changes alone can alter the target feature. Distinguish that feature from the actual meter reading.

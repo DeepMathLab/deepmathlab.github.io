@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.184
+Detailed solar inspection requires looking at small regions. More regions create more comparisons among them.
+
+00:00:13.000 --> 00:00:23.100
+Cut a thermal image into square patches and compare them with each other. If we double both dimensions of each patch, will the number of comparisons fall by more than half?
+
+00:00:24.000 --> 00:00:29.394
+A vision transformer, or ViT, represents each patch as a vector of numbers.
+
+00:00:35.000 --> 00:00:43.000
 Can a model read a thermal picture as a sequence of patches?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Square the number of patches in one row to count them all.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 In a sixty four by sixty four image, four by four patches give two hundred fifty six tokens.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 A larger image rapidly increases the number of pair comparisons.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 On a sixty four by sixty four image, eight by eight patches greatly reduce comparisons.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 What might happen to a tiny defect inside a very large patch?
+
+00:01:23.000 --> 00:01:28.754
+Splitting a thermal image into patches lets the model compare temperature patterns across distant regions.
+
+00:01:30.000 --> 00:01:39.869
+Compare square patches four pixels wide with patches eight pixels wide. Use no overlap, padding or extra classification token in either case.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:52.000 --> 00:01:59.022
+Larger patches may obscure tiny defects. Actual runtime also depends on memory transfers.
+
+00:02:03.000 --> 00:02:10.084
+Count all tokens after splitting a square image into nonoverlapping patches and adding one classification token.
+
+00:02:12.000 --> 00:02:16.321
+Include one classification token beyond the nonoverlapping patches.
+
+00:02:18.000 --> 00:02:21.635
+Adding one classification token gives 17.
+
+00:02:24.000 --> 00:02:28.580
+The result is 17. Compare the intermediate values with your own work.
+
+00:02:28.810 --> 00:02:32.820
+The remaining token does not represent another image patch.
+
+00:02:34.000 --> 00:02:40.322
+Each patch in a 64 by 64 thermal image attends to every patch including itself.
+
+00:02:41.000 --> 00:02:45.158
+Count scores as patch width changes from four to eight pixels.
+
+00:02:47.000 --> 00:02:54.108
+This experiment adds no class token, so square the patch count to count all ordered pairs including self comparisons.
+
+00:02:55.000 --> 00:02:59.452
+Initially there are 16 per row and 256 in total.
+
+00:03:01.000 --> 00:03:06.313
+The score matrix contains 65536 entries.
+
+00:03:07.000 --> 00:03:10.938
+The new matrix contains 4096 scores.
+
+00:03:13.000 --> 00:03:15.489
+Patch and token counts then differ.
+
+00:03:20.000 --> 00:03:25.951
+Larger patches reduce the score table. Check whether small defects remain distinguishable.

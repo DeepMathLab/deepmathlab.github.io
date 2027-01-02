@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.024
+Tomorrow's demand model learns from historical readings. Distinguish memorized details from patterns that transfer to new days.
+
+00:00:14.000 --> 00:00:23.833
+A demand model gets better at fitting last month's readings as it trains. Will it predict tomorrow better? Keep separate scores for familiar and unseen days.
+
+00:00:25.000 --> 00:00:35.170
+Fit the model on month one. Choose when to stop using month two. This choice already uses the second month, so reserve month three for the final test.
+
+00:00:36.000 --> 00:00:44.000
 Does a good fit during practice guarantee accurate forecasts on a new day?
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Use different months for training and for checking new predictions.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 After two rounds validation error is about three point seven kilowatts.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Round three gives the lowest validation error on this curve.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 By round seven training error has fallen but validation error has grown.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 What mistake could we make by keeping only the final model?
+
+00:01:24.000 --> 00:01:30.979
+A model that memorizes last month's random fluctuations may fit those readings well yet make larger errors next month.
+
+00:01:32.000 --> 00:01:40.600
+In this example divide 8 by one plus the training count for training error. Validation adds 0.5 kilowatts per round.
+
+00:01:42.000 --> 00:01:50.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:51.000 --> 00:02:02.600
+Training error fell by 0.4 kilowatts but the extra term rose by 0.5 kilowatts. That explains the 0.1 kilowatts increase in validation error.
+
+00:02:04.000 --> 00:02:11.384
+We measured loss on held out data after each of three training rounds. Find the round with the lowest validation loss.
+
+00:02:13.000 --> 00:02:15.822
+Return the epoch of lowest validation loss.
+
+00:02:19.000 --> 00:02:27.823
+Loss falls from 0.5 to 0.3 and then rises to 0.4. The minimum of 0.3 occurs in round 2.
+
+00:02:29.000 --> 00:02:33.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:33.415 --> 00:02:38.885
+The minimum value is 0.3, but the requested input producing it is 2.
+
+00:02:40.000 --> 00:02:49.030
+Use month one for training, month two for validation and month three for testing. Select the model with smaller validation mean absolute error.
+
+00:02:50.000 --> 00:02:54.748
+Choose between two and seven rounds. Compare the training errors too.
+
+00:02:56.000 --> 00:03:03.493
+To forecast future demand, choose using errors on a later validation period even when another model fits training records better.
+
+00:03:05.000 --> 00:03:12.247
+At two rounds training is about 2.67 kilowatts and validation about 3.67 kilowatts.
+
+00:03:13.000 --> 00:03:18.598
+At seven rounds training is 1 kilowatt and validation 4.5 kilowatts.
+
+00:03:20.000 --> 00:03:24.261
+Validation error is about 0.83 kilowatts lower.
+
+00:03:26.000 --> 00:03:35.268
+Three rounds give 3.5 kilowatts on validation. Report performance once on month three because the validation value is no guarantee.
+
+00:03:36.000 --> 00:03:42.374
+Additional training increased error on later data. Use validation results to decide when to stop.

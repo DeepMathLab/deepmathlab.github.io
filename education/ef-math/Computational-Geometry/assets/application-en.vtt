@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.014
+An irregular roof needs more than length times width. Estimate usable area from its corners.
+
+00:00:12.000 --> 00:00:19.542
+A solar installation has a roof with sloping upper edges. How can we find its area from a list of corner positions?
+
+00:00:21.000 --> 00:00:33.154
+Sum signed areas of triangles formed by the origin and consecutive vertices. Following the boundary cancels overlapping contributions. The crossed products resemble shoelaces.
+
+00:00:34.000 --> 00:00:42.000
 Can we find a roof's area for solar panels from just its corner coordinates?
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 List the points around the boundary and repeat the starting point at the end.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 Multiply crosswise and subtract for each pair to get twice each triangle's signed area.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 Slide the top vertex right. The area grows to thirty nine square meters.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 Multiply three quarters of the roof area by point two kilowatts per square meter.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Move the vertex farther. How much additional rated power could the roof support?
+
+00:01:22.000 --> 00:01:28.764
+Walking around the roof in order and adding signed triangle areas from the origin cancels the exterior contributions.
+
+00:01:30.000 --> 00:01:40.741
+List (0, 0), (8, 0), (8, 3), (4, 6), (0, 4) in order. Repeat the first point at the bottom.
+
+00:01:42.000 --> 00:01:44.410
+Half is 38 square meters.
+
+00:01:49.000 --> 00:01:54.446
+Reversing direction gives negative 76, so take the absolute value.
+
+00:01:57.000 --> 00:02:02.345
+Use the coordinates of the three vertices in order to calculate the triangle area.
+
+00:02:03.000 --> 00:02:06.780
+Find triangle area A. The determinant gives twice the area.
+
+00:02:09.000 --> 00:02:12.559
+The triangle occupies half, giving 6.
+
+00:02:17.000 --> 00:02:21.278
+The result is 6. Compare the intermediate values with your own work.
+
+00:02:23.000 --> 00:02:35.167
+Assume solar modules cover 75 percent of a flat roof and provide 0.2 kilowatts of rated power per square meter of module area. Ignore individual module sizes.
+
+00:02:36.000 --> 00:02:40.512
+Which layout reaches at least 5.8 kilowatts of rated power?
+
+00:02:42.000 --> 00:02:49.974
+Only part of the roof supports panels, so multiply polygon area by the usable fraction before applying the power per unit area.
+
+00:02:51.000 --> 00:02:57.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:02:58.000 --> 00:03:04.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:06.000 --> 00:03:08.503
+Only this layout reaches the target.
+
+00:03:12.000 --> 00:03:21.300
+Rated power differs by 0.3 kilowatts. Four hours at each rated output would give an energy difference of 1.2 kilowatt hours.
+
+00:03:22.000 --> 00:03:28.242
+Moving a corner changes area and expected output. Check that whole modules fit the real layout.

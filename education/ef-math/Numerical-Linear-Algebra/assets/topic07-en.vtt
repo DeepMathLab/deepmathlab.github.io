@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.499
+Passing clouds can briefly disrupt solar output trends. Separate the overall direction of change from temporary fluctuations.
+
+00:00:15.000 --> 00:00:23.279
+The middle of three power readings is unusually high. If we summarize them with a straight line, does the middle reading change its slope?
+
+00:00:24.000 --> 00:00:36.196
+Centering time makes its column perpendicular to the constant column. This separates the overall level from the trend. QR factorization uses orthogonal directions to simplify fitting.
+
+00:00:37.000 --> 00:00:45.000
 Vary the middle reading and fit a line. The curve shows the sum of squared residuals.
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Centering the time column makes it perpendicular to the constant column.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 Power rises two kilowatts each hour so the fit is exact.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Raising only the middle reading lifts the intercept without changing the slope.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 With seven kilowatts measured halfway the line predicts five kilowatts there.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 How does the slope change when the last reading rises too?
+
+00:01:25.000 --> 00:01:30.581
+Centering time at its average separates the height of a fitted line at the center from its rate of change.
+
+00:01:32.000 --> 00:01:44.244
+At hours 0, 1 and 2 we observe 2, 7 and 6 kilowatts. Mean time is 1 hour and mean power 5 kilowatts. Centered times are negative 1, 0 and 1.
+
+00:01:45.000 --> 00:01:53.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:54.000 --> 00:02:06.854
+Subtract fitted powers 3, 5 and 7 from the readings. Residuals negative 1, 2 and negative 1 have squared sum 6 kilowatts squared. The curve plots this sum against the middle reading.
+
+00:02:08.000 --> 00:02:12.101
+The transformed right side is already (8,6).
+
+00:02:17.000 --> 00:02:19.749
+Back substitute in the triangular system.
+
+00:02:23.000 --> 00:02:31.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:32.000 --> 00:02:36.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:38.000 --> 00:02:46.863
+Fit three equally spaced power measurements with equal weights. Endpoint readings stay at 2 and 6 kilowatts while the middle reading changes.
+
+00:02:48.000 --> 00:02:53.900
+How do slope and squared loss change when middle power rises from 4 to 7 kilowatts?
+
+00:02:55.000 --> 00:03:01.611
+The middle time equals the mean time, so changing only that reading shifts the fitted line without changing its slope.
+
+00:03:03.000 --> 00:03:09.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:10.000 --> 00:03:16.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:18.000 --> 00:03:23.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:25.000 --> 00:03:30.719
+Why is the middle reading absent from the slope? Unequal spacing can remove that property.
+
+00:03:33.000 --> 00:03:40.756
+Changing the central reading can leave the slope unchanged at symmetric times. Check individual errors alongside the slope.

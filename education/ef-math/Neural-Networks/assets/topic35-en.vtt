@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.964
+Nearby turbines can face different wind conditions. Explore how a model gives some neighbors more influence.
+
+00:00:13.000 --> 00:00:24.835
+Two neighbouring wind turbines have vibration features of eight and two. Could changing which neighbour receives more attention alter the review decision even while those two feature values stay fixed?
+
+00:00:26.000 --> 00:00:39.609
+A graph attention network, or GAT, assigns importance scores to neighbours. Exponentiate the scores and divide each result by their sum to obtain two positive weights. Multiply each feature by its weight and add.
+
+00:00:41.000 --> 00:00:49.000
 Can the same neighbors receive different weights as conditions change?
 
-00:00:08.000 --> 00:00:16.000
+00:00:49.000 --> 00:00:57.000
 Convert the score gap into the first neighbor’s share.
 
-00:00:16.000 --> 00:00:24.000
+00:00:57.000 --> 00:01:05.000
 Equal scores give five, the average of eight and two.
 
-00:00:24.000 --> 00:00:32.000
+00:01:05.000 --> 00:01:13.000
 Raising the first score favors the larger vibration feature.
 
-00:00:32.000 --> 00:00:40.000
+00:01:13.000 --> 00:01:21.000
 A score gap of two pushes the result above seven.
 
-00:00:40.000 --> 00:00:48.000
+00:01:21.000 --> 00:01:29.000
 Can raising this score ever move the mixture above eight?
+
+00:01:29.000 --> 00:01:35.764
+When combining nearby turbine readings, the model can assign more weight to neighbors judged relevant to current conditions.
+
+00:01:37.000 --> 00:01:45.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:48.000 --> 00:01:56.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:57.000 --> 00:02:04.145
+Review requires a larger weight. Both weights are positive and sum to one, so the mixture cannot exceed eight.
+
+00:02:07.000 --> 00:02:13.501
+Apply distinct attention weights to the two neighbor messages and find the weighted average at the receiving node.
+
+00:02:15.000 --> 00:02:17.316
+The second neighbor receives more weight.
+
+00:02:21.000 --> 00:02:29.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:30.000 --> 00:02:34.278
+The result is 6. Compare the intermediate values with your own work.
+
+00:02:34.508 --> 00:02:42.488
+The greater weight on 5 should pull the result closer to 5 than the simple mean of 7.5. The value 6 does so.
+
+00:02:43.000 --> 00:02:49.736
+Two turbines send vibration features eight and two. Review the waveform if the mixture exceeds seven.
+
+00:02:51.000 --> 00:02:53.802
+Compare a score gap of zero with two.
+
+00:02:57.000 --> 00:03:03.762
+Compute weights from turbine score differences and round only the final result to reduce decision errors near the threshold.
+
+00:03:05.000 --> 00:03:08.238
+Equal weights give five, below threshold.
+
+00:03:11.000 --> 00:03:15.449
+A gap of two gives the first neighbor about 0.881.
+
+00:03:17.000 --> 00:03:22.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:24.000 --> 00:03:30.715
+Test the model under the changed conditions on screen. Which part of the original conclusion still holds?
+
+00:03:32.000 --> 00:03:39.721
+Changing attention scores alters the assessment of identical vibration readings. Round only at the end near a threshold.

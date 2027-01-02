@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.376
+A squeezed pipe can stay intact. Explore which properties survive reshaping.
+
+00:00:11.000 --> 00:00:21.582
+Stretch a circular rubber ring sideways to form an ellipse. If we reshape the rim of a heat exchanger passage this way, what happens to its loop count and water flow?
+
+00:00:23.000 --> 00:00:33.562
+Two boundaries are homeomorphic if their points correspond one to one by a continuous map with a continuous inverse. A path all the way around the rim survives this change.
+
+00:00:35.000 --> 00:00:43.000
 Imagine stretching a round channel sideways. Which features of its boundary stay the same?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Stretch every point horizontally by the same factor, keeping its height unchanged.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 A horizontal radius of three centimeters is one and a half times the original radius.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 Even when the horizontal radius doubles, the boundary still makes a single loop.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 At the same mean water speed, doubling the area also doubles the volume flow rate.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Divide each horizontal coordinate by two. Do we get the original circle back?
+
+00:01:23.000 --> 00:01:28.621
+A rubber loop can stretch while keeping its structure if marked points never merge and the band never breaks.
+
+00:01:30.000 --> 00:01:34.770
+Start with radius 2 centimeters and keep the vertical radius fixed.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:50.000 --> 00:02:01.933
+At a horizontal radius of 4 centimeters the flow doubles compared with the original radius of 2 centimeters. Dividing every horizontal coordinate by two restores the original circle.
+
+00:02:03.000 --> 00:02:09.508
+The position vector length measures distance from the origin. Find the shortest distance over one turn.
+
+00:02:11.000 --> 00:02:13.931
+The loop stays clear of the origin at this radius.
+
+00:02:17.000 --> 00:02:19.063
+The square root is always 2.
+
+00:02:24.000 --> 00:02:28.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:28.415 --> 00:02:35.826
+Both the rightmost and topmost points lie two units from the origin. Minimum and maximum distances coincide.
+
+00:02:37.000 --> 00:02:43.515
+Water flows through an elliptical channel. The volume per second equals the area times the mean speed.
+
+00:02:45.000 --> 00:02:51.409
+What percentage increase in flow results when the horizontal radius grows from 2 to 3 centimeters?
+
+00:02:52.000 --> 00:02:59.547
+At constant uniform speed, flow is proportional to cross sectional area, so compare the increase with the original area.
+
+00:03:01.000 --> 00:03:07.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:08.000 --> 00:03:14.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:16.000 --> 00:03:18.595
+The boundaries remain homeomorphic.
+
+00:03:22.000 --> 00:03:29.495
+At fixed flow, multiplying the area by 1.5 reduces mean speed to two thirds of its starting value.
+
+00:03:31.000 --> 00:03:37.897
+A larger opening carries more fluid at the same mean speed. Verify that the speed actually stays fixed.

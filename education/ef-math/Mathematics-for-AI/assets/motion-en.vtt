@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.935
+Solar generation sometimes falls short of classroom demand. Design a rule that calls on the battery only during shortages.
+
+00:00:14.000 --> 00:00:23.790
+Solar panels power a classroom. Let the battery rest when sunshine is enough and ask it to cover only the shortfall. How much power should it deliver?
+
+00:00:25.000 --> 00:00:36.602
+Demand minus generation is negative when we have a surplus. A discharge request cannot be negative. Keep the larger of the difference and zero. Neural networks call this rule ReLU.
+
+00:00:38.000 --> 00:00:46.000
 When sunlight covers the whole demand, how much power must the battery supply?
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 The function returns zero for negative differences. This leaves just the shortfall.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 The graph bends where demand matches generation at four kilowatts of power.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 Raise demand to five kilowatts. The battery must now supply one kilowatt.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 A gap of two kilowatts needs four kilowatt hours over two hours.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Now demand is higher. Will five kilowatt hours last for two hours?
+
+00:01:26.000 --> 00:01:32.996
+When solar generation exceeds classroom demand, record zero shortage even though some electricity remains available.
+
+00:01:34.000 --> 00:01:38.738
+We have 1 kilowatt to spare, so we request 0 kilowatts.
+
+00:01:41.000 --> 00:01:47.542
+Raise demand to 6 kilowatts. This is positive, so the request passes through unchanged.
+
+00:01:49.000 --> 00:01:59.001
+Demand of exactly 4 kilowatts also gives zero. Since demand of 3 kilowatts gave the same result, the request alone cannot tell us the surplus.
+
+00:02:00.000 --> 00:02:07.260
+The rectified linear function keeps positive values and clips negative ones to zero to isolate unmet demand.
+
+00:02:11.000 --> 00:02:13.434
+Surplus supply leaves no deficit.
+
+00:02:17.000 --> 00:02:21.443
+Taking the larger of this and zero gives zero kilowatts of shortage.
+
+00:02:25.000 --> 00:02:29.324
+The result is 0. Compare the intermediate values with your own work.
+
+00:02:29.554 --> 00:02:36.198
+Supply exceeds demand by three kilowatts. That three measures surplus, leaving no shortage.
+
+00:02:37.000 --> 00:02:49.335
+For two hours, solar generation stays at 4 kilowatts and each demand scenario is steady. The sole backup is a lossless battery rated at 3 kilowatts with 5 kilowatt hours available.
+
+00:02:50.000 --> 00:02:55.469
+Can the battery cover two hours at both 6 kilowatts and 7 kilowatts of demand?
+
+00:02:56.000 --> 00:03:03.095
+Even if a battery can supply the required power, multiply the shortage by duration to check whether stored energy lasts.
+
+00:03:04.000 --> 00:03:11.927
+At 6 kilowatts the shortfall is 2 kilowatts. Over two hours it needs 4 kilowatt hours, within both limits.
+
+00:03:13.000 --> 00:03:18.558
+At 7 kilowatts the shortfall is 3 kilowatts, exactly the power limit.
+
+00:03:20.000 --> 00:03:25.264
+The battery falls short by 1 kilowatt hour despite meeting the power requirement.
+
+00:03:26.000 --> 00:03:29.242
+Try demand of 6.5 kilowatts.
+
+00:03:32.000 --> 00:03:38.351
+A larger shortfall drains the same battery sooner. Check both the required power and its duration.

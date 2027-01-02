@@ -1,22 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.500
+A cooling plate map shows hot and cold regions. Which way should a sensor move to detect the strongest local increase?
+
+00:00:14.000 --> 00:00:23.428
+Move a temperature probe a tiny distance across a cooling plate. Can the rates measured to the right and upward tell us which direction gives the steepest rise?
+
+00:00:24.000 --> 00:00:36.788
+A partial derivative measures change along one axis while holding the other coordinate fixed. Combine both rates into the gradient vector. Its projection onto a unit direction gives the rate in that direction.
+
+00:00:38.000 --> 00:00:46.000
 Start one meter along each axis of a thin cooling plate. Here the temperature is twenty-three degrees Celsius.
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 The bright blue curve has a constant temperature. Which direction gives the fastest increase?
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 Hold the vertical coordinate fixed. At our starting point the rate to the right is two degrees per meter.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 The upward rate is also two degrees per meter. These two partial derivatives form the gradient vector.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 Take the dot product with a unit vector. Point it to the right and we get a rate of two again.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Turn forty-five degrees to line up with the gradient. The dot product is now as large as possible.
 
-00:00:48.000 --> 00:00:56.000
+00:01:26.000 --> 00:01:34.000
 At one hundred thirty-five degrees we point along the tangent. It is perpendicular to the gradient, so the rate is zero.
+
+00:01:34.000 --> 00:01:38.653
+Moving a sensor along a contour of equal temperature leaves its reading unchanged.
+
+00:01:40.000 --> 00:01:47.295
+Start at (1, 1), where it is 23 degrees Celsius, and compare directions from that point.
+
+00:01:50.000 --> 00:01:58.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:59.000 --> 00:02:05.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:08.000 --> 00:02:16.519
+A partial derivative varies one coordinate and holds the other fixed. Find the horizontal temperature slope at (2,1).
+
+00:02:18.000 --> 00:02:20.869
+Hold y fixed when differentiating in x.
+
+00:02:24.000 --> 00:02:32.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:33.000 --> 00:02:37.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:40.000 --> 00:02:47.426
+Here is a simplified engineering case. Identify what the model treats as fixed before choosing a calculation.
+
+00:02:53.000 --> 00:03:04.804
+At (1, 1), predict which way heat flows, 45 degrees or 225 degrees, and the magnitude of the heat flux. Check both directional rates.
+
+00:03:06.000 --> 00:03:14.117
+In this plate heat flows opposite the temperature gradient, so multiply gradient magnitude by conductivity to find heat flux magnitude.
+
+00:03:15.000 --> 00:03:21.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:25.000 --> 00:03:27.850
+Turn to 225 degrees.
+
+00:03:31.000 --> 00:03:40.675
+A temperature difference of 1 degree Celsius equals 1 kelvin. Heat flows toward 225 degrees, the steepest descent in temperature.
+
+00:03:42.000 --> 00:03:53.860
+At 135 degrees the line is tangent to the isotherm, giving zero initial rate. After 0.2 meters it reaches 23.02 degrees Celsius.
+
+00:03:55.000 --> 00:04:02.246
+In an isotropic material heat flows opposite the temperature gradient. Aligned fibers can change that direction.

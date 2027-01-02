@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.538
+A jet must clear obstacles before reaching its target. Compare range with peak height.
+
+00:00:12.000 --> 00:00:19.680
+A nozzle sends water to a tank under a ceiling. If two angles give the same range, which path clears the ceiling?
+
+00:00:21.000 --> 00:00:33.048
+Horizontal speed stays constant while gravity changes vertical speed. Compute flight time and range, then check peak height. The graph uses launch angle on its horizontal axis.
+
+00:00:34.000 --> 00:00:42.000
 Ignoring air resistance, compare the horizontal ranges at different launch angles.
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 Multiply horizontal speed by time in the air to find range.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 At thirty degrees the drop returns to launch height in one second.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 At forty five degrees the horizontal range reaches ten meters.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 At sixty degrees the free path rises above three meters, so the drop would hit the ceiling.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 What happens to horizontal speed as the angle rises further?
+
+00:01:22.000 --> 00:01:29.403
+Without air resistance a droplet travels horizontally at constant speed while gravity continually changes its vertical velocity.
+
+00:01:30.000 --> 00:01:37.603
+Launch at 10 meters per second at 30 degrees above horizontal. Vertical speed starts at 5 meters per second.
+
+00:01:39.000 --> 00:01:45.551
+At about 8.66 meters per second horizontally the drop travels 8.66 meters.
+
+00:01:49.000 --> 00:01:54.239
+A 3 meters ceiling blocks that path before the drop reaches its free-flight range.
+
+00:01:59.000 --> 00:02:04.557
+Ignore air resistance and assume landing at launch height. Find the horizontal range.
+
+00:02:06.000 --> 00:02:09.124
+Double the ascent time for level landing without drag.
+
+00:02:12.000 --> 00:02:20.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:21.000 --> 00:02:25.243
+The result is 10. Compare the intermediate values with your own work.
+
+00:02:28.000 --> 00:02:36.305
+Drops travel to a basin at nozzle height. Launch speed is 10 meters per second and a flat ceiling lies 3 meters above the nozzle.
+
+00:02:37.000 --> 00:02:43.446
+Compare unobstructed ranges at 30 degrees and 60 degrees. Which path hits the ceiling?
+
+00:02:44.000 --> 00:02:50.770
+Equal ranges can hide different initial vertical speeds, so compare the peak height of each trajectory with the ceiling.
+
+00:02:52.000 --> 00:02:59.487
+The sines of 60 degrees and 120 degrees agree, giving both ranges about 8.66 meters.
+
+00:03:00.000 --> 00:03:06.534
+At 30 degrees the peak of 1.25 meters leaves 1.75 meters of clearance.
+
+00:03:08.000 --> 00:03:15.370
+At 60 degrees the free peak would be 3.75 meters. The drop strikes the ceiling before reaching it.
+
+00:03:16.000 --> 00:03:23.314
+What if launch speed doubles? At fixed angle, unobstructed flight time doubles while range and height quadruple.
+
+00:03:24.000 --> 00:03:30.630
+Equal free ranges can hide a ceiling collision. The original path no longer applies after impact.

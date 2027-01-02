@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:14.214
+Shifting the whole image of a floating solar array by the same amount changes each panel’s coordinates. What happens to the offsets between panels?
+
+00:00:15.000 --> 00:00:24.676
+Compare a solar panel with its neighbour one slot to the right. Could we reuse the same position adjustment for a pair in another row with the same distance and direction?
+
+00:00:26.000 --> 00:00:40.492
+CoAtNet uses horizontal and vertical shifts from one location to another for relative position bias. This pair of shifts is a displacement. Equal displacements can share a bias even when image content gives different scores.
+
+00:00:42.000 --> 00:00:50.000
 CoAtNet reads neighbors first and then compares distant sites too.
 
-00:00:08.000 --> 00:00:16.000
+00:00:50.000 --> 00:00:58.000
 Equal direction and distance let different pairs share a bias.
 
-00:00:16.000 --> 00:00:24.000
+00:00:58.000 --> 00:01:06.000
 Four columns and three rows require thirty five distinct bias entries.
 
-00:00:24.000 --> 00:00:32.000
+00:01:06.000 --> 00:01:14.000
 One extra column introduces ten more possible displacements on this grid.
 
-00:00:32.000 --> 00:00:40.000
+00:01:14.000 --> 00:01:22.000
 Fifty five biases at two bytes each use a hundred and ten bytes.
 
-00:00:40.000 --> 00:00:48.000
+00:01:22.000 --> 00:01:30.000
 With an extra row too, how many scores must we compute?
+
+00:01:30.000 --> 00:01:37.106
+Recording relative directions and distances between observations helps recognize the same arrangement after a camera shift.
+
+00:01:38.000 --> 00:01:51.573
+Start with four columns and three rows. Compare all ordered pairs, including each site with itself. At two bytes per displacement bias, count storage for the table separately from the number of comparisons.
+
+00:01:53.000 --> 00:02:01.438
+Horizontal shifts range from negative 3 to 3, giving seven choices. Vertical shifts from negative 2 to 2 give five.
+
+00:02:05.000 --> 00:02:14.319
+Each extra column adds two horizontal shifts, hence ten biases. Six columns need 55 biases or 110 bytes.
+
+00:02:16.000 --> 00:02:23.163
+The position bias is twice the displacement from origin to destination. Compare the biases for two pairs.
+
+00:02:24.000 --> 00:02:26.858
+A shared shift leaves displacement unchanged.
+
+00:02:30.000 --> 00:02:38.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:39.000 --> 00:02:43.324
+The result is 0. Compare the intermediate values with your own work.
+
+00:02:43.554 --> 00:02:51.814
+Moving both positions four spaces preserves their separation of three. The difference vanishes even though each bias is nonzero.
+
+00:02:53.000 --> 00:03:01.109
+Extract one feature per panel group. Each stored relative bias occupies two bytes. Both maps have three rows.
+
+00:03:02.000 --> 00:03:08.900
+Increase the width from four to six sites. How much do bias storage and the number of comparisons grow?
+
+00:03:10.000 --> 00:03:17.258
+Pairs with equal displacements share a correction, so count stored corrections separately from computed scores as the array grows.
+
+00:03:18.000 --> 00:03:24.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:25.000 --> 00:03:31.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:33.000 --> 00:03:38.164
+Storage rises by 40 bytes and the score count increases by 180.
+
+00:03:39.000 --> 00:03:49.473
+What if water flow affects edge panels differently at the same displacement? Offset alone cannot distinguish them. Supply boundary features and test after training.
+
+00:03:50.000 --> 00:03:56.177
+A shared displacement needs only one stored correction. Count the panel comparisons separately.

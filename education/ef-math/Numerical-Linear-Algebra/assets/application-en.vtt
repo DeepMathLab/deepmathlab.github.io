@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.586
+We can test a power estimate by predicting the meter reading. Different meters respond differently to the same power change.
+
+00:00:14.000 --> 00:00:22.285
+A power estimate reproduces the sensor reading almost exactly. How much does agreement in signal tell us about the true power?
+
+00:00:23.000 --> 00:00:32.460
+Residual means observed signal minus predicted signal. At low sensitivity a large power difference can produce only a small signal difference.
+
+00:00:33.000 --> 00:00:41.000
 Use a known reference power to check the computed answer.
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 Substitute the estimated power and call the remaining mismatch the residual.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 A twenty watt signal gap hides two hundred watts of power error.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 Divide the gain by two. The same signal mismatch now doubles the power error.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 At this lower gain the power error reaches two kilowatts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 How much power error remains when we divide the residual by two?
+
+00:01:21.000 --> 00:01:27.495
+Putting estimated power back into the sensor equation reveals how far its predicted reading misses the observation.
+
+00:01:29.000 --> 00:01:42.462
+Let the true second power be 1 kilowatt and the gain 0.1. The observed signal is 0.1. Suppose the estimate gives a signal 0.02 higher, at 0.12.
+
+00:01:43.000 --> 00:01:51.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:52.000 --> 00:01:56.349
+The residual magnitude stays fixed while the power error doubles.
+
+00:02:01.000 --> 00:02:07.340
+Insert the estimate 99 and measure its output shortfall from the target of 1 using the residual.
+
+00:02:08.000 --> 00:02:11.094
+The solution error is one despite a small residual.
+
+00:02:14.000 --> 00:02:22.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:23.000 --> 00:02:28.276
+The result is 0.01. Compare the intermediate values with your own work.
+
+00:02:29.000 --> 00:02:36.318
+Set each input to 1 kilowatt with a reference source. Report signals and power in the same units with different gains.
+
+00:02:37.000 --> 00:02:45.803
+For a signal gap of 0.02 kilowatts compare second power estimates at gains 0.1 and 0.01.
+
+00:02:47.000 --> 00:02:54.013
+Divide the signal discrepancy by sensitivity to see why identical residuals can indicate very different power errors.
+
+00:02:55.000 --> 00:03:01.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:02.000 --> 00:03:08.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:10.000 --> 00:03:18.507
+Both residual norms are 0.02 kilowatts yet actual error grows tenfold from 0.2 to 2 kilowatts.
+
+00:03:20.000 --> 00:03:30.020
+What if only the first sensor has this discrepancy? Unit gain gives power error of 0.02 kilowatts. Residual direction matters too.
+
+00:03:31.000 --> 00:03:40.238
+Low sensitivity can hide substantial power errors behind similar readings. Convert the signal gap to power to assess the error in the estimate.

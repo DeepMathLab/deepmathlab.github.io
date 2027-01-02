@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.044
+Nearby components exchange heat and affect each other’s temperatures. Start from tentative values when neither temperature is known.
+
+00:00:14.000 --> 00:00:22.998
+Two neighboring components affect each other's temperature. Once we revise the first temperature, should we immediately use it to revise the second?
+
+00:00:24.000 --> 00:00:35.438
+Using old values for both updates permits parallel work. Updating in sequence makes the latest information available immediately. Compare them after the same number of sweeps.
+
+00:00:36.000 --> 00:00:44.000
 Start both temperatures at zero and update them in turn.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Use the new first value immediately in the second calculation.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 After two sweeps the simultaneous update leaves twenty five percent error.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 One more sweep reduces the errors for both update methods.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 After four sweeps, sequential updating leaves one sixteenth the Jacobi error in the second temperature.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 Will both methods converge when the coupling grows larger than one?
+
+00:01:24.000 --> 00:01:30.188
+Updating two temperatures in sequence lets the second component immediately use the new temperature of the first.
+
+00:01:31.000 --> 00:01:39.030
+Divide each temperature rise by its true value of 10 kelvin. Each update adds half the neighboring value to 0.5.
+
+00:01:40.000 --> 00:01:43.936
+Simultaneous updates give 0.5 for both.
+
+00:01:48.000 --> 00:01:59.577
+Compare with the reference of 1. The second temperature errors are 5 kelvin and 2.5 kelvin. Sequential updates win here. Other connections require a new comparison.
+
+00:02:01.000 --> 00:02:09.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:11.000 --> 00:02:13.192
+Use the updated x immediately.
+
+00:02:17.000 --> 00:02:25.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:26.000 --> 00:02:30.231
+The result is 1. Compare the intermediate values with your own work.
+
+00:02:30.461 --> 00:02:33.549
+One sweep has not yet solved the system.
+
+00:02:35.000 --> 00:02:42.426
+Here is a simplified engineering case. Identify what the model treats as fixed before choosing a calculation.
+
+00:02:45.000 --> 00:02:50.053
+Compare absolute errors in the second temperature after two and four sweeps.
+
+00:02:51.000 --> 00:02:58.930
+Repeatedly multiply the starting temperature error by each retention factor to compare both update methods after equally many iterations.
+
+00:03:00.000 --> 00:03:10.498
+After two sweeps the errors are 25 percent and 6.25 percent, or 2.5 kelvin and 0.625 kelvin respectively.
+
+00:03:12.000 --> 00:03:18.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:20.000 --> 00:03:24.323
+Its second error is one sixteenth as large after four sweeps.
+
+00:03:27.000 --> 00:03:34.765
+Positive conductances give a ratio below one. Use 1.1 as an algebraic counterexample for divergence.
+
+00:03:36.000 --> 00:03:44.579
+Immediate reuse of new temperatures reduced error in this thermal model. Compare methods under matching conditions for other connection patterns.

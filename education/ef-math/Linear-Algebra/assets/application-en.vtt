@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.000
+Converting sensor voltage to power requires comparison with reference readings. Which line should we choose when the readings scatter?
+
+00:00:14.000 --> 00:00:26.794
+When a sensor signal doubles from 1 volt to 2 volts, reference power doubles from 2 kilowatts to 4 kilowatts. At 3 volts it reaches 7 kilowatts. Which straight line fits best?
+
+00:00:28.000 --> 00:00:40.442
+Subtract each prediction from its reference value to get a residual. Squaring keeps errors of opposite signs from cancelling. Least squares chooses the line with the smallest sum of squared residuals.
+
+00:00:41.000 --> 00:00:49.000
 At one, two and three volts, the reference powers are two, four and seven kilowatts.
 
-00:00:08.000 --> 00:00:16.000
+00:00:49.000 --> 00:00:57.000
 The zero is calibrated, so the line goes through the origin. A slope of two fits the first two points.
 
-00:00:16.000 --> 00:00:24.000
+00:00:57.000 --> 00:01:05.000
 At three volts we predict one kilowatt too little. The reference minus the prediction is the residual.
 
-00:00:24.000 --> 00:00:32.000
+00:01:05.000 --> 00:01:13.000
 Make the line a little steeper. Square the residuals before adding so opposite signs cannot cancel.
 
-00:00:32.000 --> 00:00:40.000
+00:01:13.000 --> 00:01:21.000
 Now put slope on the horizontal axis. Least squares finds the lowest point of this squared error curve.
 
-00:00:40.000 --> 00:00:48.000
+00:01:21.000 --> 00:01:29.000
 At the lowest point the tangent is level. Set the derivative to zero to get thirty-one over fourteen.
 
-00:00:48.000 --> 00:00:56.000
+00:01:29.000 --> 00:01:37.000
 Three volts gives about six point six four kilowatts. Try two point two one on the slider.
+
+00:01:37.000 --> 00:01:43.643
+Increasing the slope of a calibration line through the origin raises each prediction in proportion to its input voltage.
+
+00:01:45.000 --> 00:01:50.336
+With zero already calibrated, predict power as ax and find the slope a.
+
+00:01:54.000 --> 00:02:02.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:03.000 --> 00:02:09.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:11.000 --> 00:02:17.120
+Represent readings 2 and 6 by a single number a. Minimize the sum of squared differences.
+
+00:02:18.000 --> 00:02:21.990
+Set the slope to zero. The quadratic coefficient is positive.
+
+00:02:24.000 --> 00:02:32.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:33.000 --> 00:02:37.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:37.415 --> 00:02:42.400
+The minimum sum is 8, while the requested representative value is 4.
+
+00:02:43.000 --> 00:02:52.674
+Reference powers are 2, 4 and 7 kilowatts at inverter signals of 1, 2 and 3 volts. Assume a correct zero and equal weights.
+
+00:02:54.000 --> 00:02:58.561
+Increase the slope one step and find the two points whose errors grow.
+
+00:03:03.000 --> 00:03:10.164
+Higher voltages amplify small slope changes in the calibration line, so recompute errors at every measured point.
+
+00:03:11.000 --> 00:03:22.390
+At 2.21, subtract predicted powers from references to get negative 0.21, negative 0.42 and 0.37 kilowatts.
+
+00:03:23.000 --> 00:03:30.826
+Residuals become negative 0.22, negative 0.44 and 0.34 kilowatts.
+
+00:03:32.000 --> 00:03:46.956
+At 3 volts the estimate improves from 6.63 to 6.66 kilowatts, but the other two errors grow. The slope 2.21 gives a total smaller by 0.0002 kilowatts squared.
+
+00:03:50.000 --> 00:03:55.688
+With continuous adjustment the signal and residual vectors are perpendicular at the optimum.
+
+00:03:59.000 --> 00:04:06.888
+Small slope changes matter more at large inputs. Check calibration separately before using it outside the measured range.

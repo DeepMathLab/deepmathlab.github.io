@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.003
+A wind farm promises power at a scheduled time. Can it deliver if some turbines stop?
+
+00:00:12.000 --> 00:00:24.333
+Three wind turbines can each supply 2 megawatts when running. If a factory needs 4 megawatts at a particular instant, must exactly two turbines run, or can all three meet the demand?
+
+00:00:25.000 --> 00:00:38.389
+Multiply probabilities to find the chance of a particular combination of independent turbine states. The three ways to have exactly one stopped turbine are mutually exclusive, so we add their probabilities.
+
+00:00:39.000 --> 00:00:47.000
 Each turbine has an eighty percent chance of being available. Assume their states are independent.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Let X count the available turbines. Start with the case where only A and B are available.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 Independence lets us multiply the three probabilities. This outcome has a chance of twelve point eight percent.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 The unavailable unit could also be A or B. There are three ways for exactly two to be available.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 The three outcomes cannot happen together, so add their chances. Three equal terms give thirty-eight point four percent.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 Now consider all three turbines being available. The product is fifty-one point two percent.
 
-00:00:48.000 --> 00:00:56.000
+00:01:27.000 --> 00:01:35.000
 At least two means either two or three. Adding their probabilities gives eighty-nine point six percent.
+
+00:01:35.000 --> 00:01:40.452
+We need at least two of three turbines, so exclude the cases where none or only one runs.
+
+00:01:41.000 --> 00:01:51.227
+Assume enough wind and an independent 80 percent chance that each turbine is available. We run every available turbine. Find the probability that at least two run.
+
+00:01:52.000 --> 00:02:00.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:03.000 --> 00:02:09.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:12.000 --> 00:02:15.290
+The intersection symbol ∩ means both events occur.
+
+00:02:20.000 --> 00:02:23.299
+Independence leaves the second probability unchanged.
+
+00:02:26.000 --> 00:02:34.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:35.000 --> 00:02:39.905
+The result is 0.4. Compare the intermediate values with your own work.
+
+00:02:40.135 --> 00:02:46.442
+In 100 trials we expect A about 80 times and both events together about 40 times.
+
+00:02:47.000 --> 00:02:54.495
+Three turbines each produce 2 megawatts when running and zero when stopped. Demand at one instant is 4 megawatts.
+
+00:02:58.000 --> 00:03:04.528
+Check the probability of at least two running. If the bar for exactly two falls, which bar grows?
+
+00:03:10.000 --> 00:03:18.001
+Add probabilities for all operating counts meeting demand, then subtract the two resulting percentages to get the percentage point change.
+
+00:03:19.000 --> 00:03:25.543
+Meeting 4 megawatts requires two or three turbines. The sum is 78.4 percent.
+
+00:03:27.000 --> 00:03:29.801
+Raise availability to 90 percent.
+
+00:03:36.000 --> 00:03:40.515
+The probability of at least two is now 97.2 percent.
+
+00:03:44.000 --> 00:03:50.032
+Even at the same 90 percent individual availability, dependence changes the result.
+
+00:03:56.000 --> 00:04:03.538
+Add the probabilities of all operating counts that meet demand. Shared weather can make turbine availability dependent.

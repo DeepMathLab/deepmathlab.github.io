@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.630
+Floor vibrations can move several generator sensors together. Isolating local motion requires separating their shared response.
+
+00:00:15.000 --> 00:00:21.539
+Two sensors pick up the same disturbance. How can we separate what they have in common from what differs?
+
+00:00:23.000 --> 00:00:33.639
+Equal readings lie on the diagonal. Dropping a perpendicular to this line gives the projection. Subtract it to keep only the component perpendicular to the diagonal.
+
+00:00:35.000 --> 00:00:43.000
 First isolate the signal shared equally by the two sensors.
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Subtracting the mean leaves two entries with equal and opposite values.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 Six volts and two volts share a level of four volts.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 As the readings approach each other the remaining vector gets shorter.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 With both sensors at four volts no new direction remains.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Which way does the remainder point when the second reading becomes larger?
+
+00:01:23.000 --> 00:01:29.684
+Subtracting the pair average from both readings removes their common level and leaves equal deviations with opposite signs.
+
+00:01:31.000 --> 00:01:33.311
+The readings are 5 and 1 volt.
+
+00:01:38.000 --> 00:01:44.328
+Subtracting the common component (3, 3) leaves (2, negative 2).
+
+00:01:45.000 --> 00:01:51.489
+Equal readings would leave a zero vector, which cannot be divided by its length to make a new direction.
+
+00:01:54.000 --> 00:02:02.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:04.000 --> 00:02:06.683
+Remove the projection on the unit vector q.
+
+00:02:10.000 --> 00:02:18.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:19.000 --> 00:02:23.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:25.000 --> 00:02:34.314
+Record a pair of voltages from opposite sides of a generator. Remove the component shared equally by both channels and examine the differential signal.
+
+00:02:35.000 --> 00:02:43.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:44.000 --> 00:02:50.855
+Compare the lengths of the centered vectors to reveal disagreements between vibration sensors even when their averages match.
+
+00:02:52.000 --> 00:02:58.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:02:59.000 --> 00:03:05.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:07.000 --> 00:03:09.901
+Its zero length gives no new direction.
+
+00:03:13.000 --> 00:03:20.100
+What if both channels gain 1 volt? Their mean rises by 1 volt too, leaving the remainder unchanged.
+
+00:03:21.000 --> 00:03:30.284
+Differences remaining after removing shared motion can indicate local vibration. Unequal sensor calibration can also produce differences.

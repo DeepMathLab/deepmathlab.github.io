@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.750
+Clock readings just before and after midnight look far apart even though little time has passed. Encode that closeness in the power record.
+
+00:00:15.000 --> 00:00:25.089
+Two identical 4 kilowatts readings can mean different things at different times. How could we tell a transformer when each reading occurred by marking a day on a circle?
+
+00:00:26.000 --> 00:00:40.211
+Assign each time a point on a unit circle and draw an arrow from the centre. The dot product equals the cosine of the angle between arrows. It is one for alignment, zero for perpendicular arrows and negative 1 for opposites.
+
+00:00:41.000 --> 00:00:49.000
 Why does rearranging observations change their meaning in time?
 
-00:00:08.000 --> 00:00:16.000
+00:00:49.000 --> 00:00:57.000
 Start with a twenty four hour cycle. Mark each time by a point on the circle.
 
-00:00:16.000 --> 00:00:24.000
+00:00:57.000 --> 00:01:05.000
 Six hours gives a right angle and a dot product of zero.
 
-00:00:24.000 --> 00:00:32.000
+00:01:05.000 --> 00:01:13.000
 After twelve hours the two vectors point in opposite directions.
 
-00:00:32.000 --> 00:00:40.000
+00:01:13.000 --> 00:01:21.000
 The same hour yesterday occupies the same place on our circle.
 
-00:00:40.000 --> 00:00:48.000
+00:01:21.000 --> 00:01:29.000
 Change the period. Do yesterday and today still coincide?
+
+00:01:29.000 --> 00:01:35.410
+Identical power readings can mean different things in the morning and evening, so position information marks their order.
+
+00:01:37.000 --> 00:01:40.113
+Compare six hours ago with one day ago.
+
+00:01:46.000 --> 00:01:54.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:56.000 --> 00:02:08.621
+A 24-hour period puts the same hour on consecutive days in the same place. A weekday feature or a weekly period adds another clue. The dot product is a position score that can even be negative.
+
+00:02:15.000 --> 00:02:23.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:25.000 --> 00:02:27.904
+Add corresponding embedding and position entries.
+
+00:02:31.000 --> 00:02:35.454
+The second content entry is 3 and the second position entry is 4.
+
+00:02:38.000 --> 00:02:42.255
+The result is 7. Compare the intermediate values with your own work.
+
+00:02:42.485 --> 00:02:47.543
+The first position entry negative 1 has no effect on the second coordinate.
+
+00:02:49.000 --> 00:02:55.324
+One cycle lasts 24 hours. Multiply the fraction of a cycle by one full turn.
+
+00:02:56.000 --> 00:02:59.918
+Compare the position scores six and twenty four hours back.
+
+00:03:02.000 --> 00:03:08.193
+Convert elapsed time into a rotation angle and use the dot product to compare positions within the daily cycle.
+
+00:03:09.000 --> 00:03:12.531
+Six hours is a quarter cycle or 90 degrees.
+
+00:03:15.000 --> 00:03:16.996
+The dot product is zero.
+
+00:03:21.000 --> 00:03:25.381
+Twenty four hours gives 360 degrees and score one.
+
+00:03:27.000 --> 00:03:34.561
+Weekdays and holidays can differ at equal phase. A weekday feature or weekly component can help distinguish them.
+
+00:03:36.000 --> 00:03:43.732
+A full day returns to the same position on the circle. Include calendar information to distinguish weekdays from weekends.

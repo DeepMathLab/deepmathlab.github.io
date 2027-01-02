@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:14.753
+Individual generator records reveal how maintenance affects performance. Meters with nearly identical responses make small changes hard to trace.
+
+00:00:16.000 --> 00:00:24.678
+Two meters observe the same generators with nearly identical gains. How strongly can a small reading error affect each inferred output?
+
+00:00:26.000 --> 00:00:36.595
+When subtracting the meters leaves little information, dividing by a small gain difference amplifies noise. A condition number bounds the worst relative amplification.
+
+00:00:38.000 --> 00:00:46.000
 Estimate individual power outputs from two meters with similar responses.
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Subtract the equations and divide by the small difference in gains.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 A twenty watt bias becomes two hundred watts of estimation error.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 More similar equations amplify the very same measurement bias further.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 The total agrees but each estimate misses by two kilowatts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Does doubling the measurement bias also increase the condition number?
+
+00:01:26.000 --> 00:01:32.125
+When two lines are almost parallel, shifting one by a single tick can move their intersection a long way.
+
+00:01:33.000 --> 00:01:38.247
+The true powers are 3 and 2 kilowatts. One meter reads their sum of 5.
+
+00:01:43.000 --> 00:01:51.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:52.000 --> 00:02:00.228
+Individual errors grow from 0.2 to 2 kilowatts while the total stays at 5 kilowatts. Check both equations.
+
+00:02:01.000 --> 00:02:07.935
+Find the condition number by comparing the largest and smallest stretch factors of the diagonal matrix A.
+
+00:02:09.000 --> 00:02:11.973
+Divide largest by smallest singular value.
+
+00:02:15.000 --> 00:02:18.943
+The positive diagonal entries are the singular values.
+
+00:02:22.000 --> 00:02:26.348
+The result is 50. Compare the intermediate values with your own work.
+
+00:02:26.578 --> 00:02:34.277
+Two unit axis vectors acquire lengths 5 and 0.1, confirming a factor of 50 between the lengths.
+
+00:02:35.000 --> 00:02:42.215
+Generation totals 5 kilowatts. This meter alone has a bias of 0.02 kilowatts.
+
+00:02:43.000 --> 00:02:51.144
+How do both estimated powers and the condition number change as the gain gap narrows from 0.1 to 0.01?
+
+00:02:52.000 --> 00:02:58.540
+This experiment uses the infinity norm, the largest absolute row sum, to compute the condition number.
+
+00:03:00.000 --> 00:03:06.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:07.000 --> 00:03:13.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:15.000 --> 00:03:24.380
+The condition number rises from 44.1 to 404.01. Even an exact total can hide large individual errors.
+
+00:03:25.000 --> 00:03:35.007
+What if both meters read 0.02 kilowatts too high? Subtraction cancels the biases and the second estimate is exactly 2 kilowatts.
+
+00:03:36.000 --> 00:03:44.983
+Distinct meter sensitivities can reduce amplification of measurement errors. Test several error directions before installing sensors.

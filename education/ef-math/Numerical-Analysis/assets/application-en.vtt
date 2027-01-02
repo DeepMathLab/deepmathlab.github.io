@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.012
+A component cools quickly at first and more slowly later. Update its cooling rate to predict the next temperature.
+
+00:00:13.000 --> 00:00:24.229
+Just after shutdown a component cools at 4 degrees Celsius per minute. Will it reach room temperature in ten minutes? Consider how the gap between component and air changes.
+
+00:00:25.000 --> 00:00:35.247
+Cooling slows as the temperature gap narrows. Euler's method holds the current rate for a short interval, predicts a new temperature and then recalculates the rate there.
+
+00:00:36.000 --> 00:00:44.000
 A converter part at sixty degrees Celsius cools in air at twenty. How warm is it after ten minutes?
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Cooling starts at one tenth of the temperature gap per minute. That is four degrees per minute.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 Use the starting slope for two minutes. Subtract eight degrees to reach fifty-two.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 The temperature gap is now thirty-two degrees. Recompute the slope and see how cooling slows.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 Each step removes twenty percent of the remaining gap. Five steps predict about thirty-three degrees.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 The exact model gives about thirty-five degrees. Holding each steep slope too long makes our estimate low.
 
-00:00:48.000 --> 00:00:56.000
+00:01:24.000 --> 00:01:32.000
 Recompute the slope every minute. More frequent updates bring the estimate closer to the exact solution.
+
+00:01:32.000 --> 00:01:38.039
+Estimate the temperature change of a hot component by holding its current cooling rate fixed for a short interval.
+
+00:01:39.000 --> 00:01:49.149
+Start the component at 60 degrees Celsius with air held at 20 degrees Celsius. Use five two-minute steps to predict its temperature after ten minutes.
+
+00:01:50.000 --> 00:01:54.243
+Each numerical step removes 20 percent of the remaining gap.
+
+00:02:00.000 --> 00:02:06.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:10.000 --> 00:02:18.844
+The prime denotes instantaneous temperature change per unit time. Take an Euler step of length 0.5 from temperature 70.
+
+00:02:20.000 --> 00:02:22.211
+The gap to ambient drives cooling.
+
+00:02:26.000 --> 00:02:34.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:35.000 --> 00:02:39.673
+The result is 65. Compare the intermediate values with your own work.
+
+00:02:39.903 --> 00:02:49.305
+The excess falls to ninety percent of its original value, or 45. Restoring the ambient temperature of 20 also gives 65.
+
+00:02:50.000 --> 00:02:57.290
+An inverter heat sink starts at 60 degrees Celsius after shutdown in constant 20 degrees Celsius air.
+
+00:03:00.000 --> 00:03:09.161
+Predict whether 7 or 8 Euler steps give a temperature within 1 degree Celsius of the exact solution after 10 minutes. Check both settings.
+
+00:03:10.000 --> 00:03:17.712
+Keep total cooling time fixed, recompute the step length for each count, and compare with the exact temperature at that same time.
+
+00:03:19.000 --> 00:03:25.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:27.000 --> 00:03:33.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:36.000 --> 00:03:37.710
+This meets the target.
+
+00:03:44.000 --> 00:04:01.007
+Both Euler estimates are about 33.947 degrees Celsius because the initial temperature, air temperature and cooling coefficient agree. If the heat sink has spatial temperature gradients, disagreement between one sensor and the model needs a separate check.
+
+00:04:05.000 --> 00:04:12.907
+Compare temperatures at the same time to assess smaller steps. Changing ambient conditions also require a model update.

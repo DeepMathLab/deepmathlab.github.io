@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.783
+Test equipment combines loads of fixed ratings. Meet the target using whole components.
+
+00:00:12.000 --> 00:00:24.554
+A test bench has 3 kilowatts and 5 kilowatts resistors with individual switches. What is the fewest units needed to draw exactly 30 kilowatts? Can we also make 7 kilowatts?
+
+00:00:26.000 --> 00:00:37.657
+Each unit is either off or fully on, so the counts must be nonnegative integers. Choose the number of 5 kilowatts units first and check whether the remaining power is divisible by three.
+
+00:00:39.000 --> 00:00:47.000
 How many three kilowatt and five kilowatt units should we switch on?
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 After adding a five kilowatt unit, calculate the remaining power again.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 We can reach fifteen kilowatts with two different combinations of units.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 At twenty kilowatts, we again find two possible combinations of units.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 Each unit draws at most five kilowatts. Thirty divided by five gives a minimum of six units.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 Can the remaining power explain why seven kilowatts is impossible here?
+
+00:01:27.000 --> 00:01:32.974
+Fix the number of resistors of one type and check whether the other type can draw the remaining power exactly.
+
+00:01:34.000 --> 00:01:42.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:44.000 --> 00:01:54.364
+Only 30, 15 and 0 are divisible by three, giving three pairs (10, 0), (5, 3) and (0, 6).
+
+00:01:55.000 --> 00:01:59.280
+Neither remainder, 7 or 2, is divisible by three.
+
+00:02:05.000 --> 00:02:13.356
+Make exactly 16 with groups of 3 and 5. Find the number of groups of 5, using only whole nonnegative counts.
+
+00:02:14.000 --> 00:02:17.105
+Try y up to three and check divisibility by three.
+
+00:02:20.000 --> 00:02:22.997
+Four groups of 5 would already give 20.
+
+00:02:29.000 --> 00:02:33.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:35.000 --> 00:02:44.804
+A load bank has ample 3 kilowatts and 5 kilowatts resistors. Each resistor is off or at rated power. Add the active ratings to obtain the total.
+
+00:02:46.000 --> 00:02:52.788
+How do the number of combinations and minimum unit count change from 15 kilowatts to 30 kilowatts?
+
+00:02:54.000 --> 00:03:01.106
+Different combinations can draw the target power, so list the feasible pairs before comparing their total resistor counts.
+
+00:03:02.000 --> 00:03:08.836
+Of two combinations for 15 kilowatts, three 5 kilowatts units use the fewest devices.
+
+00:03:10.000 --> 00:03:17.667
+For 30 kilowatts the three pairs are (10,0), (5,3) and (0,6).
+
+00:03:19.000 --> 00:03:25.784
+Six 5 kilowatts units are minimal. There is one more combination and the minimum rises by three units.
+
+00:03:27.000 --> 00:03:38.218
+With only four 5 kilowatts units available, (0,6) drops out at 30 kilowatts, leaving eight devices in (5,3) as the minimum.
+
+00:03:39.000 --> 00:03:46.252
+Larger units can reduce the equipment count. Check whether smaller units can fill the remaining demand exactly.

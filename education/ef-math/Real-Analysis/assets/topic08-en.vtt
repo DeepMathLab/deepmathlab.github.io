@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.222
+Controllers encounter inputs beyond test points. Explore whether local success extends across the range.
+
+00:00:13.000 --> 00:00:21.946
+A controller improves when we hold any single input fixed. Does this imply that it will meet an error tolerance for all permitted inputs at once?
+
+00:00:23.000 --> 00:00:33.598
+Pointwise convergence allows a different stage for each input. Uniform convergence requires one stage for all inputs, so we examine a bound on the worst error.
+
+00:00:35.000 --> 00:00:43.000
 See how closely powers of the input fraction approach the target.
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Moving the endpoint closer to one can leave a larger error.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 Squaring point eight gives a maximum error of point six four.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 Taking the fifth power reduces the worst error over the interval.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 Multiply the error by ten kilowatts. At power ten, we miss by about one point zero seven kilowatts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 With the endpoint at one, what happens just to its left?
+
+00:01:23.000 --> 00:01:29.132
+Allowing a different waiting time for each input is weaker than requiring one waiting time that works for all inputs.
+
+00:01:30.000 --> 00:01:35.360
+On the interval from 0 to 0.8 the largest input gives the largest error.
+
+00:01:38.000 --> 00:01:46.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:47.000 --> 00:01:51.912
+If we include 1, the target there is 10 kilowatts and error is zero.
+
+00:01:56.000 --> 00:02:04.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:06.000 --> 00:02:08.648
+Hold n fixed and approach one from below.
+
+00:02:12.000 --> 00:02:20.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:21.000 --> 00:02:25.231
+The result is 1. Compare the intermediate values with your own work.
+
+00:02:25.461 --> 00:02:28.463
+Convergence to zero is not uniform.
+
+00:02:29.000 --> 00:02:36.969
+Its target is 0 kilowatts below one and 10 kilowatts at exactly one. Allow an error of 1.2 kilowatts.
+
+00:02:38.000 --> 00:02:44.510
+Which meets the limit everywhere from 0 to 0.8, the quadratic or the tenth power model?
+
+00:02:46.000 --> 00:02:52.548
+On the interval from zero to point eight, the error is largest at the right endpoint, so check the tolerance there.
+
+00:02:54.000 --> 00:02:57.652
+Both models have their largest error at 0.8.
+
+00:03:00.000 --> 00:03:06.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:08.000 --> 00:03:13.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:15.000 --> 00:03:27.481
+If inputs extend to one, even the tenth power misses by about 9.04 kilowatts at 0.99. Exact agreement at the endpoint gives no guarantee across the interval.
+
+00:03:28.000 --> 00:03:33.981
+The largest allowed input gives the worst error here. Recheck the verdict after extending the range.

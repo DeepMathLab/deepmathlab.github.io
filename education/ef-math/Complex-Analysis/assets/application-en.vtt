@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.381
+Several coolers can share a circular rim. Estimate how much heat each must handle.
+
+00:00:11.000 --> 00:00:20.833
+Heat spreads evenly in all directions from the centre of a disc. How can adding complex quantities along part of its rim tell us what fraction of heat crosses that arc?
+
+00:00:22.000 --> 00:00:26.989
+Along the circle its imaginary part records the angle swept in radians.
+
+00:00:33.000 --> 00:00:41.000
 Travel around a circle back to the start. Must the integral be zero?
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 Divide each tiny displacement along the circle by its complex position and add.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 Here the imaginary part of the integral measures the angle swept in radians.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 If heat spreads evenly from the center of a disk, half crosses a semicircle.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 Three quarters of the circle carry three quarters of the total heat flow.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 At the starting point again, the imaginary part still records one full turn.
+
+00:01:21.000 --> 00:01:28.612
+Split an arc into small pieces and multiply each complex displacement by the local function value before adding the contributions.
+
+00:01:30.000 --> 00:01:40.120
+On a circle of radius 1 meter, start at the rightmost point and move counterclockwise. The central source supplies 120 watts with no losses.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:51.000 --> 00:01:57.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:01.000 --> 00:02:08.835
+Travel along the upper unit semicircle. The real part of the sum of complex displacements is the horizontal displacement.
+
+00:02:10.000 --> 00:02:11.867
+Use endpoint displacement.
+
+00:02:16.000 --> 00:02:21.119
+Start at (1,0) and end at (negative 1,0).
+
+00:02:23.000 --> 00:02:27.649
+The result is negative 2. Compare the intermediate values with your own work.
+
+00:02:27.879 --> 00:02:31.492
+The horizontal movement is one unit left on each half.
+
+00:02:33.000 --> 00:02:46.861
+Heat flows steadily and uniformly in all directions from a 120 watts source at the center of a thin plate. With no surface losses, the heat fraction crossing a radius 1 meter arc equals its fraction of the circle.
+
+00:02:48.000 --> 00:02:56.277
+Does at least 50 watts cross the arc at 90 degrees and at 180 degrees? Use the imaginary part of the integral.
+
+00:02:57.000 --> 00:03:04.571
+Heat spreads uniformly in angle, so use the imaginary part of the integral to determine the arc fraction of total heat flow.
+
+00:03:06.000 --> 00:03:12.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:13.000 --> 00:03:19.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:21.000 --> 00:03:26.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:28.000 --> 00:03:36.265
+Multiply by 360 degrees to get 150 degrees. This simple proportion may fail for uneven heat flow.
+
+00:03:37.000 --> 00:03:43.223
+A wider arc receives more heat here. Moving the source away from the center changes the proportions.

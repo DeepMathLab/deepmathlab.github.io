@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.490
+A cart follows its rail even when pulled at an angle. Which part of the force contributes to its motion?
+
+00:00:12.000 --> 00:00:21.295
+You pull a cart diagonally. It first moves right on a horizontal rail. How much of your pulling force helps increase the cart's kinetic energy?
+
+00:00:22.000 --> 00:00:33.786
+Work measures energy transferred by a force as an object moves. The dot product pairs each force component with displacement along the same axis, then adds the work from both axes.
+
+00:00:35.000 --> 00:00:43.000
 A cart moves two meters to the right. Its vertical displacement is zero.
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Pull with a steady force of three newtons to the right and four newtons upward.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 Split the force into horizontal and vertical parts. The horizontal part points along the motion.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 Multiply matching components and add the products. This dot product gives the work done by the force.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 The cart has no displacement along the y axis. The y component of the force therefore does zero work.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Multiply three newtons by two meters. The work done by this force is six joules.
 
-00:00:48.000 --> 00:00:56.000
+00:01:23.000 --> 00:01:31.000
 Now move the cart two meters left under the same force. The force opposes that motion and does negative work.
+
+00:01:31.000 --> 00:01:36.057
+Split the pulling force into parts along and across the cart's path to see the sign of the work.
+
+00:01:37.000 --> 00:01:40.632
+On a floor plan, take right and up as positive.
+
+00:01:45.000 --> 00:01:53.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:54.000 --> 00:02:01.916
+Now let the cart travel 2 meters left under the same force. The negative sign means this force removes energy from the cart.
+
+00:02:03.000 --> 00:02:06.154
+Signs tell which components assist motion.
+
+00:02:11.000 --> 00:02:13.579
+An opposing component reduces the work.
+
+00:02:17.000 --> 00:02:19.141
+Together they give 2 joules.
+
+00:02:25.000 --> 00:02:29.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:29.415 --> 00:02:37.194
+The vertical force points up while the object moves down. Adding both magnitudes to get ten joules would ignore this opposition.
+
+00:02:38.000 --> 00:02:53.639
+A frictionless straight rail balances the sideways force and does no work. When the generator does negative work, 75 percent of the mechanical energy it removes is stored electrically. The cart has enough kinetic energy for either 3 meters run.
+
+00:02:57.000 --> 00:03:08.719
+Which direction, 180 degrees or 270 degrees, recovers more electrical energy, and by how much? Predict and check by changing the travel direction.
+
+00:03:10.000 --> 00:03:17.205
+When braking work is negative, multiply its magnitude by recovery efficiency to find the energy returned as electricity.
+
+00:03:18.000 --> 00:03:24.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:25.000 --> 00:03:29.570
+Keep the distance at 3 meters and turn to 270 degrees.
+
+00:03:33.000 --> 00:03:38.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:40.000 --> 00:04:03.293
+The force has magnitude 5 newtons. Moving 3 meters directly against it minimizes work at negative 15 joules. The exact direction is about 233.13 degrees. At the nearest slider setting of 233 degrees, the work is about negative 14.99996 joules, displayed as negative 15 joules.
+
+00:04:04.000 --> 00:04:11.904
+Negative braking work removes energy from the cart. A regenerative system recovers only part of that energy as electricity.

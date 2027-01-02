@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.593
+A strain gauge measures length changes along its own axis. How do readings differ at the same point in different directions?
+
+00:00:14.000 --> 00:00:22.742
+Two perpendicular gauges at the same location on a stretching plate give different readings. Which will show greater extension when we turn them?
+
+00:00:24.000 --> 00:00:35.978
+Strain is change in length divided by initial length. With no shear, project onto the axes and then project the changes back along the gauge. Each direction factor appears twice.
+
+00:00:37.000 --> 00:00:45.000
 Rotate two sensors together on a stretching plate. How will their strain readings change?
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Divide the increase in sensor length by its original length to get strain.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 At thirty degrees the first sensor gives horizontal strain a weight of three quarters.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 At forty-five degrees the two directions have equal weights, so the sensors agree.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 Turn the sensors farther on the solar panel support. The orange reading now leads.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 The two readings have traded places. What happens if you add them together?
+
+00:01:25.000 --> 00:01:31.360
+Draw short lines in several directions on a plate and watch their lengths change by different fractions under deformation.
+
+00:01:33.000 --> 00:01:40.778
+Horizontal and vertical strains are 400 and 100 microstrain. Turn gauge A 30 degrees from horizontal.
+
+00:01:42.000 --> 00:01:50.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:51.000 --> 00:01:57.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:01:59.000 --> 00:02:07.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:09.000 --> 00:02:11.132
+Square each direction cosine.
+
+00:02:15.000 --> 00:02:23.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:24.000 --> 00:02:28.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:28.415 --> 00:02:35.936
+The direction makes equal angles with the axes, so each contributes half. This confirms the average of 4.
+
+00:02:37.000 --> 00:02:40.596
+Sensor A starts at 30 degrees from horizontal.
+
+00:02:46.000 --> 00:02:54.926
+Compare the difference in extension between the two sensors when A is at 30 degrees and at 45 degrees. Give your answers in millimetres.
+
+00:02:56.000 --> 00:03:02.615
+Multiply the difference in directional strains by the common starting length to obtain the difference in sensor extensions.
+
+00:03:04.000 --> 00:03:10.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:11.000 --> 00:03:14.525
+Multiply the strain difference by the initial length.
+
+00:03:18.000 --> 00:03:29.094
+At 45 degrees both sensors read 250 microstrain. They each extend by 0.05 millimeters, so the difference is 0 millimeters.
+
+00:03:30.000 --> 00:03:39.044
+Equal readings at 45 degrees can hide the difference between horizontal and vertical strains. Rotate back to 0 degrees to reveal it.
+
+00:03:40.000 --> 00:03:47.263
+Matching sensor readings do not prove the plate is undeformed. Change the measurement directions to look for differences.

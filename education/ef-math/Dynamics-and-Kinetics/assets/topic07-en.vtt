@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-One two-kilogram cart hits an identical cart at rest.
+00:00:05.000 --> 00:00:10.717
+Speeds before and after impact reveal what a buffer does. Compare both carts together.
 
-00:00:08.000 --> 00:00:16.000
-Divide their separation speed by their approach speed to find restitution.
+00:00:12.000 --> 00:00:19.817
+A moving cart strikes a stationary cart. Can conservation of momentum alone determine both final velocities?
 
-00:00:16.000 --> 00:00:24.000
-We start with sixteen joules of kinetic energy, lose six, and keep ten.
-
-00:00:24.000 --> 00:00:32.000
-A springier buffer sends the second cart away even faster.
+00:00:21.000 --> 00:00:31.390
+Two unknown velocities require another relation. The coefficient of restitution divides the separation speed after impact by the approach speed before impact.
 
 00:00:32.000 --> 00:00:40.000
-In an elastic collision the second cart takes all sixteen joules.
+One two-kilogram cart hits an identical cart at rest.
 
 00:00:40.000 --> 00:00:48.000
+Divide their separation speed by their approach speed to find restitution.
+
+00:00:48.000 --> 00:00:56.000
+We start with sixteen joules of kinetic energy, lose six, and keep ten.
+
+00:00:56.000 --> 00:01:04.000
+A springier buffer sends the second cart away even faster.
+
+00:01:04.000 --> 00:01:12.000
+In an elastic collision the second cart takes all sixteen joules.
+
+00:01:12.000 --> 00:01:20.000
 By what factor does the transferred energy grow if approach speed doubles?
+
+00:01:20.000 --> 00:01:27.016
+The impulses exchanged by colliding carts are equal and opposite, so their contributions to total momentum cancel.
+
+00:01:28.000 --> 00:01:40.752
+Two 2 kilograms carts collide along a line with negligible external impulse. Their initial velocities are 4 and 0 meters per second. Equal masses make the sum of the final velocities 4.
+
+00:01:42.000 --> 00:01:49.609
+The sum is 4 and the second velocity minus the first is 2. Thus the second is 3 and the first is 1 meter per second.
+
+00:01:52.000 --> 00:01:58.613
+Momentum is conserved while 6 joules of kinetic energy becomes deformation, heat or other forms.
+
+00:02:01.000 --> 00:02:04.804
+Find the ratio of separation speed to approach speed.
+
+00:02:10.000 --> 00:02:13.484
+Divide relative separation speed by approach speed.
+
+00:02:16.000 --> 00:02:24.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:25.000 --> 00:02:29.951
+The result is 0.5. Compare the intermediate values with your own work.
+
+00:02:30.181 --> 00:02:36.541
+The value 0.5 means relative speed halves. The individual speeds need not halve.
+
+00:02:38.000 --> 00:02:46.150
+Two carts represent moving masses in a storage model. The first hits the stationary second cart at 4 meters per second.
+
+00:02:47.000 --> 00:02:53.000
+Compare the total kinetic energy lost with buffers of restitution 0.5 and 1.
+
+00:02:54.000 --> 00:03:01.403
+Sum both carts’ kinetic energies before and after impact to avoid mistaking energy transferred between carts for energy lost.
+
+00:03:02.000 --> 00:03:08.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:09.000 --> 00:03:15.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:17.000 --> 00:03:22.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:24.000 --> 00:03:28.500
+They share a speed of 2 meters per second and retain 8 joules together.
+
+00:03:30.000 --> 00:03:36.774
+Weaker rebound converts more kinetic energy into other forms here. Total energy has not disappeared.

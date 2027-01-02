@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.986
+Longer wiring can increase electrical losses. Locate where the nearest supply changes.
+
+00:00:12.000 --> 00:00:21.848
+A charger can connect directly to either of two sources. Where does the closer source change? A boundary saves us from measuring both lengths at every site.
+
+00:00:23.000 --> 00:00:33.214
+The shorter distance also has the smaller square. Subtracting the squared distances cancels their common quadratic terms and gives a straight line of equal distances.
+
+00:00:34.000 --> 00:00:42.000
 Which of the two sources requires a shorter cable to the charging point?
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 When we square both distances, the nearer site still gives the smaller value.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 When the orange point reaches the dashed boundary, both distances become equal.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 Cross to the right. The cable to the green source is now shorter.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 With equal loss per meter, the shorter cable wastes less electrical power.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 After changing height, does the tie still occur at the same horizontal position?
+
+00:01:22.000 --> 00:01:28.410
+Every point on the perpendicular bisector of the segment joining the two power sources is equally distant from them.
+
+00:01:29.000 --> 00:01:36.613
+Take sources A(1, 1) and B(7, 3) and a charger at (3, 2).
+
+00:01:38.000 --> 00:01:41.222
+Move the charger to (6, 2).
+
+00:01:48.000 --> 00:01:52.725
+Take square roots for length. The rate already counts both directions.
+
+00:01:58.000 --> 00:02:06.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:08.000 --> 00:02:10.295
+All points share a y coordinate.
+
+00:02:14.000 --> 00:02:19.603
+All three vertical coordinates equal 1, so use horizontal separations.
+
+00:02:22.000 --> 00:02:26.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:28.000 --> 00:02:35.632
+At a fixed current with identical wire types, assume a round trip loss of 2 watts per meter of one way distance.
+
+00:02:38.000 --> 00:02:43.637
+Does the preferred source change? How much loss can switching save at the new location?
+
+00:02:46.000 --> 00:02:53.147
+Wiring loss scales with distance, so multiply the difference in route lengths by loss per unit length to find the power saved.
+
+00:02:54.000 --> 00:02:56.734
+A is closer and gives a smaller loss.
+
+00:03:00.000 --> 00:03:06.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:08.000 --> 00:03:13.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:15.000 --> 00:03:23.862
+If the wire types differ, their losses per meter may differ too. Multiply each distance by the corresponding loss rate before comparing.
+
+00:03:25.000 --> 00:03:31.688
+Shorter wiring reduces loss for the same wire type and current. Measure actual routes around obstacles.

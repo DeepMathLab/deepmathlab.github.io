@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.318
+A spinning wheel can store energy. Explore where to push for greater turning effect.
+
+00:00:11.000 --> 00:00:20.432
+A door opens easily when pushed far from its hinges. If we push a wheel twice as far from its axis, does it store twice the rotational energy?
+
+00:00:21.000 --> 00:00:32.262
+Torque measures the turning effect. Multiply a perpendicular force by its distance from the axis. The moment of inertia determines resistance to changes in rotational speed.
+
+00:00:33.000 --> 00:00:41.000
 Where should you push to make a wheel turn faster with the same force?
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 Push at right angles to the radius. More distance from the axis gives more torque.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 After two seconds, pushing at twenty-five centimetres from the axis stores four joules.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 Double the lever arm. The angular speed after two seconds doubles as well.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 Stored energy scales with angular speed squared, so the wheel now stores sixteen joules.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 Move the force closer to the axis. How much less energy does the wheel store?
+
+00:01:21.000 --> 00:01:26.888
+Pushing perpendicular to a door farther from its hinge produces a greater turning effect with the same force.
+
+00:01:28.000 --> 00:01:36.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:37.000 --> 00:01:45.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:46.000 --> 00:01:48.981
+Energy quadruples to 16 joules.
+
+00:01:55.000 --> 00:02:03.583
+The force acts 0.4 meters from the axis. Find the torque magnitude when the force makes a 30 degrees angle with the arm.
+
+00:02:05.000 --> 00:02:08.191
+Only the component perpendicular to the lever acts.
+
+00:02:11.000 --> 00:02:14.336
+Only the perpendicular component turns the arm.
+
+00:02:19.000 --> 00:02:23.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:23.415 --> 00:02:26.676
+Here the sine is one half, halving the torque.
+
+00:02:28.000 --> 00:02:39.250
+A motor spins a wheel to store kinetic energy. Use the same wheel, starting from rest with 8 newtons applied for 2 seconds. Change only the radius where the force acts.
+
+00:02:40.000 --> 00:02:49.556
+When the lever arm changes from 0.25 meters to 0.5 meters, by what factors do angular speed and stored energy change?
+
+00:02:51.000 --> 00:02:58.850
+A longer lever increases torque for the same tangential force, so find angular speed before comparing stored energy through its square.
+
+00:03:00.000 --> 00:03:06.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:07.000 --> 00:03:13.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:15.000 --> 00:03:20.078
+With fixed inertia, doubling angular speed multiplies energy by four.
+
+00:03:22.000 --> 00:03:25.653
+At the larger radius the wheel turns through 4 radians.
+
+00:03:31.000 --> 00:03:37.902
+Stored energy grows quadratically with angular speed at fixed inertia. Real wheels lose energy to friction.

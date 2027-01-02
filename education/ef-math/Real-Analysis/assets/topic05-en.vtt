@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.445
+A display may pause before drifting again. Decide when readings have truly settled.
+
+00:00:11.000 --> 00:00:20.000
+A meter keeps updating a generator estimate. Is it enough for the next reading to be close? We want a guarantee for any pair of late readings.
+
+00:00:21.000 --> 00:00:30.243
+The Cauchy condition compares every pair of sufficiently late terms. A supremum is the smallest upper bound. The differences need never reach it.
+
+00:00:31.000 --> 00:00:39.000
 Compare later estimates of the power produced by a generator.
 
-00:00:08.000 --> 00:00:16.000
+00:00:39.000 --> 00:00:47.000
 Find the least upper bound on how much more change is possible.
 
-00:00:16.000 --> 00:00:24.000
+00:00:47.000 --> 00:00:55.000
 Updates four and eight differ by exactly one kilowatt of power.
 
-00:00:24.000 --> 00:00:32.000
+00:00:55.000 --> 00:01:03.000
 Starting at update six, the next four steps give a smaller change.
 
-00:00:32.000 --> 00:00:40.000
+00:01:03.000 --> 00:01:11.000
 From update eight onward, no two readings differ by a full kilowatt.
 
-00:00:40.000 --> 00:00:48.000
+00:01:11.000 --> 00:01:19.000
 After twelve more steps, can an unattained upper bound be a maximum?
+
+00:01:19.000 --> 00:01:25.518
+To test stability, compare any two readings taken sufficiently late, even if many measurements separate them.
+
+00:01:27.000 --> 00:01:30.298
+The sequence itself approaches 10 kilowatts.
+
+00:01:34.000 --> 00:01:42.192
+Readings four and eight are 8 and 9 kilowatts. The gap equals 1 kilowatt, so starting at four fails the strict test.
+
+00:01:43.000 --> 00:01:52.633
+From eight onward every value is at least 9 and strictly below 10. The supremum of the gap is 1, yet every actual pair differs by less than 1.
+
+00:01:54.000 --> 00:02:02.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:04.000 --> 00:02:06.161
+A supremum need not be attained.
+
+00:02:10.000 --> 00:02:18.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:19.000 --> 00:02:23.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:26.000 --> 00:02:34.007
+Assume the formula continues to hold. Stop when every pair of readings from that point onward differs by less than 1 kilowatt.
+
+00:02:36.000 --> 00:02:43.757
+Can readings stop at update four or eight? Compare the change four steps ahead with the supremum over all future changes.
+
+00:02:45.000 --> 00:02:51.597
+Checking nearby readings can miss later drift, so bound the entire future range and check whether the bound is attained.
+
+00:02:53.000 --> 00:02:59.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:00.000 --> 00:03:06.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:08.000 --> 00:03:13.771
+From update eight onward the 1 kilowatt bound is never attained, so every pair passes.
+
+00:03:15.000 --> 00:03:24.234
+If the 10 kilowatts limit also counts, the eighth reading of 9 kilowatts differs by exactly 1 kilowatt. Wait until update nine.
+
+00:03:25.000 --> 00:03:32.128
+A stopping rule needs control over all later readings. Brief observations cannot guarantee future stability.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.466
+Electricity can be produced where it is used. Compare supply and demand at matching times to estimate grid imports.
+
+00:00:13.000 --> 00:00:23.365
+A school generates solar power on its roof. Should an alert come on whenever classroom demand grows? Consider how much power the panels supply at that very moment.
+
+00:00:24.000 --> 00:00:29.960
+A perceptron makes a decision by weighting inputs, adding them and comparing with a threshold.
+
+00:00:36.000 --> 00:00:44.000
 A perceptron can take two inputs and make one decision.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Subtract power generated at that moment from the building’s power demand.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 At five kilowatts of demand the net is now three kilowatts.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 A small rise in demand still leaves us below the alert threshold.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 The alert turns on as net demand reaches four kilowatts.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 What happens to the alert if generation alone increases by one kilowatt?
+
+00:01:24.000 --> 00:01:30.480
+If demand and local solar generation rise by equal amounts, the power needed from the grid stays unchanged.
+
+00:01:31.000 --> 00:01:35.052
+Its zero crossing separates decisions 0 and 1.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:50.000 --> 00:01:57.664
+Hold demand at 6 kilowatts and increase generation alone to 3 kilowatts. The margin returns to negative 1.
+
+00:01:59.000 --> 00:02:07.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:09.000 --> 00:02:11.050
+Weight each input and add the bias.
+
+00:02:15.000 --> 00:02:23.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:24.000 --> 00:02:28.673
+The result is negative 1. Compare the intermediate values with your own work.
+
+00:02:28.903 --> 00:02:35.240
+Omitting the bias would give 1 and reverse the sign. No threshold decision has been applied yet.
+
+00:02:36.000 --> 00:02:44.746
+Subtract simultaneous rooftop solar generation from building demand. Show a dashboard alert at net demand of 4 kilowatts or more.
+
+00:02:46.000 --> 00:02:53.498
+With generation at 2 kilowatts, how does the decision change as demand rises from 5 to 6 kilowatts?
+
+00:02:55.000 --> 00:03:01.451
+Subtract solar generation from demand and check whether reaching the threshold exactly also activates the alert.
+
+00:03:02.000 --> 00:03:08.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:09.000 --> 00:03:15.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:17.000 --> 00:03:19.555
+A zero margin triggers the alert.
+
+00:03:23.000 --> 00:03:32.117
+What if both meters read 0.5 kilowatts high? If only the demand meter reads high, an alert can appear below the true threshold.
+
+00:03:33.000 --> 00:03:39.375
+The alert includes equality at the threshold. Unsynchronized meters can create a false crossing.

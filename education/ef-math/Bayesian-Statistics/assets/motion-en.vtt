@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.467
+The true startup rate remains uncertain even after testing. Update prior expectations using the new records.
+
+00:00:13.000 --> 00:00:22.128
+A heat pump started four times in six attempts. What uncertainty would we hide by reporting only one success rate after so few trials?
+
+00:00:23.000 --> 00:00:26.858
+A beta distribution describes the shape with two numbers.
+
+00:00:33.000 --> 00:00:41.000
 How can six generator tests help us estimate the chance of a successful start?
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 The gray curve shows how we weighted possible success probabilities before any tests.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 With four successes, the first parameter becomes six and the second becomes four.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 With five successes, divide seven by ten. The mean is seventy percent.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 Even six successes leave some chance that the next start will fail.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 If all tests fail, which side attracts most of the blue curve?
+
+00:01:21.000 --> 00:01:27.480
+Instead of fixing one startup probability, draw a curve showing how plausible each possible probability is.
+
+00:01:28.000 --> 00:01:36.099
+Start with Beta(2, 2), which favors the middle. Add successes to the first number and failures to the second.
+
+00:01:37.000 --> 00:01:45.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:46.000 --> 00:01:51.213
+As more trials arrive, those first two numbers have less relative influence.
+
+00:01:54.000 --> 00:02:02.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:04.000 --> 00:02:08.780
+Given a common p, add independent Bernoulli successes and failures separately.
+
+00:02:10.000 --> 00:02:15.021
+Add two successes to the first beta parameter and one failure to the second.
+
+00:02:19.000 --> 00:02:23.951
+The result is 0.5. Compare the intermediate values with your own work.
+
+00:02:24.181 --> 00:02:28.702
+Equal parameters make the distribution symmetric around one half.
+
+00:02:30.000 --> 00:02:33.683
+Use Beta(2, 2) before the tests.
+
+00:02:37.000 --> 00:02:45.128
+Compare records of four and five successes in six attempts. Which posterior mean reaches at least 65 percent?
+
+00:02:46.000 --> 00:02:54.117
+Add generator successes and failures to their respective prior parameters, then compare the updated mean with the required starting probability.
+
+00:02:55.000 --> 00:02:59.430
+Four successes and two failures give Beta(6, 4).
+
+00:03:01.000 --> 00:03:07.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:09.000 --> 00:03:17.429
+Five successes give Beta(7, 3) with mean 70 percent. Only the second record meets this criterion.
+
+00:03:18.000 --> 00:03:21.236
+The posterior mean predicts the next success.
+
+00:03:27.000 --> 00:03:35.093
+Equal test counts can yield different decisions depending on successes. A mean above the target cannot guarantee the next start.

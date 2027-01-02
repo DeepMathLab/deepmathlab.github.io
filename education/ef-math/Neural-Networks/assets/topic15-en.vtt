@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.424
+Wind farms spread equipment over large areas. Timely inspection requires a computation budget for each image.
+
+00:00:13.000 --> 00:00:25.284
+A defect detector uses 100 million multiply-accumulate operations per image. With a budget of 300 million, can we increase image resolution while adding layers and channels?
+
+00:00:26.000 --> 00:00:40.857
+Compound scaling in EfficientNet increases depth, width and resolution together. Standard convolution pairs input with output channels and scans both image dimensions, so channel and side-length multipliers each enter twice.
+
+00:00:42.000 --> 00:00:50.000
 In EfficientNet we can grow depth, width and resolution together.
 
-00:00:08.000 --> 00:00:16.000
+00:00:50.000 --> 00:00:58.000
 Here increasing just channels and depth already doubles the work.
 
-00:00:16.000 --> 00:00:24.000
+00:00:58.000 --> 00:01:06.000
 Growing each side by ten percent brings us to two point four two times.
 
-00:00:24.000 --> 00:00:32.000
+00:01:06.000 --> 00:01:14.000
 With twenty percent longer sides the work has almost tripled.
 
-00:00:32.000 --> 00:00:40.000
+00:01:14.000 --> 00:01:22.000
 Adding a quarter to each side exceeds our budget of three times the original cost.
 
-00:00:40.000 --> 00:00:48.000
+00:01:22.000 --> 00:01:30.000
 For another step, should we add the cost factor or multiply again?
+
+00:01:30.000 --> 00:01:36.851
+Higher resolution reveals finer patterns while increasing the number of processing locations along both image dimensions.
+
+00:01:38.000 --> 00:01:44.771
+Suppose one step multiplies depth by 1.28 and both channel counts by 1.25.
+
+00:01:50.000 --> 00:01:58.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:00.000 --> 00:02:05.025
+The second design exceeds the budget by 12.5 million operations.
+
+00:02:11.000 --> 00:02:17.304
+Estimate the cost multiplier when depth and image resolution double while channel width stays fixed.
+
+00:02:19.000 --> 00:02:22.588
+Resolution scales both spatial dimensions in this estimate.
+
+00:02:25.000 --> 00:02:32.191
+Depth contributes a factor of 2, squared width contributes 1, and height and width each contribute 2.
+
+00:02:33.000 --> 00:02:37.162
+The result is 8. Compare the intermediate values with your own work.
+
+00:02:37.392 --> 00:02:45.372
+Each layer processes four times as many positions and the number of layers doubles, confirming an estimated eightfold cost.
+
+00:02:46.000 --> 00:02:55.748
+A baseline model uses 100 million multiply-accumulates per image. The budget is 300 million. Each image yields one defect score.
+
+00:02:57.000 --> 00:03:03.662
+At one scaling step, which side factor fits the budget, 1.1 or 1.25?
+
+00:03:05.000 --> 00:03:11.956
+Include growth in both image dimensions before deciding whether the wind farm inspection system exceeds its processing budget.
+
+00:03:13.000 --> 00:03:19.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:20.000 --> 00:03:26.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:28.000 --> 00:03:33.427
+Only the first fits. The second exceeds the budget by 12.5 million.
+
+00:03:34.000 --> 00:03:40.432
+Resolution stays fixed but depth and width alone require 400 million, still over budget.
+
+00:03:42.000 --> 00:03:50.134
+Modest resolution increases can exceed the processing budget. Compare the added cost with gains in detecting small defects.

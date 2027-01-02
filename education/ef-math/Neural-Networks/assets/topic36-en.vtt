@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.776
+Morning and evening demand may depend on different clues. Examine the same record from several perspectives.
+
+00:00:13.000 --> 00:00:21.938
+Two intervals in a daily power record give feature values of two and six. Can two readers of the same values give more weight to different intervals?
+
+00:00:23.000 --> 00:00:35.395
+Self-attention derives a query describing what to seek, keys to compare with it and values to retrieve from the same record. Each head makes its own comparison. Give two heads opposite queries.
+
+00:00:36.000 --> 00:00:44.000
 Can two attention heads interpret the same power log differently?
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 The first head multiplies the query by each key. The second uses the opposite query.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 A zero query makes both heads return the mean of four.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 A positive query makes the heads favor different intervals.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 The first head favors the smaller value and the second favors the larger.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 Compare this with the first scene, where the query was minus two. What happened to the outputs?
+
+00:01:24.000 --> 00:01:29.674
+Different attention heads can examine the same power record for nearby events or for recurring patterns.
+
+00:01:31.000 --> 00:01:37.002
+The keys are 1 and negative 1. Exponentiate each pair of scores and divide by their sum.
+
+00:01:42.000 --> 00:01:50.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:51.000 --> 00:02:01.685
+The second head reverses the weights and gives about 5.523, a gap of about 3.046. Their sum stays at eight here because the weights swap.
+
+00:02:03.000 --> 00:02:10.483
+Scale the query and key dot product according to the key dimension. Find the score before conversion to probabilities.
+
+00:02:12.000 --> 00:02:14.721
+Compute the scaled score before softmax.
+
+00:02:18.000 --> 00:02:21.504
+The key dimension is 4, whose square root is 2.
+
+00:02:25.000 --> 00:02:29.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:29.461 --> 00:02:37.083
+Multiplying 3 by 2 recovers the dot product 6. The score can exceed 1 because it is not yet a probability.
+
+00:02:38.000 --> 00:02:43.942
+Encode two load intervals as values of two and six. Compare how the two heads read them.
+
+00:02:45.000 --> 00:02:53.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:54.000 --> 00:03:00.671
+Weight the same two periods differently and compare the resulting outputs to quantify how much the two perspectives differ.
+
+00:03:02.000 --> 00:03:08.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:09.000 --> 00:03:12.722
+At one the first weight is about 0.881.
+
+00:03:15.000 --> 00:03:24.044
+Round only at the end. Outputs near 2.477 and 5.523 differ by about 3.046.
+
+00:03:25.000 --> 00:03:31.202
+Negating the query exchanges the heads. If both values coincide the weights have no effect.
+
+00:03:32.000 --> 00:03:39.265
+Different time preferences can separate head outputs. Their gap alone cannot identify the more accurate perspective.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.151
+A vibrating generator compresses and shears its pad. Examine how rapidly each motion transfers energy.
+
+00:00:13.000 --> 00:00:21.213
+A pad is being compressed and sheared. How much work reaches the whole pad each second? We need both stress and the rate of deformation.
+
+00:00:22.000 --> 00:00:32.685
+Multiply matching entries of the two matrices and sum them to get power per volume. Even in symmetric matrices the two off-diagonal positions each contribute.
+
+00:00:34.000 --> 00:00:42.000
 Pair stress with strain rate inside a deforming generator pad.
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 Multiply matching entries and remember that shear occupies two positions.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 At sixty watts per cubic meter, the pad of zero point zero five cubic meters absorbs three watts.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 Doubling the shear rate doubles the contribution from shear alone.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 When the shear entry is minus zero point zero zero five per second, power falls to one watt.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Can the two contributions cancel while the pad keeps deforming?
+
+00:01:22.000 --> 00:01:29.405
+Multiply each stress component by its matching deformation rate and add the products to obtain mechanical power per unit volume.
+
+00:01:30.000 --> 00:01:35.316
+Use kPa for stress and 0.001 per second per rate tick.
+
+00:01:38.000 --> 00:01:46.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:47.000 --> 00:01:54.748
+For a uniform pad multiply by its volume, 0.05 cubic meters, to get 3 watts.
+
+00:01:56.000 --> 00:02:04.845
+The double dot means multiplying corresponding entries and adding them. Combine stress and deformation rate to get power per unit volume.
+
+00:02:06.000 --> 00:02:08.295
+Sum all four entrywise products.
+
+00:02:12.000 --> 00:02:20.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:21.000 --> 00:02:25.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:25.415 --> 00:02:33.072
+The equal shear entries occupy distinct positions. Counting just one gives 2 and misses half of the power density.
+
+00:02:34.000 --> 00:02:44.228
+A generator pad of volume 0.05 cubic meters has uniform instantaneous stress and strain rate. Its shear stress is 2 kilopascals.
+
+00:02:45.000 --> 00:02:53.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:54.000 --> 00:03:02.917
+Reversing only the shear rate reverses the shear contribution, while unchanged diagonal contributions cancel when comparing total mechanical powers.
+
+00:03:04.000 --> 00:03:10.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:11.000 --> 00:03:17.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:19.000 --> 00:03:26.352
+Multiplying by 0.05 cubic meters gives a drop of 2 watts, from 3 watts to 1 watt.
+
+00:03:27.000 --> 00:03:30.987
+The terms cancel although the strain rate remains nonzero.
+
+00:03:33.000 --> 00:03:41.057
+Reversing shear deformation rate changes the sign of its power contribution. Include compression before judging total power.

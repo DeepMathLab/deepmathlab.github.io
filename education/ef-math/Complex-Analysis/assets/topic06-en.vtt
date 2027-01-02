@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.884
+Unequal directional gains distort measured shapes. Compare responses along perpendicular directions.
+
+00:00:13.000 --> 00:00:25.969
+Change each of two voltage channels separately by 5 volts. One output changes by 6 volts and the other by 4 volts. Why would a complex signal processor respond differently to the two directions?
+
+00:00:27.000 --> 00:00:32.910
+A complex derivative requires matching limits for horizontal and vertical difference quotients.
+
+00:00:39.000 --> 00:00:47.000
 Compare the slopes along both axes when mixing in the conjugate.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Conjugation keeps real steps and reverses the sign of imaginary steps.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 At point two the slopes are one point two and zero point eight.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 Halving the coefficient also cuts the gap between slopes in half.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 At zero mix, a five-volt step gives five volts on each channel.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 If the coefficient reaches one, which direction loses its response?
+
+00:01:27.000 --> 00:01:33.790
+Near a point with a nonzero complex derivative, a tiny square grid approximately rotates and scales uniformly.
+
+00:01:35.000 --> 00:01:37.745
+Add a times the conjugate to the signal.
+
+00:01:44.000 --> 00:01:47.647
+A subscript denotes the slope along that coordinate.
+
+00:01:54.000 --> 00:01:59.793
+Set a to zero and the function returns its input, giving derivative one in every direction.
+
+00:02:04.000 --> 00:02:11.567
+Subscripts indicate which variable changes. Find the constant a that matches the two partial derivatives everywhere.
+
+00:02:13.000 --> 00:02:16.197
+Compare coefficients of x after differentiating.
+
+00:02:19.000 --> 00:02:27.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:28.000 --> 00:02:32.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:34.000 --> 00:02:44.880
+Apply separate 5 volts changes along the real and imaginary axes of an AC meter. The two perpendicular channels have dimensionless gains equal to the two quotients.
+
+00:02:46.000 --> 00:02:52.571
+How much does the gap in output change magnitudes shrink when a is corrected from 0.2 to zero?
+
+00:02:54.000 --> 00:03:00.584
+Apply equal input changes one axis at a time and compare the output changes to test directional sensitivity.
+
+00:03:02.000 --> 00:03:08.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:09.000 --> 00:03:15.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:17.000 --> 00:03:22.201
+After correction both changes are 5 volts, closing the 2 volts gap.
+
+00:03:23.000 --> 00:03:29.715
+Test the model under the changed conditions on screen. Which part of the original conclusion still holds?
+
+00:03:31.000 --> 00:03:37.526
+Calibration equalizes the two responses in this model. Test other directions on real instruments.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.330
+Fine cracks can fade during repeated image processing. Explore how later layers can reuse early outlines.
+
+00:00:13.000 --> 00:00:25.382
+A crack inspection camera wants later layers to reuse fine outlines found early. If it keeps every earlier feature and appends new ones, how many layers will fit in 3072 bytes?
+
+00:00:26.000 --> 00:00:37.606
+A DenseNet block reads earlier features and appends new ones alongside existing channels. The number added per layer is the growth rate. A larger growth rate means a larger final output.
+
+00:00:39.000 --> 00:00:47.000
 DenseNet keeps earlier features available for later layers to use.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Adding two channels per layer leaves twelve channels after two layers.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 Adding four per layer gives us twenty channels after three layers.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 At a hundred and twenty eight bytes each, twenty four channels fill our three thousand and seventy two byte buffer.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 At five layers the camera needs five hundred and twelve more bytes.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 If we add just two per layer, will the output fit now?
+
+00:01:27.000 --> 00:01:32.891
+Concatenating earlier features lets the next layer read initial edges separately from shapes found later.
+
+00:01:34.000 --> 00:01:42.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:45.000 --> 00:01:47.870
+Four layers fill all 24 slots.
+
+00:01:54.000 --> 00:02:00.028
+Keep five layers and lower the growth rate to two. This count covers only the final output.
+
+00:02:04.000 --> 00:02:10.127
+Find the channel count after five dense layers that retain all earlier features and add new ones.
+
+00:02:11.000 --> 00:02:14.056
+Each layer appends k channels without compression.
+
+00:02:17.000 --> 00:02:23.869
+Five layers producing four channels each create 20 channels. Adding the initial 12 gives 32.
+
+00:02:25.000 --> 00:02:29.487
+The result is 32. Compare the intermediate values with your own work.
+
+00:02:29.717 --> 00:02:32.393
+Growth here is a fixed addition per layer.
+
+00:02:33.000 --> 00:02:42.201
+A camera checking panels for hairline cracks reserves 3072 bytes for the final block output. Each value takes two bytes.
+
+00:02:43.000 --> 00:02:47.802
+At growth rate 4, do the outputs from three and five layers each fit?
+
+00:02:49.000 --> 00:02:55.290
+Multiply the number of positions by the final channel count and the storage per value to size the output buffer.
+
+00:02:56.000 --> 00:03:02.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:03.000 --> 00:03:09.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:11.000 --> 00:03:17.719
+The first fits with 512 bytes to spare. The second needs 512 extra bytes.
+
+00:03:19.000 --> 00:03:22.073
+What is the largest growth rate for five layers?
+
+00:03:27.000 --> 00:03:33.815
+Retaining early features can exhaust inspection memory. Estimate output storage before adding each layer.

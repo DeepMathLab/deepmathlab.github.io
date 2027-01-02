@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.989
+Current measurements inevitably fluctuate. Find how much variation the power calculation tolerates.
+
+00:00:13.000 --> 00:00:20.312
+An ammeter reading fluctuates. If we first specify a tolerance on power, how far may the current move?
+
+00:00:21.000 --> 00:00:33.759
+Work backward from a permitted output error to an input tolerance. Continuity means that even for an arbitrarily small positive output tolerance, a suitable positive input tolerance exists.
+
+00:00:35.000 --> 00:00:43.000
 How tightly must we control the current to keep the power error small enough?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 At three volts, multiply the current change by three to get the power change.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 A tolerance of one and a half watts requires current errors below half an ampere.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 At a tolerance of point six watts, two point two amperes is exactly on the boundary.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 Raise the tolerance to point nine watts. The same current now lies inside the band.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Choose a smaller tolerance. What happens to the width of the vertical strip?
+
+00:01:23.000 --> 00:01:29.075
+Choose the tolerated error in measured power first and then work backward to an acceptable change in input current.
+
+00:01:30.000 --> 00:01:39.149
+Hold voltage at 3 volts. Multiply the current in amperes by 3 to get watts. The reference current of 2 amperes gives 6 watts.
+
+00:01:40.000 --> 00:01:43.667
+Require power error below 0.9 watts.
+
+00:01:48.000 --> 00:02:01.867
+At 2.2 amperes we are 0.2 amperes above target and power is 6.6 watts. The error of 0.6 watts is below 0.9 watts but fails a strict limit of 0.6 watts.
+
+00:02:03.000 --> 00:02:11.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:13.000 --> 00:02:16.061
+Scale the input tolerance by the absolute slope.
+
+00:02:19.000 --> 00:02:27.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:28.000 --> 00:02:33.149
+The result is 0.12. Compare the intermediate values with your own work.
+
+00:02:33.379 --> 00:02:43.233
+An input difference of 0.02 gives 0.08, below 0.12. Strict input bounds remain strict at the output.
+
+00:02:44.000 --> 00:02:54.076
+A 3 volts supply has a target current of 2 amperes. Check the deviation from the 6 watts target when current rises to exactly 2.2 amperes.
+
+00:02:55.000 --> 00:03:03.514
+The power difference must be strictly below the tolerance. Which setting works, 0.6 watts or 0.9 watts?
+
+00:03:05.000 --> 00:03:11.600
+Translate the power tolerance into a current interval and check whether the reading lies strictly inside or on its boundary.
+
+00:03:13.000 --> 00:03:19.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:20.000 --> 00:03:28.667
+With a 0.6 watts tolerance the upper bound is 2.2 amperes. This boundary is excluded, so the test fails.
+
+00:03:30.000 --> 00:03:39.867
+At 0.9 watts the current must be above 1.7 amperes and below 2.3 amperes. The reading of 2.2 amperes lies inside.
+
+00:03:41.000 --> 00:03:47.664
+What if voltage also changes? The error relation here relies on holding the voltage at 3 volts.
+
+00:03:49.000 --> 00:03:54.654
+Relaxing power tolerance widens the current interval. Check whether the endpoints count.

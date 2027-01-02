@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.606
+A test rig needs its reference orientation after work. Track a mark to learn how rotations unwind.
+
+00:00:13.000 --> 00:00:25.599
+Mark the upper right sensor on a square solar test frame. The base moves only in counterclockwise quarter turns, each costing 2 joules. After one move, how can we return the sensor?
+
+00:00:27.000 --> 00:00:36.273
+An operation that leaves everything in place is the identity. An operation that undoes a previous move and restores the starting arrangement is its inverse.
+
+00:00:37.000 --> 00:00:45.000
 After turning the square frame, can we bring the marked sensor back home?
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 A counterclockwise quarter turn moves our sensor to the upper left corner.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 Three further quarter turns in the same direction undo the first turn, giving its inverse.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Starting from the position after two turns, we need two further turns to return.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 After three turns, only one remains. This reset costs two joules in our model.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 Four turns restore the starting configuration. An operation leaving everything unchanged is the identity.
+
+00:01:25.000 --> 00:01:30.663
+Mark a corner of the solar frame to distinguish rotations that otherwise leave its outline unchanged.
+
+00:01:32.000 --> 00:01:35.559
+Watch when the marked sensor regains its original corner.
+
+00:01:42.000 --> 00:01:48.933
+One turn puts the sensor at the upper left. Three more carry it through the lower left and lower right to its start.
+
+00:01:52.000 --> 00:02:03.676
+After two quarter turns, two more cost 4 joules. After three, just one more costs 2 joules. In each case the original motion and its inverse complete a full turn.
+
+00:02:05.000 --> 00:02:13.631
+Combine two rotations about the same center to return every point to its starting position. Find a nonnegative angle below one turn.
+
+00:02:15.000 --> 00:02:16.560
+Complete a full turn.
+
+00:02:21.000 --> 00:02:29.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:30.000 --> 00:02:34.707
+The result is 280. Compare the intermediate values with your own work.
+
+00:02:34.937 --> 00:02:44.411
+Turning back by 80 degrees also works, but negative 80 degrees lies outside the range. The equivalent allowed angle is 280 degrees.
+
+00:02:45.000 --> 00:02:53.893
+A solar experiment uses a sensor frame that can turn only counterclockwise in quarter turns. Each turn uses 2 joules in this model.
+
+00:02:55.000 --> 00:03:00.679
+Compare the extra energy needed to restore the frame after one turn and after two turns.
+
+00:03:02.000 --> 00:03:08.840
+Energy already spent cannot be recovered here, so count only the additional moves needed to restore the initial position.
+
+00:03:10.000 --> 00:03:17.662
+One turn sends (1, 1) to (negative 1, 1). Three more turns restore the frame.
+
+00:03:19.000 --> 00:03:22.934
+After two turns, only two further turns are needed.
+
+00:03:25.000 --> 00:03:30.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:32.000 --> 00:03:38.798
+If either direction costs the same, the first case needs just one clockwise turn costing 2 joules.
+
+00:03:40.000 --> 00:03:45.712
+Remaining rotation determines return energy here. Each move must cost the same amount.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-Give the horizontal axis a label of positive one to start.
+00:00:05.000 --> 00:00:12.101
+Light transmission depends on polarization direction. Explore why rotating the filter can repeat a reading.
 
-00:00:08.000 --> 00:00:16.000
-One quarter turn makes the axis vertical and switches the sign.
+00:00:13.000 --> 00:00:26.661
+Horizontally polarised light passes fully through a horizontal ideal polariser and is blocked by a vertical one. If we rotate in quarter turns, can the transmitted light reveal exactly how many turns we made?
 
-00:00:16.000 --> 00:00:24.000
-Two quarter turns make a half turn. The axis is horizontal again.
-
-00:00:24.000 --> 00:00:32.000
-Multiply the labels for ninety and two hundred seventy degrees to get the label for a full turn.
-
-00:00:32.000 --> 00:00:40.000
-After three quarter turns, an ideal vertical polarizer blocks horizontally polarized light.
+00:00:28.000 --> 00:00:37.581
+Each quarter turn flips the sign. Composing rotations multiplies their labels. A map that preserves operations this way is a homomorphism.
 
 00:00:40.000 --> 00:00:48.000
+Give the horizontal axis a label of positive one to start.
+
+00:00:48.000 --> 00:00:56.000
+One quarter turn makes the axis vertical and switches the sign.
+
+00:00:56.000 --> 00:01:04.000
+Two quarter turns make a half turn. The axis is horizontal again.
+
+00:01:04.000 --> 00:01:12.000
+Multiply the labels for ninety and two hundred seventy degrees to get the label for a full turn.
+
+00:01:12.000 --> 00:01:20.000
+After three quarter turns, an ideal vertical polarizer blocks horizontally polarized light.
+
+00:01:20.000 --> 00:01:28.000
 Can the label distinguish the starting position from a half turn?
+
+00:01:28.000 --> 00:01:36.427
+Orientations exactly half a turn apart define the same polarization axis, so the two rotations can produce identical outputs.
+
+00:01:37.000 --> 00:01:49.308
+The axis starts horizontal and the incident light carries 6 watts. Three give 270 degrees and label negative 1. The transmitted powers are 6 watts and 0 watts respectively.
+
+00:01:50.000 --> 00:01:58.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:01.000 --> 00:02:08.642
+Add each kernel angle to 90 degrees to get 90 degrees and 270 degrees, both labelled negative 1.
+
+00:02:12.000 --> 00:02:20.014
+The kernel collects inputs producing zero. Among 0 through 7, count those with zero remainder on division by 4.
+
+00:02:21.000 --> 00:02:23.002
+Count inputs mapping to zero.
+
+00:02:27.000 --> 00:02:32.594
+The multiples of 4 in this range are 0 and 4. Thus the kernel has two elements.
+
+00:02:34.000 --> 00:02:38.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:38.415 --> 00:02:45.805
+Although 8 is divisible by 4, it represents the same input as zero modulo 8 and cannot be counted twice.
+
+00:02:47.000 --> 00:02:57.784
+Horizontally polarized light enters an ideal polarizer whose axis starts horizontal. All 6 watts pass through a horizontal axis and none through a vertical axis.
+
+00:02:59.000 --> 00:03:06.054
+Keep one extra quarter turn. How does transmitted power change if the first count rises from one to two?
+
+00:03:07.000 --> 00:03:14.967
+Each quarter turn switches between horizontal and vertical polarization axes, so include the additional turn before checking parity.
+
+00:03:16.000 --> 00:03:22.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:23.000 --> 00:03:26.586
+The horizontal axis transmits all 6 watts.
+
+00:03:29.000 --> 00:03:35.984
+Three turns give 270 degrees and label negative 1, dropping transmission to 0 watts.
+
+00:03:37.000 --> 00:03:45.727
+Do two labels still suffice if 45 degrees turns are allowed? A diagonal axis falls outside the two categories used here.
+
+00:03:47.000 --> 00:03:53.466
+An ideal crossed polarizer blocks the incident polarized light. Real filters may leak some light.

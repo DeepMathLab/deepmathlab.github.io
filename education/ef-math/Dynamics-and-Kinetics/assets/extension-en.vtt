@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.089
+Wave devices experience repeated pushes from water. Consider how long each push lasts.
+
+00:00:12.000 --> 00:00:19.671
+A wave pushes a sliding mass. With the same peak force, how do speed and energy change if the push lasts longer?
+
+00:00:21.000 --> 00:00:32.730
+Find the signed area under the net force–time graph. Count areas below the time axis as negative. This impulse equals the change in momentum. Momentum is mass times velocity.
+
+00:00:34.000 --> 00:00:42.000
 If the peak force stays the same, will a longer push produce more momentum?
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 The area under the force graph gives the change in momentum during the push.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 With a push lasting one second, speed reaches three metres per second.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 A push lasting two seconds doubles impulse. Speed reaches five metres per second.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 The six kilogram slider gains three times as much kinetic energy from the longer push.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Keep the same starting speed. Predict the final speed for a push lasting three seconds.
+
+00:01:22.000 --> 00:01:28.886
+A brief strong push and a long gentle push deliver equal impulses if their force graphs have equal signed areas over time.
+
+00:01:30.000 --> 00:01:37.586
+The 6 kilograms mass starts at 1 meter per second. The force graph is a triangle of height 24 newtons.
+
+00:01:39.000 --> 00:01:47.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:48.000 --> 00:01:53.421
+Subtract the initial 3 joules. Doubling impulse triples the energy gain here.
+
+00:01:55.000 --> 00:01:58.427
+Find the impulse delivered by a constant force.
+
+00:02:01.000 --> 00:02:03.804
+For constant force multiply by duration.
+
+00:02:07.000 --> 00:02:12.006
+The force graph has height 30 newtons and duration 0.2 seconds.
+
+00:02:14.000 --> 00:02:18.278
+The result is 6. Compare the intermediate values with your own work.
+
+00:02:21.000 --> 00:02:33.586
+A 6 kilograms slider in a wave energy model is moving at 1 meter per second when a wave pushes in the same direction. Disconnect the generator and approximate the net force by the triangular pulse.
+
+00:02:35.000 --> 00:02:42.951
+If the duration of the push increases from 1 second to 2 seconds, does the kinetic energy gained by the slider also double?
+
+00:02:44.000 --> 00:02:51.409
+Impulse determines momentum change, but kinetic energy depends on squared speed, so find each final speed first.
+
+00:02:52.000 --> 00:02:58.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:02:59.000 --> 00:03:05.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:07.000 --> 00:03:10.787
+The impulse doubles and the gain in kinetic energy triples.
+
+00:03:13.000 --> 00:03:23.871
+From rest, the same impulses would give final speeds of 2 meters per second and 4 meters per second. The kinetic energy gains would then be 12 joules and 48 joules.
+
+00:03:25.000 --> 00:03:30.782
+A longer push need not increase energy proportionally. The initial velocity matters too.

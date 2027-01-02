@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.085
+A pipe may close for repairs. Check whether hot water can take another route.
+
+00:00:11.000 --> 00:00:19.884
+Six buildings share a single chain of hot-water pipes. Where could we add a pipe so water has a detour when a middle section closes for repair?
+
+00:00:21.000 --> 00:00:31.572
+A connected network with no loops is called a tree. Each pair has just one route, so removing any pipe splits the tree in two. Joining the ends creates a detour.
+
+00:00:33.000 --> 00:00:41.000
 Six sites share a connected network. What happens if we remove just one link?
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 Six connected vertices with just five edges form a tree with no loops.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 Add a link on the left. We can now walk around the entire perimeter.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 The middle link splits the rectangle into two faces, giving two independent loops.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 A diagonal pipe gives three independent loops, two triangles and a rectangle.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 Keep just the perimeter loop. Can we find a detour around any single closed pipe?
+
+00:01:21.000 --> 00:01:26.772
+If water can still travel between the cut ends by another route, the original pipe belonged to a loop.
+
+00:01:28.000 --> 00:01:32.855
+Each of the five initial pipes joining six sites measures 2 kilometers.
+
+00:01:38.000 --> 00:01:40.315
+Every pipe belongs to this loop.
+
+00:01:47.000 --> 00:01:53.286
+Any single closure now leaves a route the other way round. Look for two triangles and a rectangle.
+
+00:01:58.000 --> 00:02:04.262
+Find the number of independent cycles among six vertices with eight edges in one connected network.
+
+00:02:05.000 --> 00:02:07.327
+Count edges outside a spanning tree.
+
+00:02:11.000 --> 00:02:19.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:20.000 --> 00:02:24.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:24.461 --> 00:02:32.282
+Remove those three extra edges and the network stays connected without cycles. Composite cycles need no extra count.
+
+00:02:33.000 --> 00:02:43.889
+Five pipes each measure 2 kilometers. The first orange pipe joins the left endpoints. The second links the middle junctions. Consider only whether a route exists.
+
+00:02:45.000 --> 00:02:53.332
+Compare zero and one extra pipe. Can all sites still reach one another if any single pipe closes? How much length is added?
+
+00:02:54.000 --> 00:02:59.692
+Check whether the added pipe closes a loop through every site so that water can bypass a single blockage.
+
+00:03:01.000 --> 00:03:05.172
+Removing any one edge from this tree splits it into two groups.
+
+00:03:07.000 --> 00:03:10.583
+Add 2 kilometers at the left to close the perimeter.
+
+00:03:13.000 --> 00:03:19.010
+Now the opposite route remains after any one closure. Total length is 12 kilometers.
+
+00:03:20.000 --> 00:03:25.756
+A different network with one loop could have a vulnerable branch. Here every edge belongs to a loop.
+
+00:03:27.000 --> 00:03:33.861
+Closing the loop lets water bypass a blockage. The required pumping pressure needs a separate calculation.

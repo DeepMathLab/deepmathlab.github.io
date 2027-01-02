@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.588
+Dividing thermal storage material into finer segments reveals more temperature detail. The computer must also store their connections.
+
+00:00:15.000 --> 00:00:24.582
+We compute temperature along a rod. Each point exchanges heat only with its immediate neighbors. Must we store a relationship for every pair of points?
+
+00:00:26.000 --> 00:00:36.425
+A sparse matrix has many zeros. Store just the nonzero values and their locations. Include the cost of recording those locations when comparing storage.
+
+00:00:37.000 --> 00:00:45.000
 Allow heat to pass only between immediate neighbors along a rod.
 
-00:00:08.000 --> 00:00:16.000
+00:00:45.000 --> 00:00:53.000
 Attach column indices to nonzero values and mark each row start.
 
-00:00:16.000 --> 00:00:24.000
+00:00:53.000 --> 00:01:01.000
 With ten nodes we need only twenty eight values for multiplication.
 
-00:00:24.000 --> 00:00:32.000
+00:01:01.000 --> 00:01:09.000
 Each additional interior node adds three more values to storage.
 
-00:00:32.000 --> 00:00:40.000
+00:01:09.000 --> 00:01:17.000
 Twenty nodes require seven hundred eighty bytes in compressed storage.
 
-00:00:40.000 --> 00:00:48.000
+00:01:17.000 --> 00:01:25.000
 How much wider does the storage gap become with more nodes?
+
+00:01:25.000 --> 00:01:30.974
+When points along a pipe exchange heat only with nearby neighbors, each row needs very few connections.
+
+00:01:32.000 --> 00:01:38.776
+Use ten interior points. The first and last rows have two entries each and eight interior rows have three.
+
+00:01:41.000 --> 00:01:45.190
+Each value costs 8 bytes and each column index costs 4.
+
+00:01:50.000 --> 00:01:56.243
+The first mathematical column is column index zero in a program using zero-based indexing.
+
+00:01:58.000 --> 00:02:03.309
+Use the row starts in compressed storage to count the entries saved for the second row.
+
+00:02:05.000 --> 00:02:08.050
+Subtract successive offsets for the second row.
+
+00:02:11.000 --> 00:02:15.634
+Row two starts at offset 2 and the next row starts at offset 5.
+
+00:02:17.000 --> 00:02:21.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:21.461 --> 00:02:29.332
+Row two occupies positions 2, 3 and 4. Including position 5 would count the first entry of the next row.
+
+00:02:30.000 --> 00:02:40.650
+A controller stores a coefficient matrix for interior nodes along a thermal storage rod. Count only the matrix arrays, excluding vectors and management overhead.
+
+00:02:42.000 --> 00:02:48.455
+How much extra memory does each format need when the number of interior points rises from 10 to 20?
+
+00:02:49.000 --> 00:02:56.525
+Include column indices and row boundaries alongside heat transfer coefficients when calculating compressed storage for the thermal rod.
+
+00:02:58.000 --> 00:03:06.715
+Ten nodes give 28 values with column indices and 11 offsets, using 380 bytes versus 800 bytes dense.
+
+00:03:08.000 --> 00:03:14.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:16.000 --> 00:03:23.769
+Compression adds 400 bytes and full storage adds 2400 bytes. The gap widens as the mesh grows.
+
+00:03:25.000 --> 00:03:31.608
+What if the ends form a ring? One extra entry in each end row adds 24 bytes to compressed storage.
+
+00:03:33.000 --> 00:03:41.585
+Storing only neighboring links keeps memory growth modest along a rod. Dense connections can make indexing more expensive than expected.

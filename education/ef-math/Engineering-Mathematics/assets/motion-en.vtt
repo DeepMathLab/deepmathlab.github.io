@@ -1,25 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:06.000
+00:00:05.000 --> 00:00:13.858
+An oscillating mass exchanges energy inside a vibration harvester. Its position and velocity together reveal where the energy resides.
+
+00:00:15.000 --> 00:00:24.187
+Pull a mass 20 centimeters to the right on a spring and release it gently. How long will it take to pass the centre, reach the opposite end and come back?
+
+00:00:25.000 --> 00:00:35.963
+The restoring force pulls toward equilibrium in proportion to displacement. At release the mass is farthest from the centre and stationary, matching the peak of a cosine curve.
+
+00:00:37.000 --> 00:00:43.000
 Pull the mass to the right and release it on a frictionless horizontal rail.
 
-00:00:06.000 --> 00:00:12.000
+00:00:43.000 --> 00:00:49.000
 The one kilogram mass starts at rest, twenty centimeters to the right of equilibrium.
 
-00:00:12.000 --> 00:00:18.000
+00:00:49.000 --> 00:00:55.000
 The stiffness is four newtons per meter. At release, the spring pulls left with zero point eight newtons.
 
-00:00:18.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:01.000
 Take the square root of stiffness divided by mass. We get two radians per second.
 
-00:00:24.000 --> 00:00:30.000
+00:01:01.000 --> 00:01:07.000
 The mass crosses the center mark when the cosine first reaches zero.
 
-00:00:30.000 --> 00:00:36.000
+00:01:07.000 --> 00:01:13.000
 Halfway through a cycle the mass stops briefly at the left end and reverses.
 
-00:00:36.000 --> 00:00:42.000
+00:01:13.000 --> 00:01:19.000
 At two radians per second, one full cycle takes pi seconds.
 
-00:00:42.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:25.000
 Without damping or an external drive, the peaks keep the same height.
+
+00:01:25.000 --> 00:01:31.375
+As a released spring approaches equilibrium, the restoring force weakens while the mass continues gaining speed.
+
+00:01:32.000 --> 00:01:37.589
+Use a 1 kilogram mass and a spring stiffness of 4 newtons per meter with no friction.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:51.000 --> 00:01:53.867
+The mass has reached its left turning point.
+
+00:02:00.000 --> 00:02:08.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:10.000 --> 00:02:12.285
+Use the undamped spring frequency.
+
+00:02:16.000 --> 00:02:20.378
+The restoring force opposes displacement and is proportional to it.
+
+00:02:27.000 --> 00:02:31.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:35.000 --> 00:02:49.440
+Disconnect the electrical load of a vibration harvester and neglect friction and external forcing. The moving mass is 1 kilogram and the stiffness is 4 newtons per meter. Release it from rest at a displacement of 0.2 meters.
+
+00:02:50.000 --> 00:02:59.403
+At which time is kinetic energy greater, 0.8 seconds or 1.55 seconds? Predict and check the two velocity readings.
+
+00:03:00.000 --> 00:03:06.934
+Kinetic energy depends on speed squared regardless of direction, so compare squared velocities at the two times.
+
+00:03:08.000 --> 00:03:14.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:17.000 --> 00:03:21.410
+At 0.8 seconds the mass has just passed equilibrium.
+
+00:03:25.000 --> 00:03:42.805
+Move to 1.55 seconds. Velocity is about negative 0.017 meters per second, giving roughly 0.00014 joules of kinetic energy. The spring holds the rest. Kinetic energy is greater at 0.8 seconds.
+
+00:03:44.000 --> 00:03:48.298
+The constant-amplitude motion in this lab then needs a damping term.
+
+00:03:54.000 --> 00:04:02.380
+Near equilibrium the spring stores little energy while motion carries more. Extracting electricity removes energy from the vibration.

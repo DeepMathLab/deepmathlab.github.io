@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.855
+Motor forcing can amplify motion when it matches a structure's natural rhythm. Explore how a damper handles the energy.
+
+00:00:14.000 --> 00:00:24.693
+A motor pushes and pulls with a fixed force amplitude, yet the motion gets especially large at certain frequencies. What happens to that motion if we weaken the damper?
+
+00:00:26.000 --> 00:00:37.282
+Once the initial motion settles, amplitude measures the greatest distance from the centre. A pronounced rise in amplitude near a particular driving frequency is called resonance.
+
+00:00:38.000 --> 00:00:46.000
 A motor pushes and pulls a one-kilogram mass. The force reaches one newton in either direction.
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Wait for the initial motion to settle. Amplitude is the greatest distance from the center.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 Change how fast the motor pushes. The response grows near one particular frequency.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 Drive at two radians per second. Here the amplitude is inversely proportional to damping.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 Cut the damping in half. At the same drive frequency, the amplitude doubles.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Set damping back to one. The peak lies just below two radians per second.
 
-00:00:48.000 --> 00:00:56.000
+00:01:26.000 --> 00:01:34.000
 Compare the peaks. In this model, stronger damping reduces the maximum vibration amplitude.
+
+00:01:34.000 --> 00:01:39.192
+Pushing a swing in its direction of motion at the right moments adds energy over many cycles.
+
+00:01:40.000 --> 00:01:46.557
+Use a 1 kilogram mass, spring stiffness 4 newtons per meter and force amplitude 1 newton.
+
+00:01:49.000 --> 00:01:57.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:59.000 --> 00:02:05.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:09.000 --> 00:02:17.494
+The first derivative is velocity and the second is acceleration. Find displacement amplitude A after transient motion decays.
+
+00:02:19.000 --> 00:02:22.954
+Stiffness and inertia cancel in the steady-state amplitude formula.
+
+00:02:25.000 --> 00:02:33.745
+At angular frequency 3, sinusoidal acceleration equals negative 9 times displacement, canceling the stiffness term.
+
+00:02:35.000 --> 00:02:39.231
+The result is 1. Compare the intermediate values with your own work.
+
+00:02:39.461 --> 00:02:42.485
+Damping keeps the steady amplitude finite.
+
+00:02:43.000 --> 00:02:47.055
+Assume steady motion and convert all damper losses to heat.
+
+00:02:53.000 --> 00:02:55.629
+Use the amplitude readings to check.
+
+00:03:02.000 --> 00:03:09.236
+Changing damping also changes speed, so recompute peak speed from the new amplitude before comparing average heating power.
+
+00:03:10.000 --> 00:03:16.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:18.000 --> 00:03:24.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:26.000 --> 00:03:31.362
+The new amplitude is 0.3125 meters, rounded on screen.
+
+00:03:35.000 --> 00:03:39.788
+The displayed peak of displacement amplitude occurs at a lower frequency.
+
+00:03:45.000 --> 00:03:54.752
+A damper reduces motion by converting vibration energy into heat. Changing damping also changes velocity, so recalculate heat production.

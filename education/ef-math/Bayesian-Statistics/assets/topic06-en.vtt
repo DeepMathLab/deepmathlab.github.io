@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.688
+People may agree on an expected startup rate. How much experience supports each estimate matters too.
+
+00:00:13.000 --> 00:00:24.375
+Two teams initially expect a fifty-fifty chance of a successful start. One has little historical evidence and the other has plenty. Should the same test move both estimates equally?
+
+00:00:25.000 --> 00:00:31.702
+Split these equally between successes and failures to give both teams an initial mean of 0.5.
+
+00:00:34.000 --> 00:00:42.000
 Can two priors with the same mean respond differently to evidence?
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 Think of prior weight as a number of equivalent trials.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 Nine starts succeeded in ten trials. The prediction is about eighty three percent.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 Ten equivalent prior trials give equal weight to both rates.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 Stronger prior information pulls the prediction down to sixty percent.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 With fewer successes, which way does the prior pull the estimate?
+
+00:01:22.000 --> 00:01:28.727
+Two teams expecting the same startup rate may respond differently to new records because their initial confidence differs.
+
+00:01:30.000 --> 00:01:32.474
+Nine of ten new starts succeed.
+
+00:01:36.000 --> 00:01:44.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:45.000 --> 00:01:56.390
+Both 83.3 percent and 60 percent lie between 50 percent and 90 percent. Giving more weight to the past keeps the second estimate closer to its starting value.
+
+00:01:57.000 --> 00:02:00.984
+Find the revised mean after starting with a high prior estimate.
+
+00:02:07.000 --> 00:02:12.407
+Given a common p, two independent Bernoulli failures change only the second parameter.
+
+00:02:14.000 --> 00:02:17.301
+No successes leave the first parameter at 8.
+
+00:02:22.000 --> 00:02:26.556
+The result is two thirds. Compare the intermediate values with your own work.
+
+00:02:26.786 --> 00:02:30.674
+The updated mean lies below the original 0.8.
+
+00:02:32.000 --> 00:02:40.357
+Nine of ten starts succeeded under matching conditions. Both analysts use a prior mean of 50 percent but differ in prior weight.
+
+00:02:41.000 --> 00:02:49.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:50.000 --> 00:02:57.699
+Holding startup records fixed while strengthening the prior reduces the influence of observations and pulls predictions toward the prior mean.
+
+00:02:59.000 --> 00:03:05.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:06.000 --> 00:03:12.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:14.000 --> 00:03:19.656
+It falls about 23.33 percentage points with unchanged observations.
+
+00:03:21.000 --> 00:03:24.115
+The widths of the distributions can still differ.
+
+00:03:29.000 --> 00:03:36.238
+Stronger priors make new records move the mean less. Check whether outdated equipment data carry excessive weight.

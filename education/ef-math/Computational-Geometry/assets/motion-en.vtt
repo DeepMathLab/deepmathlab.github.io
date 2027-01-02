@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.898
+A perimeter cable marks a storage site. Identify which posts affect its length.
+
+00:00:12.000 --> 00:00:20.143
+Stretch a cable around every post of a storage site. When does moving one central post start increasing the required length?
+
+00:00:21.000 --> 00:00:29.561
+A taut boundary has no inward dents. Skip interior points and measure the perimeter of the convex hull joining the extreme posts.
+
+00:00:31.000 --> 00:00:39.000
 What shape does a rubber band form around five points in a storage yard?
 
-00:00:08.000 --> 00:00:16.000
+00:00:39.000 --> 00:00:47.000
 The middle point touches the top edge but the band stays rectangular.
 
-00:00:16.000 --> 00:00:24.000
+00:00:47.000 --> 00:00:55.000
 Raise it one more meter to create a new corner and a triangle.
 
-00:00:24.000 --> 00:00:32.000
+00:00:55.000 --> 00:01:03.000
 Raising the point further lengthens both upper edges and increases the perimeter.
 
-00:00:32.000 --> 00:00:40.000
+00:01:03.000 --> 00:01:11.000
 The monitoring cable running along the boundary needs that same extra length.
 
-00:00:40.000 --> 00:00:48.000
+00:01:11.000 --> 00:01:19.000
 Move the point inside. Why does the perimeter then stay the same?
+
+00:01:19.000 --> 00:01:25.502
+Release a rubber band around the posts and only outer posts support its shape while interior posts leave it unchanged.
+
+00:01:27.000 --> 00:01:30.544
+The rectangle is 6 meters wide and 4 meters tall.
+
+00:01:33.000 --> 00:01:38.206
+Replace that 6 meters edge by two diagonals with legs of 3 and 2 meters.
+
+00:01:42.000 --> 00:01:46.839
+A 21 meters cable falls about 0.21 meters short.
+
+00:01:49.000 --> 00:01:54.236
+Count the corners of the smallest convex polygon enclosing all four points.
+
+00:01:56.000 --> 00:01:57.964
+Exclude the interior point.
+
+00:02:02.000 --> 00:02:10.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:11.000 --> 00:02:15.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:15.461 --> 00:02:20.134
+Removing the interior point leaves the enclosing rubber band unchanged.
+
+00:02:21.000 --> 00:02:32.310
+Run a monitoring cable along the shortest convex boundary enclosing five points at an energy storage yard. There are 21 meters of cable. Ignore connection allowances.
+
+00:02:33.000 --> 00:02:41.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:42.000 --> 00:02:49.495
+When the middle post extends beyond the old boundary, replace the straight edge with two sloping edges to recalculate the perimeter.
+
+00:02:51.000 --> 00:02:57.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:02:58.000 --> 00:03:04.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:06.000 --> 00:03:10.316
+At 6 meters the rise is 2. Only the first layout fits.
+
+00:03:12.000 --> 00:03:14.910
+At 4 meters the hull is rectangular.
+
+00:03:18.000 --> 00:03:23.431
+Outward posts increase the required perimeter. Allow extra cable for joints.

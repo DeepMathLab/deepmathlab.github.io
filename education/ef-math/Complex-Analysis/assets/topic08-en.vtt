@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:10.909
+External heaters can affect a thermal image. Track heat entering and leaving a closed boundary.
+
+00:00:12.000 --> 00:00:21.430
+Draw a circle on a thin plate and measure heat leaving it minus heat entering. Can heat still cross the circle if a small 60 watts source lies outside?
+
+00:00:22.000 --> 00:00:38.020
+For a counterclockwise step (dx, dy), turning right gives the outward normal scaled by step length, (dy, −dx). Dot it with heat flow (qₓ, qᵧ) and sum qₓ dy − qᵧ dx to obtain net outflow.
+
+00:00:39.000 --> 00:00:47.000
 Start with a point source at the center and travel counterclockwise.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 When the circle encloses the source once, the residue determines the integral.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 Two meters from the center, the source still lies inside.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 At three meters, the circle no longer surrounds the source.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 At four meters, incoming heat leaves again and net flow vanishes.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 What changes when we expand the circle around the fixed source?
+
+00:01:27.000 --> 00:01:34.524
+Residues describe the contributions from enclosed isolated singularities that survive cancellation as we integrate around a circle.
+
+00:01:36.000 --> 00:01:44.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:46.000 --> 00:01:51.879
+A circle of radius 2.5 meters surrounds a source 2 meters from its centre once.
+
+00:01:55.000 --> 00:02:09.375
+At a distance of 4 meters, incoming heat leaves again, giving zero net outflow. Enlarging the radius to 4.5 meters restores 60 watts. The ordinary integral is undefined if the source lies on the circle.
+
+00:02:10.000 --> 00:02:18.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:20.000 --> 00:02:22.780
+The path winds positively once around zero.
+
+00:02:26.000 --> 00:02:34.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:35.000 --> 00:02:39.231
+The result is 5. Compare the intermediate values with your own work.
+
+00:02:39.461 --> 00:02:42.530
+Reversing the traversal would reverse the sign.
+
+00:02:44.000 --> 00:02:50.479
+A 60 watts point source spreads heat radially in a thin plate. There are no other sources or losses.
+
+00:02:54.000 --> 00:03:03.184
+For a circle of radius 2.5 meters, how does net outward heat flow change as the source moves from 2 meters to 4 meters from the center?
+
+00:03:04.000 --> 00:03:10.560
+Heat entering from an external source also leaves the circle, so first check whether the circle encloses the source.
+
+00:03:12.000 --> 00:03:19.181
+The imaginary part adds qₓ dy − qᵧ dx around the circle, giving net outward heat flow in watts.
+
+00:03:20.000 --> 00:03:26.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:28.000 --> 00:03:33.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:35.000 --> 00:03:42.675
+What if the contour runs clockwise? The integral changes sign and the imaginary part now measures net inward flow.
+
+00:03:44.000 --> 00:03:51.674
+An exterior source can produce local flow despite zero net outflow. Distinguish local measurements from the balance.

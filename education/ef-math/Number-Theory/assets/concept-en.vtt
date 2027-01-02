@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.154
+Power systems connect components in fixed groups. Find when spare parts become usable.
+
+00:00:12.000 --> 00:00:22.567
+Connect solar modules in groups of five. In this model only complete groups supply power. Why might adding just one module to fourteen make such a large difference?
+
+00:00:24.000 --> 00:00:34.197
+The number of full rows is the quotient, and the number left over is the remainder. Five leftovers would form another row, so the remainder ranges from zero to four.
+
+00:00:35.000 --> 00:00:43.000
 How many complete groups can we make by packing solar modules in fives?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Each full row holds five modules. The count of full rows gives the quotient.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 Thirteen modules fill two rows and leave three extra. The remainder is three.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 Fourteen modules leave four unused, so only two groups supply power in our model.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 One more module completes the third group. The four spare modules also produce power.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Sixteen leaves one spare module. How many more would complete the next group?
+
+00:01:23.000 --> 00:01:29.193
+Pack modules into fixed size boxes and count full boxes for the quotient and loose modules for the remainder.
+
+00:01:30.000 --> 00:01:33.723
+Assume 300 watts per module with no losses.
+
+00:01:38.000 --> 00:01:46.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:49.000 --> 00:01:55.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:01:58.000 --> 00:02:05.364
+Find what remains after grouping 53 items in sevens. The remainder must be at least zero and below 7.
+
+00:02:06.000 --> 00:02:09.399
+Use the largest multiple of seven at most 53.
+
+00:02:12.000 --> 00:02:20.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:21.000 --> 00:02:25.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:27.000 --> 00:02:34.828
+Each module supplies 300 watts under fixed conditions. In this model only complete groups of five deliver power.
+
+00:02:36.000 --> 00:02:41.568
+How much usable power is gained when the module count rises from fourteen to fifteen?
+
+00:02:43.000 --> 00:02:49.921
+Adding one panel can activate previously unused panels, so compare the number of complete groups before and after.
+
+00:02:51.000 --> 00:02:57.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:02:58.000 --> 00:03:04.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:06.000 --> 00:03:12.790
+The four unused modules also start contributing. The power gain is 1500 watts.
+
+00:03:14.000 --> 00:03:19.951
+With sixteen modules one stays unused. At what count does power next increase?
+
+00:03:21.000 --> 00:03:27.318
+The last module activates the waiting modules. Different wiring rules change when output jumps.

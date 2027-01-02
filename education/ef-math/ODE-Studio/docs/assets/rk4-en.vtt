@@ -1,31 +1,94 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.579
+On a sharply bending path the starting slope soon becomes outdated. Sample trial slopes before reaching the endpoint.
+
+00:00:14.000 --> 00:00:23.498
+A hill gets much steeper between the start and end of a step. If we can calculate four slopes, where should we sample them to estimate the final height?
+
+00:00:25.000 --> 00:00:36.565
+Fourth-order Runge–Kutta, or RK4, samples one slope at the start, two at different trial heights halfway along and one at the end. Each middle slope receives double weight.
+
+00:00:38.000 --> 00:00:46.000
 How close can we get if we check four slopes within one step?
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Find the first slope at the start. In this problem, height gives the slope.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 Try half a step with the first slope. The second slope is one point two five.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 Start again with the second slope. The time is the same, but the trial height changes.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 Try a full step from the start using the third slope. Read the fourth slope there.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 These four slopes belong to a single step. Count each middle slope twice.
 
-00:00:48.000 --> 00:00:56.000
+00:01:26.000 --> 00:01:34.000
 We counted six contributions. Divide their sum by six to get the weighted mean slope.
 
-00:00:56.000 --> 00:01:04.000
+00:01:34.000 --> 00:01:42.000
 Multiply the mean slope by the step size. Add that rise to the starting height.
 
-00:01:04.000 --> 00:01:12.000
+00:01:42.000 --> 00:01:50.000
 The two points nearly overlap. Look at the fourth digit after the decimal point.
 
-00:01:12.000 --> 00:01:20.000
+00:01:50.000 --> 00:01:58.000
 With four slope calculations each, how does one R K four step compare with four Euler steps?
+
+00:01:58.000 --> 00:02:03.738
+Predicting the midpoint height twice with different slopes lets us sample different inclines at the same time.
+
+00:02:05.000 --> 00:02:11.184
+Half a step spans 0.25. Add each trial rise to the original height of 1.
+
+00:02:13.000 --> 00:02:21.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:23.000 --> 00:02:34.422
+Its absolute error is about 0.000284, compared with about 0.046915 for four Euler steps over the same interval.
+
+00:02:35.000 --> 00:02:42.847
+The Runge–Kutta method blends four slope estimates. Predict the value after a step of length 0.6 from height 1.
+
+00:02:44.000 --> 00:02:47.333
+Here k denotes slope. Double the two middle weights.
+
+00:02:50.000 --> 00:02:58.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:59.000 --> 00:03:03.707
+The result is 2.2. Compare the intermediate values with your own work.
+
+00:03:03.937 --> 00:03:12.285
+These slopes do not yet include the time step. The value 1.2 is the change, so include the starting value of 1.
+
+00:03:13.000 --> 00:03:20.426
+Here is a simplified engineering case. Identify what the model treats as fixed before choosing a calculation.
+
+00:03:24.000 --> 00:03:35.175
+Will rotational kinetic energy exceed 20 joules after 2 seconds? Predict with one RK4 step, then compare with Euler and the exact solution at the same time.
+
+00:03:36.000 --> 00:03:45.369
+As rotation speeds up, resisting torque grows, so update acceleration at each stage before converting the final angular speed into rotational energy.
+
+00:03:46.000 --> 00:03:52.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:55.000 --> 00:04:01.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:04:04.000 --> 00:04:08.522
+Rewind and advance one step, then open the step calculation.
+
+00:04:12.000 --> 00:04:17.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:04:20.000 --> 00:04:22.497
+Energy scales with speed squared.
+
+00:04:28.000 --> 00:04:34.860
+Rotor speed errors can grow in the energy calculation. Check that shorter steps support the same conclusion.

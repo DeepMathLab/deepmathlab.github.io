@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.404
+Use yesterday's error to improve today's predictor. Compare gentle adjustments with larger moves.
+
+00:00:12.000 --> 00:00:20.199
+When a forecast keeps missing, how large a correction should we make? A large step may overshoot and tiny steps take time.
+
+00:00:21.000 --> 00:00:29.762
+If the loss falls as we move right, the slope is negative. Subtracting a negative slope moves us right. The learning rate scales the step.
+
+00:00:31.000 --> 00:00:39.000
 How far should we move on each step when improving a power prediction?
 
-00:00:08.000 --> 00:00:16.000
+00:00:39.000 --> 00:00:47.000
 Set the learning rate to zero point two five. Each update cuts the distance in half.
 
-00:00:16.000 --> 00:00:24.000
+00:00:47.000 --> 00:00:55.000
 At zero point five, one step reaches the target of four kilowatts.
 
-00:00:24.000 --> 00:00:32.000
+00:00:55.000 --> 00:01:03.000
 Take larger steps. The prediction crosses the target repeatedly as it moves closer.
 
-00:00:32.000 --> 00:00:40.000
+00:01:03.000 --> 00:01:11.000
 At a rate of one, the prediction switches sides without getting any closer.
 
-00:00:40.000 --> 00:00:48.000
+00:01:11.000 --> 00:01:19.000
 Set the rate back to zero point two five. Check the error after six steps.
+
+00:01:19.000 --> 00:01:23.841
+On a rising part of the loss curve, a small decrease in the weight can move us downhill.
+
+00:01:25.000 --> 00:01:31.315
+Use the same readings of 2, 4 and 6 kilowatts. The constant term has no slope.
+
+00:01:38.000 --> 00:01:41.090
+At 1 kilowatt the slope is negative 6.
+
+00:01:45.000 --> 00:01:51.099
+Check that the distances to 4 have fallen from 3 to 1.5 to 0.75.
+
+00:01:52.000 --> 00:01:55.365
+Find the next weight when the slope is negative 3.
+
+00:02:00.000 --> 00:02:02.992
+Subtracting a negative slope increases the weight.
+
+00:02:06.000 --> 00:02:14.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:15.000 --> 00:02:19.824
+The result is 2.6. Compare the intermediate values with your own work.
+
+00:02:20.054 --> 00:02:27.536
+A negative slope points locally downhill to the right. Increasing the weight by 0.6 follows that direction.
+
+00:02:29.000 --> 00:02:39.387
+A constant predictor fitted to loads of 2, 4 and 6 kilowatts targets 4 kilowatts. Start at 1 kilowatt and reuse all three measurements each step.
+
+00:02:40.000 --> 00:02:49.958
+After six updates the estimate must be within 0.05 kilowatts of the target. Which learning rate works, 0.25 or 1?
+
+00:02:51.000 --> 00:02:57.229
+Find the error factor for each learning rate to compare distances from the target after the same number of updates.
+
+00:02:58.000 --> 00:03:05.252
+At 0.25, the distance to target halves each time. The initial distance is 3 kilowatts.
+
+00:03:06.000 --> 00:03:12.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:14.000 --> 00:03:21.707
+At 1 the estimate alternates between 1 and 7 kilowatts. A constant distance of 3 kilowatts fails the test.
+
+00:03:23.000 --> 00:03:29.999
+A rate of 0.5 reaches this minimum in one update. Different curvature can call for a different rate.
+
+00:03:31.000 --> 00:03:37.520
+Large corrections can bounce across the target. Check the remaining error alongside the iteration count.

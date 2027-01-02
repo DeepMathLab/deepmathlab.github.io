@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.273
+Smaller images let inspectors scan panels quickly. Check how much evidence of a small hot spot survives.
+
+00:00:13.000 --> 00:00:24.234
+One pixel in a thermal image looks unusually hot. Will it still stand out if we replace four neighbouring values with one average? Compare what happens as the hot region spreads.
+
+00:00:25.000 --> 00:00:36.940
+Average pooling adds all the values in a small window and divides by its cell count. We isolate this operation from LeNet-5, leaving out learned coefficients, bias and activation.
+
+00:00:38.000 --> 00:00:46.000
 In LeNet we can pool four neighboring responses into one cell.
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Even with two hot cells, all four count toward the average.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 One rise of eight kelvins gives a mean rise of two kelvins.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 With two hot cells the mean rise reaches four kelvins.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 With three hot cells, the six kelvin mean exceeds our five kelvin inspection threshold.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 With uniform heating, do we still have the same peak as before?
+
+00:01:26.000 --> 00:01:31.876
+Averaging a single hot pixel with nearby pixels spreads its influence across the whole pooling region.
+
+00:01:33.000 --> 00:01:39.974
+The others remain at baseline. Select windows with an average rise of at least 5 kelvin for inspection.
+
+00:01:43.000 --> 00:01:51.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:52.000 --> 00:02:03.898
+Three rises of 8 kelvin and four rises of 6 kelvin both average 6 kelvin. Their maxima are 8 kelvin and 6 kelvin respectively, so the average alone cannot recover the peak.
+
+00:02:05.000 --> 00:02:11.880
+Average pooling replaces several entries with one representative value. Find the mean of the four cells.
+
+00:02:13.000 --> 00:02:14.778
+Average all four entries.
+
+00:02:19.000 --> 00:02:22.688
+Divide the total 20 by four cells to obtain 5.
+
+00:02:26.000 --> 00:02:30.231
+The result is 5. Compare the intermediate values with your own work.
+
+00:02:30.461 --> 00:02:36.532
+The row means are 4 and 6. Equal row lengths let us average these means to confirm 5.
+
+00:02:38.000 --> 00:02:45.347
+Four thermal pixels cover equal areas. Flag a window for inspection when its mean rise reaches 5 kelvin.
+
+00:02:46.000 --> 00:02:52.476
+As the count of cells with an 8 kelvin rise goes from one to three, how do the flag and peak change?
+
+00:02:53.000 --> 00:02:58.586
+Apply the inspection threshold to the mean rise, then compare windows with the same peak rise.
+
+00:03:00.000 --> 00:03:04.566
+One hot cell gives 2 kelvin on average, below 5 kelvin.
+
+00:03:06.000 --> 00:03:11.286
+Three cells sum to 24 kelvin. The 6 kelvin mean triggers inspection.
+
+00:03:12.000 --> 00:03:16.564
+Both peaks are 8 kelvin. The first window could hide local heating.
+
+00:03:18.000 --> 00:03:25.565
+Can a mean of 6 kelvin recover the peak? Four rises of 6 kelvin have the same mean with a peak of just 6 kelvin.
+
+00:03:27.000 --> 00:03:36.068
+Equal peak temperatures can yield different average decisions as hot areas change. Preserve original peaks to investigate narrow hot spots.

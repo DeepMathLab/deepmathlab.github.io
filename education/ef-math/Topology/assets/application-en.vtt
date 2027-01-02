@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.844
+Some meters measure current by surrounding a wire. Examine where the wire lies relative to the sensing loop.
+
+00:00:13.000 --> 00:00:22.906
+Moving a circular sensor near a wire changes its reading from 6 amperes to zero. Could this happen even if the shortest distance to the wire stays the same?
+
+00:00:24.000 --> 00:00:37.629
+Imagine watching a moving point on the circle from the origin. Count counterclockwise angles as positive and keep a running total without resetting. Dividing this total turn by 360 degrees gives the winding number.
+
+00:00:39.000 --> 00:00:47.000
 Take one lap around a circle. Does the circle always enclose the origin?
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Look from the origin toward the moving point and track how far your gaze turns.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 Shift the center two centimeters. The origin stays inside, so we still get one turn.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 At three centimeters the origin lies outside, so the winding number drops to zero.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 Our ideal sensor reads zero even while the wire through the origin carries current.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 Which point must the circle cross for its winding number to change?
+
+00:01:27.000 --> 00:01:34.007
+Follow the sensor around the wire, adding counterclockwise turns and subtracting clockwise turns to find the net angle.
+
+00:01:35.000 --> 00:01:48.288
+Trace a circle of radius 2.5 centimeters counterclockwise once. A wire at the origin carries 6 amperes out of the page. Our ideal sensor displays the winding number times 6 amperes.
+
+00:01:49.000 --> 00:01:56.770
+At 3 centimeters the origin lies outside, and the gaze swings back and forth with zero net turn, giving zero.
+
+00:01:59.000 --> 00:02:13.691
+Both arrangements leave 0.5 centimeters of clearance. At a shift of exactly 2.5 centimeters the circle passes through the origin. The viewing direction is then undefined, so the winding number is undefined too.
+
+00:02:15.000 --> 00:02:23.900
+Here is a separate exercise. Use the new conditions on screen in place of the previous values. Start by identifying the unknown.
+
+00:02:25.000 --> 00:02:27.687
+Count counterclockwise turns as positive.
+
+00:02:31.000 --> 00:02:39.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:40.000 --> 00:02:44.684
+The result is negative 3. Compare the intermediate values with your own work.
+
+00:02:46.000 --> 00:02:54.869
+A single wire through the origin carries 6 amperes out of the page. Model an ideal loop sensor that reads the winding number times the current.
+
+00:02:56.000 --> 00:03:02.028
+Move the center from 2 to 3 centimeters. What changes in clearance and indicated current?
+
+00:03:03.000 --> 00:03:09.046
+Minimum distance alone cannot distinguish inside from outside, so check whether the loop surrounds the wire.
+
+00:03:10.000 --> 00:03:15.742
+The wire is 0.5 centimeters from the nearest part of the circle in both positions.
+
+00:03:17.000 --> 00:03:20.047
+At 2 centimeters the wire lies inside.
+
+00:03:23.000 --> 00:03:26.138
+At 3 centimeters the wire lies outside.
+
+00:03:29.000 --> 00:03:36.063
+The drawings are separate arrangements. A closed loop sliding between them in the plane must pass through the wire position.
+
+00:03:37.000 --> 00:03:42.668
+With the wire outside the loop, the model reads zero even when current flows in the wire.

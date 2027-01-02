@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.646
+Wireless charging efficiency depends on placement. Decide which positions belong in the test region.
+
+00:00:13.000 --> 00:00:24.817
+A wireless charging test accepts readings only when the phone and charger coil centres are less than 5 centimeters apart. Does a separation of exactly 5 centimeters qualify?
+
+00:00:26.000 --> 00:00:37.072
+An open ball contains all points closer to its centre than its radius. In a plane it is a disc without its rim. Every interior point has room to move a little in any direction.
+
+00:00:38.000 --> 00:00:46.000
 Collect only the points less than five centimeters from the center.
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Subtract the distance from the radius to find the remaining margin.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 At three centimeters, we still have two centimeters to spare.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 At four centimeters from the center, just one centimeter remains.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 At exactly five centimeters, the charging test excludes this boundary point.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 If the radius grows to six centimeters, where does this same point lie?
+
+00:01:26.000 --> 00:01:31.704
+Shade the charging positions but leave out points exactly at the distance limit to obtain an open disk.
+
+00:01:33.000 --> 00:01:41.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:43.000 --> 00:01:51.567
+At 4 centimeters only 1 centimeter remains. At 5 centimeters the margin is zero, excluding this boundary point.
+
+00:01:53.000 --> 00:02:01.821
+Keep the same point and increase the test radius to 6 centimeters. Moving less than 1 centimeter in any direction still qualifies.
+
+00:02:03.000 --> 00:02:08.579
+Find the least upper bound of the open ball of radius 2 centered at 3 on the real line.
+
+00:02:10.000 --> 00:02:13.105
+The right endpoint is the supremum even when excluded.
+
+00:02:16.000 --> 00:02:18.091
+The upper endpoint is 5.
+
+00:02:22.000 --> 00:02:26.231
+The result is 5. Compare the intermediate values with your own work.
+
+00:02:26.461 --> 00:02:35.585
+Even 4.999 exceeds 4.99 while staying in the interval. The bound 5 is excluded, so there is no maximum.
+
+00:02:37.000 --> 00:02:48.389
+A charging test accepts a reading only if the horizontal separation of two coil centers is below 5 centimeters. The experimenter sets this circular acceptance region.
+
+00:02:49.000 --> 00:02:54.985
+Which readings qualify as the separation grows from 3 centimeters to 5 centimeters?
+
+00:02:56.000 --> 00:03:02.461
+The charging condition requires a distance strictly below the limit, so exclude a position with no remaining margin.
+
+00:03:03.000 --> 00:03:09.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:10.000 --> 00:03:16.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:18.000 --> 00:03:22.905
+The 5 centimeters point is on the boundary. Exclude the second reading.
+
+00:03:24.000 --> 00:03:35.241
+Does an error of at most 2 centimeters preserve acceptance for the first reading? An outward error of exactly 2 centimeters reaches the boundary, so acceptance is uncertain.
+
+00:03:36.000 --> 00:03:43.038
+The test excludes positions exactly at the distance limit. Record measurement uncertainty near that boundary.

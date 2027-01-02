@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:14.282
+Generator supports can vibrate in several patterns. Before choosing a running speed, identify frequencies that might amplify vibration.
+
+00:00:15.000 --> 00:00:23.314
+Two vibration modes appear in a support. Can we estimate the highest natural angular frequency starting from a mixture of the two?
+
+00:00:24.000 --> 00:00:34.198
+Each multiplication scales a mode by its eigenvalue. Returning the vector to unit length preserves the ratio of components, revealing the faster growing mode.
+
+00:00:35.000 --> 00:00:43.000
 Start with a vector mixing two vibration modes in equal proportions.
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Restore the vector to unit length after each matrix multiplication.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 After one multiplication the second component is half the first.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 After the second multiplication that ratio falls to one quarter.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 After three steps the square root of our estimate is nearly two radians per second.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Will one direction dominate when the two eigenvalues are equal?
+
+00:01:23.000 --> 00:01:30.930
+Repeatedly transforming a vibration pattern makes the component with the strongest growth factor increasingly prominent relative to the others.
+
+00:01:32.000 --> 00:01:37.696
+One multiplication gives four to two, so the second component is half the first.
+
+00:01:41.000 --> 00:01:49.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:50.000 --> 00:01:54.651
+Without any initial component in the first mode the iteration cannot reveal it.
+
+00:02:01.000 --> 00:02:06.796
+Find the second component as a fraction of the first after one matrix multiplication.
+
+00:02:08.000 --> 00:02:11.163
+Compare the components after one multiplication.
+
+00:02:14.000 --> 00:02:17.464
+The diagonal matrix scales the axes separately.
+
+00:02:21.000 --> 00:02:25.951
+The result is 0.5. Compare the intermediate values with your own work.
+
+00:02:26.181 --> 00:02:34.442
+Dividing both components by the vector length preserves the ratio. Another multiplication reduces it to 0.25.
+
+00:02:35.000 --> 00:02:42.098
+For an undamped support the eigenvalues of mass-normalized stiffness are squared natural angular frequencies.
+
+00:02:45.000 --> 00:02:50.888
+Compare estimates of the higher natural angular frequency after one and three iterations.
+
+00:02:52.000 --> 00:02:59.598
+Take the square root of the estimated eigenvalue before comparing it with angular frequency because the vibration equation gives its square.
+
+00:03:01.000 --> 00:03:07.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:08.000 --> 00:03:14.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:16.000 --> 00:03:21.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:23.000 --> 00:03:29.715
+Test the model under the changed conditions on screen. Which part of the original conclusion still holds?
+
+00:03:31.000 --> 00:03:39.547
+The dominant mode helps estimate the highest natural angular frequency. Assess other modes and damping before judging resonance risk.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.385
+A filled chamber requires balanced water flow. Adjust pressure to reduce the computed mismatch.
+
+00:00:12.000 --> 00:00:23.792
+A calculation predicts 6 liters per second entering a rigid, water-filled cooling chamber and only 2 liters per second leaving. If water is incompressible, what must we correct?
+
+00:00:25.000 --> 00:00:34.042
+The imbalance must vanish. Raising chamber pressure reduces inflow and increases outflow. Account for both effects in a single correction.
+
+00:00:35.000 --> 00:00:43.000
 Picture water of constant density moving through a fixed cell.
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 When inflow exceeds outflow raise cell pressure to correct both flows.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 Half the correction leaves a flow difference of two liters each second.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 Raise pressure a little more and the two flows draw closer.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 Add eight kilopascals. Both corrected flows are three point six liters per second.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Which flow becomes larger if we apply an excessive pressure correction?
+
+00:01:23.000 --> 00:01:31.233
+In a fixed chamber filled with incompressible water, inflow and outflow must balance, so a mismatch calls for correcting the computed flow.
+
+00:01:32.000 --> 00:01:43.852
+Each extra kPa lowers inflow by 0.3 liters per second and raises outflow by 0.2 liters per second, shrinking the gap by 0.5 liters per second.
+
+00:01:45.000 --> 00:01:53.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:54.000 --> 00:02:05.083
+Applying half the correction leaves a 2 liters per second gap between 4.8 and 2.8. Exact balance in one full step depends on the stated linear relations.
+
+00:02:06.000 --> 00:02:09.689
+Reduce inflow and increase outflow by equal amounts.
+
+00:02:15.000 --> 00:02:18.312
+Correct the two faces equally in opposite directions.
+
+00:02:21.000 --> 00:02:29.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:30.000 --> 00:02:34.231
+The result is 1. Compare the intermediate values with your own work.
+
+00:02:34.461 --> 00:02:36.431
+No imbalance remains.
+
+00:02:37.000 --> 00:02:48.553
+An intermediate solution for a fixed coolant chamber predicts 6 liters per second entering and 2 liters per second leaving. Test mass balance after one linear pressure correction.
+
+00:02:50.000 --> 00:02:54.290
+Compare the remaining flow imbalance after half and full correction.
+
+00:02:56.000 --> 00:03:03.573
+Changing pressure affects both incoming and outgoing flow, so recalculate both rates before comparing the remaining imbalance.
+
+00:03:05.000 --> 00:03:11.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:12.000 --> 00:03:20.898
+Applying 4 kilopascals gives 4.8 liters per second in and 2.8 liters per second out, leaving 2 liters per second.
+
+00:03:22.000 --> 00:03:29.367
+Applying 8 kilopascals brings both to 3.6 liters per second, leaving 0 liters per second.
+
+00:03:30.000 --> 00:03:36.938
+Overshoot leaves negative 2 liters per second, equal in magnitude to half correction but opposite in sign.
+
+00:03:38.000 --> 00:03:44.538
+The appropriate pressure correction balances both flows. Real pipe responses may be nonlinear.

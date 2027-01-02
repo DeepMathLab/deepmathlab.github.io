@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.743
+Heat diffusion reduces temperature differences. Check whether a numerical update respects this property.
+
+00:00:13.000 --> 00:00:21.843
+A hot cell sits between two cooler ones. If all that happens is diffusion, can a computed temperature fall below the original minimum?
+
+00:00:23.000 --> 00:00:31.841
+A weighted average with nonnegative weights summing to one stays within the original range. Increasing the time step can make the central weight negative.
+
+00:00:33.000 --> 00:00:41.000
 As heat spreads to both sides, how large a time step can we take?
 
-00:00:08.000 --> 00:00:16.000
+00:00:41.000 --> 00:00:49.000
 Multiply the centre and neighbour temperatures by their weights and add the results.
 
-00:00:16.000 --> 00:00:24.000
+00:00:49.000 --> 00:00:57.000
 A two-second step gives forty-four degrees at the centre and twenty-eight next door.
 
-00:00:24.000 --> 00:00:32.000
+00:00:57.000 --> 00:01:05.000
 A step of five seconds sets the weight of the centre temperature to zero.
 
-00:00:32.000 --> 00:00:40.000
+00:01:05.000 --> 00:01:13.000
 At six seconds per step, the liquid appears colder than the initial minimum.
 
-00:00:40.000 --> 00:00:48.000
+00:01:13.000 --> 00:01:21.000
 The calculation caused this false cooling. Shorten the step and check the temperature range.
+
+00:01:21.000 --> 00:01:28.095
+Heat spreading from a hot cell to colder neighbors reduces temperature differences while conserving energy in an insulated system.
+
+00:01:29.000 --> 00:01:41.241
+The center starts at 60 degrees Celsius and both neighbors at 20 degrees Celsius. Each neighbor gets weight 0.1 times the step in seconds. The center gets what remains of one.
+
+00:01:42.000 --> 00:01:51.670
+At two seconds each neighbor gets 0.2 and the center gets 0.6. A six-second step gives the center weight negative 0.2.
+
+00:01:53.000 --> 00:01:59.635
+This violates the range. Three two-second updates reach the same time while respecting the weight condition.
+
+00:02:03.000 --> 00:02:10.920
+Three temperatures are 20, 60 and 20. Find the middle temperature after one diffusion step toward both neighbors.
+
+00:02:12.000 --> 00:02:15.645
+Update the middle node by explicit 1D centered diffusion.
+
+00:02:18.000 --> 00:02:26.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:27.000 --> 00:02:31.266
+The result is 40. Compare the intermediate values with your own work.
+
+00:02:33.000 --> 00:02:43.009
+A thermal storage liquid exchanges no heat with the exterior. Diffusion alone cannot produce a temperature below the initial minimum of 20 degrees Celsius.
+
+00:02:44.000 --> 00:02:53.629
+Take a single step of 2 seconds and a separate single step of 6 seconds. Which gives an impossible temperature? The two runs end at different times.
+
+00:02:55.000 --> 00:03:02.375
+Pure diffusion cannot create a new temperature below the initial minimum here, so check the central temperature for each step size.
+
+00:03:03.000 --> 00:03:09.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:10.000 --> 00:03:19.296
+The centre reaches 12 degrees Celsius and both neighbours reach 44 degrees Celsius. The centre has fallen below 20 degrees Celsius.
+
+00:03:20.000 --> 00:03:25.232
+Splitting the 6 seconds into three 2-second steps keeps every weight nonnegative.
+
+00:03:29.000 --> 00:03:36.073
+The maximum time step for this scheme falls to a quarter of 5 seconds, or 1.25 seconds.
+
+00:03:38.000 --> 00:03:45.662
+An oversized step created a temperature below the previous minimum. Inspect the weights before inferring actual cooling.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.235
+Pump power estimates require flow rate. Explore how to combine velocities across a channel.
+
+00:00:12.000 --> 00:00:22.877
+Pressure drives coolant between plates. The fluid is stationary at each wall. How fast is it at the center? Use velocities at a few locations to estimate power.
+
+00:00:24.000 --> 00:00:36.643
+Space three interior points evenly between the walls. In steady flow pressure forcing balances viscosity. Revise each interior speed to the average of its neighbors plus a pressure contribution.
+
+00:00:38.000 --> 00:00:46.000
 Where will the liquid move fastest when a pressure difference drives the flow?
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Keep speeds at both walls at zero. Update speeds at the three interior points.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 After two iterations, the predicted centre speed reaches five centimetres per second.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 As you repeat the calculation, the orange dots approach the blue curve.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 Multiply pressure drop by volume flow rate to find the power delivered to the liquid.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Even when the dots match, what gaps remain between the straight segments and the curve?
+
+00:01:26.000 --> 00:01:33.358
+Viscous liquid driven between stationary plates moves slowly near the walls and faster near the center under steady developed flow.
+
+00:01:34.000 --> 00:01:42.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:43.000 --> 00:01:49.499
+Start at zero everywhere. All three interior speeds become 2.5 in the first iteration.
+
+00:01:54.000 --> 00:02:03.852
+Multiply by the pressure drop of 2000 pascals for 1.25 watts of hydraulic power. Check this two-iteration estimate by iterating further.
+
+00:02:10.000 --> 00:02:19.389
+Consider fully developed laminar flow in a circular pipe. Find the new flow when radius doubles at fixed pressure drop, length and viscosity.
+
+00:02:20.000 --> 00:02:25.320
+Keep pressure drop, length and viscosity fixed in fully developed laminar pipe flow.
+
+00:02:27.000 --> 00:02:35.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:36.000 --> 00:02:40.487
+The result is 32. Compare the intermediate values with your own work.
+
+00:02:40.717 --> 00:02:47.770
+Area quadruples and so does the mean speed under these conditions. Their product gives a factor of sixteen.
+
+00:02:49.000 --> 00:03:07.227
+A parallel-plate channel is 1 meter long and 1 meter wide with a pressure drop of 2000 pascals. Hydraulic power is pressure drop times flow rate. Use cubic metres per second for flow. The iteration count tracks calculation steps. It is independent of elapsed time.
+
+00:03:08.000 --> 00:03:16.536
+Estimate hydraulic power from the flow rates after four and eight iterations. Can more iterations remove all the error in this flow estimate?
+
+00:03:18.000 --> 00:03:24.975
+Multiply pressure drop by volume flow rate to estimate power and check which grid errors persist after further iterations.
+
+00:03:26.000 --> 00:03:32.900
+Both wall speeds are zero. Four iterations give 0.9375 liters per second.
+
+00:03:39.000 --> 00:03:45.526
+Eight iterations give about 1.172 liters per second and 2.344 watts.
+
+00:03:47.000 --> 00:03:54.767
+Trapezoidal integration then gives a limiting flow of 1.25 liters per second and power of 2.5 watts.
+
+00:03:56.000 --> 00:04:09.900
+The steady curve averages two thirds of its centre speed, giving about 1.333 liters per second. Straight trapezoids underestimate the area under the curve. Refining the grid reduces this integration error.
+
+00:04:11.000 --> 00:04:17.584
+Iterations approach the solution on the chosen mesh. Check spacing to improve the physical flow estimate.

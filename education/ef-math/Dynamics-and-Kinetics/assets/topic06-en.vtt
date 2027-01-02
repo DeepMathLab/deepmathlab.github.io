@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:09.633
+A load may resist an initial pull. Find the limit of static friction.
+
+00:00:11.000 --> 00:00:17.485
+A battery sled stays put until we pull a little harder. How does friction change when sliding begins?
+
+00:00:18.000 --> 00:00:28.648
+At rest friction matches the required force up to a limit. Exceed it and sliding begins with a smaller kinetic friction in this model. Each experiment starts from rest.
+
+00:00:30.000 --> 00:00:38.000
 Start the sled from rest for each new horizontal force.
 
-00:00:08.000 --> 00:00:16.000
+00:00:38.000 --> 00:00:46.000
 While the sled remains still, friction balances the applied force.
 
-00:00:16.000 --> 00:00:24.000
+00:00:46.000 --> 00:00:54.000
 Forty newtons brings static friction right up to its limit.
 
-00:00:24.000 --> 00:00:32.000
+00:00:54.000 --> 00:01:02.000
 Push slightly harder and sliding reduces friction to thirty newtons.
 
-00:00:32.000 --> 00:00:40.000
+00:01:02.000 --> 00:01:10.000
 Fifty newtons moves the sled one meter in the first second.
 
-00:00:40.000 --> 00:00:48.000
+00:01:10.000 --> 00:01:18.000
 Will the same force start the sled on this rougher surface?
+
+00:01:18.000 --> 00:01:24.462
+While the platform stays still, static friction grows to balance the horizontal pull until it reaches its limit.
+
+00:01:25.000 --> 00:01:31.001
+Multiply by the static friction coefficient 0.4 for a limit of 40 newtons.
+
+00:01:35.000 --> 00:01:40.002
+Up to 40 newtons friction balances the pull and displacement stays zero.
+
+00:01:45.000 --> 00:01:57.643
+The sled travels 1 meter in its first second. Of 50 joules supplied, 30 joules goes to friction and 20 joules to kinetic energy. A stationary sled receives zero mechanical work.
+
+00:01:59.000 --> 00:02:06.133
+A horizontal push of 9 newtons acts on a resting object. Find the actual static friction magnitude.
+
+00:02:07.000 --> 00:02:10.780
+Static friction balances a horizontal push below its limit.
+
+00:02:13.000 --> 00:02:16.674
+The smaller push needs just 9 newtons to balance it.
+
+00:02:21.000 --> 00:02:25.278
+The result is 9. Compare the intermediate values with your own work.
+
+00:02:25.508 --> 00:02:28.524
+The value 15 newtons is only the limit.
+
+00:02:30.000 --> 00:02:40.260
+A motor pulls a resting battery sled on a level track. The static and kinetic coefficients are 0.4 and 0.3. Ignore other resistance.
+
+00:02:41.000 --> 00:02:48.037
+Compare motor work over the first second of separate trials with constant pulls of 40 newtons and 50 newtons.
+
+00:02:49.000 --> 00:02:55.991
+An applied force does no mechanical work without displacement, so first check whether the pull overcomes static friction.
+
+00:02:57.000 --> 00:03:03.134
+At the 40 newtons limit the sled stays still, so zero displacement gives 0 joules.
+
+00:03:04.000 --> 00:03:10.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:12.000 --> 00:03:17.729
+Including negative 30 joules of friction work gives a kinetic energy gain of 20 joules.
+
+00:03:19.000 --> 00:03:22.544
+What if the pull drops to 40 newtons during sliding?
+
+00:03:25.000 --> 00:03:31.768
+A stationary load receives no mechanical work from the pull. The motor may still consume electricity.

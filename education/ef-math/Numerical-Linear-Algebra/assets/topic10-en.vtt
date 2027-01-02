@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.707
+Unequal cooling paths make temperature calculations progress unevenly. We need updates that preserve conditions already satisfied.
+
+00:00:15.000 --> 00:00:23.873
+An iteration for two heater temperatures can undo progress made in the previous step. How can we choose a direction that preserves that progress?
+
+00:00:25.000 --> 00:00:30.058
+Use the inner product defined by the symmetric positive definite matrix A.
+
+00:00:36.000 --> 00:00:44.000
 Compute the temperature rises along two separate heat removal paths.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 Use the residual left after the first step to choose another direction.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 At a ratio of three, two steepest descent steps leave a quarter of the initial residual.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Moving along a conjugate direction preserves the condition already achieved.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 At ratio nine, two steepest descent steps leave sixty four percent. Conjugate gradients leave zero.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 Will two steps still suffice as the paths become more different?
+
+00:01:24.000 --> 00:01:31.267
+On a quadratic bowl, first minimize along one direction, then move along another direction that preserves the earlier optimum.
+
+00:01:32.000 --> 00:01:40.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:41.000 --> 00:01:49.021
+Add 0.25 times the old direction to get (0.75, negative 0.25).
+
+00:01:51.000 --> 00:02:00.749
+A times the new direction gives (0.75, negative 0.75), whose dot product with the first direction is zero.
+
+00:02:02.000 --> 00:02:04.959
+Find how far to move along that direction.
+
+00:02:10.000 --> 00:02:13.391
+Divide squared residual norm by directional curvature.
+
+00:02:16.000 --> 00:02:24.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:25.000 --> 00:02:30.183
+The result is 0.25. Compare the intermediate values with your own work.
+
+00:02:30.413 --> 00:02:35.305
+Its zero dot product with the original direction confirms the line minimum.
+
+00:02:36.000 --> 00:02:41.157
+Divide residual length after two steps by its initial length for comparison.
+
+00:02:46.000 --> 00:02:54.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:02:55.000 --> 00:02:59.695
+Compare the residual norm after two steps with its initial value for each method.
+
+00:03:01.000 --> 00:03:07.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:08.000 --> 00:03:12.422
+The ratio rises from 25 percent to 64 percent.
+
+00:03:15.000 --> 00:03:25.335
+Conjugate gradients leave a residual orthogonal to two independent directions. In a plane that means zero, giving 0 percent in both cases up to rounding.
+
+00:03:26.000 --> 00:03:28.219
+No second direction is needed.
+
+00:03:32.000 --> 00:03:39.767
+Preserving earlier progress avoids repeated corrections. Check symmetry and positive definiteness before using this method.

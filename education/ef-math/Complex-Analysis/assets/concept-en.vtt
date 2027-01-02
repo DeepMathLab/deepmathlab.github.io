@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.809
+Alternating voltage and current may peak at different times. Plot magnitude and phase together on a plane.
+
+00:00:13.000 --> 00:00:23.352
+Changing a component on the same alternating voltage supply changes the current even though resistance stays fixed. Can a right triangle help us explain the change?
+
+00:00:24.000 --> 00:00:36.728
+Impedance describes opposition to alternating current. Plot resistance horizontally and the other component, reactance, vertically. The distance from the origin gives the magnitude of the impedance.
+
+00:00:38.000 --> 00:00:46.000
 How can an arrow in a plane represent impedance in an alternating current circuit?
 
-00:00:08.000 --> 00:00:16.000
+00:00:46.000 --> 00:00:54.000
 Resistance runs horizontally and reactance vertically. The two components form a right angle.
 
-00:00:16.000 --> 00:00:24.000
+00:00:54.000 --> 00:01:02.000
 With components of three and four ohms, the hypotenuse measures five ohms.
 
-00:00:24.000 --> 00:00:32.000
+00:01:02.000 --> 00:01:10.000
 Reverse just the vertical component. The arrow changes direction but keeps its length.
 
-00:00:32.000 --> 00:00:40.000
+00:01:10.000 --> 00:01:18.000
 As the arrow shortens, the same voltage produces a larger electric current.
 
-00:00:40.000 --> 00:00:48.000
+00:01:18.000 --> 00:01:26.000
 Can you explain why the current peaks when the vertical component vanishes?
+
+00:01:26.000 --> 00:01:33.050
+Plot resistance and reactance on perpendicular axes and measure the distance from the origin to obtain the impedance magnitude.
+
+00:01:34.000 --> 00:01:49.810
+Let i denote a number whose square is negative 1. The root mean square value equals the constant DC value that produces the same average heating in a resistor. Given 12 volts root mean square voltage, find the corresponding root mean square current.
+
+00:01:52.000 --> 00:02:00.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:02:02.000 --> 00:02:08.844
+Compare the result with your prediction. Would the conclusion still hold if one of the conditions changed slightly?
+
+00:02:12.000 --> 00:02:19.275
+The modulus measures distance from the origin to the point (negative 5,12) in the complex plane.
+
+00:02:20.000 --> 00:02:22.292
+Combine perpendicular components.
+
+00:02:26.000 --> 00:02:28.623
+Its positive square root is 13.
+
+00:02:33.000 --> 00:02:37.452
+The result is 13. Compare the intermediate values with your own work.
+
+00:02:37.682 --> 00:02:44.810
+Moving left does not give a negative length. Reflecting the horizontal coordinate to 5 still gives 13.
+
+00:02:46.000 --> 00:02:52.671
+A sinusoidal source supplies 12 volts effective voltage to a series load with 3 ohms resistance.
+
+00:02:54.000 --> 00:03:01.312
+Change reactance from negative 4 ohms to 0 ohms. How do current and the rate of heating in the resistor change?
+
+00:03:02.000 --> 00:03:08.989
+As the magnitude of reactance falls, the effective current rises. Resistive heating scales with the square of that current.
+
+00:03:10.000 --> 00:03:16.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:17.000 --> 00:03:23.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:25.000 --> 00:03:28.053
+Multiply squared current by resistance.
+
+00:03:31.000 --> 00:03:35.007
+The phase difference between voltage and current changes sign.
+
+00:03:39.000 --> 00:03:45.246
+Reducing reactance magnitude can raise current at fixed voltage. Check resistive heating too.

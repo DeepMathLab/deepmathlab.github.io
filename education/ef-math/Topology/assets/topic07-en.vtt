@@ -1,19 +1,76 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.543
+Dividing a tank surface into panels creates more seams. Separate panel layout from the structure of the tank itself.
+
+00:00:14.000 --> 00:00:25.077
+A heat storage tank has a shell assembled from panels. Splitting one side panel diagonally adds a seam. Can we find a number that stays unchanged for the same surface?
+
+00:00:26.000 --> 00:00:31.437
+Drawing a diagonal adds one edge and one face, whose contributions cancel.
+
+00:00:36.000 --> 00:00:44.000
 Close the prism and count its vertices, edges and faces.
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 The two rims and the vertical edges give three equal groups.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 A square prism has eight vertices and twelve edges in all.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Include the faces of a hexagonal prism and the characteristic stays two.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 Inspecting each edge takes two watt hours. The octagonal prism needs forty eight watt hours.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 How does the characteristic change if we remove just the top panel?
+
+00:01:24.000 --> 00:01:31.293
+A diagonal splitting a tank panel adds both an edge and a face, so their contributions cancel in the Euler characteristic.
+
+00:01:32.000 --> 00:01:43.924
+On a closed pentagonal prism each end has five vertices. Edges come in three groups of five, around both rims and between them. Five side panels and two ends give seven faces.
+
+00:01:45.000 --> 00:01:48.744
+Splitting a side into triangles adds no vertices.
+
+00:01:54.000 --> 00:01:57.446
+Remove only the top panel, keeping its rim.
+
+00:02:04.000 --> 00:02:10.569
+Combine counts of vertices, edges and faces to find the Euler characteristic of a cube surface.
+
+00:02:12.000 --> 00:02:14.524
+Count each edge of the cube surface once.
+
+00:02:18.000 --> 00:02:22.167
+Subtract twelve edges from eight vertices and add six faces.
+
+00:02:24.000 --> 00:02:28.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:30.000 --> 00:02:38.275
+Assemble a closed thermal storage tank casing with one panel per face. Assume inspection consumes 2 watt hours per edge.
+
+00:02:39.000 --> 00:02:45.014
+How do inspection energy and Euler characteristic change from a square to an octagonal prism?
+
+00:02:46.000 --> 00:02:53.455
+Equal Euler characteristics can hide different edge counts, so multiply the inspection energy per edge by the actual count.
+
+00:02:54.000 --> 00:03:00.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:01.000 --> 00:03:07.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:09.000 --> 00:03:14.928
+Compare the result with the original question. What decision does the calculation support?
+
+00:03:16.000 --> 00:03:25.402
+Remove the top panel but leave its rim. Losing one face lowers the characteristic to 1. Edge inspections still require 48 watt hours.
+
+00:03:26.000 --> 00:03:35.160
+Extra edges can raise inspection energy without changing the Euler characteristic. Structural checks and cost estimates need different information.

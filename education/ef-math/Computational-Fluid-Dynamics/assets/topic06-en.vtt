@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.642
+Computed temperature patterns can blur inside insulated pipes. Check whether heat actually escaped.
+
+00:00:13.000 --> 00:00:21.649
+Hot water moves one meter in one second around an insulated loop. If the computed peak spreads out, has thermal energy gone missing?
+
+00:00:23.000 --> 00:00:32.557
+Repeated averaging can blur an edge even in pure transport. To distinguish this numerical diffusion from heat loss, add the energy in all cells.
+
+00:00:34.000 --> 00:00:42.000
 Move a patch of hot water around a loop for one second.
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 Moving a full cell each step preserves the temperature profile.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 Two half cell steps leave a peak of forty degrees Celsius.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 Finer cells recover more of the peak over the same second.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 Weight each temperature rise by cell length and heat capacity per meter. The sum stays forty kilojoules.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Can a lower peak alone tell us that heat escaped?
+
+00:01:22.000 --> 00:01:28.967
+Repeatedly splitting a moving hot region between cells can lower its peak temperature even when physical diffusion is absent.
+
+00:01:30.000 --> 00:01:37.927
+Divide a 4 meters loop into 1 meter cells. One is at 60 degrees Celsius and the others at 20 degrees Celsius.
+
+00:01:39.000 --> 00:01:50.604
+Average each cell with its left neighbor to advance half a cell. The two warm cells reach 40 degrees Celsius each. The next step gives 30, 40 and 30 degrees Celsius.
+
+00:01:52.000 --> 00:02:04.431
+Excesses of 10, 20 and 10 kelvin still give 40 kJ after multiplying by cell heat capacity. A grid with a quarter of the cell width must use a quarter of the heat capacity per cell.
+
+00:02:05.000 --> 00:02:10.684
+Three cells form a ring with flow to the right. Find the largest reading after one step.
+
+00:02:12.000 --> 00:02:15.746
+One rightward upwind step on a periodic grid spreads the peak.
+
+00:02:18.000 --> 00:02:27.888
+With Courant number 0.5 each cell averages its old value with its left neighbor. The first wraps to the last, giving 0, 4 and 4.
+
+00:02:29.000 --> 00:02:33.185
+The result is 4. Compare the intermediate values with your own work.
+
+00:02:33.415 --> 00:02:39.872
+The maximum drops from 8 to 4 while the sum stays 8. The peak has spread into the neighboring cell.
+
+00:02:41.000 --> 00:02:48.757
+Insulate the walls and measure excess energy relative to 20 degrees Celsius. Each cell crossing takes two steps.
+
+00:02:50.000 --> 00:02:55.673
+Compare peak temperature and excess heat after one second with one and four cells per meter.
+
+00:02:57.000 --> 00:03:04.491
+Shorter cells hold less heat at the same temperature, so weight the summed excess temperatures by cell length and heat capacity per length.
+
+00:03:06.000 --> 00:03:15.192
+With one cell per meter the excesses are 10, 20 and 10 kelvin. The peak is 40 degrees Celsius and the excesses sum to 40 kelvin.
+
+00:03:16.000 --> 00:03:25.694
+Four cells per meter require eight averages. The peak is about 52.81 degrees Celsius and excesses sum to 160 kelvin.
+
+00:03:27.000 --> 00:03:31.260
+Multiply each sum by cell length and heat capacity per length.
+
+00:03:33.000 --> 00:03:39.458
+Four shifts retain 60 degrees Celsius. Reducing the time step alone can lower the peak.
+
+00:03:41.000 --> 00:03:47.626
+Different peak temperatures can coexist with equal excess heat. Weight temperature sums by cell size.

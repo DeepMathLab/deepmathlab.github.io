@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-A hybrid model can read nearby features and distant ones together.
+00:00:05.000 --> 00:00:11.566
+Battery heating can span several regions. Consider distant conditions when interpreting a local signal.
 
-00:00:08.000 --> 00:00:16.000
-Turn the two scores into weights and mix the temperature rises.
+00:00:13.000 --> 00:00:24.914
+The temperature rises in two image regions stay fixed at 2 kelvin nearby and 8 kelvin farther away. Can changing how we combine those readings alter the decision to recheck the nearby site?
 
-00:00:16.000 --> 00:00:24.000
-Equal weights give the midpoint of five kelvins in our example.
-
-00:00:24.000 --> 00:00:32.000
-A little more weight on the distant region brings us above five kelvins.
-
-00:00:32.000 --> 00:00:40.000
-With two thirds on the distant region, six kelvins triggers a recheck.
+00:00:26.000 --> 00:00:39.374
+A hybrid model uses convolution to collect local features and self-attention to compare them. Attention converts comparison scores into weights that sum to one, determining how much each region contributes.
 
 00:00:40.000 --> 00:00:48.000
+A hybrid model can read nearby features and distant ones together.
+
+00:00:48.000 --> 00:00:56.000
+Turn the two scores into weights and mix the temperature rises.
+
+00:00:56.000 --> 00:01:04.000
+Equal weights give the midpoint of five kelvins in our example.
+
+00:01:04.000 --> 00:01:12.000
+A little more weight on the distant region brings us above five kelvins.
+
+00:01:12.000 --> 00:01:20.000
+With two thirds on the distant region, six kelvins triggers a recheck.
+
+00:01:20.000 --> 00:01:28.000
 Does a larger mixture mean the nearby region actually got warmer?
+
+00:01:28.000 --> 00:01:33.786
+Comparing local features from distant regions can reveal repeated temperature patterns across an image.
+
+00:01:35.000 --> 00:01:42.795
+Softmax divides each result by their sum. In this example a mixed value of at least 6 kelvin triggers a recheck.
+
+00:01:45.000 --> 00:01:53.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:54.000 --> 00:02:05.915
+A recheck starts even though the local rise remains 2 kelvin. The distant region now contributes more to the mixture. Its weight of two thirds tells us nothing directly about fault probability.
+
+00:02:07.000 --> 00:02:11.986
+Blend the local pattern result with the attention result using their assigned weights.
+
+00:02:14.000 --> 00:02:16.680
+Blend the two paths using the stated weights.
+
+00:02:20.000 --> 00:02:28.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:29.000 --> 00:02:33.255
+The result is 7. Compare the intermediate values with your own work.
+
+00:02:33.485 --> 00:02:40.139
+Moving forty percent of the gap from 5 toward 10 adds 2, confirming 7 lies between them.
+
+00:02:41.000 --> 00:02:50.764
+Nearby and distant regions have warmed by 2 kelvin and 8 kelvin. A hypothetical rule rechecks the nearby region when the mixed feature reaches 6 kelvin.
+
+00:02:52.000 --> 00:03:00.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:03:01.000 --> 00:03:07.036
+Distinguish the local reading from the blended feature because heat in a distant region can trigger another inspection.
+
+00:03:08.000 --> 00:03:12.082
+Equal scores split the weights evenly, giving 5 kelvin.
+
+00:03:14.000 --> 00:03:20.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:22.000 --> 00:03:28.523
+The nearby rise remains 2 kelvin, so interpreting the mixture as a local measurement would mislead.
+
+00:03:30.000 --> 00:03:39.309
+Add the same number to both scores. Their exponentials scale by the same factor, which cancels in the fraction. The output stays fixed.
+
+00:03:40.000 --> 00:03:46.780
+A distant hot spot can raise a review score. Avoid interpreting that score as a local temperature measurement.

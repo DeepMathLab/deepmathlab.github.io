@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:11.749
+Fibers create preferred paths for heat in a cooling material. Explore what happens when those paths tilt.
+
+00:00:13.000 --> 00:00:21.086
+Can heat flow upward when temperature drops only horizontally? Consider a plate with highly conducting fibers set at an angle.
+
+00:00:22.000 --> 00:00:33.144
+Keep laboratory directions fixed and rotate the fibers themselves. Split the temperature drop along and across the fibers to apply the correct conductivity to each component.
+
+00:00:34.000 --> 00:00:42.000
 Rotate the fibers in a plate that gets cooler toward the right.
 
-00:00:08.000 --> 00:00:16.000
+00:00:42.000 --> 00:00:50.000
 Compute the contributions along and across the fibers separately first.
 
-00:00:16.000 --> 00:00:24.000
+00:00:50.000 --> 00:00:58.000
 At forty five degrees six watts per square meter flow upward.
 
-00:00:24.000 --> 00:00:32.000
+00:00:58.000 --> 00:01:06.000
 When the fibers stand vertically the upward heat flux vanishes.
 
-00:00:32.000 --> 00:00:40.000
+00:01:06.000 --> 00:01:14.000
 Across half a square meter, three watts now flow downward.
 
-00:00:40.000 --> 00:00:48.000
+00:01:14.000 --> 00:01:22.000
 Will the fiber angle still matter if both conductivities are equal?
+
+00:01:22.000 --> 00:01:28.578
+When the material axes are tilted, a purely horizontal temperature gradient can drive heat along a diagonal.
+
+00:01:30.000 --> 00:01:38.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:39.000 --> 00:01:47.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:49.000 --> 00:01:56.845
+The horizontal part stays fixed and the vertical part flips sign. Equal conductivities would make the vertical part zero.
+
+00:01:58.000 --> 00:02:06.169
+The vertical temperature gradient is zero. Find the vertical heat flux in a material whose conductivity depends on direction.
+
+00:02:07.000 --> 00:02:11.415
+The off-diagonal term couples a horizontal gradient to vertical flux.
+
+00:02:13.000 --> 00:02:17.073
+The minus sign in the conduction law changes the result to 2.
+
+00:02:22.000 --> 00:02:26.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:26.415 --> 00:02:35.519
+The coupling coefficient of 1 converts a horizontal gradient into upward flow. With zero coupling, the vertical flux here would vanish.
+
+00:02:37.000 --> 00:02:42.865
+Take upward as positive across a horizontal cut of area 0.5 square meters.
+
+00:02:45.000 --> 00:02:52.656
+How does signed upward heat transfer change as the fiber angle goes from 45 degrees to negative 45 degrees?
+
+00:02:54.000 --> 00:03:00.653
+Reversing fiber tilt flips the vertical heat flux, so keep its sign when multiplying by the surface area.
+
+00:03:02.000 --> 00:03:08.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:09.000 --> 00:03:15.771
+At negative 45 degrees only the sine switches sign, giving negative 6 watts per square meter.
+
+00:03:17.000 --> 00:03:19.966
+The magnitudes match and directions reverse.
+
+00:03:23.000 --> 00:03:26.665
+Equal conductivities make qᵧ zero at every angle.
+
+00:03:29.000 --> 00:03:36.709
+Reversing fiber tilt changes the lateral heat flow direction. Check whether the actual boundary permits heat to escape.

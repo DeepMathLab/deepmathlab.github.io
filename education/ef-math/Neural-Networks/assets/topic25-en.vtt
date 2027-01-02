@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-How long can a recurrent network remember a single pulse of vibration?
+00:00:05.000 --> 00:00:12.191
+Wind turbine vibrations can be brief. Investigate how long an earlier pulse influences later decisions.
 
-00:00:08.000 --> 00:00:16.000
-Multiply the previous state by a weight and gently compress large values.
+00:00:13.000 --> 00:00:24.190
+A generator produces a single vibration pulse and then falls silent. How long will a recurrent neural network retain a trace of that first event? Check at one-second intervals.
 
-00:00:16.000 --> 00:00:24.000
-After two steps the state is still above our threshold of zero point one.
-
-00:00:24.000 --> 00:00:32.000
-Repeating the calculation leaves a smaller trace of the original vibration.
-
-00:00:32.000 --> 00:00:40.000
-After four steps the trace falls below the display threshold.
+00:00:25.000 --> 00:00:39.167
+A recurrent neural network summarises earlier information in a hidden state and reuses it at the next step. The hyperbolic tangent function, tanh, compresses even large inputs into the range between negative 1 and 1.
 
 00:00:40.000 --> 00:00:48.000
+How long can a recurrent network remember a single pulse of vibration?
+
+00:00:48.000 --> 00:00:56.000
+Multiply the previous state by a weight and gently compress large values.
+
+00:00:56.000 --> 00:01:04.000
+After two steps the state is still above our threshold of zero point one.
+
+00:01:04.000 --> 00:01:12.000
+Repeating the calculation leaves a smaller trace of the original vibration.
+
+00:01:12.000 --> 00:01:20.000
+After four steps the trace falls below the display threshold.
+
+00:01:20.000 --> 00:01:28.000
 Why does the trace still shrink with a weight of one?
+
+00:01:28.000 --> 00:01:33.841
+Even with no new vibration, the hidden state can keep a previous pulse visible for several seconds.
+
+00:01:35.000 --> 00:01:49.648
+Start with state one and zero subsequent inputs. Each second, multiply the previous state by 0.5 and apply tanh. Read the graph using a rule that keeps the event displayed while the state is at least 0.1.
+
+00:01:51.000 --> 00:02:00.307
+Retaining full precision throughout gives approximately 0.1130 and 0.0565 at seconds three and four.
+
+00:02:03.000 --> 00:02:11.785
+The trace clears 0.1 at three seconds but falls below it at four. The event display would stop while the graph still shows the state.
+
+00:02:15.000 --> 00:02:20.318
+Apply the rule of half the previous state plus the current input for two time steps.
+
+00:02:22.000 --> 00:02:25.025
+Feed the updated state into the linear recurrence.
+
+00:02:28.000 --> 00:02:36.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:37.000 --> 00:02:41.231
+The result is 3. Compare the intermediate values with your own work.
+
+00:02:41.461 --> 00:02:45.235
+The initial state is halved twice and the first input once.
+
+00:02:46.000 --> 00:02:55.670
+After one vibration pulse no new signal arrives. Each step is one second. Display an event while its hidden state is at least 0.1.
+
+00:02:57.000 --> 00:03:05.121
+Read the question and identify the quantity to calculate. Before comparing outcomes, check which conditions change.
+
+00:03:06.000 --> 00:03:12.272
+Carry the state forward after the vibration ends and round only at the end to locate when the indicator disappears.
+
+00:03:13.000 --> 00:03:17.047
+At one second the state is about 0.462.
+
+00:03:19.000 --> 00:03:23.937
+At two seconds about 0.227 keeps the indicator on.
+
+00:03:25.000 --> 00:03:36.640
+Keep full precision between steps. The next states are about 0.1130 and 0.0565. The indicator disappears at four seconds.
+
+00:03:38.000 --> 00:03:41.566
+The state decays while the linear trace stays at one.
+
+00:03:44.000 --> 00:03:51.192
+Stored state can sustain an alert without new input. Distinguish alert duration from actual vibration duration.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:13.282
+Fault probability alone cannot choose an inspection time. Compare losses from inspection and continued operation in common units.
+
+00:00:14.000 --> 00:00:23.915
+Stopping for inspection costs some generation. Running until a fault can cost more. At what fault probability does inspection save energy on average?
+
+00:00:25.000 --> 00:00:33.743
+Multiply the energy lost in each outcome by its probability and add. This expected loss describes the average over repeated decisions.
+
+00:00:35.000 --> 00:00:43.000
 Inspection means missing some generation. When does it make sense to inspect?
 
-00:00:08.000 --> 00:00:16.000
+00:00:43.000 --> 00:00:51.000
 Multiply the failure probability by the energy lost during failure to find the expected loss.
 
-00:00:16.000 --> 00:00:24.000
+00:00:51.000 --> 00:00:59.000
 At twenty percent risk, both choices lose the same energy on average.
 
-00:00:24.000 --> 00:00:32.000
+00:00:59.000 --> 00:01:07.000
 At twenty five percent risk, waiting loses fifteen kilowatt hours on average.
 
-00:00:32.000 --> 00:00:40.000
+00:01:07.000 --> 00:01:15.000
 Choosing inspection in this case saves three kilowatt hours of energy on average.
 
-00:00:40.000 --> 00:00:48.000
+00:01:15.000 --> 00:01:23.000
 Raise the risk again. How large is the gap between the expected losses?
+
+00:01:23.000 --> 00:01:27.881
+Compare the cost of maintenance with the cost of missing a fault weighted by its probability.
+
+00:01:29.000 --> 00:01:38.351
+Inspection always costs 12 kilowatt hours. Continuing costs 60 kilowatt hours if a fault occurs and 0 kilowatt hours otherwise.
+
+00:01:39.000 --> 00:01:47.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:48.000 --> 00:01:59.256
+At 25 percent the loss reaches 15 kilowatt hours, above inspection cost. This model compares energy alone. Actual safety requirements still apply.
+
+00:02:00.000 --> 00:02:05.280
+Find the average loss per trial over many repetitions under the same conditions.
+
+00:02:08.000 --> 00:02:10.225
+Weight each loss by its probability.
+
+00:02:14.000 --> 00:02:16.574
+Together the expected loss is 2.
+
+00:02:21.000 --> 00:02:25.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:25.415 --> 00:02:32.457
+An individual loss is either 0 or 10. An expected loss of 2 does not mean every trial costs 2.
+
+00:02:33.000 --> 00:02:43.978
+Consider one period for a hypothetical generator. Inspection forgoes 12 kilowatt hours and prevents failure. Otherwise a failure would lose 60 kilowatt hours.
+
+00:02:45.000 --> 00:02:52.867
+When posterior risk rises from 15 percent to 25 percent, does the action minimizing average loss change?
+
+00:02:54.000 --> 00:03:01.506
+Find the probability where inspection cost equals the expected loss of missing a fault to identify when the preferred action switches.
+
+00:03:03.000 --> 00:03:09.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:10.000 --> 00:03:11.774
+The options are tied.
+
+00:03:16.000 --> 00:03:25.651
+At 25 percent, waiting loses either 0 or 60 kilowatt hours in one trial. Inspection saves an average of 3 kilowatt hours.
+
+00:03:27.000 --> 00:03:30.973
+This simplified comparison considers only lost energy.
+
+00:03:35.000 --> 00:03:44.358
+Crossing the probability threshold changes the action with lower expected loss. Safety requirements take priority over cost comparisons.

@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
-How quickly does a tank of hot water cool as cold water flows in?
+00:00:05.000 --> 00:00:10.725
+Tank temperature can change at constant water level. Follow the heat carried by the water.
 
-00:00:08.000 --> 00:00:16.000
-Replacing one fifth of the water brings the temperature from sixty to fifty-two degrees.
+00:00:12.000 --> 00:00:25.743
+Cold water enters a hot tank while an equal amount flows out. At which whole-second reading will the temperature first reach 45 degrees Celsius or below? Compare one exchange per second with continuous mixing.
 
-00:00:16.000 --> 00:00:24.000
-Why does the temperature fall less during the second step than during the first?
-
-00:00:24.000 --> 00:00:32.000
-Both calculations now predict a coolant temperature below forty-five degrees on the Celsius scale.
-
-00:00:32.000 --> 00:00:40.000
-As the tank cools, water leaving the tank carries away less heat each second.
+00:00:27.000 --> 00:00:39.033
+With constant volume, track only the heat carried in and out. At an exchange rate of 20 percent per second, the excess over inlet temperature determines how quickly the tank cools.
 
 00:00:40.000 --> 00:00:48.000
+How quickly does a tank of hot water cool as cold water flows in?
+
+00:00:48.000 --> 00:00:56.000
+Replacing one fifth of the water brings the temperature from sixty to fifty-two degrees.
+
+00:00:56.000 --> 00:01:04.000
+Why does the temperature fall less during the second step than during the first?
+
+00:01:04.000 --> 00:01:12.000
+Both calculations now predict a coolant temperature below forty-five degrees on the Celsius scale.
+
+00:01:12.000 --> 00:01:20.000
+As the tank cools, water leaving the tank carries away less heat each second.
+
+00:01:20.000 --> 00:01:28.000
 Which curve assumes the outflow stays at the hotter temperature throughout each step?
+
+00:01:28.000 --> 00:01:34.317
+Equal water inflow and outflow can still change stored thermal energy when the entering and leaving temperatures differ.
+
+00:01:36.000 --> 00:01:40.375
+Water at 20 degrees Celsius enters at 2 liters per second.
+
+00:01:45.000 --> 00:01:53.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:55.000 --> 00:02:13.582
+At two seconds we get about 46.81 degrees Celsius and at three about 41.95 degrees Celsius. Three is the first whole second that works. The outflow also cools, explaining why the continuous value exceeds the stepped 40.48 degrees Celsius.
+
+00:02:15.000 --> 00:02:19.917
+Find the volume change in a tank during four seconds of inflow and outflow.
+
+00:02:22.000 --> 00:02:25.020
+Accumulate the net inflow of incompressible fluid.
+
+00:02:28.000 --> 00:02:36.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:37.000 --> 00:02:41.278
+The result is 12. Compare the intermediate values with your own work.
+
+00:02:41.508 --> 00:02:45.012
+Final volume would require the initial volume.
+
+00:02:46.000 --> 00:03:00.548
+Cold water enters a mixing tank continuously. At each whole second, check whether the water that began at 60 degrees Celsius has reached 45 degrees Celsius or less. Use the continuous mixing model as a reference.
+
+00:03:02.000 --> 00:03:13.295
+The target is 45 degrees Celsius or less. Do the one-second calculation and the continuous mixing model agree at 2 and 3 seconds? Explain the direction of the error.
+
+00:03:14.000 --> 00:03:22.124
+Using the starting temperature for outflow throughout a step overestimates heat removal as the tank cools, so compare against continuous mixing.
+
+00:03:23.000 --> 00:03:29.449
+Continuous mixing gives about 46.81 degrees Celsius. Both are above the target.
+
+00:03:30.000 --> 00:03:44.006
+At 3 seconds the values are 40.48 degrees Celsius and about 41.95 degrees Celsius. Both are below 45 degrees Celsius, so both first meet the target at the 3 seconds check.
+
+00:03:45.000 --> 00:03:54.225
+A one-second step removes more heat than the continuous model. At 3 seconds the estimate is low by about 1.47 degrees Celsius.
+
+00:03:55.000 --> 00:04:07.691
+Change the target to 41 degrees Celsius or below. Now the decisions differ at 3 seconds. At 4 seconds the continuous temperature is about 37.97 degrees Celsius.
+
+00:04:09.000 --> 00:04:15.477
+Holding outlet temperature fixed can exaggerate cooling. Check time steps near the target temperature.

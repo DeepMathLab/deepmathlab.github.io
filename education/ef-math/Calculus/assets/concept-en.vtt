@@ -1,22 +1,82 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.587
+Solar power rises quickly as clouds clear. A battery controller must decide how rapidly to ease off discharge.
+
+00:00:14.000 --> 00:00:23.111
+A solar panel's meter reads 3 kilowatts one hour after sunrise. Can that single reading tell us how quickly power is increasing right now?
+
+00:00:24.000 --> 00:00:35.313
+Divide the change in power by the elapsed time to find the average rate. As the readings move closer in time, the line joining the two points approaches the tangent at the first point.
+
+00:00:36.000 --> 00:00:44.000
 Imagine this four-hour solar power curve. How fast is the output rising at the first hour?
 
-00:00:08.000 --> 00:00:16.000
+00:00:44.000 --> 00:00:52.000
 The output is three kilowatts after one hour. After two hours it reaches four kilowatts.
 
-00:00:16.000 --> 00:00:24.000
+00:00:52.000 --> 00:01:00.000
 Divide the rise in power by the elapsed time. Here the average increase is one kilowatt per hour.
 
-00:00:24.000 --> 00:00:32.000
+00:01:00.000 --> 00:01:08.000
 Move the second point closer to the first. The slope approaches two as the time gap shrinks.
 
-00:00:32.000 --> 00:00:40.000
+00:01:08.000 --> 00:01:16.000
 The limiting slope is the derivative. Here the power is rising at two kilowatts per hour.
 
-00:00:40.000 --> 00:00:48.000
+00:01:16.000 --> 00:01:24.000
 At two hours the tangent is horizontal. Output peaks at four kilowatts.
 
-00:00:48.000 --> 00:00:56.000
+00:01:24.000 --> 00:01:32.000
 At three hours the slope is negative. Output is still positive, but it is falling.
+
+00:01:32.000 --> 00:01:37.748
+Zoom in on a smooth solar power curve and its tangent shows how quickly power is changing right now.
+
+00:01:39.000 --> 00:01:47.001
+Match each symbol on screen to a quantity in the problem. Writing the conditions as a relation connects the unknown to the measurements.
+
+00:01:48.000 --> 00:01:56.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:57.000 --> 00:02:04.691
+The limiting rate of 2 kilowatts per hour is the derivative at hour one. At hour three the output is again 3 kilowatts.
+
+00:02:11.000 --> 00:02:16.863
+The prime asks how fast power changes at time 2. Read the slope of the tangent there.
+
+00:02:18.000 --> 00:02:20.600
+Differentiate before inserting the time.
+
+00:02:24.000 --> 00:02:32.366
+Now follow the arithmetic. Carry out one operation at a time, and mark where each intermediate value enters the next step.
+
+00:02:33.000 --> 00:02:37.185
+The result is 2. Compare the intermediate values with your own work.
+
+00:02:37.415 --> 00:02:40.848
+At times 1 and 3 the powers are 5 and 9.
+
+00:02:42.000 --> 00:02:44.910
+A load draws a steady 4 kilowatts.
+
+00:02:50.000 --> 00:02:58.590
+Predict the direction and rate of change of battery power at 1.5 hours and 2.5 hours. Move the time slider to check.
+
+00:03:00.000 --> 00:03:05.441
+With demand fixed, reverse the solar slope to tell when battery output must rise or fall.
+
+00:03:06.000 --> 00:03:12.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:13.000 --> 00:03:16.356
+Battery power is falling at 1 kilowatt per hour.
+
+00:03:20.000 --> 00:03:27.530
+The displayed slope changes to negative 1 kilowatt per hour, so battery power is rising at 1 kilowatt per hour.
+
+00:03:29.000 --> 00:03:41.299
+The tangent at 1.5 hours predicts 0.15 kilowatts from the battery 0.1 hours later. Check at 1.6 hours to find 0.16 kilowatts.
+
+00:03:42.000 --> 00:03:50.837
+The same power reading calls for opposite battery responses on rising and falling slopes. A changing load also contributes its own rate.

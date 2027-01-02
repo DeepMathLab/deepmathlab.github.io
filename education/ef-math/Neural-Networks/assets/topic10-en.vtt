@@ -1,19 +1,79 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:08.000
+00:00:05.000 --> 00:00:12.928
+Recognizing an electrode stripe may require seeing both edges together. Repeated small filters can widen the field of view.
+
+00:00:14.000 --> 00:00:25.138
+An electrode image contains a pattern 14 millimeters wide. If each small filter spans just three pixels, can a stack of them let one output see both ends of the pattern?
+
+00:00:26.000 --> 00:00:37.752
+The receptive field is the input region that can influence one output. Stacking small filters with stride one, as in VGGNet, adds one pixel of reach on each side per layer.
+
+00:00:39.000 --> 00:00:47.000
 Let’s stack small filters in sequence as V G G Net does.
 
-00:00:08.000 --> 00:00:16.000
+00:00:47.000 --> 00:00:55.000
 Each layer reaches one pixel farther out on either side.
 
-00:00:16.000 --> 00:00:24.000
+00:00:55.000 --> 00:01:03.000
 With two layers and four channels we need two hundred and eighty eight weights.
 
-00:00:24.000 --> 00:00:32.000
+00:01:03.000 --> 00:01:11.000
 Three layers still cover seven pixels with fewer channels here.
 
-00:00:32.000 --> 00:00:40.000
+00:01:11.000 --> 00:01:19.000
 At two millimeters per pixel, seven pixels cover the full fourteen millimeters.
 
-00:00:40.000 --> 00:00:48.000
+00:01:19.000 --> 00:01:27.000
 How wide must one filter be to match the reach of five layers?
+
+00:01:27.000 --> 00:01:34.182
+Stacking small windows expands coverage because each later layer combines features that already summarize nearby positions.
+
+00:01:35.000 --> 00:01:41.915
+Each pixel spans 2 millimeters and the pattern is centred on the output. Count weights excluding biases.
+
+00:01:46.000 --> 00:01:54.421
+Start with the given values and carry the first result into the next calculation. Check the order of operations and track each sign.
+
+00:01:55.000 --> 00:01:59.620
+Three layers cover the pattern, though recognition still needs testing.
+
+00:02:06.000 --> 00:02:13.662
+A receptive field spans inputs that can affect one output. Find its width after three layers of width three filters.
+
+00:02:15.000 --> 00:02:19.987
+Find the receptive field size. Each layer adds two positions at dilation one.
+
+00:02:21.000 --> 00:02:29.233
+With unit stride and dilation, each layer adds one position on either side. Width grows from 1 to 3, 5 and 7.
+
+00:02:30.000 --> 00:02:34.255
+The result is 7. Compare the intermediate values with your own work.
+
+00:02:34.485 --> 00:02:40.080
+Adding three widths to get 9 would count shared inputs of adjacent windows more than once.
+
+00:02:41.000 --> 00:02:49.837
+Each electrode pixel spans 2 millimeters. Check whether a centered stripe 14 millimeters wide fits in one output's receptive field.
+
+00:02:51.000 --> 00:02:57.796
+At four channels, does going from two to three layers give enough coverage? How many weights does it add?
+
+00:02:59.000 --> 00:03:05.604
+Multiply the receptive field width in pixels by the physical length per pixel to compare it with the electrode stripe.
+
+00:03:07.000 --> 00:03:13.120
+Start with the given values. Identify which conditions enter this first calculation.
+
+00:03:14.000 --> 00:03:20.692
+Carry the intermediate result forward. Keep the full precision until the last step if rounding is needed.
+
+00:03:22.000 --> 00:03:28.771
+The extra 144 weights give enough reach. Test recognition separately after training.
+
+00:03:30.000 --> 00:03:37.955
+What about a single width-seven layer? Three layers save 352, but intermediate maps also need memory.
+
+00:03:39.000 --> 00:03:46.746
+The theoretical receptive field spans the stripe. Test whether trained filters actually use information from both edges.
