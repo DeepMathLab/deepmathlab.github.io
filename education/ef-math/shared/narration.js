@@ -11,7 +11,10 @@ function channelClock(seconds){
 }
 function channelBanner(lang,n,home=false){
  const ko=lang==='ko';
- const count=ko?`기초 ${n}강 · 심화 응용 ${n}강 · 언어별 총 ${n*2}강`:`${n} foundations · ${n} applications · ${n*2} lessons per language`;
+ const live=home?Object.keys(published).filter(id=>id.endsWith('-'+lang)).length:
+  channelLessons[lang].flat().filter(film=>published[film.id]).length;
+ const count=ko?`기초 ${n}강 · 심화 응용 ${n}강 · 한국어 영상 ${live}/${n*2}편 공개`:
+  `${n} foundations · ${n} applications · ${live}/${n*2} English videos available`;
  return `<div class="channelBanner">
   <div><strong>YouTube · ${home?(ko?'20개 과목 · 167개 주제':'20 courses · 167 topics'):(ko?'한국어·영어 강의':'Korean and English lessons')}</strong>
    <p>${count}</p></div>
