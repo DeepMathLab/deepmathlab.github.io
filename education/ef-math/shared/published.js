@@ -98,5 +98,6 @@ const published={
  "06-04A-en": "imDKiXiPkY8",
  "06-04B-en": "7rYiHSHHySM",
  "07-01A-en": "dRZc5nTIEks",
- "07-01B-en": "az2eYSNuNHU"
+ "07-01B-en": "az2eYSNuNHU",
+ "07-02A-ko": "86n4GnLkRCM"
 };
