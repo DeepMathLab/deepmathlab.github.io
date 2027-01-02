@@ -63,7 +63,7 @@ get('main').innerHTML=`
    <article class="explain">
     <div class="lessonNav">
      <span class="sectionLabel">${icon('lab')} ${t('주제','Topic')} ${digits(unit+1)}</span>
-     <a class="link" href="#film${unit}">${icon('film',17)} ${t('강의 영상','Watch')}</a>
+     <a class="link" href="#film${unit}">${icon('film',17)} ${t('강의 대본','Transcript')}</a>
      <a class="link" href="#deepen">${t('심화 문제','Challenges')} ${icon('go',16)}</a>
      <a class="link" href="#energy">${t('에너지 응용','Energy lab')} ${icon('go',16)}</a>
     </div>
@@ -113,13 +113,13 @@ get('main').innerHTML=`
   ${id>=8?'<div id="practice" class="quiz"></div>':''}
   <section id="deepen"></section>
   <div class="continue">
-   <a href="#film${unit}" class="link">${icon('film')} ${t('이 실험의 영상 보기','Watch this lesson')}</a>
+   <a href="#film${unit}" class="link">${icon('film')} ${t('이 실험의 대본 읽기','Read the transcript')}</a>
    ${unit<units.length-1?`<a href="${pathFor(unit+1)}" class="link">${t('다음 실험','Next lab')} · ${units[unit+1].title} ${icon('go')}</a>`:id===courseList.length?`<a href="../${file()}${catalogFilter}#courses" class="link">${t('전체 과목','All courses')} ${icon('go')}</a>`:`<a href="${linkTo(id)}" class="link">${t('다음 과목','Next course')} · ${nameOf(courseList[id])} ${icon('go')}</a>`}
   </div>
  </section>
  ${id===20?'<section id="training" class="wrap"></section>':''}
  <section class="tint" id="videos"><div class="wrap pad">
-  <h2>${t('강의 영상과 대본','Lessons and transcripts')}</h2>
+  <h2>${t('장면별 강의 대본','Scene transcripts')}</h2>
   <p class="lead">${t(`한국어와 영어로 각각 기초 ${units.length}강과 심화 응용 ${units.length}강을 제공합니다.`,`Each language includes ${units.length} foundations lessons and ${units.length} applications lessons.`)}</p>
   <div class="films">
    <article class="film current" id="film${unit}">

@@ -69,8 +69,7 @@ def card(it):
 def grid(items):return '<div class="card-grid">'+''.join(map(card,items))+'</div>' if items else ''
 def section(k,title,items,sub='',link=None,cls='',ident=''):
     if not items:return ''
-    playlists='<div class="card-links" dir="ltr"><a class="text-link" lang="ko" href="https://www.youtube.com/playlist?list=PLM07DgLJDhUU" target="_blank" rel="noopener noreferrer">Deep-Math Lab · 한국어 강의 ↗</a><a class="text-link" lang="en" href="https://www.youtube.com/playlist?list=PLFukuPqYwCMg" target="_blank" rel="noopener noreferrer">Deep-Math Lab · English lectures ↗</a></div>' if ident=='videos' else ''
-    return f'<section class="section {cls}"'+(f' id="{e(ident)}"' if ident else '')+f'><div class="wrap">{heading(k,title,sub,link)}{playlists}{grid(items)}</div></section>'
+    return f'<section class="section {cls}"'+(f' id="{e(ident)}"' if ident else '')+f'><div class="wrap">{heading(k,title,sub,link)}{grid(items)}</div></section>'
 def paper(item,cite=False):
     doi=item.get('doi')
     url=f'https://doi.org/{doi}' if doi else item.get('url')

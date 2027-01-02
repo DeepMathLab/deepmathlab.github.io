@@ -8,7 +8,7 @@ const logo = '<a class="brand" href="#top"><img width="36" height="36" src="asse
 function page() {
   document.documentElement.lang = lang;
   document.title = tr('ODE Studio · 한 걸음씩 배우는 ODE 수치해석','ODE Studio · Numerical methods for ODEs')+' · '+ 'Deep-Math Lab at KENTECH';
-  const nav = {top:tr('홈','Home'),lessons:tr('강의 영상','Lessons'),lab:tr('실험실','Lab'),examples:tr('공학 응용','Applications'),resources:tr('학습 자료','Resources')};
+  const nav = {top:tr('홈','Home'),lessons:tr('강의 대본','Transcripts'),lab:tr('실험실','Lab'),examples:tr('공학 응용','Applications'),resources:tr('학습 자료','Resources')};
   document.querySelector('header').innerHTML=`<div class="wrap bar">${logo}
     <nav id="navigation">${Object.keys(nav).map(key=>`<a href="#${key}">${nav[key]}</a>`).join('')}</nav>
     <div class="language">${icon('world',18)}<button lang="ko" data-lang="ko" aria-pressed="${lang==='ko'}">한국어</button><i></i><button lang="en" data-lang="en" aria-pressed="${lang==='en'}">EN</button></div>

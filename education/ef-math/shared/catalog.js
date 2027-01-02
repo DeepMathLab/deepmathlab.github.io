@@ -57,7 +57,7 @@ function heading(){
  const brand=`<a class="brand" href="${home?'#top':root+file()+catalogFilter}"><img src="${root}shared/mark.svg" alt="" width="35" height="35"><span>Deep-Math Lab <small>at KENTECH</small></span></a>`;
  const nav=home?[
   ['#courses',t('전체 과목','Courses')],['#simulations',t('실험실','Labs')],['#library',t('학습 자료','Resources')]
- ]:[[root+file()+catalogFilter+'#courses',t('전체 과목','Courses')],['#study',t('개념과 실험','Lessons')],['#videos',t('강의 영상','Video')],['#energy',t('응용','Energy')],['#library',t('학습 자료','Resources')]];
+ ]:[[root+file()+catalogFilter+'#courses',t('전체 과목','Courses')],['#study',t('개념과 실험','Lessons')],['#videos',t('강의 대본','Transcripts')],['#energy',t('응용','Energy')],['#library',t('학습 자료','Resources')]];
  get('header').innerHTML=`<div class="wrap bar">${brand}<nav>${nav.map(([url,title])=>`<a href="${url}">${title}</a>`).join('')}</nav>
    <div class="languages">${icon('globe',18)}<button lang="ko" aria-pressed="${ko}">한국어</button><i></i><button lang="en" aria-pressed="${!ko}">EN</button></div></div>`;
  document.querySelectorAll('.languages button').forEach(b=>b.onclick=()=>{
